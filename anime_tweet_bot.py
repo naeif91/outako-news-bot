@@ -173,7 +173,7 @@ def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
 def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str:
     """Use Gemini API to write an ultra-brief, direct Arabic anime news tweet."""
     api_key = os.environ["GEMINI_API_KEY"]
-    model_name = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     client = genai.Client(api_key=api_key)
 
     prompt = f"""أنت محرر أخبار أنمي مباشر على منصة إكس (تويتر).
