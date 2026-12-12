@@ -3,10 +3,7 @@
   "queue_window_hours": 72,
   "tweet_style": "viral_hook",
   "enable_anilist_trends": true,
-  "boost_keywords": [
-    "Adamas no Majo-tachi",
-    "hentai"
-  ],
+  "boost_keywords": [],
   "extra_exclude_keywords": [],
   "custom_hashtags": [
     "#انمي",
