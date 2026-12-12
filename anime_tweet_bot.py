@@ -3,8 +3,9 @@
 Live Japanese Anime News Bot for X (Twitter) — OAuth 2.0 Edition.
 
 Checks Japanese anime RSS feeds (Comic Natalie & Anime! Anime!), extracts the official
-article image (og:image), summarizes the news into an ultra-brief direct Arabic tweet
-via the Gemini API, and publishes it with the image via X API v2 using OAuth 2.0.
+article image (og:image) and optional official YouTube PV/trailer link, summarizes the
+news into an ultra-brief direct Arabic tweet with targeted hashtags via the Gemini API,
+and publishes it with the image via X API v2 using OAuth 2.0.
 """
 
 from __future__ import annotations
@@ -15,6 +16,7 @@ import io
 import json
 import mimetypes
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -59,6 +61,10 @@ MAX_STORED_ITEMS = 300
 MAX_IMAGE_BYTES = 4_800_000  # Keep safely under X's 5 MB image cap
 MAX_TWEETS_PER_DAY = int(os.environ.get("MAX_TWEETS_PER_DAY", "15"))
 
+YOUTUBE_ID_RE = re.compile(
+    r"(?:youtube\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})"
+)
+
 
 def load_posted_history() -> list[dict[str, str]]:
     if not POSTED_FILE.exists():
@@ -88,8 +94,23 @@ def save_posted_history(history: list[dict[str, str]]) -> None:
     )
 
 
-def fetch_article_details(url: str) -> tuple[str, str | None]:
-    """Fetch article body snippet and primary og:image / twitter:image URL."""
+def extract_youtube_url(soup: BeautifulSoup) -> str | None:
+    """Extract the first official YouTube PV/trailer URL embedded or linked in the article."""
+    for iframe in soup.find_all("iframe", src=True):
+        match = YOUTUBE_ID_RE.search(str(iframe["src"]))
+        if match:
+            return f"https://youtu.be/{match.group(1)}"
+
+    for anchor in soup.find_all("a", href=True):
+        match = YOUTUBE_ID_RE.search(str(anchor["href"]))
+        if match:
+            return f"https://youtu.be/{match.group(1)}"
+
+    return None
+
+
+def fetch_article_details(url: str) -> tuple[str, str | None, str | None]:
+    """Fetch article body snippet, primary og:image URL, and optional YouTube trailer URL."""
     resp = requests.get(url, headers=REQUEST_HEADERS, timeout=20)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -107,9 +128,10 @@ def fetch_article_details(url: str) -> tuple[str, str | None]:
                 image_url = candidate
                 break
 
+    youtube_url = extract_youtube_url(soup)
     paragraphs = [p.get_text(" ", strip=True) for p in soup.find_all("p")]
     body_text = " ".join(p for p in paragraphs if len(p) > 25)[:1500]
-    return body_text, image_url
+    return body_text, image_url, youtube_url
 
 
 def select_latest_anime_news(posted_urls: set[str]) -> dict[str, Any] | None:
@@ -140,12 +162,13 @@ def select_latest_anime_news(posted_urls: set[str]) -> dict[str, Any] | None:
 
     for item in candidates:
         try:
-            body_text, image_url = fetch_article_details(item["link"])
+            body_text, image_url, youtube_url = fetch_article_details(item["link"])
         except requests.RequestException:
             continue
         if image_url:
             item["body"] = body_text
             item["image_url"] = image_url
+            item["youtube_url"] = youtube_url
             return item
 
     return None
@@ -171,16 +194,18 @@ def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
 
 
 def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str:
-    """Use Gemini API to write an ultra-brief, direct Arabic anime news tweet."""
+    """Use Gemini API to write an ultra-brief, direct Arabic anime news tweet with 2-3 hashtags."""
     api_key = os.environ["GEMINI_API_KEY"]
     model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     client = genai.Client(api_key=api_key)
 
+    max_chars = 165 if news_item.get("youtube_url") else 210
     prompt = f"""أنت محرر أخبار أنمي مباشر على منصة إكس (تويتر).
-اكتب تغريدة عربية واحدة **مختصرة جداً ومباشرة** للخبر الياباني التالي (بحد أقصى 160 حرفاً):
+اكتب تغريدة عربية واحدة **مختصرة جداً ومباشرة** للخبر الياباني التالي (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
 - ادخل في الخبر مباشرة بأسلوب إخباري سريع (مثلاً: «رسمياً: ...» أو «الكشف عن ...» أو «إعلان ...»).
 - اذكر اسم العمل والحدث الأساسي فقط بدون حشو أو مقدمات.
-- لا تضف روابط ولا إيموجي ولا هاشتاقات.
+- في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط** مناسبة للانتشار: دائماً `#انمي` و `#اخبار_الانمي` وهاشتاق ثالث باسم العمل (بالإنجليزي أو العربي بدون مسافات) إن كان عملاً معروفاً.
+- لا تضف روابط ولا إيموجي مبالغ فيه.
 - أخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح إضافي.
 
 المصدر: {news_item["source"]}
@@ -192,6 +217,13 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str:
     tweet = (response.text or "").strip().strip('"').strip("'")
     if not tweet:
         raise RuntimeError("Gemini returned an empty tweet.")
+
+    youtube_url = news_item.get("youtube_url")
+    if youtube_url:
+        suffix = f"\n\nالعرض الرسمي: {youtube_url}"
+        if len(tweet) + len(suffix) <= 275:
+            tweet = f"{tweet}{suffix}"
+
     if len(tweet) > 275:
         tweet = tweet[:272].rstrip() + "..."
     return tweet
@@ -325,6 +357,8 @@ def main() -> int:
     print(f"Source: {news_item['source']}")
     print(f"Article: {news_item['link']}")
     print(f"Image ({mime_type}, {len(image_bytes)} bytes): {news_item['image_url']}")
+    if news_item.get("youtube_url"):
+        print(f"Trailer: {news_item['youtube_url']}")
     print(f"Tweet:\n{tweet_text}")
 
     if args.dry_run:
