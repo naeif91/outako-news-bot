@@ -1,41 +1,73 @@
-# بوت نشر أخبار الأنمي اليومية على إكس (X)
+[readme.md](https://github.com/user-attachments/files/36266331/readme.md)
+# OutakoNews Bot — بوت أخبار الأنمي المباشر على إكس (X)
 
-يسحب هذا المشروع يومياً أحدث خبر أنمي من المصادر اليابانية (**Comic Natalie** و **Anime! Anime!**)، يستخرج الصورة الرسمية للخبر، يلخّصه في تغريدة عربية مختصرة جداً عبر **Gemini API**، وينشره مع الصورة مباشرة على حسابك عبر **X API v2** (مع حفظ الروابط المنشورة لمنع التكرار).
+بوت مؤتمت بالكامل لمتابعة أحدث أخبار الأنمي من المصادر اليابانية والعالمية، وترتيبها عبر **نظام كيو ذكي بالأولوية**، وصياغتها كتغريدات عربية مباشرة ومختصرة مرفقة بالصورة الرسمية للخبر (ورابط العرض التشويقي الرسمي من YouTube إن وُجد)، ثم نشرها تلقائياً على منصة **X** عبر **X API v2 (OAuth 2.0)** و**Gemini API**.
 
-## 1. استخراج المفاتيح المطلوبة (مرة واحدة فقط)
+## المصادر المعتمدة
 
-1. **مفاتيح X API (مجاني - Free Tier):**
-   - ادخل إلى [X Developer Portal](https://developer.x.com/) وأنشئ Project + App جديد.
-   - من **User authentication settings** فعّل **OAuth 1.0a** بصلاحية **Read and write**.
-   - من **Keys and tokens** انسخ القيم الأربع التالية:
-     - `X_API_KEY` (Consumer Key)
-     - `X_API_SECRET` (Consumer Secret)
-     - `X_ACCESS_TOKEN`
-     - `X_ACCESS_TOKEN_SECRET`
-2. **مفتاح Gemini API (مجاني):**
-   - استخرج مفتاح `GEMINI_API_KEY` من [Google AI Studio](https://aistudio.google.com/apikey).
+يراقب البوت 4 مصادر أخبار أنمي رئيسية بشكل مستمر:
 
-## 2. التشغيل التلقائي المجاني عبر GitHub Actions
+- **Comic Natalie** (`natalie.mu`) — مصدر ياباني مباشر
+- **Anime! Anime!** (`animeanime.jp`) — مصدر ياباني مباشر
+- **MyAnimeList News** (`myanimelist.net`)
+- **Anime News Network** (`animenewsnetwork.com`)
 
-1. أنشئ مستودعاً (Repository) خاصاً جديداً على GitHub وارفع فيه جميع ملفات هذا المجلد (بما فيها مجلد `.github/workflows/`).
-2. من إعدادات المستودع اذهب إلى:
-   **Settings → Secrets and variables → Actions → New repository secret**
-   وأضف الأسرار الخمسة:
-   - `GEMINI_API_KEY`
-   - `X_API_KEY`
-   - `X_API_SECRET`
-   - `X_ACCESS_TOKEN`
-   - `X_ACCESS_TOKEN_SECRET`
-3. من تبويب **Actions** اضغط على **Daily Anime News Tweet** ثم **Run workflow** للتجربة الفورية.
+## آلية العمل والكيو الذكي
 
-## 3. تعديل وقت النشر
+- **كيو متجدد لآخر 72 ساعة:** في كل تشغيل (كل 30 دقيقة)، يجمع البوت جميع أخبار الأنمي غير المنشورة من آخر 72 ساعة. إذا نزل أكثر من خبر في نفس الفترة، ينشر الأعلى أولوية فقط ويُبقي البقية في الكيو لتُنشر تلقائياً في الفترات الهادئة.
+- **ترتيب الأولويات عبر Gemini:** يُرتّب المرشحين في الكيو حسب الأهمية كالتالي:
+  1. أخبار الأنميات ذات التقييم العالي والشعبية الكبرى (أعمال الصدارة والسلاسل الرئيسية).
+  2. أخبار الاستوديوهات ذات التقييم العالي (مثل MAPPA، ufotable، Madhouse، Kyoto Animation، Wit Studio، CloverWorks، Bones، A-1 Pictures، Science SARU، Production I.G، Sunrise، Trigger، Shaft، Toei Animation).
+  3. باقي أخبار الأنمي الحقيقية، مع تفضيل الأحدث عند تساوي الأهمية.
+- **منع التكرار بين المصادر:** يحفظ البوت الروابط وعناوين الأخبار المنشورة في `posted_urls.json` حتى لا يتكرر نشر نفس الخبر إذا غطّاه أكثر من موقع.
+- **فلترة تلقائية صارمة:** يستبعد البوت تلقائياً المحتوى غير اللائق (NSFW/R18)، والبضائع والمجسمات والفعاليات التجارية، وأخبار الألعاب واللايف أكشن والمسرحيات، مع تنظيف النص من أي أحرف يابانية.
+- **الوسائط والروابط:** يرفع الصورة الرسمية عالية الجودة للخبر عبر X API v2 (مع ضغط وتحجيم تلقائي عند الحاجة)، ويرفق رابط العرض الدعائي الرسمي من YouTube إذا كان موجوداً داخل الخبر.
 
-الوقت الافتراضي في `.github/workflows/daily_anime_tweet.yml` هو `0 15 * * *` (الساعة **6:00 مساءً بتوقيت الرياض**). عدّل الساعة بتوقيت UTC حسب الوقت اللي يناسبك.
+## المتطلبات والمفاتيح (GitHub Secrets)
 
-## 4. التجربة المحلية بدون نشر
+لتشغيل البوت عبر **GitHub Actions**، أضف الأسرار التالية في المستودع من:
+**Settings → Secrets and variables → Actions → New repository secret**
+
+| المتغير | الوصف |
+| :--- | :--- |
+| `GEMINI_API_KEY` | مفتاح Gemini API من [Google AI Studio](https://www.google.com/search?q=https%3A%2F%2Faistudio.google.com%2Fapikey) |
+| `X_CLIENT_ID` | معرّف تطبيق X (OAuth 2.0 Confidential Client) من [X Developer Console](https://www.google.com/search?q=https%3A%2F%2Fdeveloper.x.com%2F) |
+| `X_CLIENT_SECRET` | المفتاح السري لتطبيق X (OAuth 2.0) |
+| `X_REFRESH_TOKEN` | توكن التحديث الأولي بصلاحيات `tweet.read tweet.write users.read media.write offline.access` |
+| `GH_PAT` | توكن GitHub بصلاحية `Secrets: Read and write` لتحديث `X_REFRESH_TOKEN` تلقائياً بعد كل تشغيل |
+
+### متغيرات اختيارية (Environment Variables)
+
+يمكن تعديلها داخل ملف `.github/workflows/daily_anime_tweet.yml`:
+
+| المتغير | القيمة الافتراضية | الوظيفة |
+| :--- | :--- | :--- |
+| `MAX_TWEETS_PER_DAY` | `15` | الحد الأقصى لعدد التغريدات اليومية |
+| `QUEUE_WINDOW_HOURS` | `72` | عدد الساعات التي يبحث فيها البوت داخل الكيو |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | نموذج Gemini المستخدم في الترتيب والصياغة |
+
+## التشغيل والجدولة التلقائية
+
+- يعمل البوت عبر GitHub Actions (`.github/workflows/daily_anime_tweet.yml`)، مع تدوير تلقائي لـ `X_REFRESH_TOKEN` وحفظ تلقائي لسجل `posted_urls.json` بعد كل تغريدة.
+- لضمان تشغيل دقيق كل 30 دقيقة بدون تأخيرات GitHub Actions cron، يُنصح بربط خدمة جدولة خارجية مجانية مثل **cron-job.org** لإرسال طلب `POST` إلى نقطة `workflow_dispatch`:
+  ```text
+  https://api.github.com/repos/<OWNER>/<REPO>/actions/workflows/daily_anime_tweet.yml/dispatches
+  ```
+  مع Body: `{"ref":"main"}` وتوكن GitHub بصلاحية `Actions: Read and write`.
+
+## التجربة المحلية بدون نشر
+
+يمكنك اختبار جلب الأخبار، والترتيب، وصياغة التغريدة محلياً بدون النشر الفعلي على X:
 
 ```bash
 pip install -r requirements.txt
 export GEMINI_API_KEY="YOUR_KEY"
 python anime_tweet_bot.py --dry-run
 ```
+
+## هيكل المشروع
+
+- `anime_tweet_bot.py` — السكربت الرئيسي لجلب الأخبار، والفلترة، والكيو الذكي، والصياغة، والنشر.
+- `.github/workflows/daily_anime_tweet.yml` — ملف أتمتة GitHub Actions وتدوير التوكن.
+- `posted_urls.json` — سجل الأخبار المنشورة لمنع التكرار (يُحدَّث تلقائياً).
+- `requirements.txt` — مكتبات Python المطلوبة.
