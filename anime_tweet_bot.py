@@ -1,26 +1,37 @@
 #!/usr/bin/env python3
 """
-Live Japanese Anime News Bot for X (Twitter) — OAuth 2.0 Edition.
+Live Japanese & Global Anime News Bot for X (Twitter) — Smart Priority Queue Edition.
 
-Checks Japanese anime RSS feeds (Comic Natalie & Anime! Anime!), filters out
-merchandise, voice-actor photobooks, stage plays, and any NSFW/hentai/ecchi
-content (via both RSS keyword filtering and an AI safety/relevance gate),
-extracts the official article image (og:image) and optional YouTube PV/trailer
-link, writes an ultra-brief Arabic tweet (with proper English names and 2-3
-hashtags), and publishes it via X API v2 using OAuth 2.0.
+Sources:
+  1. Comic Natalie (Japanese)
+  2. Anime! Anime! (Japanese)
+  3. MyAnimeList News
+  4. Anime News Network (News)
+
+Behavior:
+  - Collects all unposted anime news from the last 72 hours across all 4 sources
+    (acting as an automatic backlog queue when no breaking news dropped in the last 30 min).
+  - Ranks unposted candidates using Gemini strictly by priority:
+      1) High-rated / major popular anime (MAL top & major franchises)
+      2) Renowned high-rated animation studios (MAPPA, ufotable, Madhouse, KyoAni, Wit, etc.)
+      3) Other genuine anime announcements (preferring fresher items on ties)
+  - Filters out NSFW/hentai/ecchi, merch/goods, photobooks, live-action, and video games,
+    and avoids duplicate coverage of the same story across different sources.
+  - Publishes the #1 selected item with its official image via X API v2 (OAuth 2.0).
 """
 
 from __future__ import annotations
 
 import argparse
 import base64
+import calendar
 import io
 import json
 import mimetypes
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -33,9 +44,12 @@ from PIL import Image
 RSS_FEEDS = [
     ("Comic Natalie", "https://natalie.mu/comic/feed/news"),
     ("Anime! Anime!", "https://animeanime.jp/rss20/index.rdf"),
+    ("MyAnimeList", "https://myanimelist.net/rss/news.xml"),
+    ("Anime News Network", "https://www.animenewsnetwork.com/news/rss.xml?ann-edition=w"),
 ]
 
 ANIME_KEYWORDS = (
+    # Japanese
     "アニメ",
     "TVアニメ",
     "劇場版",
@@ -50,11 +64,27 @@ ANIME_KEYWORDS = (
     "第3期",
     "第4期",
     "最終章",
+    # English (MAL / ANN)
+    "anime",
+    "season",
+    "trailer",
+    "promo video",
+    "teaser",
+    "key visual",
+    "film",
+    "movie",
+    "ova",
+    "ona",
+    "premiere",
+    "debut",
+    "casts",
+    "reveals",
+    "streams",
 )
 
-# Checked on RSS title + summary only (not full webpage footer text)
+# Checked on RSS title + summary only (never full page footer)
 EXCLUDE_KEYWORDS = (
-    # Merch, goods, shops, events
+    # Japanese merch, shops, photobooks, stage plays
     "グッズ",
     "ポップアップ",
     "POPUP",
@@ -79,7 +109,6 @@ EXCLUDE_KEYWORDS = (
     "パーカー",
     "Tシャツ",
     "予約開始",
-    # Voice actor photobooks, stage plays, concerts
     "写真集",
     "フォトブック",
     "舞台",
@@ -89,6 +118,25 @@ EXCLUDE_KEYWORDS = (
     "コンサート",
     "トークイベント",
     "握手会",
+    # English non-anime promos, games, live-action, merch
+    "live-action",
+    "stage play",
+    "musical",
+    "figure",
+    "merch",
+    "merchandise",
+    "nendoroid",
+    "pop-up shop",
+    "collab cafe",
+    "steam release",
+    "ps5",
+    "nintendo switch",
+    "xbox",
+    "smartphone game",
+    "mobile game",
+    "manga review",
+    "blu-ray",
+    "english dub cast",
 )
 
 # Strict NSFW / Hentai / 18+ keywords checked on both RSS and article body
@@ -108,6 +156,13 @@ NSFW_KEYWORDS = (
     "ランジェリー",
     "下着",
     "ティーンズラブ",
+    "hentai",
+    "ecchi",
+    "nsfw",
+    "adult anime",
+    "erotic",
+    "gravure",
+    "swimsuit",
 )
 
 REQUEST_HEADERS = {
@@ -120,9 +175,10 @@ REQUEST_HEADERS = {
 
 POSTED_FILE = Path(__file__).with_name("posted_urls.json")
 NEW_REFRESH_TOKEN_FILE = Path(__file__).with_name(".new_refresh_token")
-MAX_STORED_ITEMS = 300
-MAX_IMAGE_BYTES = 4_800_000  # Keep safely under X's 5 MB image cap
+MAX_STORED_ITEMS = 400
+MAX_IMAGE_BYTES = 4_800_000  # Safely under X's 5 MB image cap
 MAX_TWEETS_PER_DAY = int(os.environ.get("MAX_TWEETS_PER_DAY", "15"))
+QUEUE_WINDOW_HOURS = int(os.environ.get("QUEUE_WINDOW_HOURS", "72"))
 
 YOUTUBE_ID_RE = re.compile(
     r"(?:youtube\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})"
@@ -141,10 +197,14 @@ def load_posted_history() -> list[dict[str, str]]:
         normalized: list[dict[str, str]] = []
         for entry in data:
             if isinstance(entry, str):
-                normalized.append({"url": entry, "date": ""})
+                normalized.append({"url": entry, "date": "", "title": ""})
             elif isinstance(entry, dict) and entry.get("url"):
                 normalized.append(
-                    {"url": str(entry["url"]), "date": str(entry.get("date", ""))}
+                    {
+                        "url": str(entry["url"]),
+                        "date": str(entry.get("date", "")),
+                        "title": str(entry.get("title", "")),
+                    }
                 )
         return normalized
     except (json.JSONDecodeError, OSError):
@@ -157,6 +217,18 @@ def save_posted_history(history: list[dict[str, str]]) -> None:
         json.dumps(trimmed, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+
+
+def parse_entry_timestamp(entry: Any) -> datetime:
+    """Extract publication timestamp in UTC, defaulting to now if unavailable."""
+    for attr in ("published_parsed", "updated_parsed"):
+        parsed = getattr(entry, attr, None)
+        if parsed:
+            try:
+                return datetime.fromtimestamp(calendar.timegm(parsed), tz=timezone.utc)
+            except (OverflowError, OSError, ValueError):
+                pass
+    return datetime.now(timezone.utc)
 
 
 def extract_youtube_url(soup: BeautifulSoup) -> str | None:
@@ -189,8 +261,26 @@ def fetch_article_details(url: str) -> tuple[str, str | None, str | None]:
         tag = soup.find("meta", attrs={attr_name: attr_val})
         if tag and tag.get("content"):
             candidate = str(tag["content"]).strip()
-            if candidate.startswith("http") and "logo" not in candidate.lower():
+            if (
+                candidate.startswith("http")
+                and "logo" not in candidate.lower()
+                and "default" not in candidate.lower()
+            ):
                 image_url = candidate
+                break
+
+    # Fallback: first sizable article image if og:image is missing or generic
+    if not image_url:
+        for img in soup.find_all("img", src=True):
+            src = str(img["src"]).strip()
+            if src.startswith("//"):
+                src = "https:" + src
+            if (
+                src.startswith("http")
+                and any(ext in src.lower() for ext in (".jpg", ".jpeg", ".png", ".webp"))
+                and not any(bad in src.lower() for bad in ("logo", "icon", "avatar", "banner", "ad"))
+            ):
+                image_url = src
                 break
 
     youtube_url = extract_youtube_url(soup)
@@ -199,35 +289,129 @@ def fetch_article_details(url: str) -> tuple[str, str | None, str | None]:
     return body_text, image_url, youtube_url
 
 
-def collect_candidate_news(posted_urls: set[str]) -> list[dict[str, Any]]:
-    """Collect unposted real anime news candidates (excluding merch/NSFW)."""
+def collect_candidate_queue(posted_urls: set[str]) -> list[dict[str, Any]]:
+    """Collect all unposted anime news from the last QUEUE_WINDOW_HOURS across all feeds."""
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=QUEUE_WINDOW_HOURS)
     candidates: list[dict[str, Any]] = []
+    seen_links: set[str] = set()
 
     for source_name, feed_url in RSS_FEEDS:
-        feed = feedparser.parse(feed_url)
+        try:
+            feed = feedparser.parse(feed_url)
+        except Exception:
+            continue
+
         for entry in feed.entries[:30]:
             link = getattr(entry, "link", "").strip()
             title = getattr(entry, "title", "").strip()
             summary = getattr(entry, "summary", "").strip()
-            if not link or not title or link in posted_urls:
+            if not link or not title or link in posted_urls or link in seen_links:
+                continue
+
+            pub_dt = parse_entry_timestamp(entry)
+            if pub_dt < cutoff:
                 continue
 
             combined = f"{title} {summary}"
-            if not any(kw in combined for kw in ANIME_KEYWORDS):
+            combined_lower = combined.lower()
+            if not any(kw.lower() in combined_lower for kw in ANIME_KEYWORDS):
                 continue
-            if any(bad in combined for bad in EXCLUDE_KEYWORDS + NSFW_KEYWORDS):
+            if any(bad.lower() in combined_lower for bad in EXCLUDE_KEYWORDS + NSFW_KEYWORDS):
                 continue
 
+            age_minutes = max(0, int((now - pub_dt).total_seconds() // 60))
+            seen_links.add(link)
             candidates.append(
                 {
                     "source": source_name,
                     "title": title,
-                    "summary": summary,
+                    "summary": summary[:300],
                     "link": link,
+                    "published_at": pub_dt,
+                    "age_minutes": age_minutes,
                 }
             )
 
+    # Sort freshest first before sending top candidates to AI priority ranker
+    candidates.sort(key=lambda item: item["published_at"], reverse=True)
     return candidates
+
+
+def rank_candidates_by_priority(
+    candidates: list[dict[str, Any]],
+    recent_posted_titles: list[str],
+) -> list[dict[str, Any]]:
+    """
+    Use Gemini to rank candidate news strictly by:
+      1) High-rated / major popular anime
+      2) Renowned high-rated animation studios
+      3) Other genuine anime news (fresher preferred on ties)
+    Also drops NSFW/merch/non-anime/duplicate stories.
+    """
+    if not candidates:
+        return []
+
+    pool = candidates[:18]
+    api_key = os.environ["GEMINI_API_KEY"]
+    model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+    client = genai.Client(api_key=api_key)
+
+    lines = []
+    for idx, item in enumerate(pool):
+        lines.append(
+            f"[{idx}] ({item['source']} | قبل {item['age_minutes']} دقيقة) "
+            f"{item['title']} — {item['summary'][:140]}"
+        )
+
+    recent_block = (
+        "\n".join(f"- {t}" for t in recent_posted_titles[-15:] if t)
+        or "لا يوجد"
+    )
+
+    prompt = f"""أنت رئيس تحرير حساب أخبار أنمي احترافي.
+لديك قائمة أخبار مرشحة للنشر الآن. رتب أرقام الأخبار الصالحة فقط من الأعلى أولوية إلى الأقل وفق القواعد التالية بالضبط:
+
+1. **الأولوية الأولى (الأعلى):** أخبار الأنميات ذات التقييم العالي والشعبية الكبيرة (مثل أعمال Top MyAnimeList والمواسم والأفلام المنتظرة).
+2. **الأولوية الثانية:** أخبار أعمال من استوديوهات ذات تقييم وسمعة عالية (مثل MAPPA, ufotable, Madhouse, Kyoto Animation, Wit Studio, CloverWorks, Bones, A-1 Pictures, Science SARU, Production I.G, Sunrise, Trigger, Shaft, Toei Animation).
+3. **الأولوية الثالثة:** باقي أخبار الأنمي الفعلية (مسلسل جديد، موسم، فيلم، عرض تشويقي، ملصق رسمي، موعد عرض).
+4. **عند تساوي الأولوية:** قدّم الخبر الأحدث (الأقل دقائق).
+
+**استبعد تماماً (لا تضع رقمه في القائمة):**
+- أي محتوى للبالغين أو هنتاي (Hentai) أو إيتشي (Ecchi) أو R18 أو جرافيا/ملابس سباحة.
+- البضائع والمجسمات والمتاجر والمقاهي وألبومات الصور والمسرحيات وألعاب الفيديو وأفلام التمثيل الحي (Live-Action).
+- أي خبر يغطي **نفس الحدث بالضبط** لأحد الأخبار المنشورة مؤخراً أدناه.
+
+الأخبار المنشورة مؤخراً (لتجنب تكرار نفس الخبر من مصدر آخر):
+{recent_block}
+
+الأخبار المرشحة:
+{chr(10).join(lines)}
+
+أخرج JSON فقط بهذا الشكل (مصفوفة أرقام مرتبة من الأهم للأقل، أو مصفوفة فارغة [] إن لم يوجد خبر صالح):
+{{"ranked_ids": [0, 3, 1]}}
+"""
+
+    try:
+        response = client.models.generate_content(model=model_name, contents=prompt)
+        raw_text = (response.text or "").strip()
+        match = re.search(r"\{.*\}", raw_text, re.DOTALL)
+        if match:
+            parsed = json.loads(match.group(0))
+            ranked_ids = parsed.get("ranked_ids", [])
+            ordered = [
+                pool[i]
+                for i in ranked_ids
+                if isinstance(i, int) and 0 <= i < len(pool)
+            ]
+            if ordered:
+                return ordered
+            if isinstance(ranked_ids, list) and len(ranked_ids) == 0:
+                return []
+    except Exception as exc:
+        print(f"Priority ranking fallback (using recency order): {exc}")
+
+    return pool
 
 
 def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
@@ -264,13 +448,13 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str | None:
 أولاً — الفحص الإلزامي قبل الكتابة:
 إذا كان الخبر التالي يتعلق بأي من الحالات التالية، أخرج كلمة `SKIP` فقط دون أي نص آخر:
 1. أي محتوى للبالغين أو هنتاي (Hentai) أو إيتشي (Ecchi) أو إيحاءات جنسية أو ملابس سباحة/جرافيا أو تصنيف R18.
-2. بضائع أو منتجات أو مجسمات أو متاجر أو مقاهي تعاونية أو سحوبات.
-3. ألبومات صور لمؤدي الأصوات أو حفلات غنائية أو مسرحيات حية غير مرتبطة بإعلان عمل أنمي.
+2. بضائع أو منتجات أو مجسمات أو متاجر أو مقاهي تعاونية أو ألعاب فيديو أو أفلام تمثيل حي (Live-Action).
+3. ألبومات صور لمؤدي الأصوات أو حفلات غنائية أو مسرحيات.
 
 ثانياً — إذا كان خبر أنمي حقيقي وآمن (مسلسل أنمي، موسم جديد، فيلم أنمي، عرض تشويقي، ملصق رسمي، موعد عرض، طاقم عمل):
 اكتب تغريدة عربية واحدة **مختصرة جداً ومباشرة** (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
 - ادخل في الخبر مباشرة بأسلوب إخباري سريع (مثلاً: «رسمياً: ...» أو «الكشف عن ...» أو «إعلان ...»).
-- اكتب أسماء الأنميات والاستوديوهات والأشخاص بالإنجليزية بشكل صحيح وواضح (مثل `Overlord` أو `Toei Animation`)، ولا تخلط حروفاً إنجليزية داخل كلمة عربية.
+- اكتب أسماء الأنميات والاستوديوهات والأشخاص بالإنجليزية بشكل صحيح وواضح (مثل `Overlord` أو `MAPPA`)، ولا تخلط حروفاً إنجليزية داخل كلمة عربية.
 - **ممنوع منعاً باتاً كتابة أي حرف ياباني (كانجي أو هيراغانا أو كاتاكانا)** في التغريدة.
 - في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط**: دائماً `#انمي` و `#اخبار_الانمي` وهاشتاق ثالث باسم العمل بالإنجليزي بدون مسافات إن وُجد.
 - لا تضف روابط ولا إيموجي مبالغ فيه، وأخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح.
@@ -410,11 +594,11 @@ def post_tweet_v2(tweet_text: str, media_id: str, access_token: str) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Live Japanese Anime News Tweet Bot")
+    parser = argparse.ArgumentParser(description="Live Anime News Bot with Smart Priority Queue")
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Fetch news, download image, and generate tweet without posting to X.",
+        help="Fetch, rank, and generate tweet without posting to X.",
     )
     args = parser.parse_args()
 
@@ -427,25 +611,30 @@ def main() -> int:
         return 0
 
     posted_urls = {item["url"] for item in history}
-    candidates = collect_candidate_news(posted_urls)
+    candidates = collect_candidate_queue(posted_urls)
+    print(f"Queue candidates found across {len(RSS_FEEDS)} sources: {len(candidates)}")
     if not candidates:
         print("No new anime news candidates found.")
         return 0
+
+    recent_titles = [item.get("title", "") for item in history if item.get("date")]
+    ranked = rank_candidates_by_priority(candidates, recent_titles)
+    print(f"Ranked eligible candidates: {len(ranked)}")
 
     selected_item: dict[str, Any] | None = None
     tweet_text: str | None = None
     skipped_any = False
 
-    for item in candidates[:12]:
+    for item in ranked[:10]:
         try:
             body_text, image_url, youtube_url = fetch_article_details(item["link"])
         except requests.RequestException:
             continue
         if not image_url:
             continue
-        if any(bad in body_text for bad in NSFW_KEYWORDS):
+        if any(bad.lower() in body_text.lower() for bad in NSFW_KEYWORDS):
             print(f"Skipped (NSFW keyword in body): {item['link']}")
-            history.append({"url": item["link"], "date": ""})
+            history.append({"url": item["link"], "date": "", "title": item["title"]})
             skipped_any = True
             continue
 
@@ -456,7 +645,7 @@ def main() -> int:
         candidate_tweet = generate_brief_arabic_tweet(item)
         if candidate_tweet is None:
             print(f"Skipped (filtered by safety/relevance gate): {item['link']}")
-            history.append({"url": item["link"], "date": ""})
+            history.append({"url": item["link"], "date": "", "title": item["title"]})
             skipped_any = True
             continue
 
@@ -488,7 +677,13 @@ def main() -> int:
     tweet_id = post_tweet_v2(tweet_text, media_id, access_token)
     print(f"\nPublished successfully! Tweet ID: {tweet_id}")
 
-    history.append({"url": selected_item["link"], "date": today_utc})
+    history.append(
+        {
+            "url": selected_item["link"],
+            "date": today_utc,
+            "title": selected_item["title"],
+        }
+    )
     save_posted_history(history)
     return 0
 
