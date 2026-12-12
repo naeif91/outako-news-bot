@@ -251,7 +251,7 @@ def load_posted_history() -> list[dict[str, str]]:
         normalized: list[dict[str, str]] = []
         for entry in data:
             if isinstance(entry, str):
-                normalized.append({"url": entry, "date": "", "title": "", "source": "", "tweet": ""})
+                normalized.append({"url": entry, "date": "", "title": "", "source": "", "tweet": "", "image_hash": ""})
             elif isinstance(entry, dict) and entry.get("url"):
                 normalized.append(
                     {
@@ -260,6 +260,7 @@ def load_posted_history() -> list[dict[str, str]]:
                         "title": str(entry.get("title", "")),
                         "source": str(entry.get("source", "")),
                         "tweet": str(entry.get("tweet", "")),
+                        "image_hash": str(entry.get("image_hash", "")),
                     }
                 )
         return normalized
@@ -506,7 +507,7 @@ def rank_candidates_by_priority(
         )
 
     recent_block = (
-        "\n".join(f"- {t}" for t in recent_posted_titles[-15:] if t)
+        "\n".join(f"- {t}" for t in recent_posted_titles[-25:] if t)
         or "لا يوجد"
     )
     trending_names = ", ".join(t["title"] for t in trending_anime[:12]) or "غير متاح"
@@ -524,7 +525,7 @@ def rank_candidates_by_priority(
 **استبعد تماماً (لا تضع رقمه في القائمة):**
 - أي محتوى للبالغين أو هنتاي (Hentai) أو إيتشي (Ecchi) أو R18 أو جرافيا/ملابس سباحة.
 - البضائع والمجسمات والمتاجر والمقاهي وألبومات الصور والمسرحيات وألعاب الفيديو وأفلام التمثيل الحي (Live-Action).
-- أي خبر يغطي **نفس الحدث بالضبط** لأحد الأخبار المنشورة مؤخراً أدناه.
+- أي خبر يغطي **نفس الأنمي ونفس الحدث** لأحد الأخبار المنشورة مؤخراً أدناه، **حتى لو اختلف الاسم بين الياباني والروماجي والإنجليزي** (مثلاً `ふつうの軽音部` و `Futsuu no Keionbu` و `Girl Meets Rock!` هي كلها نفس الأنمي بالضبط).
 
 الأخبار المنشورة مؤخراً (لتجنب تكرار نفس الخبر من مصدر آخر):
 {recent_block}
@@ -558,6 +559,39 @@ def rank_candidates_by_priority(
     return pool
 
 
+def compute_image_dhash(image_bytes: bytes, hash_size: int = 8) -> str:
+    """Compute a 64-bit perceptual difference hash (dHash) using Pillow to catch duplicate posters across sites."""
+    with Image.open(io.BytesIO(image_bytes)) as img:
+        gray = img.convert("L").resize((hash_size + 1, hash_size), Image.Resampling.LANCZOS)
+        pixels = list(gray.getdata())
+    bits = 0
+    for row in range(hash_size):
+        row_start = row * (hash_size + 1)
+        for col in range(hash_size):
+            bits = (bits << 1) | (1 if pixels[row_start + col] > pixels[row_start + col + 1] else 0)
+    return f"{bits:016x}"
+
+
+def is_similar_image_hash(new_hash: str, existing_hashes: list[str], max_distance: int = 10) -> bool:
+    """Return True if new_hash visually matches any previously posted image hash."""
+    if not new_hash:
+        return False
+    try:
+        new_int = int(new_hash, 16)
+    except ValueError:
+        return False
+    for old_hash in existing_hashes:
+        if not old_hash:
+            continue
+        try:
+            old_int = int(old_hash, 16)
+        except ValueError:
+            continue
+        if (new_int ^ old_int).bit_count() <= max_distance:
+            return True
+    return False
+
+
 def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
     """Download image and ensure it is a valid JPEG/PNG under X's size limit."""
     resp = requests.get(image_url, headers=REQUEST_HEADERS, timeout=25)
@@ -577,7 +611,11 @@ def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
         return raw, mime
 
 
-def generate_brief_arabic_tweet(news_item: dict[str, Any], config: dict[str, Any]) -> str | None:
+def generate_brief_arabic_tweet(
+    news_item: dict[str, Any],
+    config: dict[str, Any],
+    recent_posted_context: list[str] | None = None,
+) -> str | None:
     """
     Use Gemini API to validate safety/relevance and write an engaging, brief Arabic tweet.
     Returns None if the news item is NSFW/hentai/ecchi or not genuine anime news.
@@ -611,6 +649,10 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any], config: dict[str, Any
 1. أي محتوى للبالغين أو هنتاي (Hentai) أو إيتشي (Ecchi) أو إيحاءات جنسية أو ملابس سباحة/جرافيا أو تصنيف R18.
 2. بضائع أو منتجات أو مجسمات أو متاجر أو مقاهي تعاونية أو ألعاب فيديو أو أفلام تمثيل حي (Live-Action).
 3. ألبومات صور لمؤدي الأصوات أو حفلات غنائية أو مسرحيات.
+4. إذا كان هذا الخبر مكرراً ويغطي **نفس الأنمي ونفس الإعلان** لأحد الأخبار المنشورة مؤخراً أدناه (حتى لو اختلف الاسم بين الياباني والروماجي والإنجليزي مثل `Futsuu no Keionbu` و `Girl Meets Rock!`).
+
+الأخبار المنشورة مؤخراً (أخرج `SKIP` فوراً لو كان الخبر الحالي تكراراً لأي منها):
+{chr(10).join(f"- {x}" for x in (recent_posted_context or [])[-20:]) or "لا يوجد"}
 
 ثانياً — إذا كان خبر أنمي حقيقي وآمن (مسلسل أنمي، موسم جديد، فيلم أنمي، عرض تشويقي، ملصق رسمي، موعد عرض، طاقم عمل):
 اكتب تغريدة عربية واحدة **مختصرة ومباشرة** (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
@@ -826,15 +868,23 @@ def main() -> int:
             export_portal_data(history, config, trending_anime, [], today_utc)
         return 0
 
-    recent_titles = [item.get("title", "") for item in history if item.get("date")]
-    ranked = rank_candidates_by_priority(candidates, recent_titles, config, trending_anime)
+    recent_context = [
+        f"{item.get('title', '')} | {item.get('tweet', '').splitlines()[0] if item.get('tweet') else ''}".strip(" |")
+        for item in history
+        if item.get("date")
+    ]
+    recent_image_hashes = [item.get("image_hash", "") for item in history[-60:] if item.get("image_hash")]
+    ranked = rank_candidates_by_priority(candidates, recent_context, config, trending_anime)
     print(f"Ranked eligible candidates: {len(ranked)}")
 
     selected_item: dict[str, Any] | None = None
     tweet_text: str | None = None
+    selected_image_bytes: bytes | None = None
+    selected_mime_type: str = "image/jpeg"
+    selected_image_hash: str = ""
     skipped_any = False
 
-    for item in ranked[:10]:
+    for item in ranked[:12]:
         try:
             body_text, image_url, youtube_url = fetch_article_details(item["link"])
         except requests.RequestException:
@@ -843,7 +893,20 @@ def main() -> int:
             continue
         if any(bad.lower() in body_text.lower() for bad in NSFW_KEYWORDS):
             print(f"Skipped (NSFW keyword in body): {item['link']}")
-            history.append({"url": item["link"], "date": "", "title": item["title"], "source": item["source"], "tweet": ""})
+            history.append({"url": item["link"], "date": "", "title": item["title"], "source": item["source"], "tweet": "", "image_hash": ""})
+            skipped_any = True
+            continue
+
+        try:
+            img_bytes, img_mime = download_and_prepare_image(image_url)
+            img_hash = compute_image_dhash(img_bytes)
+        except Exception as exc:
+            print(f"Skipped (image fetch failed): {item['link']} ({exc})")
+            continue
+
+        if is_similar_image_hash(img_hash, recent_image_hashes):
+            print(f"Skipped (duplicate poster visual hash {img_hash}): {item['link']}")
+            history.append({"url": item["link"], "date": "", "title": item["title"], "source": item["source"], "tweet": "", "image_hash": img_hash})
             skipped_any = True
             continue
 
@@ -851,18 +914,21 @@ def main() -> int:
         item["image_url"] = image_url
         item["youtube_url"] = youtube_url
 
-        candidate_tweet = generate_brief_arabic_tweet(item, config)
+        candidate_tweet = generate_brief_arabic_tweet(item, config, recent_context)
         if candidate_tweet is None:
-            print(f"Skipped (filtered by safety/relevance gate): {item['link']}")
-            history.append({"url": item["link"], "date": "", "title": item["title"], "source": item["source"], "tweet": ""})
+            print(f"Skipped (filtered by safety/relevance/duplicate gate): {item['link']}")
+            history.append({"url": item["link"], "date": "", "title": item["title"], "source": item["source"], "tweet": "", "image_hash": img_hash})
             skipped_any = True
             continue
 
         selected_item = item
         tweet_text = candidate_tweet
+        selected_image_bytes = img_bytes
+        selected_mime_type = img_mime
+        selected_image_hash = img_hash
         break
 
-    if not selected_item or not tweet_text:
+    if not selected_item or not tweet_text or not selected_image_bytes:
         if not args.dry_run:
             if skipped_any:
                 save_posted_history(history)
@@ -870,7 +936,7 @@ def main() -> int:
         print("No eligible safe anime news found.")
         return 0
 
-    image_bytes, mime_type = download_and_prepare_image(selected_item["image_url"])
+    image_bytes, mime_type = selected_image_bytes, selected_mime_type
 
     print(f"Source: {selected_item['source']}")
     print(f"Article: {selected_item['link']}")
@@ -895,6 +961,7 @@ def main() -> int:
             "title": selected_item["title"],
             "source": selected_item["source"],
             "tweet": tweet_text,
+            "image_hash": selected_image_hash,
         }
     )
     save_posted_history(history)
