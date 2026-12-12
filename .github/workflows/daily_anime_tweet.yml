@@ -33,11 +33,11 @@ jobs:
         run: python anime_tweet_bot.py
 
       - name: Rotate X_REFRESH_TOKEN secret
-        if: always() && env.GH_PAT != ''
+        if: always()
         env:
-          GH_PAT: ${{ secrets.GH_PAT }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          if [ -f .new_refresh_token ]; then
+          if [ -n "$GH_TOKEN" ] && [ -f .new_refresh_token ]; then
             gh secret set X_REFRESH_TOKEN --body "$(cat .new_refresh_token)"
             rm -f .new_refresh_token
           fi
