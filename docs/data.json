@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T20:30:43Z",
+  "updated_at": "2026-12-12T20:31:59Z",
   "today_utc": "2026-12-12",
-  "today_tweets": 10,
+  "today_tweets": 11,
   "max_tweets_per_day": 15,
-  "queue_count": 0,
+  "queue_count": 6,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,8 +172,64 @@
       "url": "https://anilist.co/anime/213805"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "MyAnimeList",
+      "title": "Manga 'Black Night Parade' Gets TV Anime in 2027",
+      "link": "https://myanimelist.net/news/75043889?_location=rss",
+      "age_minutes": 2111,
+      "is_boosted": true,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
+      "age_minutes": 2131,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Manga 'Tensei Majo wa Horobi wo Tsugeru' Receives TV Anime Adaptation in 2027",
+      "link": "https://myanimelist.net/news/75043506?_location=rss",
+      "age_minutes": 2131,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
+      "age_minutes": 753,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
+      "age_minutes": 2011,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Ore to Yu Nii!! TV Anime's Main Promo Video Reveals More Cast, Opening Theme Song, January 10 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
+      "age_minutes": 1668,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+      "date": "2026-12-12",
+      "title": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | إعلان أنمي الكوميديا Black Night Parade من استوديو LIDEN FILMS في 2027! متحمسين له؟\n#انمي #اخبار_الانمي #BlackNightParade\n\nالعرض الرسمي: https://youtu.be/Zp-ccE0UBpc"
+    },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
       "date": "2026-12-12",
