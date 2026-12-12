@@ -1,0 +1,52 @@
+name: Live Anime News Tweet
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tweet-anime-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run anime tweet bot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          MAX_TWEETS_PER_DAY: "15"
+        run: python anime_tweet_bot.py
+
+      - name: Rotate X_REFRESH_TOKEN secret
+        if: always() && env.GH_PAT != ''
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -f .new_refresh_token ]; then
+            gh secret set X_REFRESH_TOKEN --body "$(cat .new_refresh_token)"
+            rm -f .new_refresh_token
+          fi
+
+      - name: Save posted history
+        run: |
+          rm -f .new_refresh_token
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add posted_urls.json
+          git diff --staged --quiet || git commit -m "chore: update posted anime news history"
+          git push
