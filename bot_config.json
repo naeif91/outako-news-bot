@@ -1,0 +1,23 @@
+{
+  "max_tweets_per_day": 15,
+  "queue_window_hours": 72,
+  "tweet_style": "viral_hook",
+  "enable_anilist_trends": true,
+  "boost_keywords": [
+    "One Piece",
+    "Jujutsu Kaisen",
+    "Solo Leveling",
+    "Chainsaw Man",
+    "Demon Slayer",
+    "Frieren",
+    "Dandadan",
+    "Sakamoto Days",
+    "Bleach",
+    "Attack on Titan"
+  ],
+  "extra_exclude_keywords": [],
+  "custom_hashtags": [
+    "#انمي",
+    "#اخبار_الانمي"
+  ]
+}

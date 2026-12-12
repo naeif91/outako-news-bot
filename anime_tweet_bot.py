@@ -1,23 +1,27 @@
 #!/usr/bin/env python3
 """
-Live Japanese & Global Anime News Bot for X (Twitter) — Smart Priority Queue Edition.
+Live Japanese & Global Anime News Bot for X (Twitter) — Trends & Portal Edition.
 
 Sources:
   1. Comic Natalie (Japanese)
   2. Anime! Anime! (Japanese)
   3. MyAnimeList News
   4. Anime News Network (News)
+  + Live AniList Trending Anime Radar (GraphQL API)
 
 Behavior:
-  - Collects all unposted anime news from the last 72 hours across all 4 sources
-    (acting as an automatic backlog queue when no breaking news dropped in the last 30 min).
+  - Reads growth & priority settings from bot_config.json (managed via GitHub Pages Portal).
+  - Pulls live trending anime from AniList to automatically prioritize viral/trending franchises.
+  - Collects all unposted anime news from the last QUEUE_WINDOW_HOURS across all 4 sources.
   - Ranks unposted candidates using Gemini strictly by priority:
+      0) Boosted keywords from bot_config.json & live AniList Trending anime
       1) High-rated / major popular anime (MAL top & major franchises)
       2) Renowned high-rated animation studios (MAPPA, ufotable, Madhouse, KyoAni, Wit, etc.)
       3) Other genuine anime announcements (preferring fresher items on ties)
   - Filters out NSFW/hentai/ecchi, merch/goods, photobooks, live-action, and video games,
     and avoids duplicate coverage of the same story across different sources.
   - Publishes the #1 selected item with its official image via X API v2 (OAuth 2.0).
+  - Exports live dashboard data to docs/data.json for the GitHub Pages Portal.
 """
 
 from __future__ import annotations
@@ -47,6 +51,8 @@ RSS_FEEDS = [
     ("MyAnimeList", "https://myanimelist.net/rss/news.xml"),
     ("Anime News Network", "https://www.animenewsnetwork.com/news/rss.xml?ann-edition=w"),
 ]
+
+ANILIST_GRAPHQL_URL = "https://graphql.anilist.co"
 
 ANIME_KEYWORDS = (
     # Japanese
@@ -173,18 +179,66 @@ REQUEST_HEADERS = {
     )
 }
 
-POSTED_FILE = Path(__file__).with_name("posted_urls.json")
-NEW_REFRESH_TOKEN_FILE = Path(__file__).with_name(".new_refresh_token")
+BASE_DIR = Path(__file__).resolve().parent
+POSTED_FILE = BASE_DIR / "posted_urls.json"
+CONFIG_FILE = BASE_DIR / "bot_config.json"
+PORTAL_DATA_FILE = BASE_DIR / "docs" / "data.json"
+NEW_REFRESH_TOKEN_FILE = BASE_DIR / ".new_refresh_token"
 MAX_STORED_ITEMS = 400
 MAX_IMAGE_BYTES = 4_800_000  # Safely under X's 5 MB image cap
-MAX_TWEETS_PER_DAY = int(os.environ.get("MAX_TWEETS_PER_DAY", "15"))
-QUEUE_WINDOW_HOURS = int(os.environ.get("QUEUE_WINDOW_HOURS", "72"))
+
+DEFAULT_CONFIG: dict[str, Any] = {
+    "max_tweets_per_day": int(os.environ.get("MAX_TWEETS_PER_DAY", "15")),
+    "queue_window_hours": int(os.environ.get("QUEUE_WINDOW_HOURS", "72")),
+    "tweet_style": "viral_hook",
+    "enable_anilist_trends": True,
+    "boost_keywords": [
+        "One Piece",
+        "Jujutsu Kaisen",
+        "Solo Leveling",
+        "Chainsaw Man",
+        "Demon Slayer",
+        "Frieren",
+        "Dandadan",
+        "Sakamoto Days",
+        "Bleach",
+        "Attack on Titan",
+    ],
+    "extra_exclude_keywords": [],
+    "custom_hashtags": ["#انمي", "#اخبار_الانمي"],
+}
 
 YOUTUBE_ID_RE = re.compile(
     r"(?:youtube\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})"
 )
 JAPANESE_CHAR_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
 MIXED_WORD_RE = re.compile(r"[\u0600-\u06FF][A-Za-z]|[A-Za-z][\u0600-\u06FF]")
+
+
+def load_bot_config() -> dict[str, Any]:
+    """Load growth/priority settings from bot_config.json with safe defaults."""
+    cfg = dict(DEFAULT_CONFIG)
+    if not CONFIG_FILE.exists():
+        return cfg
+    try:
+        raw = json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+        if isinstance(raw, dict):
+            for key in (
+                "max_tweets_per_day",
+                "queue_window_hours",
+                "tweet_style",
+                "enable_anilist_trends",
+                "boost_keywords",
+                "extra_exclude_keywords",
+                "custom_hashtags",
+            ):
+                if key in raw and raw[key] is not None:
+                    cfg[key] = raw[key]
+    except (json.JSONDecodeError, OSError):
+        pass
+    cfg["max_tweets_per_day"] = max(1, min(50, int(cfg.get("max_tweets_per_day", 15))))
+    cfg["queue_window_hours"] = max(6, min(168, int(cfg.get("queue_window_hours", 72))))
+    return cfg
 
 
 def load_posted_history() -> list[dict[str, str]]:
@@ -197,13 +251,15 @@ def load_posted_history() -> list[dict[str, str]]:
         normalized: list[dict[str, str]] = []
         for entry in data:
             if isinstance(entry, str):
-                normalized.append({"url": entry, "date": "", "title": ""})
+                normalized.append({"url": entry, "date": "", "title": "", "source": "", "tweet": ""})
             elif isinstance(entry, dict) and entry.get("url"):
                 normalized.append(
                     {
                         "url": str(entry["url"]),
                         "date": str(entry.get("date", "")),
                         "title": str(entry.get("title", "")),
+                        "source": str(entry.get("source", "")),
+                        "tweet": str(entry.get("tweet", "")),
                     }
                 )
         return normalized
@@ -217,6 +273,62 @@ def save_posted_history(history: list[dict[str, str]]) -> None:
         json.dumps(trimmed, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+
+
+def fetch_anilist_trending(limit: int = 16) -> list[dict[str, Any]]:
+    """Fetch currently trending anime from AniList public GraphQL API."""
+    query = """
+    query ($perPage: Int) {
+      Page(page: 1, perPage: $perPage) {
+        media(type: ANIME, sort: TRENDING_DESC, isAdult: false) {
+          id
+          title {
+            romaji
+            english
+          }
+          averageScore
+          popularity
+          trending
+          status
+          siteUrl
+          coverImage {
+            large
+          }
+        }
+      }
+    }
+    """
+    try:
+        resp = requests.post(
+            ANILIST_GRAPHQL_URL,
+            json={"query": query, "variables": {"perPage": limit}},
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            timeout=15,
+        )
+        resp.raise_for_status()
+        media_list = resp.json().get("data", {}).get("Page", {}).get("media", [])
+        results: list[dict[str, Any]] = []
+        for m in media_list:
+            title_obj = m.get("title") or {}
+            title = title_obj.get("english") or title_obj.get("romaji") or ""
+            if not title:
+                continue
+            results.append(
+                {
+                    "title": str(title),
+                    "romaji": str(title_obj.get("romaji") or title),
+                    "score": m.get("averageScore") or 0,
+                    "popularity": m.get("popularity") or 0,
+                    "trending": m.get("trending") or 0,
+                    "status": str(m.get("status") or ""),
+                    "cover": str((m.get("coverImage") or {}).get("large") or ""),
+                    "url": str(m.get("siteUrl") or ""),
+                }
+            )
+        return results
+    except Exception as exc:
+        print(f"AniList trending fetch skipped: {exc}")
+        return []
 
 
 def parse_entry_timestamp(entry: Any) -> datetime:
@@ -269,7 +381,6 @@ def fetch_article_details(url: str) -> tuple[str, str | None, str | None]:
                 image_url = candidate
                 break
 
-    # Fallback: first sizable article image if og:image is missing or generic
     if not image_url:
         for img in soup.find_all("img", src=True):
             src = str(img["src"]).strip()
@@ -289,12 +400,30 @@ def fetch_article_details(url: str) -> tuple[str, str | None, str | None]:
     return body_text, image_url, youtube_url
 
 
-def collect_candidate_queue(posted_urls: set[str]) -> list[dict[str, Any]]:
-    """Collect all unposted anime news from the last QUEUE_WINDOW_HOURS across all feeds."""
+def collect_candidate_queue(
+    posted_urls: set[str],
+    config: dict[str, Any],
+    trending_anime: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Collect all unposted anime news from the last queue_window_hours across all feeds."""
     now = datetime.now(timezone.utc)
-    cutoff = now - timedelta(hours=QUEUE_WINDOW_HOURS)
+    cutoff = now - timedelta(hours=int(config["queue_window_hours"]))
     candidates: list[dict[str, Any]] = []
     seen_links: set[str] = set()
+
+    extra_exclude = tuple(
+        str(k).strip() for k in config.get("extra_exclude_keywords", []) if str(k).strip()
+    )
+    all_excludes = EXCLUDE_KEYWORDS + NSFW_KEYWORDS + extra_exclude
+
+    boost_terms = [
+        str(k).strip().lower() for k in config.get("boost_keywords", []) if str(k).strip()
+    ]
+    trending_terms = [
+        t["title"].lower() for t in trending_anime if len(t.get("title", "")) >= 4
+    ] + [
+        t["romaji"].lower() for t in trending_anime if len(t.get("romaji", "")) >= 4
+    ]
 
     for source_name, feed_url in RSS_FEEDS:
         try:
@@ -317,9 +446,11 @@ def collect_candidate_queue(posted_urls: set[str]) -> list[dict[str, Any]]:
             combined_lower = combined.lower()
             if not any(kw.lower() in combined_lower for kw in ANIME_KEYWORDS):
                 continue
-            if any(bad.lower() in combined_lower for bad in EXCLUDE_KEYWORDS + NSFW_KEYWORDS):
+            if any(bad.lower() in combined_lower for bad in all_excludes):
                 continue
 
+            is_boosted = any(term in combined_lower for term in boost_terms)
+            is_trending = any(term in combined_lower for term in trending_terms)
             age_minutes = max(0, int((now - pub_dt).total_seconds() // 60))
             seen_links.add(link)
             candidates.append(
@@ -330,24 +461,31 @@ def collect_candidate_queue(posted_urls: set[str]) -> list[dict[str, Any]]:
                     "link": link,
                     "published_at": pub_dt,
                     "age_minutes": age_minutes,
+                    "is_boosted": is_boosted,
+                    "is_trending": is_trending,
                 }
             )
 
-    # Sort freshest first before sending top candidates to AI priority ranker
-    candidates.sort(key=lambda item: item["published_at"], reverse=True)
+    # Sort trend/boosted items and freshest first before sending top candidates to AI ranker
+    candidates.sort(
+        key=lambda item: (item["is_boosted"] or item["is_trending"], item["published_at"]),
+        reverse=True,
+    )
     return candidates
 
 
 def rank_candidates_by_priority(
     candidates: list[dict[str, Any]],
     recent_posted_titles: list[str],
+    config: dict[str, Any],
+    trending_anime: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     """
     Use Gemini to rank candidate news strictly by:
+      0) Boosted keywords from bot_config.json & live AniList Trending anime
       1) High-rated / major popular anime
       2) Renowned high-rated animation studios
       3) Other genuine anime news (fresher preferred on ties)
-    Also drops NSFW/merch/non-anime/duplicate stories.
     """
     if not candidates:
         return []
@@ -359,8 +497,11 @@ def rank_candidates_by_priority(
 
     lines = []
     for idx, item in enumerate(pool):
+        badge = ""
+        if item.get("is_boosted") or item.get("is_trending"):
+            badge = " [TRENDING/BOOST]"
         lines.append(
-            f"[{idx}] ({item['source']} | قبل {item['age_minutes']} دقيقة) "
+            f"[{idx}]{badge} ({item['source']} | قبل {item['age_minutes']} دقيقة) "
             f"{item['title']} — {item['summary'][:140]}"
         )
 
@@ -368,14 +509,17 @@ def rank_candidates_by_priority(
         "\n".join(f"- {t}" for t in recent_posted_titles[-15:] if t)
         or "لا يوجد"
     )
+    trending_names = ", ".join(t["title"] for t in trending_anime[:12]) or "غير متاح"
+    boost_names = ", ".join(str(k) for k in config.get("boost_keywords", [])[:15]) or "لا يوجد"
 
-    prompt = f"""أنت رئيس تحرير حساب أخبار أنمي احترافي.
+    prompt = f"""أنت رئيس تحرير حساب أخبار أنمي احترافي يهدف للنمو السريع والانتشار على إكس (X).
 لديك قائمة أخبار مرشحة للنشر الآن. رتب أرقام الأخبار الصالحة فقط من الأعلى أولوية إلى الأقل وفق القواعد التالية بالضبط:
 
-1. **الأولوية الأولى (الأعلى):** أخبار الأنميات ذات التقييم العالي والشعبية الكبيرة (مثل أعمال Top MyAnimeList والمواسم والأفلام المنتظرة).
-2. **الأولوية الثانية:** أخبار أعمال من استوديوهات ذات تقييم وسمعة عالية (مثل MAPPA, ufotable, Madhouse, Kyoto Animation, Wit Studio, CloverWorks, Bones, A-1 Pictures, Science SARU, Production I.G, Sunrise, Trigger, Shaft, Toei Animation).
-3. **الأولوية الثالثة:** باقي أخبار الأنمي الفعلية (مسلسل جديد، موسم، فيلم، عرض تشويقي، ملصق رسمي، موعد عرض).
-4. **عند تساوي الأولوية:** قدّم الخبر الأحدث (الأقل دقائق).
+1. **الأولوية القصوى (تريند وأولوية مخصصة):** أخبار الأنميات المتصدرة حالياً في التريند العالمي ({trending_names}) أو الأنميات المختارة في قائمة الأولوية ({boost_names}).
+2. **الأولوية الأولى:** أخبار الأنميات ذات التقييم العالي والشعبية الكبيرة (مثل أعمال Top MyAnimeList والمواسم والأفلام المنتظرة).
+3. **الأولوية الثانية:** أخبار أعمال من استوديوهات ذات تقييم وسمعة عالية (مثل MAPPA, ufotable, Madhouse, Kyoto Animation, Wit Studio, CloverWorks, Bones, A-1 Pictures, Science SARU, Production I.G, Sunrise, Trigger, Shaft, Toei Animation).
+4. **الأولوية الثالثة:** باقي أخبار الأنمي الفعلية (مسلسل جديد، موسم، فيلم، عرض تشويقي، ملصق رسمي، موعد عرض).
+5. **عند تساوي الأولوية:** قدّم الخبر الأحدث (الأقل دقائق).
 
 **استبعد تماماً (لا تضع رقمه في القائمة):**
 - أي محتوى للبالغين أو هنتاي (Hentai) أو إيتشي (Ecchi) أو R18 أو جرافيا/ملابس سباحة.
@@ -433,17 +577,34 @@ def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
         return raw, mime
 
 
-def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str | None:
+def generate_brief_arabic_tweet(news_item: dict[str, Any], config: dict[str, Any]) -> str | None:
     """
-    Use Gemini API to validate safety/relevance and write an ultra-brief Arabic tweet.
+    Use Gemini API to validate safety/relevance and write an engaging, brief Arabic tweet.
     Returns None if the news item is NSFW/hentai/ecchi or not genuine anime news.
     """
     api_key = os.environ["GEMINI_API_KEY"]
     model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     client = genai.Client(api_key=api_key)
 
+    style = str(config.get("tweet_style", "viral_hook"))
+    base_hashtags = " و ".join(config.get("custom_hashtags") or ["#انمي", "#اخبار_الانمي"])
+
+    if style == "viral_hook":
+        style_rule = (
+            "- ابدأ بهوك إخباري قوي وجذاب للانتباه (مثل «عاجل | ...» للأخبار الكبرى أو «رسمياً | ...» للإعلانات)، "
+            "ثم اختم بسؤال تفاعلي قصير جداً (3 إلى 4 كلمات مثل «متحمسين له؟» أو «توقعاتكم للموسم؟») فقط إذا كان الخبر مهماً لرفع الردود والتفاعل."
+        )
+    elif style == "clean_breaking":
+        style_rule = (
+            "- ابدأ بصيغة إخبارية حاسمة مثل «رسمياً | ...» أو «الكشف عن | ...» مع إبراز أهم تفصيلة (موعد العرض أو الاستوديو) بدون أسئلة."
+        )
+    else:
+        style_rule = (
+            "- ادخل في الخبر مباشرة بأسلوب إخباري سريع ومختصر جداً (مثل: «رسمياً: ...» أو «الكشف عن ...»)."
+        )
+
     max_chars = 165 if news_item.get("youtube_url") else 210
-    prompt = f"""أنت محرر أخبار أنمي مباشر على منصة إكس (تويتر).
+    prompt = f"""أنت محرر أخبار أنمي محترف على منصة إكس (تويتر).
 
 أولاً — الفحص الإلزامي قبل الكتابة:
 إذا كان الخبر التالي يتعلق بأي من الحالات التالية، أخرج كلمة `SKIP` فقط دون أي نص آخر:
@@ -452,11 +613,11 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str | None:
 3. ألبومات صور لمؤدي الأصوات أو حفلات غنائية أو مسرحيات.
 
 ثانياً — إذا كان خبر أنمي حقيقي وآمن (مسلسل أنمي، موسم جديد، فيلم أنمي، عرض تشويقي، ملصق رسمي، موعد عرض، طاقم عمل):
-اكتب تغريدة عربية واحدة **مختصرة جداً ومباشرة** (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
-- ادخل في الخبر مباشرة بأسلوب إخباري سريع (مثلاً: «رسمياً: ...» أو «الكشف عن ...» أو «إعلان ...»).
+اكتب تغريدة عربية واحدة **مختصرة ومباشرة** (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
+{style_rule}
 - اكتب أسماء الأنميات والاستوديوهات والأشخاص بالإنجليزية بشكل صحيح وواضح (مثل `Overlord` أو `MAPPA`)، ولا تخلط حروفاً إنجليزية داخل كلمة عربية.
 - **ممنوع منعاً باتاً كتابة أي حرف ياباني (كانجي أو هيراغانا أو كاتاكانا)** في التغريدة.
-- في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط**: دائماً `#انمي` و `#اخبار_الانمي` وهاشتاق ثالث باسم العمل بالإنجليزي بدون مسافات إن وُجد.
+- في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط**: دائماً {base_hashtags} وهاشتاق ثالث باسم العمل بالإنجليزي بدون مسافات إن وُجد.
 - لا تضف روابط ولا إيموجي مبالغ فيه، وأخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح.
 
 المصدر: {news_item["source"]}
@@ -470,7 +631,6 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str | None:
     if not tweet or tweet.upper().startswith("SKIP"):
         return None
 
-    # Clean up if any Japanese char or broken Arabic+Latin mixed word slipped through
     if JAPANESE_CHAR_RE.search(tweet) or MIXED_WORD_RE.search(tweet):
         clean_prompt = (
             "أعد كتابة التغريدة التالية بتصحيح أي خطأ إملائي وإزالة أي أحرف يابانية أو تداخل حروف إنجليزية داخل كلمات عربية، "
@@ -492,6 +652,49 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str | None:
     if len(tweet) > 275:
         tweet = tweet[:272].rstrip() + "..."
     return tweet
+
+
+def export_portal_data(
+    history: list[dict[str, str]],
+    config: dict[str, Any],
+    trending_anime: list[dict[str, Any]],
+    queue_items: list[dict[str, Any]],
+    today_utc: str,
+) -> None:
+    """Export live bot telemetry, trends, queue, and history to docs/data.json for GitHub Pages."""
+    PORTAL_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+    today_tweets = sum(1 for item in history if item.get("date") == today_utc)
+    recent_posts = [item for item in history if item.get("date")][-30:][::-1]
+
+    queue_preview = []
+    for item in queue_items[:15]:
+        queue_preview.append(
+            {
+                "source": item.get("source", ""),
+                "title": item.get("title", ""),
+                "link": item.get("link", ""),
+                "age_minutes": item.get("age_minutes", 0),
+                "is_boosted": bool(item.get("is_boosted", False)),
+                "is_trending": bool(item.get("is_trending", False)),
+            }
+        )
+
+    payload = {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "today_utc": today_utc,
+        "today_tweets": today_tweets,
+        "max_tweets_per_day": int(config["max_tweets_per_day"]),
+        "queue_count": len(queue_items),
+        "sources": [name for name, _ in RSS_FEEDS],
+        "trending_anime": trending_anime[:16],
+        "queue_preview": queue_preview,
+        "recent_posts": recent_posts,
+        "config": config,
+    }
+    PORTAL_DATA_FILE.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
 
 
 def refresh_x_oauth2_tokens() -> str:
@@ -543,7 +746,6 @@ def upload_media_v2(image_bytes: bytes, mime_type: str, access_token: str) -> st
         if media_id:
             return str(media_id)
 
-    # Fallback to chunked X API v2 flow (initialize -> append -> finalize)
     init_resp = requests.post(
         "https://api.x.com/2/media/upload/initialize",
         headers=headers,
@@ -594,7 +796,7 @@ def post_tweet_v2(tweet_text: str, media_id: str, access_token: str) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Live Anime News Bot with Smart Priority Queue")
+    parser = argparse.ArgumentParser(description="Live Anime News Bot — Trends & Portal Edition")
     parser.add_argument(
         "--dry-run",
         action="store_true",
@@ -602,23 +804,30 @@ def main() -> int:
     )
     args = parser.parse_args()
 
+    config = load_bot_config()
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     history = load_posted_history()
     today_count = sum(1 for item in history if item.get("date") == today_utc)
 
-    if not args.dry_run and today_count >= MAX_TWEETS_PER_DAY:
-        print(f"Daily cap reached ({today_count}/{MAX_TWEETS_PER_DAY}). Skipping.")
+    trending_anime = fetch_anilist_trending() if config.get("enable_anilist_trends", True) else []
+    posted_urls = {item["url"] for item in history}
+    candidates = collect_candidate_queue(posted_urls, config, trending_anime)
+    print(f"AniList trending loaded: {len(trending_anime)}")
+    print(f"Queue candidates found across {len(RSS_FEEDS)} sources: {len(candidates)}")
+
+    if not args.dry_run and today_count >= int(config["max_tweets_per_day"]):
+        print(f"Daily cap reached ({today_count}/{config['max_tweets_per_day']}). Skipping.")
+        export_portal_data(history, config, trending_anime, candidates, today_utc)
         return 0
 
-    posted_urls = {item["url"] for item in history}
-    candidates = collect_candidate_queue(posted_urls)
-    print(f"Queue candidates found across {len(RSS_FEEDS)} sources: {len(candidates)}")
     if not candidates:
         print("No new anime news candidates found.")
+        if not args.dry_run:
+            export_portal_data(history, config, trending_anime, [], today_utc)
         return 0
 
     recent_titles = [item.get("title", "") for item in history if item.get("date")]
-    ranked = rank_candidates_by_priority(candidates, recent_titles)
+    ranked = rank_candidates_by_priority(candidates, recent_titles, config, trending_anime)
     print(f"Ranked eligible candidates: {len(ranked)}")
 
     selected_item: dict[str, Any] | None = None
@@ -634,7 +843,7 @@ def main() -> int:
             continue
         if any(bad.lower() in body_text.lower() for bad in NSFW_KEYWORDS):
             print(f"Skipped (NSFW keyword in body): {item['link']}")
-            history.append({"url": item["link"], "date": "", "title": item["title"]})
+            history.append({"url": item["link"], "date": "", "title": item["title"], "source": item["source"], "tweet": ""})
             skipped_any = True
             continue
 
@@ -642,10 +851,10 @@ def main() -> int:
         item["image_url"] = image_url
         item["youtube_url"] = youtube_url
 
-        candidate_tweet = generate_brief_arabic_tweet(item)
+        candidate_tweet = generate_brief_arabic_tweet(item, config)
         if candidate_tweet is None:
             print(f"Skipped (filtered by safety/relevance gate): {item['link']}")
-            history.append({"url": item["link"], "date": "", "title": item["title"]})
+            history.append({"url": item["link"], "date": "", "title": item["title"], "source": item["source"], "tweet": ""})
             skipped_any = True
             continue
 
@@ -654,8 +863,10 @@ def main() -> int:
         break
 
     if not selected_item or not tweet_text:
-        if skipped_any and not args.dry_run:
-            save_posted_history(history)
+        if not args.dry_run:
+            if skipped_any:
+                save_posted_history(history)
+            export_portal_data(history, config, trending_anime, ranked, today_utc)
         print("No eligible safe anime news found.")
         return 0
 
@@ -682,9 +893,13 @@ def main() -> int:
             "url": selected_item["link"],
             "date": today_utc,
             "title": selected_item["title"],
+            "source": selected_item["source"],
+            "tweet": tweet_text,
         }
     )
     save_posted_history(history)
+    remaining_queue = [c for c in ranked if c["link"] != selected_item["link"]]
+    export_portal_data(history, config, trending_anime, remaining_queue, today_utc)
     return 0
 
 

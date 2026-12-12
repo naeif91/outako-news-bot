@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-12-12T19:00:00Z",
+  "today_utc": "2026-12-12",
+  "today_tweets": 0,
+  "max_tweets_per_day": 15,
+  "queue_count": 0,
+  "sources": [
+    "Comic Natalie",
+    "Anime! Anime!",
+    "MyAnimeList",
+    "Anime News Network"
+  ],
+  "trending_anime": [],
+  "queue_preview": [],
+  "recent_posts": [],
+  "config": {
+    "max_tweets_per_day": 15,
+    "queue_window_hours": 72,
+    "tweet_style": "viral_hook",
+    "enable_anilist_trends": true,
+    "boost_keywords": [
+      "One Piece",
+      "Jujutsu Kaisen",
+      "Solo Leveling",
+      "Chainsaw Man",
+      "Demon Slayer",
+      "Frieren",
+      "Dandadan",
+      "Sakamoto Days",
+      "Bleach",
+      "Attack on Titan"
+    ],
+    "extra_exclude_keywords": [],
+    "custom_hashtags": [
+      "#انمي",
+      "#اخبار_الانمي"
+    ]
+  }
+}
