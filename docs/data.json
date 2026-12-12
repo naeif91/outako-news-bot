@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T23:00:48Z",
+  "updated_at": "2026-12-12T23:30:49Z",
   "today_utc": "2026-12-12",
-  "today_tweets": 17,
+  "today_tweets": 18,
   "max_tweets_per_day": 30,
-  "queue_count": 1,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,17 +172,16 @@
       "url": "https://anilist.co/anime/178083"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "MyAnimeList",
-      "title": "'Arcanadea' Announces Supporting Cast, Staff, Theme Songs",
-      "link": "https://myanimelist.net/news/75044831?_location=rss",
-      "age_minutes": 1826,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
+      "date": "2026-12-12",
+      "title": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الإعلان عن فيلم Crayon Shin-chan القادم في صيف 2027 من إخراج Shinobu Sasaki بعالم سحري جديد.\n\n#انمي #اخبار_الانمي #CrayonShinchan\n\nالعرض الرسمي: https://youtu.be/tw5VKWZoMME",
+      "image_hash": "ce564e30b1b7a796"
+    },
     {
       "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-10/the-fake-alchemist-anime-reveals-visuals-2027-debut/.244655",
       "date": "2026-12-12",
