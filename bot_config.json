@@ -1,9 +1,10 @@
 {
-  "max_tweets_per_day": 18,
+  "max_tweets_per_day": 15,
   "queue_window_hours": 72,
   "tweet_style": "viral_hook",
   "enable_anilist_trends": true,
   "boost_keywords": [
+    "Adamas no Majo-tachi",
     "hentai"
   ],
   "extra_exclude_keywords": [],
