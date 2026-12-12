@@ -3,10 +3,11 @@
 Live Japanese Anime News Bot for X (Twitter) — OAuth 2.0 Edition.
 
 Checks Japanese anime RSS feeds (Comic Natalie & Anime! Anime!), filters out
-merchandise/goods/collab-cafe promos to keep only real anime news, extracts the
-official article image (og:image) and optional YouTube PV/trailer link, generates
-a clean Arabic-only ultra-brief tweet with 2-3 hashtags via the Gemini API, and
-publishes it with the image via X API v2 using OAuth 2.0.
+merchandise, voice-actor photobooks, stage plays, and any NSFW/hentai/ecchi
+content (via both keyword filtering and an AI safety/relevance gate), extracts
+the official article image (og:image) and optional YouTube PV/trailer link,
+writes an ultra-brief Arabic tweet (with proper English names and 2-3 hashtags),
+and publishes it via X API v2 using OAuth 2.0.
 """
 
 from __future__ import annotations
@@ -38,7 +39,7 @@ ANIME_KEYWORDS = (
     "アニメ",
     "TVアニメ",
     "劇場版",
-    "映画",
+    "アニメ映画",
     "PV",
     "キービジュアル",
     "ティザー",
@@ -47,11 +48,13 @@ ANIME_KEYWORDS = (
     "続編",
     "第2期",
     "第3期",
-    "声優",
+    "第4期",
+    "最終章",
 )
 
-# Filter out merch, figures, pop-up shops, collab cafes, lotteries, and goods
+# Filter out merch, photobooks, concerts, stage plays, and any NSFW/hentai/ecchi/suggestive content
 EXCLUDE_KEYWORDS = (
+    # Merch, goods, shops, events
     "グッズ",
     "ポップアップ",
     "POPUP",
@@ -76,6 +79,32 @@ EXCLUDE_KEYWORDS = (
     "パーカー",
     "Tシャツ",
     "予約開始",
+    # Voice actor photobooks, stage plays, concerts
+    "写真集",
+    "フォトブック",
+    "舞台",
+    "ミュージカル",
+    "朗読劇",
+    "ライブ",
+    "コンサート",
+    "トークイベント",
+    "握手会",
+    # NSFW / Hentai / Ecchi / 18+ / suggestive
+    "R18",
+    "R-18",
+    "18禁",
+    "成人向け",
+    "アダルト",
+    "エロ",
+    "ヘンタイ",
+    "官能",
+    "お色気",
+    "水着",
+    "グラビア",
+    "セクシー",
+    "ランジェリー",
+    "下着",
+    "ティーンズラブ",
 )
 
 REQUEST_HEADERS = {
@@ -96,6 +125,7 @@ YOUTUBE_ID_RE = re.compile(
     r"(?:youtube\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})"
 )
 JAPANESE_CHAR_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
+MIXED_WORD_RE = re.compile(r"[\u0600-\u06FF][A-Za-z]|[A-Za-z][\u0600-\u06FF]")
 
 
 def load_posted_history() -> list[dict[str, str]]:
@@ -166,8 +196,8 @@ def fetch_article_details(url: str) -> tuple[str, str | None, str | None]:
     return body_text, image_url, youtube_url
 
 
-def select_latest_anime_news(posted_urls: set[str]) -> dict[str, Any] | None:
-    """Return the freshest unposted real anime news item (excluding merch) with an official image."""
+def collect_candidate_news(posted_urls: set[str]) -> list[dict[str, Any]]:
+    """Collect unposted real anime news candidates (excluding merch/NSFW)."""
     candidates: list[dict[str, Any]] = []
 
     for source_name, feed_url in RSS_FEEDS:
@@ -194,18 +224,7 @@ def select_latest_anime_news(posted_urls: set[str]) -> dict[str, Any] | None:
                 }
             )
 
-    for item in candidates:
-        try:
-            body_text, image_url, youtube_url = fetch_article_details(item["link"])
-        except requests.RequestException:
-            continue
-        if image_url:
-            item["body"] = body_text
-            item["image_url"] = image_url
-            item["youtube_url"] = youtube_url
-            return item
-
-    return None
+    return candidates
 
 
 def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
@@ -227,21 +246,31 @@ def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
         return raw, mime
 
 
-def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str:
-    """Use Gemini API to write an ultra-brief, clean Arabic-only anime news tweet with 2-3 hashtags."""
+def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str | None:
+    """
+    Use Gemini API to validate safety/relevance and write an ultra-brief Arabic tweet.
+    Returns None if the news item is NSFW/hentai/ecchi or not genuine anime news.
+    """
     api_key = os.environ["GEMINI_API_KEY"]
     model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     client = genai.Client(api_key=api_key)
 
     max_chars = 165 if news_item.get("youtube_url") else 210
     prompt = f"""أنت محرر أخبار أنمي مباشر على منصة إكس (تويتر).
-اكتب تغريدة عربية واحدة **مختصرة جداً ومباشرة** للخبر الياباني التالي (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
+
+أولاً — الفحص الإلزامي قبل الكتابة:
+إذا كان الخبر التالي يتعلق بأي من الحالات التالية، أخرج كلمة `SKIP` فقط دون أي نص آخر:
+1. أي محتوى للبالغين أو هنتاي (Hentai) أو إيتشي (Ecchi) أو إيحاءات جنسية أو ملابس سباحة/جرافيا أو تصنيف R18.
+2. بضائع أو منتجات أو مجسمات أو متاجر أو مقاهي تعاونية أو سحوبات.
+3. ألبومات صور لمؤدي الأصوات أو حفلات غنائية أو مسرحيات حية غير مرتبطة بإعلان عمل أنمي.
+
+ثانياً — إذا كان خبر أنمي حقيقي وآمن (مسلسل أنمي، موسم جديد، فيلم أنمي، عرض تشويقي، ملصق رسمي، موعد عرض، طاقم عمل):
+اكتب تغريدة عربية واحدة **مختصرة جداً ومباشرة** (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
 - ادخل في الخبر مباشرة بأسلوب إخباري سريع (مثلاً: «رسمياً: ...» أو «الكشف عن ...» أو «إعلان ...»).
-- اذكر اسم العمل والحدث الأساسي فقط بدون حشو أو مقدمات.
-- **ممنوع منعاً باتاً كتابة أي حرف ياباني (كانجي أو هيراغانا أو كاتاكانا)** في التغريدة؛ ترجم كل الأسماء والمصطلحات إلى العربية أو الإنجليزية فقط.
-- في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط**: دائماً `#انمي` و `#اخبار_الانمي` وهاشتاق ثالث باسم العمل (بالإنجليزي أو العربي بدون مسافات) إن كان معروفاً.
-- لا تضف روابط ولا إيموجي مبالغ فيه.
-- أخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح إضافي.
+- اكتب أسماء الأنميات والاستوديوهات والأشخاص بالإنجليزية بشكل صحيح وواضح (مثل `Overlord` أو `Toei Animation`)، ولا تخلط حروفاً إنجليزية داخل كلمة عربية.
+- **ممنوع منعاً باتاً كتابة أي حرف ياباني (كانجي أو هيراغانا أو كاتاكانا)** في التغريدة.
+- في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط**: دائماً `#انمي` و `#اخبار_الانمي` وهاشتاق ثالث باسم العمل بالإنجليزي بدون مسافات إن وُجد.
+- لا تضف روابط ولا إيموجي مبالغ فيه، وأخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح.
 
 المصدر: {news_item["source"]}
 العنوان: {news_item["title"]}
@@ -251,20 +280,21 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str:
     response = client.models.generate_content(model=model_name, contents=prompt)
     tweet = (response.text or "").strip().strip('"').strip("'")
 
-    # If any Japanese character slipped through, ask Gemini once to clean it completely
-    if tweet and JAPANESE_CHAR_RE.search(tweet):
+    if not tweet or tweet.upper().startswith("SKIP"):
+        return None
+
+    # Clean up if any Japanese char or broken Arabic+Latin mixed word slipped through
+    if JAPANESE_CHAR_RE.search(tweet) or MIXED_WORD_RE.search(tweet):
         clean_prompt = (
-            "أعد كتابة التغريدة التالية بإزالة وترجمة أي أحرف يابانية فيها إلى العربية أو الإنجليزية فقط، "
-            "مع الحفاظ على الاختصار والهاشتاقات كما هي. أخرج التغريدة النهائية فقط:\n\n"
+            "أعد كتابة التغريدة التالية بتصحيح أي خطأ إملائي وإزالة أي أحرف يابانية أو تداخل حروف إنجليزية داخل كلمات عربية، "
+            "واكتب أسماء الأنميات والشخصيات بالإنجليزية الصحيحة مع الحفاظ على الاختصار والهاشتاقات. "
+            "أخرج التغريدة النهائية فقط:\n\n"
             f"{tweet}"
         )
         retry_resp = client.models.generate_content(model=model_name, contents=clean_prompt)
         cleaned = (retry_resp.text or "").strip().strip('"').strip("'")
-        if cleaned:
+        if cleaned and not cleaned.upper().startswith("SKIP"):
             tweet = cleaned
-
-    if not tweet:
-        raise RuntimeError("Gemini returned an empty tweet.")
 
     youtube_url = news_item.get("youtube_url")
     if youtube_url:
@@ -394,19 +424,55 @@ def main() -> int:
         return 0
 
     posted_urls = {item["url"] for item in history}
-    news_item = select_latest_anime_news(posted_urls)
-    if not news_item:
-        print("No new anime news with an image found.")
+    candidates = collect_candidate_news(posted_urls)
+    if not candidates:
+        print("No new anime news candidates found.")
         return 0
 
-    image_bytes, mime_type = download_and_prepare_image(news_item["image_url"])
-    tweet_text = generate_brief_arabic_tweet(news_item)
+    selected_item: dict[str, Any] | None = None
+    tweet_text: str | None = None
+    skipped_any = False
 
-    print(f"Source: {news_item['source']}")
-    print(f"Article: {news_item['link']}")
-    print(f"Image ({mime_type}, {len(image_bytes)} bytes): {news_item['image_url']}")
-    if news_item.get("youtube_url"):
-        print(f"Trailer: {news_item['youtube_url']}")
+    for item in candidates[:12]:
+        try:
+            body_text, image_url, youtube_url = fetch_article_details(item["link"])
+        except requests.RequestException:
+            continue
+        if not image_url:
+            continue
+        if any(bad in body_text for bad in EXCLUDE_KEYWORDS):
+            history.append({"url": item["link"], "date": ""})
+            skipped_any = True
+            continue
+
+        item["body"] = body_text
+        item["image_url"] = image_url
+        item["youtube_url"] = youtube_url
+
+        candidate_tweet = generate_brief_arabic_tweet(item)
+        if candidate_tweet is None:
+            print(f"Skipped (filtered by safety/relevance gate): {item['link']}")
+            history.append({"url": item["link"], "date": ""})
+            skipped_any = True
+            continue
+
+        selected_item = item
+        tweet_text = candidate_tweet
+        break
+
+    if not selected_item or not tweet_text:
+        if skipped_any and not args.dry_run:
+            save_posted_history(history)
+        print("No eligible safe anime news found.")
+        return 0
+
+    image_bytes, mime_type = download_and_prepare_image(selected_item["image_url"])
+
+    print(f"Source: {selected_item['source']}")
+    print(f"Article: {selected_item['link']}")
+    print(f"Image ({mime_type}, {len(image_bytes)} bytes): {selected_item['image_url']}")
+    if selected_item.get("youtube_url"):
+        print(f"Trailer: {selected_item['youtube_url']}")
     print(f"Tweet:\n{tweet_text}")
 
     if args.dry_run:
@@ -418,7 +484,7 @@ def main() -> int:
     tweet_id = post_tweet_v2(tweet_text, media_id, access_token)
     print(f"\nPublished successfully! Tweet ID: {tweet_id}")
 
-    history.append({"url": news_item["link"], "date": today_utc})
+    history.append({"url": selected_item["link"], "date": today_utc})
     save_posted_history(history)
     return 0
 
