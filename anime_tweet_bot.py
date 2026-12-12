@@ -4,10 +4,10 @@ Live Japanese Anime News Bot for X (Twitter) — OAuth 2.0 Edition.
 
 Checks Japanese anime RSS feeds (Comic Natalie & Anime! Anime!), filters out
 merchandise, voice-actor photobooks, stage plays, and any NSFW/hentai/ecchi
-content (via both keyword filtering and an AI safety/relevance gate), extracts
-the official article image (og:image) and optional YouTube PV/trailer link,
-writes an ultra-brief Arabic tweet (with proper English names and 2-3 hashtags),
-and publishes it via X API v2 using OAuth 2.0.
+content (via both RSS keyword filtering and an AI safety/relevance gate),
+extracts the official article image (og:image) and optional YouTube PV/trailer
+link, writes an ultra-brief Arabic tweet (with proper English names and 2-3
+hashtags), and publishes it via X API v2 using OAuth 2.0.
 """
 
 from __future__ import annotations
@@ -52,7 +52,7 @@ ANIME_KEYWORDS = (
     "最終章",
 )
 
-# Filter out merch, photobooks, concerts, stage plays, and any NSFW/hentai/ecchi/suggestive content
+# Checked on RSS title + summary only (not full webpage footer text)
 EXCLUDE_KEYWORDS = (
     # Merch, goods, shops, events
     "グッズ",
@@ -89,7 +89,10 @@ EXCLUDE_KEYWORDS = (
     "コンサート",
     "トークイベント",
     "握手会",
-    # NSFW / Hentai / Ecchi / 18+ / suggestive
+)
+
+# Strict NSFW / Hentai / 18+ keywords checked on both RSS and article body
+NSFW_KEYWORDS = (
     "R18",
     "R-18",
     "18禁",
@@ -212,7 +215,7 @@ def collect_candidate_news(posted_urls: set[str]) -> list[dict[str, Any]]:
             combined = f"{title} {summary}"
             if not any(kw in combined for kw in ANIME_KEYWORDS):
                 continue
-            if any(bad in combined for bad in EXCLUDE_KEYWORDS):
+            if any(bad in combined for bad in EXCLUDE_KEYWORDS + NSFW_KEYWORDS):
                 continue
 
             candidates.append(
@@ -440,7 +443,8 @@ def main() -> int:
             continue
         if not image_url:
             continue
-        if any(bad in body_text for bad in EXCLUDE_KEYWORDS):
+        if any(bad in body_text for bad in NSFW_KEYWORDS):
+            print(f"Skipped (NSFW keyword in body): {item['link']}")
             history.append({"url": item["link"], "date": ""})
             skipped_any = True
             continue
