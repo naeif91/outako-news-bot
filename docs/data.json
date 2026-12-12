@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T20:46:26Z",
+  "updated_at": "2026-12-12T20:53:20Z",
   "today_utc": "2026-12-12",
-  "today_tweets": 12,
+  "today_tweets": 13,
   "max_tweets_per_day": 15,
-  "queue_count": 4,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -177,36 +177,20 @@
       "source": "Anime News Network",
       "title": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
-      "age_minutes": 2145,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
-      "age_minutes": 2026,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
-      "age_minutes": 1777,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
-      "age_minutes": 1607,
+      "age_minutes": 2152,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
+      "date": "2026-12-12",
+      "title": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
+      "source": "Anime News Network",
+      "tweet": "عاجل | إعلان أنمي Sumida Penguin Renai Hakusho القادم في أبريل 2027 من استوديو Lesprit! متحمسين له؟\n#انمي #اخبار_الانمي #SumidaPenguinRenaiHakusho\n\nالعرض الرسمي: https://youtu.be/dOanZQ9pzi8",
+      "image_hash": "ced6a2944a71f04c"
+    },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
       "date": "2026-12-12",
@@ -310,16 +294,8 @@
     "tweet_style": "viral_hook",
     "enable_anilist_trends": true,
     "boost_keywords": [
-      "One Piece",
-      "Jujutsu Kaisen",
-      "Solo Leveling",
-      "Chainsaw Man",
-      "Demon Slayer",
-      "Frieren",
-      "Dandadan",
-      "Sakamoto Days",
-      "Bleach",
-      "Attack on Titan"
+      "Adamas no Majo-tachi",
+      "hentai"
     ],
     "extra_exclude_keywords": [],
     "custom_hashtags": [
