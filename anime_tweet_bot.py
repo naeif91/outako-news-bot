@@ -2,10 +2,11 @@
 """
 Live Japanese Anime News Bot for X (Twitter) — OAuth 2.0 Edition.
 
-Checks Japanese anime RSS feeds (Comic Natalie & Anime! Anime!), extracts the official
-article image (og:image) and optional official YouTube PV/trailer link, summarizes the
-news into an ultra-brief direct Arabic tweet with targeted hashtags via the Gemini API,
-and publishes it with the image via X API v2 using OAuth 2.0.
+Checks Japanese anime RSS feeds (Comic Natalie & Anime! Anime!), filters out
+merchandise/goods/collab-cafe promos to keep only real anime news, extracts the
+official article image (og:image) and optional YouTube PV/trailer link, generates
+a clean Arabic-only ultra-brief tweet with 2-3 hashtags via the Gemini API, and
+publishes it with the image via X API v2 using OAuth 2.0.
 """
 
 from __future__ import annotations
@@ -44,7 +45,37 @@ ANIME_KEYWORDS = (
     "制作決定",
     "放送",
     "続編",
+    "第2期",
+    "第3期",
     "声優",
+)
+
+# Filter out merch, figures, pop-up shops, collab cafes, lotteries, and goods
+EXCLUDE_KEYWORDS = (
+    "グッズ",
+    "ポップアップ",
+    "POPUP",
+    "POP UP",
+    "カフェ",
+    "一番くじ",
+    "AMNIBUS",
+    "フィギュア",
+    "アパレル",
+    "コラボ",
+    "プライズ",
+    "ガチャ",
+    "カプセルトイ",
+    "ぬいぐるみ",
+    "アクリルスタンド",
+    "タペストリー",
+    "ショップ",
+    "物販",
+    "くじ",
+    "ラグマット",
+    "ポーチ",
+    "パーカー",
+    "Tシャツ",
+    "予約開始",
 )
 
 REQUEST_HEADERS = {
@@ -64,6 +95,7 @@ MAX_TWEETS_PER_DAY = int(os.environ.get("MAX_TWEETS_PER_DAY", "15"))
 YOUTUBE_ID_RE = re.compile(
     r"(?:youtube\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})"
 )
+JAPANESE_CHAR_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
 
 
 def load_posted_history() -> list[dict[str, str]]:
@@ -135,12 +167,12 @@ def fetch_article_details(url: str) -> tuple[str, str | None, str | None]:
 
 
 def select_latest_anime_news(posted_urls: set[str]) -> dict[str, Any] | None:
-    """Return the freshest unposted anime news item that has an official image."""
+    """Return the freshest unposted real anime news item (excluding merch) with an official image."""
     candidates: list[dict[str, Any]] = []
 
     for source_name, feed_url in RSS_FEEDS:
         feed = feedparser.parse(feed_url)
-        for entry in feed.entries[:25]:
+        for entry in feed.entries[:30]:
             link = getattr(entry, "link", "").strip()
             title = getattr(entry, "title", "").strip()
             summary = getattr(entry, "summary", "").strip()
@@ -149,6 +181,8 @@ def select_latest_anime_news(posted_urls: set[str]) -> dict[str, Any] | None:
 
             combined = f"{title} {summary}"
             if not any(kw in combined for kw in ANIME_KEYWORDS):
+                continue
+            if any(bad in combined for bad in EXCLUDE_KEYWORDS):
                 continue
 
             candidates.append(
@@ -194,7 +228,7 @@ def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
 
 
 def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str:
-    """Use Gemini API to write an ultra-brief, direct Arabic anime news tweet with 2-3 hashtags."""
+    """Use Gemini API to write an ultra-brief, clean Arabic-only anime news tweet with 2-3 hashtags."""
     api_key = os.environ["GEMINI_API_KEY"]
     model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     client = genai.Client(api_key=api_key)
@@ -204,7 +238,8 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str:
 اكتب تغريدة عربية واحدة **مختصرة جداً ومباشرة** للخبر الياباني التالي (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
 - ادخل في الخبر مباشرة بأسلوب إخباري سريع (مثلاً: «رسمياً: ...» أو «الكشف عن ...» أو «إعلان ...»).
 - اذكر اسم العمل والحدث الأساسي فقط بدون حشو أو مقدمات.
-- في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط** مناسبة للانتشار: دائماً `#انمي` و `#اخبار_الانمي` وهاشتاق ثالث باسم العمل (بالإنجليزي أو العربي بدون مسافات) إن كان عملاً معروفاً.
+- **ممنوع منعاً باتاً كتابة أي حرف ياباني (كانجي أو هيراغانا أو كاتاكانا)** في التغريدة؛ ترجم كل الأسماء والمصطلحات إلى العربية أو الإنجليزية فقط.
+- في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط**: دائماً `#انمي` و `#اخبار_الانمي` وهاشتاق ثالث باسم العمل (بالإنجليزي أو العربي بدون مسافات) إن كان معروفاً.
 - لا تضف روابط ولا إيموجي مبالغ فيه.
 - أخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح إضافي.
 
@@ -215,6 +250,19 @@ def generate_brief_arabic_tweet(news_item: dict[str, Any]) -> str:
 
     response = client.models.generate_content(model=model_name, contents=prompt)
     tweet = (response.text or "").strip().strip('"').strip("'")
+
+    # If any Japanese character slipped through, ask Gemini once to clean it completely
+    if tweet and JAPANESE_CHAR_RE.search(tweet):
+        clean_prompt = (
+            "أعد كتابة التغريدة التالية بإزالة وترجمة أي أحرف يابانية فيها إلى العربية أو الإنجليزية فقط، "
+            "مع الحفاظ على الاختصار والهاشتاقات كما هي. أخرج التغريدة النهائية فقط:\n\n"
+            f"{tweet}"
+        )
+        retry_resp = client.models.generate_content(model=model_name, contents=clean_prompt)
+        cleaned = (retry_resp.text or "").strip().strip('"').strip("'")
+        if cleaned:
+            tweet = cleaned
+
     if not tweet:
         raise RuntimeError("Gemini returned an empty tweet.")
 
