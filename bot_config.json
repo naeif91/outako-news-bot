@@ -1,7 +1,7 @@
 {
   "max_tweets_per_day": 15,
   "queue_window_hours": 72,
-  "tweet_style": "viral_hook",
+  "tweet_style": "clean_breaking",
   "enable_anilist_trends": true,
   "boost_keywords": [
     "bleach"
