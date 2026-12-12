@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:30:39Z",
+  "updated_at": "2026-12-12T22:00:50Z",
   "today_utc": "2026-12-12",
   "today_tweets": 15,
   "max_tweets_per_day": 15,
@@ -16,7 +16,7 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 119434,
-      "trending": 740,
+      "trending": 659,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -26,7 +26,7 @@
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 63825,
-      "trending": 431,
+      "trending": 389,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
@@ -36,7 +36,7 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 85,
       "popularity": 122845,
-      "trending": 398,
+      "trending": 353,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
@@ -46,7 +46,7 @@
       "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
       "score": 62,
       "popularity": 31545,
-      "trending": 361,
+      "trending": 310,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
       "url": "https://anilist.co/anime/202250"
@@ -56,7 +56,7 @@
       "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
       "score": 74,
       "popularity": 28112,
-      "trending": 323,
+      "trending": 289,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204389-jCoFCeTthDMy.jpg",
       "url": "https://anilist.co/anime/204389"
@@ -66,7 +66,7 @@
       "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
       "score": 69,
       "popularity": 30880,
-      "trending": 230,
+      "trending": 210,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "url": "https://anilist.co/anime/169581"
@@ -76,37 +76,37 @@
       "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
       "score": 70,
       "popularity": 22641,
-      "trending": 228,
+      "trending": 190,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
       "url": "https://anilist.co/anime/187402"
-    },
-    {
-      "title": "Romelia War Chronicle",
-      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-      "score": 74,
-      "popularity": 23846,
-      "trending": 207,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
-      "url": "https://anilist.co/anime/180894"
     },
     {
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 76,
       "popularity": 67332,
-      "trending": 179,
+      "trending": 184,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
+    },
+    {
+      "title": "Romelia War Chronicle",
+      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+      "score": 74,
+      "popularity": 23846,
+      "trending": 177,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
+      "url": "https://anilist.co/anime/180894"
     },
     {
       "title": "ONE PIECE",
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 777204,
-      "trending": 169,
+      "trending": 175,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -116,7 +116,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 79,
       "popularity": 86730,
-      "trending": 154,
+      "trending": 168,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -126,50 +126,50 @@
       "romaji": "Ranma 1/2 (2024) 3rd Season",
       "score": 79,
       "popularity": 20152,
-      "trending": 152,
+      "trending": 132,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
       "url": "https://anilist.co/anime/209872"
-    },
-    {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 68,
-      "popularity": 82085,
-      "trending": 144,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://anilist.co/anime/180136"
-    },
-    {
-      "title": "Tokyo Revengers: War of the Three Titans Arc",
-      "romaji": "Tokyo Revengers: Santen Sensou-hen",
-      "score": 78,
-      "popularity": 43320,
-      "trending": 125,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
-      "url": "https://anilist.co/anime/178083"
     },
     {
       "title": "Fool Night",
       "romaji": "Fool Night",
       "score": 82,
       "popularity": 56389,
-      "trending": 115,
+      "trending": 126,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 68,
+      "popularity": 82085,
+      "trending": 114,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
     },
     {
       "title": "The Ramparts of Ice Season 2",
       "romaji": "Koori no Jouheki 2nd Season",
       "score": 84,
       "popularity": 45955,
-      "trending": 112,
+      "trending": 114,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "url": "https://anilist.co/anime/213805"
+    },
+    {
+      "title": "Black Clover",
+      "romaji": "Black Clover",
+      "score": 79,
+      "popularity": 612891,
+      "trending": 94,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
     }
   ],
   "queue_preview": [
@@ -177,7 +177,7 @@
       "source": "MyAnimeList",
       "title": "'Neko to Ryuu 2nd Season' Unveils Additional Cast, Ending Theme, Second Promo",
       "link": "https://myanimelist.net/news/75047797?_location=rss",
-      "age_minutes": 637,
+      "age_minutes": 667,
       "is_boosted": false,
       "is_trending": false
     },
@@ -185,7 +185,7 @@
       "source": "Anime News Network",
       "title": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
-      "age_minutes": 656,
+      "age_minutes": 687,
       "is_boosted": false,
       "is_trending": false
     },
@@ -193,7 +193,7 @@
       "source": "MyAnimeList",
       "title": "'Biohazard: Fragments' Anthology Announced for 2027",
       "link": "https://myanimelist.net/news/75046665?_location=rss",
-      "age_minutes": 1132,
+      "age_minutes": 1162,
       "is_boosted": false,
       "is_trending": false
     },
@@ -201,7 +201,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 6-12",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
-      "age_minutes": 1380,
+      "age_minutes": 1410,
       "is_boosted": false,
       "is_trending": false
     },
@@ -209,7 +209,7 @@
       "source": "Anime News Network",
       "title": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-      "age_minutes": 1574,
+      "age_minutes": 1604,
       "is_boosted": false,
       "is_trending": false
     },
@@ -217,7 +217,7 @@
       "source": "MyAnimeList",
       "title": "'Arcanadea' Announces Supporting Cast, Staff, Theme Songs",
       "link": "https://myanimelist.net/news/75044831?_location=rss",
-      "age_minutes": 1736,
+      "age_minutes": 1766,
       "is_boosted": false,
       "is_trending": false
     },
@@ -225,7 +225,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
-      "age_minutes": 1788,
+      "age_minutes": 1818,
       "is_boosted": false,
       "is_trending": false
     },
@@ -233,7 +233,7 @@
       "source": "Anime News Network",
       "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
-      "age_minutes": 2070,
+      "age_minutes": 2100,
       "is_boosted": false,
       "is_trending": false
     },
@@ -241,7 +241,7 @@
       "source": "Anime News Network",
       "title": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
-      "age_minutes": 2123,
+      "age_minutes": 2153,
       "is_boosted": false,
       "is_trending": false
     },
@@ -249,7 +249,7 @@
       "source": "MyAnimeList",
       "title": "'Ore to Yuu-nii!' Reveals Additional Cast, Staff, Opening Theme, Main Promo",
       "link": "https://myanimelist.net/news/75043911?_location=rss",
-      "age_minutes": 2148,
+      "age_minutes": 2178,
       "is_boosted": false,
       "is_trending": false
     },
@@ -257,7 +257,7 @@
       "source": "MyAnimeList",
       "title": "Manga 'Black Night Parade' Gets TV Anime in 2027",
       "link": "https://myanimelist.net/news/75043889?_location=rss",
-      "age_minutes": 2170,
+      "age_minutes": 2200,
       "is_boosted": false,
       "is_trending": false
     },
@@ -265,7 +265,7 @@
       "source": "MyAnimeList",
       "title": "Manga 'Tensei Majo wa Horobi wo Tsugeru' Receives TV Anime Adaptation in 2027",
       "link": "https://myanimelist.net/news/75043506?_location=rss",
-      "age_minutes": 2190,
+      "age_minutes": 2220,
       "is_boosted": false,
       "is_trending": false
     },
@@ -273,7 +273,7 @@
       "source": "MyAnimeList",
       "title": "'Yami Shibai' 18th Season Announced for Winter 2027",
       "link": "https://myanimelist.net/news/75043839?_location=rss",
-      "age_minutes": 2208,
+      "age_minutes": 2238,
       "is_boosted": false,
       "is_trending": false
     },
@@ -281,7 +281,7 @@
       "source": "Anime News Network",
       "title": "Shinji Mikami's Unbound Studio Reveals Project Sanguis, 2 More Games",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/shinji-mikami-unbound-studio-reveals-project-sanguis-2-more-games/.244673",
-      "age_minutes": 2289,
+      "age_minutes": 2319,
       "is_boosted": false,
       "is_trending": false
     },
@@ -289,7 +289,7 @@
       "source": "Anime News Network",
       "title": "Guilty Gear -Strive- Game Reveals Ragna the Bloodedge DLC Character",
       "link": "https://www.animenewsnetwork.com/news/2026-12-11/guilty-gear-strive-game-reveals-ragna-the-bloodedge-dlc-character/.244683",
-      "age_minutes": 2313,
+      "age_minutes": 2343,
       "is_boosted": false,
       "is_trending": false
     }
