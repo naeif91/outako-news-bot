@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T10:00:47Z",
+  "updated_at": "2026-12-13T10:30:46Z",
   "today_utc": "2026-12-13",
-  "today_tweets": 6,
+  "today_tweets": 7,
   "max_tweets_per_day": 30,
   "queue_count": 0,
   "sources": [
@@ -115,7 +115,7 @@
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 612891,
+      "popularity": 613178,
       "trending": 89,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
@@ -174,6 +174,14 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://myanimelist.net/news/75051511?_location=rss",
+      "date": "2026-12-13",
+      "title": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن طاقم التمثيل الإضافي للموسم الثاني من أنمي Ramen Akaneko المقرر عرضه في 10 يناير 2027.\n\n#انمي #اخبار_الانمي #RamenAkaneko",
+      "image_hash": "76b6ccc6cef2b0b6"
+    },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
       "date": "2026-12-13",
