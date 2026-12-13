@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T23:30:49Z",
-  "today_utc": "2026-12-12",
-  "today_tweets": 18,
+  "updated_at": "2026-12-13T00:00:51Z",
+  "today_utc": "2026-12-13",
+  "today_tweets": 1,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 3,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,8 +172,41 @@
       "url": "https://anilist.co/anime/178083"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime News Network",
+      "title": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
+      "age_minutes": 1724,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Futsutsuka na Akujo dewa Gozaimasu ga Part 2' Reveals Additional Cast, Opening Theme, Main Promo",
+      "link": "https://myanimelist.net/news/75040837?_location=rss",
+      "age_minutes": 3673,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Light Novel 'Maydare Tensei Monogatari' Receives Anime Adaptation",
+      "link": "https://myanimelist.net/news/75040162?_location=rss",
+      "age_minutes": 4080,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
+      "date": "2026-12-13",
+      "title": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الكشف عن طاقم التمثيل الإضافي وفناني شارات البداية والنهاية لأنمي Arcanadea المقرر عرضه في 9 يناير 2027.\n\n#انمي #اخبار_الانمي #Arcanadea",
+      "image_hash": "296994969692d293"
+    },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
       "date": "2026-12-12",
