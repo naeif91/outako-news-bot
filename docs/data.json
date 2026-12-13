@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T07:30:47Z",
+  "updated_at": "2026-12-13T08:00:50Z",
   "today_utc": "2026-12-13",
-  "today_tweets": 5,
+  "today_tweets": 6,
   "max_tweets_per_day": 30,
-  "queue_count": 1,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -16,7 +16,7 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 119434,
-      "trending": 396,
+      "trending": 344,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -26,37 +26,47 @@
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 63825,
-      "trending": 217,
+      "trending": 220,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-      "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-      "score": 62,
-      "popularity": 31545,
-      "trending": 165,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
-      "url": "https://anilist.co/anime/202250"
     },
     {
       "title": "The Apothecary Diaries Season 3",
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 85,
       "popularity": 122845,
-      "trending": 163,
+      "trending": 166,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+      "score": 62,
+      "popularity": 31545,
+      "trending": 162,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
+      "url": "https://anilist.co/anime/202250"
+    },
+    {
+      "title": "ONE PIECE",
+      "romaji": "ONE PIECE",
+      "score": 87,
+      "popularity": 777204,
+      "trending": 129,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://anilist.co/anime/21"
     },
     {
       "title": "A Wild Last Boss Appeared! Season 2",
       "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
       "score": 74,
       "popularity": 28112,
-      "trending": 143,
+      "trending": 120,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204389-jCoFCeTthDMy.jpg",
       "url": "https://anilist.co/anime/204389"
@@ -66,77 +76,27 @@
       "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
       "score": 69,
       "popularity": 30880,
-      "trending": 127,
+      "trending": 117,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "url": "https://anilist.co/anime/169581"
-    },
-    {
-      "title": "ONE PIECE",
-      "romaji": "ONE PIECE",
-      "score": 87,
-      "popularity": 777204,
-      "trending": 125,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-      "url": "https://anilist.co/anime/21"
     },
     {
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 79,
       "popularity": 86730,
-      "trending": 113,
+      "trending": 105,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
-    },
-    {
-      "title": "Romelia War Chronicle",
-      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-      "score": 74,
-      "popularity": 23846,
-      "trending": 112,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
-      "url": "https://anilist.co/anime/180894"
-    },
-    {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 56389,
-      "trending": 90,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
-    },
-    {
-      "title": "Black Clover",
-      "romaji": "Black Clover",
-      "score": 79,
-      "popularity": 612891,
-      "trending": 87,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-      "url": "https://anilist.co/anime/97940"
-    },
-    {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 68,
-      "popularity": 82085,
-      "trending": 86,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://anilist.co/anime/180136"
     },
     {
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 76,
       "popularity": 67332,
-      "trending": 80,
+      "trending": 92,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
@@ -146,17 +106,57 @@
       "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
       "score": 70,
       "popularity": 22641,
-      "trending": 78,
+      "trending": 90,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
       "url": "https://anilist.co/anime/187402"
+    },
+    {
+      "title": "Black Clover",
+      "romaji": "Black Clover",
+      "score": 79,
+      "popularity": 612891,
+      "trending": 88,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
+    },
+    {
+      "title": "Romelia War Chronicle",
+      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+      "score": 74,
+      "popularity": 23846,
+      "trending": 88,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
+      "url": "https://anilist.co/anime/180894"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 68,
+      "popularity": 82085,
+      "trending": 85,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
+    },
+    {
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 56389,
+      "trending": 71,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "romaji": "Tokyo Revengers: Santen Sensou-hen",
       "score": 78,
       "popularity": 43320,
-      "trending": 65,
+      "trending": 68,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
       "url": "https://anilist.co/anime/178083"
@@ -166,23 +166,22 @@
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 73,
       "popularity": 61874,
-      "trending": 65,
+      "trending": 58,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime News Network",
-      "title": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
-      "age_minutes": 85,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+      "date": "2026-12-13",
+      "title": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني لأنمي Matsurika Kanriden مع تحديد موعد العرض في 5 يناير 2027.\n\n#انمي #اخبار_الانمي #MatsurikaKanriden\n\nالعرض الرسمي: https://youtu.be/KM5nCIwvmbQ",
+      "image_hash": "3d2d0f2727270d1b"
+    },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
       "date": "2026-12-13",
