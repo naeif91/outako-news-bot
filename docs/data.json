@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T01:00:57Z",
+  "updated_at": "2026-12-13T01:30:56Z",
   "today_utc": "2026-12-13",
-  "today_tweets": 3,
+  "today_tweets": 4,
   "max_tweets_per_day": 30,
   "queue_count": 1,
   "sources": [
@@ -174,15 +174,23 @@
   ],
   "queue_preview": [
     {
-      "source": "Anime News Network",
-      "title": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
-      "age_minutes": 2333,
+      "source": "MyAnimeList",
+      "title": "'Ore to Yuu-nii!' Reveals Additional Cast, Staff, Opening Theme, Main Promo",
+      "link": "https://myanimelist.net/news/75043911?_location=rss",
+      "age_minutes": 2389,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "url": "https://myanimelist.net/news/75040710?_location=rss",
+      "date": "2026-12-13",
+      "title": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي، طاقم العمل، وشارات البداية والنهاية لأنمي Nabe ni Tama wo Ukenagara مع تفاصيل جديدة.\n\n#انمي #اخبار_الانمي #NabenitamawoUkenagara",
+      "image_hash": "92d0c6d4e4ac8469"
+    },
     {
       "url": "https://myanimelist.net/news/75040162?_location=rss",
       "date": "2026-12-13",
