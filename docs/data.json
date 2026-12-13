@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T07:00:50Z",
+  "updated_at": "2026-12-13T07:30:47Z",
   "today_utc": "2026-12-13",
-  "today_tweets": 4,
+  "today_tweets": 5,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,8 +172,25 @@
       "url": "https://anilist.co/anime/207329"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime News Network",
+      "title": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+      "age_minutes": 85,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
+      "date": "2026-12-13",
+      "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الكشف عن موعد العرض في 7 يناير وفنانة شارة النهاية لأنمي الكوميديا الرومانسية Isshiki-san Wants to Know About Love!\n\n#انمي #اخبار_الانمي #IsshikisanWantstoKnowAboutLove",
+      "image_hash": "4c2c3aaea929b9bc"
+    },
     {
       "url": "https://myanimelist.net/news/75040710?_location=rss",
       "date": "2026-12-13",
