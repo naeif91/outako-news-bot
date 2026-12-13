@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T15:00:49Z",
+  "updated_at": "2026-12-13T15:30:46Z",
   "today_utc": "2026-12-13",
-  "today_tweets": 7,
+  "today_tweets": 8,
   "max_tweets_per_day": 30,
   "queue_count": 0,
   "sources": [
@@ -47,7 +47,7 @@
       "score": 79,
       "popularity": 87381,
       "trending": 262,
-      "status": "RELEASING",
+      "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
     },
@@ -174,6 +174,14 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://myanimelist.net/news/75052038?_location=rss",
+      "date": "2026-12-13",
+      "title": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | إعلان أنمي الأكشن والفانتازيا Exorcist no Kiyoshi-kun من إنتاج TOHO animation مع الكشف عن الملصق التشويقي الأول!\n\n#انمي #اخبار_الانمي #ExorcistnoKiyoshikun",
+      "image_hash": "cbd96d2f9f4f871c"
+    },
     {
       "url": "https://myanimelist.net/news/75051511?_location=rss",
       "date": "2026-12-13",
