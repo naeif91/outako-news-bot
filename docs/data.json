@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:30:42Z",
+  "updated_at": "2026-12-14T20:00:52Z",
   "today_utc": "2026-12-14",
   "today_tweets": 8,
   "max_tweets_per_day": 30,
@@ -16,7 +16,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 88998,
-      "trending": 518,
+      "trending": 495,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -26,37 +26,37 @@
       "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "score": 76,
       "popularity": 39824,
-      "trending": 364,
+      "trending": 351,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "url": "https://anilist.co/anime/207191"
-    },
-    {
-      "title": "So What's Wrong with Getting Reborn as a Goblin?",
-      "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
-      "score": 64,
-      "popularity": 27100,
-      "trending": 265,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
-      "url": "https://anilist.co/anime/209219"
     },
     {
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 120281,
-      "trending": 193,
+      "trending": 239,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
+    },
+    {
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+      "score": 64,
+      "popularity": 27100,
+      "trending": 229,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
+      "url": "https://anilist.co/anime/209219"
     },
     {
       "title": "ONE PIECE",
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 777652,
-      "trending": 179,
+      "trending": 173,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -66,27 +66,27 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 85,
       "popularity": 123635,
-      "trending": 162,
+      "trending": 167,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
     },
     {
-      "title": "Blue Box Season 2",
-      "romaji": "Ao no Hako Season 2",
-      "score": 83,
-      "popularity": 57984,
-      "trending": 151,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
-      "url": "https://anilist.co/anime/189123"
+      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+      "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "score": 70,
+      "popularity": 34486,
+      "trending": 132,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
+      "url": "https://anilist.co/anime/185756"
     },
     {
       "title": "PSYREN",
       "romaji": "PSYЯEN",
       "score": 69,
       "popularity": 26827,
-      "trending": 143,
+      "trending": 131,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
       "url": "https://anilist.co/anime/204011"
@@ -106,40 +106,50 @@
       "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "score": 65,
       "popularity": 29820,
-      "trending": 125,
+      "trending": 128,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
       "url": "https://anilist.co/anime/205896"
     },
     {
-      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-      "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
-      "score": 70,
-      "popularity": 34486,
-      "trending": 120,
+      "title": "Blue Box Season 2",
+      "romaji": "Ao no Hako Season 2",
+      "score": 83,
+      "popularity": 57984,
+      "trending": 127,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
+      "url": "https://anilist.co/anime/189123"
+    },
+    {
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 57983,
+      "trending": 109,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
-      "url": "https://anilist.co/anime/185756"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
       "score": 68,
       "popularity": 35990,
-      "trending": 113,
+      "trending": 108,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
       "url": "https://anilist.co/anime/186541"
     },
     {
-      "title": "Aoashi Season 2",
-      "romaji": "Aoashi 2nd Season",
-      "score": 82,
-      "popularity": 30963,
-      "trending": 101,
+      "title": "Dragon Ball Super: Beerus",
+      "romaji": "Dragon Ball Super: Beerus",
+      "score": 80,
+      "popularity": 35005,
+      "trending": 105,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
-      "url": "https://anilist.co/anime/191788"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
+      "url": "https://anilist.co/anime/206814"
     },
     {
       "title": "Black Clover",
@@ -152,24 +162,14 @@
       "url": "https://anilist.co/anime/97940"
     },
     {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 57983,
-      "trending": 96,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
-    },
-    {
-      "title": "Dragon Ball Super: Beerus",
-      "romaji": "Dragon Ball Super: Beerus",
-      "score": 80,
-      "popularity": 35005,
-      "trending": 93,
+      "title": "Firefly Wedding",
+      "romaji": "Hotaru no Yomeiri",
+      "score": 76,
+      "popularity": 68260,
+      "trending": 90,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "url": "https://anilist.co/anime/206814"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
+      "url": "https://anilist.co/anime/205909"
     }
   ],
   "queue_preview": [],
