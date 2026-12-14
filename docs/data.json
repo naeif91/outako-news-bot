@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T03:00:52Z",
+  "updated_at": "2026-12-14T03:30:41Z",
   "today_utc": "2026-12-14",
   "today_tweets": 0,
   "max_tweets_per_day": 30,
-  "queue_count": 2,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,24 +172,7 @@
       "url": "https://anilist.co/anime/200455"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime! Anime!",
-      "title": "「老人Z」4Kで復活！35年前に“AI×介護”を描いた伝説SFアニメが全国公開へ　大友克洋描き下ろしビジュのムビチケカードも登場",
-      "link": "https://animeanime.jp/article/2026/12/14/105610.html",
-      "age_minutes": 0,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「カグラバチ」声優・木村太飛が千鉱役への思いを語る「作品と一緒に成長していける」 シンガポール＆韓国ワールドツアーの公式レポート公開",
-      "link": "https://animeanime.jp/article/2026/12/14/105605.html",
-      "age_minutes": 35,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75052059?_location=rss",
