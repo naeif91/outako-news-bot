@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T04:30:49Z",
+  "updated_at": "2026-12-14T05:00:44Z",
   "today_utc": "2026-12-14",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 30,
-  "queue_count": 1,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -16,7 +16,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 79,
       "popularity": 87381,
-      "trending": 626,
+      "trending": 583,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -26,87 +26,87 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 119867,
-      "trending": 206,
+      "trending": 184,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 85,
-      "popularity": 123227,
-      "trending": 177,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
-    },
-    {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "score": 65,
-      "popularity": 29466,
-      "trending": 167,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-      "url": "https://anilist.co/anime/205896"
-    },
-    {
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-      "score": 68,
-      "popularity": 35715,
-      "trending": 161,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 57725,
-      "trending": 161,
+      "trending": 174,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
     },
     {
-      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-      "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
       "score": 68,
-      "popularity": 34142,
-      "trending": 156,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
-      "url": "https://anilist.co/anime/185756"
-    },
-    {
-      "title": "ONE PIECE",
-      "romaji": "ONE PIECE",
-      "score": 87,
-      "popularity": 777443,
-      "trending": 145,
+      "popularity": 35715,
+      "trending": 164,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-      "url": "https://anilist.co/anime/21"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 64299,
-      "trending": 144,
+      "trending": 162,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
+    },
+    {
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "score": 65,
+      "popularity": 29466,
+      "trending": 162,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+      "url": "https://anilist.co/anime/205896"
+    },
+    {
+      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+      "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "score": 68,
+      "popularity": 34142,
+      "trending": 148,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
+      "url": "https://anilist.co/anime/185756"
+    },
+    {
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "score": 85,
+      "popularity": 123227,
+      "trending": 148,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "ONE PIECE",
+      "romaji": "ONE PIECE",
+      "score": 87,
+      "popularity": 777443,
+      "trending": 131,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://anilist.co/anime/21"
     },
     {
       "title": "Dragon Ball Super: Beerus",
       "romaji": "Dragon Ball Super: Beerus",
       "score": 80,
       "popularity": 34861,
-      "trending": 144,
+      "trending": 119,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
       "url": "https://anilist.co/anime/206814"
@@ -116,7 +116,7 @@
       "romaji": "Aoashi 2nd Season",
       "score": 82,
       "popularity": 30809,
-      "trending": 124,
+      "trending": 118,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "url": "https://anilist.co/anime/191788"
@@ -126,63 +126,62 @@
       "romaji": "Dark Summoner to Dekiteiru",
       "score": 66,
       "popularity": 35181,
-      "trending": 110,
+      "trending": 108,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
       "url": "https://anilist.co/anime/208025"
+    },
+    {
+      "title": "Black Clover",
+      "romaji": "Black Clover",
+      "score": 79,
+      "popularity": 613178,
+      "trending": 79,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
     },
     {
       "title": "Fool Night",
       "romaji": "Fool Night",
       "score": 82,
       "popularity": 57158,
-      "trending": 100,
+      "trending": 78,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
+    },
+    {
+      "title": "A Wild Last Boss Appeared! Season 2",
+      "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "score": 76,
+      "popularity": 28477,
+      "trending": 71,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204389-jCoFCeTthDMy.jpg",
+      "url": "https://anilist.co/anime/204389"
     },
     {
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 76,
       "popularity": 67806,
-      "trending": 88,
+      "trending": 71,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
-    },
-    {
-      "title": "Magical Explorer",
-      "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-      "score": 69,
-      "popularity": 31172,
-      "trending": 82,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
-      "url": "https://anilist.co/anime/169581"
-    },
-    {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 68,
-      "popularity": 82276,
-      "trending": 73,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://anilist.co/anime/180136"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime! Anime!",
-      "title": "イケメン天元様にうっとり♪「鬼滅の刃」かまぼこ3人娘が爆誕☆「炭子ちゃん かわいい」「善子の三味線、熱いぜ…」「潜入捜査してる猪子ちゃん」…遊郭編 再放送第二話【ネタバレあり反応まとめ】",
-      "link": "https://animeanime.jp/article/2026/12/14/105617.html",
-      "age_minutes": 28,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/mashle-magic-and-muscles-season-3-casts-daisuke-ono-as-original-character/.244762",
+      "date": "2026-12-14",
+      "title": "Mashle: Magic and Muscles Season 3 Casts Daisuke Ono as Original Character",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | انضمام مؤدي الأصوات Daisuke Ono لطاقم عمل الموسم الثالث من أنمي Mashle: Magic and Muscles بدور الشخصية الأصلية Heart Rock.\n\n#انمي #اخبار_الانمي #Mashle",
+      "image_hash": "35253c2c37b7b3f6"
+    },
     {
       "url": "https://myanimelist.net/news/75052059?_location=rss",
       "date": "2026-12-13",
