@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T20:00:52Z",
+  "updated_at": "2026-12-14T20:30:48Z",
   "today_utc": "2026-12-14",
   "today_tweets": 8,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,7 +172,16 @@
       "url": "https://anilist.co/anime/205909"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "「薬屋のひとりごと」猫猫や壬氏たちの描き下ろしが欲しすぎる！ 全26種のカード付きクッキー発売中",
+      "link": "https://animeanime.jp/article/2026/12/14/105628.html",
+      "age_minutes": 735,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75047797?_location=rss",
