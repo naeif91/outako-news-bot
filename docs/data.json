@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T18:00:52Z",
+  "updated_at": "2026-12-14T18:30:45Z",
   "today_utc": "2026-12-14",
   "today_tweets": 8,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,7 +172,16 @@
       "url": "https://anilist.co/anime/191788"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime News Network",
+      "title": "Walking Home with You Anime Reveals Teaser Trailer, Main Cast, Staff",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-14/walking-home-with-you-anime-reveals-teaser-trailer-main-cast-staff/.244778",
+      "age_minutes": 53,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75047797?_location=rss",
