@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T04:00:50Z",
+  "updated_at": "2026-12-14T04:30:49Z",
   "today_utc": "2026-12-14",
   "today_tweets": 0,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,7 +172,16 @@
       "url": "https://anilist.co/anime/180136"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "イケメン天元様にうっとり♪「鬼滅の刃」かまぼこ3人娘が爆誕☆「炭子ちゃん かわいい」「善子の三味線、熱いぜ…」「潜入捜査してる猪子ちゃん」…遊郭編 再放送第二話【ネタバレあり反応まとめ】",
+      "link": "https://animeanime.jp/article/2026/12/14/105617.html",
+      "age_minutes": 28,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75052059?_location=rss",
