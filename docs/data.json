@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T21:00:55Z",
+  "updated_at": "2026-12-14T21:30:44Z",
   "today_utc": "2026-12-14",
   "today_tweets": 8,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,7 +172,16 @@
       "url": "https://anilist.co/anime/205909"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime News Network",
+      "title": "BRADIO Band Suspend Activities by End of 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-14/bradio-band-suspend-activities-by-end-of-2027/.244764",
+      "age_minutes": 150,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75047797?_location=rss",
