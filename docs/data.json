@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T12:00:50Z",
+  "updated_at": "2026-12-15T12:30:52Z",
   "today_utc": "2026-12-15",
-  "today_tweets": 3,
+  "today_tweets": 4,
   "max_tweets_per_day": 30,
   "queue_count": 0,
   "sources": [
@@ -174,6 +174,14 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
+      "date": "2026-12-15",
+      "title": "Heavily Armed High School Girls TV Anime's New Video Unveils Cast, More Staff, Opening Song, April 2027 Debut",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم العمل لأنمي Heavily Armed High School Girls والمقرر عرضه في أبريل 2027.\n\n#انمي #اخبار_الانمي #HeavilyArmedHighSchoolGirls\n\nالعرض الرسمي: https://youtu.be/GrNN3uWLyKI",
+      "image_hash": "a4a49c8c8c981e26"
+    },
     {
       "url": "https://myanimelist.net/news/75058168?_location=rss",
       "date": "2026-12-15",
@@ -404,14 +412,6 @@
       "title": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
       "source": "Anime News Network",
       "tweet": "رسمياً | الموسم الثاني من أنمي The Unwanted Undead Adventurer قادم في أبريل 2027 مع ملصق تشويقي جديد! متحمسين له؟\n#انمي #اخبار_الانمي #TheUnwantedUndeadAdventurer\n\nالعرض الرسمي: https://youtu.be/sHQhpH6n0Uc",
-      "image_hash": ""
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
-      "date": "2026-12-12",
-      "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
-      "source": "",
-      "tweet": "",
       "image_hash": ""
     }
   ],
