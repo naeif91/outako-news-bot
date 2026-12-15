@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T11:00:46Z",
+  "updated_at": "2026-12-15T11:30:44Z",
   "today_utc": "2026-12-15",
   "today_tweets": 3,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,7 +172,16 @@
       "url": "https://anilist.co/anime/207329"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "MyAnimeList",
+      "title": "'Juuheisou-gata Joshikousei' Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut",
+      "link": "https://myanimelist.net/news/75058237?_location=rss",
+      "age_minutes": 12,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75058168?_location=rss",
