@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T14:30:42Z",
+  "updated_at": "2026-12-15T15:02:24Z",
   "today_utc": "2026-12-15",
   "today_tweets": 4,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 14,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -16,37 +16,47 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 90246,
-      "trending": 240,
+      "trending": 286,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
-    },
-    {
-      "title": "ONE PIECE",
-      "romaji": "ONE PIECE",
-      "score": 87,
-      "popularity": 777903,
-      "trending": 157,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-      "url": "https://anilist.co/anime/21"
     },
     {
       "title": "Nia Liston: The Merciless Maiden",
       "romaji": "Kyouran Reijou Nia Liston",
       "score": 74,
       "popularity": 37395,
-      "trending": 151,
+      "trending": 252,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
       "url": "https://anilist.co/anime/206949"
+    },
+    {
+      "title": "ONE PIECE",
+      "romaji": "ONE PIECE",
+      "score": 87,
+      "popularity": 777903,
+      "trending": 150,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://anilist.co/anime/21"
+    },
+    {
+      "title": "The Cold Sato-san is Only Sweet to Me",
+      "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "score": 65,
+      "popularity": 27207,
+      "trending": 146,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
+      "url": "https://anilist.co/anime/209502"
     },
     {
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "score": 76,
       "popularity": 40300,
-      "trending": 120,
+      "trending": 129,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "url": "https://anilist.co/anime/207191"
@@ -56,10 +66,20 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 120589,
-      "trending": 115,
+      "trending": 111,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
+    },
+    {
+      "title": "Black Clover",
+      "romaji": "Black Clover",
+      "score": 79,
+      "popularity": 613760,
+      "trending": 92,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
     },
     {
       "title": "The Apothecary Diaries Season 3",
@@ -72,41 +92,51 @@
       "url": "https://anilist.co/anime/195516"
     },
     {
-      "title": "Even the Student Council Has Its Holes!",
-      "romaji": "Seitokai ni mo Ana wa Aru!",
-      "score": 75,
-      "popularity": 65121,
-      "trending": 82,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
-      "url": "https://anilist.co/anime/191656"
-    },
-    {
       "title": "So What's Wrong with Getting Reborn as a Goblin?",
       "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
       "score": 64,
       "popularity": 27374,
-      "trending": 81,
+      "trending": 89,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
       "url": "https://anilist.co/anime/209219"
     },
     {
-      "title": "Black Clover",
-      "romaji": "Black Clover",
-      "score": 79,
-      "popularity": 613760,
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "score": 65,
+      "popularity": 30155,
       "trending": 80,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+      "url": "https://anilist.co/anime/205896"
+    },
+    {
+      "title": "Even the Student Council Has Its Holes!",
+      "romaji": "Seitokai ni mo Ana wa Aru!",
+      "score": 75,
+      "popularity": 65121,
+      "trending": 78,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
+      "url": "https://anilist.co/anime/191656"
+    },
+    {
+      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+      "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "score": 71,
+      "popularity": 34719,
+      "trending": 74,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-      "url": "https://anilist.co/anime/97940"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
+      "url": "https://anilist.co/anime/185756"
     },
     {
       "title": "Fool Night",
       "romaji": "Fool Night",
       "score": 82,
       "popularity": 58731,
-      "trending": 78,
+      "trending": 72,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
@@ -116,63 +146,146 @@
       "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
       "score": 68,
       "popularity": 36218,
-      "trending": 75,
+      "trending": 66,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
       "url": "https://anilist.co/anime/186541"
     },
     {
-      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-      "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
-      "score": 71,
-      "popularity": 34719,
-      "trending": 71,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
-      "url": "https://anilist.co/anime/185756"
-    },
-    {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "score": 65,
-      "popularity": 30155,
-      "trending": 63,
+      "title": "PSYREN",
+      "romaji": "PSYЯEN",
+      "score": 69,
+      "popularity": 27050,
+      "trending": 65,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-      "url": "https://anilist.co/anime/205896"
-    },
-    {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 544256,
-      "trending": 61,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
+      "url": "https://anilist.co/anime/204011"
     },
     {
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 58159,
-      "trending": 58,
+      "trending": 64,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
-    },
-    {
-      "title": "Naruto: Shippuden",
-      "romaji": "NARUTO: Shippuuden",
-      "score": 82,
-      "popularity": 629623,
-      "trending": 55,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1735-kGfVm0YqCPcu.png",
-      "url": "https://anilist.co/anime/1735"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime News Network",
+      "title": "New Digimon TV Anime's Video Unveils  Cast, Staff, Digimon Crest Azul Title, April 4 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-15/new-digimon-tv-anime-video-unveils-cast-staff-digimon-crest-azul-title-april-4-debut/.244807",
+      "age_minutes": 161,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "“ギャンブラー”なキャラといえば？ アンケート〆切は12月21日【#勝負事の日】",
+      "link": "https://animeanime.jp/article/2026/12/15/105660.html",
+      "age_minutes": 295,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「春の嵐とモンスター」TVアニメ化＆27年放送！上田麗奈＆内山昂輝がメインキャストに“この激メロ男子、とんでもない猛獣《モンスター》でした。”",
+      "link": "https://animeanime.jp/article/2026/12/15/105643.html",
+      "age_minutes": 745,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「capeta broad band edition」アニメの配信はどこで見れる？U-NEXTなどで見放題",
+      "link": "https://animeanime.jp/article/2026/12/15/105640.html",
+      "age_minutes": 791,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "WOWOWは無料で見られる？無料トライアルの有無と無料放送・無料配信の見方を解説",
+      "link": "https://animeanime.jp/article/2026/12/15/105638.html",
+      "age_minutes": 794,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "K Manga Adds Downtime in the Dragon's Belly Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-14/k-manga-adds-downtime-in-the-dragon-belly-manga/.244783",
+      "age_minutes": 960,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Tokyopop's Manga Quest Imprint Educational Licenses Dangerous Beasts, The Great Depression and WWII, 1 More Title",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-14/tokyopop-manga-quest-imprint-educational-licenses-dangerous-beasts-the-great-depression-and-wwii-1-/.244784",
+      "age_minutes": 1020,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "KOCCA Survey Reveals 72.7% of Koreans Read Webtoons at Least Once a Week",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
+      "age_minutes": 1305,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Japan's Video Game Rankings, November 30-December 6",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-14/japan-video-game-rankings-november-30-december-6/.244737",
+      "age_minutes": 1365,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「超かぐや姫！」「我々は宇宙人」「ちいかわ」 …2026年アニメ映画の現状は？  “ヒットアニメ”の変化を考える【藤津亮太のアニメの門V 137回】",
+      "link": "https://animeanime.jp/article/2026/12/14/105636.html",
+      "age_minutes": 1695,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "田丸篤志＆日笠陽子が追加キャスト！「茉莉花官吏伝」1月5日より放送、ED聞けるPV第2弾が公開",
+      "link": "https://animeanime.jp/article/2026/12/14/105634.html",
+      "age_minutes": 1740,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "返し忘れた1冊から始まる「税金で買った本」27年4月より放送！KENN、茅野愛衣、小西克幸が出演",
+      "link": "https://animeanime.jp/article/2026/12/14/105633.html",
+      "age_minutes": 1770,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "アニメファンが選ぶ2026年『今年の漢字』は？ 3位「煙」「神」「戦」、2位「薬」、1位は…「名探偵コナン」「超かぐや姫！」「ちいかわ」など話題作にちなんだ一文字がトップ！",
+      "link": "https://animeanime.jp/article/2026/12/14/105632.html",
+      "age_minutes": 1795,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo",
+      "link": "https://myanimelist.net/news/75051384?_location=rss",
+      "age_minutes": 3250,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
