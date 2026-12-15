@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T21:01:03Z",
+  "updated_at": "2026-12-15T21:30:48Z",
   "today_utc": "2026-12-15",
   "today_tweets": 5,
   "max_tweets_per_day": 30,
-  "queue_count": 3,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,32 +172,7 @@
       "url": "https://anilist.co/anime/186541"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime News Network",
-      "title": "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki Game Launches on iOS, Android in Spring 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-game-launches-on-ios-android-in-spring-2027/.244812",
-      "age_minutes": 299,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメファンが選ぶ2026年『今年の漢字』は？ 3位「煙」「神」「戦」、2位「薬」、1位は…「名探偵コナン」「超かぐや姫！」「ちいかわ」など話題作にちなんだ一文字がトップ！",
-      "link": "https://animeanime.jp/article/2026/12/14/105632.html",
-      "age_minutes": 2155,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo",
-      "link": "https://myanimelist.net/news/75051384?_location=rss",
-      "age_minutes": 3610,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75058888?_location=rss",
