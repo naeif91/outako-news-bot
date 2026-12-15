@@ -57,4 +57,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if [ -f posted_clips.json ]; then git add posted_clips.json; fi
           git diff --staged --quiet || git commit -m "chore: update posted anime clips history"
+          git pull --rebase --autostash origin main
           git push
