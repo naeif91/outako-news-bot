@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T02:00:58Z",
+  "updated_at": "2026-12-15T02:30:47Z",
   "today_utc": "2026-12-15",
   "today_tweets": 0,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,7 +172,16 @@
       "url": "https://anilist.co/anime/205909"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "「薬屋のひとりごと」米津玄師「春が灯り」MV公開！本編のネタバレ注意!? 猫猫や壬氏ら登場人物たちの感情が豊かに描写",
+      "link": "https://animeanime.jp/article/2026/12/15/105642.html",
+      "age_minutes": 29,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75047797?_location=rss",
