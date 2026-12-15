@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
 """
-Trending Anime Full AMV Bot for X (Twitter).
+YouTube Trending Fresh Anime AMV Bot for X (Twitter).
 
 Workflow:
-  1. Fetches currently trending SFW anime (all genres) from AniList GraphQL API,
-     prioritizing well-known trending titles with high popularity so YouTube has
-     strong AMV edits for them.
-  2. Searches YouTube via yt-dlp for complete, high-view AMV edits (15s–135s,
-     within X's 140s standard video limit), filtering out trailers, PVs,
-     reactions, openings/endings, reviews, and full episodes.
-  3. Downloads the full AMV intact (NO slicing) and converts it cleanly to an
+  1. Searches YouTube directly for fresh, trending anime AMVs uploaded in the
+     past 7 days (sorted by YouTube Popularity; automatic fallback to past 30 days).
+  2. Filters candidates by duration (15s–135s, safely under X's 140s limit),
+     minimum views, like ratio, and non-AMV title exclusions.
+  3. Pulls the top 15 viewer comments via yt-dlp and asks Gemini to verify that
+     commenters genuinely love the edit (praising sync/animation/vibe) and to
+     identify the exact anime title.
+  4. Downloads the full AMV intact (NO slicing) and converts it cleanly to an
      X-compatible H.264/AAC MP4 (<= 720p, faststart).
-  4. Extracts 4 evenly spaced keyframes across the full AMV and sends them to
-     Gemini Vision to write an engaging, natural Arabic tweet (link-free, hashtag-free).
-  5. Uploads the full MP4 natively via X API v2 chunked tweet_video upload and posts it.
+  5. Extracts 4 evenly spaced keyframes across the full AMV and uses Gemini Vision
+     to write an engaging Arabic tweet (NO hashtags, NO external links — credits
+     the AMV creator's channel name only to protect X video reach).
+  6. Uploads the full MP4 natively via X API v2 chunked tweet_video upload and posts it.
 """
 
 from __future__ import annotations
@@ -30,12 +32,12 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote_plus
 
 import requests
 from google import genai
 from google.genai import types
 
-ANILIST_GRAPHQL_URL = "https://graphql.anilist.co"
 BASE_DIR = Path(__file__).resolve().parent
 POSTED_CLIPS_FILE = BASE_DIR / "posted_clips.json"
 NEW_REFRESH_TOKEN_FILE = BASE_DIR / ".new_refresh_token"
@@ -44,10 +46,13 @@ MAX_CLIPS_PER_DAY = int(os.environ.get("MAX_CLIPS_PER_DAY", "2"))
 MIN_AMV_DURATION_SECONDS = int(os.environ.get("MIN_AMV_DURATION_SECONDS", "15"))
 # X standard API video limit is 140s; cap at 135s so full AMVs never fail upload
 MAX_AMV_DURATION_SECONDS = int(os.environ.get("MAX_AMV_DURATION_SECONDS", "135"))
-ANIME_COOLDOWN_DAYS = int(os.environ.get("ANIME_COOLDOWN_DAYS", "14"))
+MIN_VIEWS = int(os.environ.get("MIN_AMV_VIEWS", "500"))
+MIN_LIKE_RATIO = float(os.environ.get("MIN_AMV_LIKE_RATIO", "0.03"))
+MIN_COMMENTS_REQUIRED = int(os.environ.get("MIN_AMV_COMMENTS", "3"))
 
 JAPANESE_CHAR_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
 MIXED_WORD_RE = re.compile(r"[\u0600-\u06FF][A-Za-z]|[A-Za-z][\u0600-\u06FF]")
+URL_RE = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
 
 EXCLUDE_TITLE_RE = re.compile(
     r"\b("
@@ -57,12 +62,20 @@ EXCLUDE_TITLE_RE = re.compile(
     r"1\s*hour|10\s*hours|hour\s*loop|extended|"
     r"ost|soundtrack|opening|ending|creditless|ncop|nced|op\s*\d+|ed\s*\d+|theme\s*song|"
     r"lyrics|karaoke|cover|piano|guitar|violin|remix\s*full|"
-    r"interview|podcast|live\s*action|gameplay|walkthrough"
+    r"interview|podcast|live\s*action|gameplay|walkthrough|hentai|ecchi|nsfw|r18"
     r")\b",
     re.IGNORECASE,
 )
 
-POSITIVE_AMV_RE = re.compile(r"\b(amv|edit|mmv|mad|sakuga|twixtor|gmvs?)\b", re.IGNORECASE)
+POSITIVE_AMV_RE = re.compile(r"\b(amv|edit|mmv|mad|sakuga|twixtor)\b", re.IGNORECASE)
+
+# YouTube search filter tiers:
+#   sp=CAMSAggD -> Upload date: This week + Prioritize: Popularity
+#   sp=EgIIBA%3D%3D -> Upload date: This month (fallback if weekly pool is empty)
+SEARCH_TIERS: list[tuple[str, str, int, list[str]]] = [
+    ("this_week_popular", "CAMSAggD", 14, ["anime AMV", "anime edit AMV"]),
+    ("this_month_fallback", "EgIIBA%3D%3D", 35, ["anime AMV", "anime edit 4k"]),
+]
 
 
 def load_posted_clips() -> list[dict[str, str]]:
@@ -92,108 +105,24 @@ def get_yt_cookies_file(work_dir: Path) -> Path | None:
     return cookies_file
 
 
-def fetch_trending_anime(limit: int = 40) -> list[dict[str, Any]]:
-    """Fetch currently trending SFW anime across all genres from AniList."""
-    query = """
-    query ($perPage: Int) {
-      Page(page: 1, perPage: $perPage) {
-        media(type: ANIME, sort: TRENDING_DESC, isAdult: false) {
-          id
-          title {
-            romaji
-            english
-          }
-          genres
-          averageScore
-          popularity
-          trending
-          description(asHtml: false)
-          studios(isMain: true) {
-            nodes {
-              name
-            }
-          }
-        }
-      }
-    }
-    """
-    resp = requests.post(
-        ANILIST_GRAPHQL_URL,
-        json={"query": query, "variables": {"perPage": limit}},
-        headers={"Content-Type": "application/json", "Accept": "application/json"},
-        timeout=20,
-    )
-    resp.raise_for_status()
-    media_list = resp.json().get("data", {}).get("Page", {}).get("media", [])
-
-    candidates: list[dict[str, Any]] = []
-    for m in media_list:
-        genres = [str(g) for g in (m.get("genres") or [])]
-        if any(g.lower() in ("hentai", "ecchi") for g in genres):
-            continue
-        title_obj = m.get("title") or {}
-        english_title = str(title_obj.get("english") or "").strip()
-        romaji_title = str(title_obj.get("romaji") or "").strip()
-        title = english_title or romaji_title
-        if not title:
-            continue
-        studios = [
-            n.get("name", "")
-            for n in (m.get("studios") or {}).get("nodes", [])
-            if n.get("name")
-        ]
-        desc = re.sub(r"<[^>]+>", " ", str(m.get("description") or "")).strip()
-        candidates.append(
-            {
-                "anilist_id": str(m["id"]),
-                "title": title,
-                "romaji": romaji_title or title,
-                "genres": genres,
-                "score": int(m.get("averageScore") or 0),
-                "popularity": int(m.get("popularity") or 0),
-                "trending": int(m.get("trending") or 0),
-                "studio": studios[0] if studios else "",
-                "description": desc[:500],
-            }
-        )
-
-    # Prefer trending anime with real fanbases (more likely to have high-quality AMVs)
-    popular_first = [c for c in candidates if c["popularity"] >= 5000]
-    rest = [c for c in candidates if c["popularity"] < 5000]
-    return popular_first + rest
-
-
-def clean_search_title(title: str) -> str:
-    """Strip season suffixes/punctuation so YouTube AMV search hits broader, better edits."""
-    cleaned = re.sub(
-        r"\b(season\s*\d+|part\s*\d+|cour\s*\d+|\d+(st|nd|rd|th)\s*season|\d+(st|nd|rd|th)\s*cour)\b",
-        "",
-        title,
-        flags=re.IGNORECASE,
-    )
-    cleaned = re.sub(r"[:\-–—|/]+", " ", cleaned)
-    cleaned = re.sub(r"\s+", " ", cleaned).strip()
-    return cleaned or title
-
-
-def search_best_amv(
-    anime: dict[str, Any],
+def discover_trending_youtube_amvs(
+    sp_code: str,
+    queries: list[str],
     posted_youtube_ids: set[str],
-    work_dir: Path,
-) -> dict[str, Any] | None:
-    """Search YouTube for the best complete AMV edit (15s–135s) using yt-dlp metadata."""
-    base_name = clean_search_title(anime["title"])
-    queries = [
-        f"ytsearch12:{base_name} AMV",
-        f"ytsearch10:{base_name} anime edit",
-    ]
-    cookies_file = get_yt_cookies_file(work_dir)
+    cookies_file: Path | None,
+) -> list[dict[str, Any]]:
+    """Query YouTube search results filtered by recency/popularity via yt-dlp."""
+    seen_ids: set[str] = set()
+    candidates: list[dict[str, Any]] = []
 
-    for query in queries:
+    for q in queries:
+        search_url = f"https://www.youtube.com/results?search_query={quote_plus(q)}&sp={sp_code}"
         cmd = [
             "yt-dlp",
             "--flat-playlist",
             "--dump-json",
+            "--playlist-end",
+            "20",
             "--no-warnings",
             "--js-runtimes",
             "node",
@@ -202,7 +131,7 @@ def search_best_amv(
         ]
         if cookies_file:
             cmd.extend(["--cookies", str(cookies_file)])
-        cmd.append(query)
+        cmd.append(search_url)
 
         try:
             proc = subprocess.run(
@@ -218,7 +147,6 @@ def search_best_amv(
         if not proc.stdout.strip():
             continue
 
-        valid_entries: list[dict[str, Any]] = []
         for line in proc.stdout.splitlines():
             line = line.strip()
             if not line:
@@ -232,43 +160,188 @@ def search_best_amv(
             vid_title = str(entry.get("title") or "").strip()
             duration = entry.get("duration")
             view_count = int(entry.get("view_count") or 0)
+            channel = str(entry.get("channel") or entry.get("uploader") or "").strip()
 
-            if not vid_id or vid_id in posted_youtube_ids:
+            if not vid_id or vid_id in posted_youtube_ids or vid_id in seen_ids:
                 continue
             if not isinstance(duration, (int, float)):
                 continue
             if duration < MIN_AMV_DURATION_SECONDS or duration > MAX_AMV_DURATION_SECONDS:
+                continue
+            if view_count < MIN_VIEWS:
                 continue
             if EXCLUDE_TITLE_RE.search(vid_title):
                 continue
             if not POSITIVE_AMV_RE.search(vid_title):
                 continue
 
-            # Rank by views with slight preference for snappy 15–75s complete edits
-            score = view_count
+            seen_ids.add(vid_id)
+            rank_score = view_count
             if 15 <= duration <= 75:
-                score = int(score * 1.2)
+                rank_score = int(rank_score * 1.2)
 
-            valid_entries.append(
+            candidates.append(
                 {
                     "youtube_id": vid_id,
                     "youtube_url": f"https://www.youtube.com/watch?v={vid_id}",
                     "video_title": vid_title,
+                    "channel": channel,
                     "duration": float(duration),
                     "view_count": view_count,
-                    "rank_score": score,
+                    "rank_score": rank_score,
                 }
             )
 
-        if valid_entries:
-            valid_entries.sort(key=lambda x: x["rank_score"], reverse=True)
-            best = valid_entries[0]
-            print(
-                f"Selected full AMV for {anime['title']}: '{best['video_title']}' "
-                f"({best['duration']:.0f}s, {best['view_count']:,} views)"
-            )
-            return best
+    candidates.sort(key=lambda x: x["rank_score"], reverse=True)
+    return candidates
 
+
+def fetch_video_metadata_and_comments(
+    youtube_url: str,
+    cookies_file: Path | None,
+) -> dict[str, Any] | None:
+    """Fetch full metadata + top 15 comments for a candidate YouTube AMV."""
+    cmd = [
+        "yt-dlp",
+        "--skip-download",
+        "--dump-single-json",
+        "--write-comments",
+        "--extractor-args",
+        "youtube:max_comments=15,all,0,0",
+        "--no-warnings",
+        "--js-runtimes",
+        "node",
+        "--remote-components",
+        "ejs:github",
+    ]
+    if cookies_file:
+        cmd.extend(["--cookies", str(cookies_file)])
+    cmd.append(youtube_url)
+
+    try:
+        proc = subprocess.run(
+            cmd,
+            capture_output=True,
+            text=True,
+            check=False,
+            timeout=90,
+        )
+    except subprocess.TimeoutExpired:
+        return None
+
+    if proc.returncode != 0 or not proc.stdout.strip():
+        return None
+
+    try:
+        info = json.loads(proc.stdout)
+    except json.JSONDecodeError:
+        return None
+
+    raw_comments = info.get("comments") or []
+    comments: list[str] = []
+    for c in raw_comments:
+        if not isinstance(c, dict):
+            continue
+        text = re.sub(r"\s+", " ", str(c.get("text") or "")).strip()
+        if len(text) >= 3:
+            comments.append(text[:220])
+        if len(comments) >= 15:
+            break
+
+    return {
+        "upload_date": str(info.get("upload_date") or ""),
+        "view_count": int(info.get("view_count") or 0),
+        "like_count": int(info.get("like_count") or 0),
+        "comment_count": int(info.get("comment_count") or len(comments)),
+        "channel": str(info.get("channel") or info.get("uploader") or "").strip(),
+        "description": str(info.get("description") or "")[:600],
+        "duration": float(info.get("duration") or 0),
+        "comments": comments,
+    }
+
+
+def is_fresh_upload(upload_date_str: str, max_age_days: int) -> bool:
+    if not upload_date_str or len(upload_date_str) != 8 or not upload_date_str.isdigit():
+        return True  # If YouTube omits upload_date, rely on sp= filter
+    try:
+        dt = datetime.strptime(upload_date_str, "%Y%m%d").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return True
+    cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
+    return dt >= cutoff
+
+
+def call_gemini_with_retry(client: genai.Client, model_name: str, contents: Any, attempts: int = 3) -> str:
+    delays = (5, 12, 20)
+    last_exc: Exception | None = None
+    for idx in range(attempts):
+        try:
+            resp = client.models.generate_content(model=model_name, contents=contents)
+            return (resp.text or "").strip()
+        except Exception as exc:
+            last_exc = exc
+            msg = str(exc)
+            if any(code in msg for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")) and idx < attempts - 1:
+                wait_s = delays[min(idx, len(delays) - 1)]
+                print(f"Gemini temporary overload. Retrying in {wait_s}s...")
+                time.sleep(wait_s)
+                continue
+            raise
+    if last_exc:
+        raise last_exc
+    return ""
+
+
+def evaluate_amv_comments_with_gemini(
+    candidate: dict[str, Any],
+    meta: dict[str, Any],
+) -> dict[str, Any] | None:
+    """Use Gemini to verify audience comments love the AMV and identify the anime."""
+    api_key = os.environ["GEMINI_API_KEY"]
+    model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+    client = genai.Client(api_key=api_key)
+
+    comments_block = "\n".join(f"- {c}" for c in meta["comments"][:15])
+    prompt = f"""You are a strict anime content curator evaluating a fresh YouTube anime AMV/edit.
+
+Inspect the video metadata and top viewer comments below and return ONLY valid JSON (no markdown fences) with these keys:
+{{
+  "approved": true or false,
+  "anime_name_en": "Main anime title in English (or 'Mixed Anime' if multi-anime edit)",
+  "anime_name_ar": "Famous Arabic title of the anime (or 'مونتاج أنمي منوّع' if multi-anime)",
+  "vibe_summary": "1 concise Arabic sentence describing why viewers loved this edit",
+  "reason": "short English reason for approval or rejection"
+}}
+
+Approval criteria (ALL must be true):
+1. It is a genuine anime AMV / edit (not a video-game-only edit, not a movie/TV real-life edit, not a trailer, not NSFW/Ecchi/hentai).
+2. The viewer comments are predominantly positive and genuinely praise the edit (e.g. fire edit, smooth transitions, great sync, peak animation, goosebumps, love this).
+3. Reject if comments are mostly negative, calling it clickbait/stolen/bad quality, or mostly bot spam.
+
+Video title: {candidate["video_title"]}
+Channel: {meta["channel"] or candidate["channel"]}
+Views: {meta["view_count"]:,} | Likes: {meta["like_count"]:,}
+Description snippet: {meta["description"][:350]}
+
+Top viewer comments:
+{comments_block}
+"""
+
+    raw = call_gemini_with_retry(client, model_name, prompt)
+    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw.strip(), flags=re.IGNORECASE)
+    try:
+        parsed = json.loads(cleaned)
+        if isinstance(parsed, dict):
+            return parsed
+    except json.JSONDecodeError:
+        match = re.search(r"\{.*\}", cleaned, re.DOTALL)
+        if match:
+            try:
+                parsed = json.loads(match.group(0))
+                if isinstance(parsed, dict):
+                    return parsed
+            except json.JSONDecodeError:
+                pass
     return None
 
 
@@ -338,7 +411,7 @@ def download_full_amv(youtube_url: str, work_dir: Path, cookies_file: Path | Non
     if duration > 139.0:
         raise ValueError(f"Downloaded AMV duration ({duration:.1f}s) exceeds X 140s limit.")
 
-    # Convert full video intact (no -ss / -t slicing) to X-compatible H.264/AAC MP4
+    # Convert full video intact (no slicing) to X-compatible H.264/AAC MP4
     ffmpeg_cmd = [
         "ffmpeg",
         "-y",
@@ -413,74 +486,68 @@ def extract_key_frames(clip_path: Path, work_dir: Path) -> list[bytes]:
     return frames
 
 
-def call_gemini_with_retry(client: genai.Client, model_name: str, contents: Any, attempts: int = 3) -> str:
-    delays = (5, 12, 20)
-    last_exc: Exception | None = None
-    for idx in range(attempts):
-        try:
-            resp = client.models.generate_content(model=model_name, contents=contents)
-            return (resp.text or "").strip()
-        except Exception as exc:
-            last_exc = exc
-            msg = str(exc)
-            if any(code in msg for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")) and idx < attempts - 1:
-                wait_s = delays[min(idx, len(delays) - 1)]
-                print(f"Gemini temporary overload. Retrying in {wait_s}s...")
-                time.sleep(wait_s)
-                continue
-            raise
-    if last_exc:
-        raise last_exc
-    return ""
-
-
-def generate_clip_tweet(anime: dict[str, Any], frames: list[bytes]) -> str | None:
-    """Analyze the full AMV keyframes with Gemini Vision and write an engaging Arabic tweet."""
+def generate_amv_tweet(
+    anime_name_en: str,
+    anime_name_ar: str,
+    vibe_summary: str,
+    channel_name: str,
+    frames: list[bytes],
+) -> str | None:
+    """Analyze full AMV keyframes with Gemini Vision and write a link-free Arabic tweet crediting creator name only."""
     api_key = os.environ["GEMINI_API_KEY"]
     model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     client = genai.Client(api_key=api_key)
 
+    safe_channel = re.sub(r"[\r\n]+", " ", channel_name).strip()
+    credit_line = f"المونتاج من قناة: {safe_channel}" if safe_channel else ""
+
     prompt = f"""أنت صانع محتوى أنمي محترف على منصة إكس (تويتر).
-شاهد اللقطات الأربع المرفقة من مونتاج أنمي كامل (AMV) لأنمي متصدر حالياً في التريند العالمي، ثم اكتب تغريدة عربية واحدة قصيرة وجذابة تعبّر عن جمالية المونتاج والأجواء الظاهرة فيه (التحريك، القتال، الإخراج، الفخامة، أو المشاعر):
+شاهد اللقطات الأربع المرفقة من مونتاج أنمي جديد ورائج (AMV) نال إعجاب المتابعين على يوتيوب، ثم اكتب تغريدة عربية واحدة قصيرة وجذابة تعبّر عن روعة المونتاج والأجواء الظاهرة فيه:
 
 القواعد الصارمة:
 - إذا ظهرت في اللقطات أي مشاهد غير لائقة أو إيحائية (NSFW/Ecchi)، أخرج كلمة `SKIP` فقط.
-- اكتب بأسلوب بشري طبيعي وحماسي يجذب محبي الأنمي للتفاعل والرد (بحد أقصى 200 حرف).
-- اذكر اسم الأنمي بشكل واضح (وباسمه العربي المشهور مع الإنجليزي إن وُجد).
-- اختم بسؤال تفاعلي خفيف وقصير (3 إلى 5 كلمات مثل «كم تعطون المونتاج من 10؟» أو «من يتابعه هالموسم؟»).
+- اكتب بأسلوب بشري طبيعي وحماسي يجذب محبي الأنمي للتفاعل والرد (بحد أقصى 175 حرفاً للتعليق قبل سطر اسم القناة).
+- اذكر اسم الأنمي بشكل واضح.
+- اختم التعليق بسؤال تفاعلي خفيف وقصير (3 إلى 5 كلمات مثل «كم تعطون المونتاج من 10؟» أو «أجمل لقطة بالنسبة لكم؟»).
 - **ممنوع تماماً كتابة أي حرف ياباني** وممنوع خلط حروف إنجليزية داخل كلمة عربية.
-- **لا تضف أي هاشتاقات (`#`) ولا روابط خارجية** حتى لا تقلل الخوارزمية من وصول الفيديو.
-- أخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح.
+- **لا تضف أي هاشتاقات (`#`) ولا أي روابط خارجية نهائياً** (ولا تكتب اسم القناة بنفسك، سنضيفه تلقائياً في سطر مستقل).
+- أخرج نص التغريدة فقط دون علامات تنصيص أو شرح.
 
-معلومات الأنمي:
-- الاسم: {anime["title"]} ({anime["romaji"]})
-- الاستوديو: {anime["studio"] or "غير محدد"}
-- التصنيفات: {", ".join(anime["genres"])}
-- التقييم: {anime["score"]}%
-- نبذة: {anime["description"][:300]}
+معلومات المونتاج:
+- الأنمي: {anime_name_ar} ({anime_name_en})
+- انطباع الجمهور في التعليقات: {vibe_summary}
 """
 
     parts: list[Any] = [prompt]
     for frame_bytes in frames:
         parts.append(types.Part.from_bytes(data=frame_bytes, mime_type="image/jpeg"))
 
-    tweet = call_gemini_with_retry(client, model_name, parts).strip().strip('"').strip("'")
-    if not tweet or tweet.upper().startswith("SKIP"):
+    body = call_gemini_with_retry(client, model_name, parts).strip().strip('"').strip("'")
+    if not body or body.upper().startswith("SKIP"):
         return None
 
-    tweet = re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", tweet).strip()
-    if JAPANESE_CHAR_RE.search(tweet) or MIXED_WORD_RE.search(tweet):
+    body = re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", body)
+    body = URL_RE.sub("", body).strip()
+
+    if JAPANESE_CHAR_RE.search(body) or MIXED_WORD_RE.search(body):
         clean_prompt = (
-            "أعد كتابة التغريدة التالية بإزالة أي أحرف يابانية أو تداخل حروف إنجليزية داخل كلمات عربية، "
-            "وبدون أي هاشتاقات أو روابط. أخرج التغريدة النهائية فقط:\n\n"
-            f"{tweet}"
+            "أعد كتابة النص التالي بإزالة أي أحرف يابانية أو تداخل حروف إنجليزية داخل كلمات عربية، "
+            "وبدون أي هاشتاقات أو روابط. أخرج النص النهائي فقط:\n\n"
+            f"{body}"
         )
         cleaned = call_gemini_with_retry(client, model_name, clean_prompt).strip().strip('"').strip("'")
         if cleaned and not cleaned.upper().startswith("SKIP"):
-            tweet = re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", cleaned).strip()
+            body = URL_RE.sub("", re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", cleaned)).strip()
 
-    if len(tweet) > 275:
-        tweet = tweet[:272].rstrip() + "..."
+    # Append creator name credit on a clean separate line (NO YouTube link)
+    if credit_line and not JAPANESE_CHAR_RE.search(credit_line):
+        max_body_len = 270 - len(credit_line) - 2
+        if len(body) > max_body_len:
+            body = body[: max_body_len - 3].rstrip() + "..."
+        tweet = f"{body}\n\n{credit_line}"
+    else:
+        tweet = body[:272].rstrip() + "..." if len(body) > 275 else body
+
     return tweet
 
 
@@ -556,7 +623,6 @@ def upload_video_v2(clip_path: Path, access_token: str) -> str:
     fin_data = finalize_resp.json().get("data", {})
     proc_info = fin_data.get("processing_info")
 
-    # Poll until X finishes async video transcoding
     for _ in range(30):
         if not proc_info:
             break
@@ -597,14 +663,11 @@ def post_tweet_v2(tweet_text: str, media_id: str, access_token: str) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Trending Anime Full AMV Bot for X")
-    parser.add_argument("--dry-run", action="store_true", help="Download AMV and generate tweet without posting.")
+    parser = argparse.ArgumentParser(description="YouTube Trending Fresh AMV Bot for X")
+    parser.add_argument("--dry-run", action="store_true", help="Inspect comments, download AMV, and generate tweet without posting.")
     args = parser.parse_args()
 
-    now_utc = datetime.now(timezone.utc)
-    today_utc = now_utc.strftime("%Y-%m-%d")
-    cooldown_cutoff = (now_utc - timedelta(days=ANIME_COOLDOWN_DAYS)).strftime("%Y-%m-%d")
-
+    today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     history = load_posted_clips()
     today_count = sum(1 for item in history if item.get("date") == today_utc)
 
@@ -613,93 +676,128 @@ def main() -> int:
         return 0
 
     posted_youtube_ids = {str(item.get("youtube_id", "")) for item in history if item.get("youtube_id")}
-    recent_anilist_ids = {
-        str(item.get("anilist_id", ""))
-        for item in history
-        if item.get("anilist_id") and (not item.get("date") or str(item.get("date")) >= cooldown_cutoff)
-    }
-
-    candidates = fetch_trending_anime(limit=40)
-    eligible = [c for c in candidates if c["anilist_id"] not in recent_anilist_ids]
-    print(f"Trending anime fetched: {len(candidates)} | Eligible (off cooldown): {len(eligible)}")
-    if not eligible:
-        print("No eligible trending anime found for AMV clips.")
-        return 0
 
     with tempfile.TemporaryDirectory() as tmp:
         root_tmp = Path(tmp)
         cookies_file = get_yt_cookies_file(root_tmp)
 
-        for anime in eligible[:8]:
-            print(f"\nSearching full AMV for trending anime: {anime['title']} (popularity: {anime['popularity']:,})")
-            amv = search_best_amv(anime, posted_youtube_ids, root_tmp)
-            if not amv:
-                print(f"No suitable AMV found on YouTube for {anime['title']}. Trying next anime...")
-                continue
+        for tier_name, sp_code, max_age_days, queries in SEARCH_TIERS:
+            print(f"\n=== Searching YouTube tier: {tier_name} (max age {max_age_days}d) ===")
+            candidates = discover_trending_youtube_amvs(sp_code, queries, posted_youtube_ids, cookies_file)
+            print(f"Found {len(candidates)} fresh AMV candidates in {tier_name}.")
 
-            item_dir = root_tmp / f"item_{anime['anilist_id']}"
-            item_dir.mkdir(parents=True, exist_ok=True)
+            for cand in candidates[:8]:
+                vid_id = cand["youtube_id"]
+                print(
+                    f"\nEvaluating: '{cand['video_title']}' "
+                    f"({cand['duration']:.0f}s, {cand['view_count']:,} views, {cand['youtube_url']})"
+                )
 
-            try:
-                clip_path = download_full_amv(amv["youtube_url"], item_dir, cookies_file)
-                frames = extract_key_frames(clip_path, item_dir)
-                if not frames:
-                    print("No frames extracted, skipping.")
+                meta = fetch_video_metadata_and_comments(cand["youtube_url"], cookies_file)
+                if not meta:
+                    print("Could not fetch metadata/comments. Skipping.")
                     continue
 
-                tweet_text = generate_clip_tweet(anime, frames)
-                if not tweet_text:
-                    print(f"Skipped by Gemini safety gate: {anime['title']}")
-                    posted_youtube_ids.add(amv["youtube_id"])
+                if not is_fresh_upload(meta["upload_date"], max_age_days):
+                    print(f"Skipping older video (upload_date={meta['upload_date']}).")
+                    continue
+
+                views = max(1, meta["view_count"])
+                likes = meta["like_count"]
+                like_ratio = likes / views if likes > 0 else 0.0
+                if likes > 0 and like_ratio < MIN_LIKE_RATIO:
+                    print(f"Like ratio too low ({like_ratio:.2%} < {MIN_LIKE_RATIO:.0%}). Skipping.")
+                    continue
+
+                if len(meta["comments"]) < MIN_COMMENTS_REQUIRED:
+                    print(f"Too few comments ({len(meta['comments'])} < {MIN_COMMENTS_REQUIRED}). Skipping.")
+                    continue
+
+                try:
+                    verdict = evaluate_amv_comments_with_gemini(cand, meta)
+                except Exception as exc:
+                    msg = str(exc)
+                    if any(code in msg for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
+                        print(f"Gemini overloaded after retries. Exiting cleanly: {exc}")
+                        return 0
+                    print(f"Comment analysis failed: {exc}")
+                    continue
+
+                if not verdict or not verdict.get("approved"):
+                    reason = (verdict or {}).get("reason", "not approved")
+                    print(f"Rejected by comment sentiment gate: {reason}")
+                    continue
+
+                anime_en = str(verdict.get("anime_name_en") or "Anime").strip()
+                anime_ar = str(verdict.get("anime_name_ar") or anime_en).strip()
+                vibe_summary = str(verdict.get("vibe_summary") or "").strip()
+                channel_name = meta["channel"] or cand["channel"]
+                print(f"Approved by comments! Anime: {anime_en} | Reason: {verdict.get('reason', '')}")
+
+                item_dir = root_tmp / f"vid_{vid_id}"
+                item_dir.mkdir(parents=True, exist_ok=True)
+
+                try:
+                    clip_path = download_full_amv(cand["youtube_url"], item_dir, cookies_file)
+                    frames = extract_key_frames(clip_path, item_dir)
+                    if not frames:
+                        print("No frames extracted, skipping.")
+                        continue
+
+                    tweet_text = generate_amv_tweet(anime_en, anime_ar, vibe_summary, channel_name, frames)
+                    if not tweet_text:
+                        print(f"Skipped by Gemini visual safety gate: {cand['video_title']}")
+                        posted_youtube_ids.add(vid_id)
+                        history.append(
+                            {
+                                "youtube_id": vid_id,
+                                "title": anime_en,
+                                "video_title": cand["video_title"],
+                                "channel": channel_name,
+                                "date": "",
+                                "tweet": "",
+                            }
+                        )
+                        save_posted_clips(history)
+                        continue
+
+                    print(f"Full AMV ready ({clip_path.stat().st_size:,} bytes)")
+                    print(f"Tweet:\n{tweet_text}")
+
+                    if args.dry_run:
+                        print("\n[Dry Run] Skipping X video upload and publish.")
+                        return 0
+
+                    access_token = refresh_x_oauth2_tokens()
+                    media_id = upload_video_v2(clip_path, access_token)
+                    tweet_id = post_tweet_v2(tweet_text, media_id, access_token)
+                    print(f"\nPublished trending YouTube AMV successfully! Tweet ID: {tweet_id}")
+
                     history.append(
                         {
-                            "anilist_id": anime["anilist_id"],
-                            "youtube_id": amv["youtube_id"],
-                            "title": anime["title"],
-                            "video_title": amv["video_title"],
-                            "date": "",
-                            "tweet": "",
+                            "youtube_id": vid_id,
+                            "title": anime_en,
+                            "video_title": cand["video_title"],
+                            "channel": channel_name,
+                            "upload_date": meta["upload_date"],
+                            "date": today_utc,
+                            "tweet": tweet_text,
                         }
                     )
                     save_posted_clips(history)
+                    return 0
+                except (subprocess.CalledProcessError, ValueError) as exc:
+                    print(f"Download/convert failed for {cand['video_title']}: {exc}")
+                    continue
+                except Exception as exc:
+                    msg = str(exc)
+                    if any(code in msg for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
+                        print(f"Gemini overloaded after retries. Exiting cleanly: {exc}")
+                        return 0
+                    print(f"Error processing {cand['video_title']}: {exc}")
                     continue
 
-                print(f"Full AMV ready ({clip_path.stat().st_size:,} bytes): {anime['title']}")
-                print(f"Tweet:\n{tweet_text}")
-
-                if args.dry_run:
-                    print("\n[Dry Run] Skipping X video upload and publish.")
-                    return 0
-
-                access_token = refresh_x_oauth2_tokens()
-                media_id = upload_video_v2(clip_path, access_token)
-                tweet_id = post_tweet_v2(tweet_text, media_id, access_token)
-                print(f"\nPublished full AMV successfully! Tweet ID: {tweet_id}")
-
-                history.append(
-                    {
-                        "anilist_id": anime["anilist_id"],
-                        "youtube_id": amv["youtube_id"],
-                        "title": anime["title"],
-                        "video_title": amv["video_title"],
-                        "date": today_utc,
-                        "tweet": tweet_text,
-                    }
-                )
-                save_posted_clips(history)
-                return 0
-            except (subprocess.CalledProcessError, ValueError) as exc:
-                print(f"Download/convert failed for {anime['title']} ({amv['youtube_url']}): {exc}")
-                continue
-            except Exception as exc:
-                msg = str(exc)
-                if any(code in msg for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
-                    print(f"Gemini overloaded after retries. Exiting cleanly: {exc}")
-                    return 0
-                print(f"Error processing {anime['title']}: {exc}")
-                continue
-
-    print("Could not process any trending AMV in this run.")
+    print("Could not find/process a qualifying fresh trending YouTube AMV in this run.")
     return 0
 
 
