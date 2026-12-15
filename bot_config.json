@@ -1,7 +1,7 @@
 {
   "max_tweets_per_day": 30,
   "queue_window_hours": 72,
-  "tweet_style": "clean_breaking",
+  "tweet_style": "viral_hook",
   "enable_anilist_trends": true,
   "boost_keywords": [
     "Overgeared",
