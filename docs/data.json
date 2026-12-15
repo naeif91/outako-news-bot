@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T20:00:52Z",
+  "updated_at": "2026-12-15T20:30:55Z",
   "today_utc": "2026-12-15",
   "today_tweets": 5,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,7 +172,16 @@
       "url": "https://anilist.co/anime/185756"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime News Network",
+      "title": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
+      "age_minutes": 52,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75058888?_location=rss",
