@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T02:30:47Z",
+  "updated_at": "2026-12-15T03:00:56Z",
   "today_utc": "2026-12-15",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 30,
-  "queue_count": 1,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -16,7 +16,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 88998,
-      "trending": 382,
+      "trending": 338,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -26,37 +26,37 @@
       "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "score": 76,
       "popularity": 39824,
-      "trending": 219,
+      "trending": 212,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "url": "https://anilist.co/anime/207191"
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 85,
-      "popularity": 123635,
-      "trending": 152,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
     },
     {
       "title": "So What's Wrong with Getting Reborn as a Goblin?",
       "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
       "score": 64,
       "popularity": 27100,
-      "trending": 149,
+      "trending": 162,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
       "url": "https://anilist.co/anime/209219"
+    },
+    {
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "score": 85,
+      "popularity": 123635,
+      "trending": 139,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
     },
     {
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 120281,
-      "trending": 137,
+      "trending": 135,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -72,117 +72,116 @@
       "url": "https://anilist.co/anime/21"
     },
     {
+      "title": "PSYREN",
+      "romaji": "PSYЯEN",
+      "score": 69,
+      "popularity": 26827,
+      "trending": 93,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
+      "url": "https://anilist.co/anime/204011"
+    },
+    {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 64755,
-      "trending": 117,
+      "trending": 90,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 57983,
-      "trending": 91,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
       "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
       "score": 70,
       "popularity": 34486,
-      "trending": 88,
+      "trending": 86,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
       "url": "https://anilist.co/anime/185756"
-    },
-    {
-      "title": "Blue Box Season 2",
-      "romaji": "Ao no Hako Season 2",
-      "score": 83,
-      "popularity": 57984,
-      "trending": 88,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
-      "url": "https://anilist.co/anime/189123"
-    },
-    {
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-      "score": 68,
-      "popularity": 35990,
-      "trending": 83,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "score": 65,
       "popularity": 29820,
-      "trending": 83,
+      "trending": 84,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
       "url": "https://anilist.co/anime/205896"
     },
     {
-      "title": "PSYREN",
-      "romaji": "PSYЯEN",
-      "score": 69,
-      "popularity": 26827,
-      "trending": 79,
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 57983,
+      "trending": 81,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
+    },
+    {
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+      "score": 68,
+      "popularity": 35990,
+      "trending": 80,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
-      "url": "https://anilist.co/anime/204011"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://anilist.co/anime/186541"
+    },
+    {
+      "title": "Blue Box Season 2",
+      "romaji": "Ao no Hako Season 2",
+      "score": 83,
+      "popularity": 57984,
+      "trending": 77,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
+      "url": "https://anilist.co/anime/189123"
     },
     {
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
       "popularity": 613479,
-      "trending": 77,
+      "trending": 70,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
       "url": "https://anilist.co/anime/97940"
-    },
-    {
-      "title": "Dragon Ball Super: Beerus",
-      "romaji": "Dragon Ball Super: Beerus",
-      "score": 80,
-      "popularity": 35005,
-      "trending": 71,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "url": "https://anilist.co/anime/206814"
     },
     {
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 76,
       "popularity": 68260,
-      "trending": 70,
+      "trending": 69,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
-    }
-  ],
-  "queue_preview": [
+    },
     {
-      "source": "Anime! Anime!",
-      "title": "「薬屋のひとりごと」米津玄師「春が灯り」MV公開！本編のネタバレ注意!? 猫猫や壬氏ら登場人物たちの感情が豊かに描写",
-      "link": "https://animeanime.jp/article/2026/12/15/105642.html",
-      "age_minutes": 29,
-      "is_boosted": false,
-      "is_trending": false
+      "title": "Aoashi Season 2",
+      "romaji": "Aoashi 2nd Season",
+      "score": 82,
+      "popularity": 30963,
+      "trending": 65,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
+      "url": "https://anilist.co/anime/191788"
     }
   ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-walking-dead-franchise-orders-2-season-anime-series/.244790",
+      "date": "2026-12-15",
+      "title": "The Walking Dead Franchise Orders 2-Season Anime Series",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الإعلان عن إنتاج مسلسل أنمي جديد من عالم The Walking Dead لمدّة موسمين في اليابان وبأحداث تدور في طوكيو!\n\n#انمي #اخبار_الانمي #TheWalkingDead",
+      "image_hash": "8666b6a2c6461192"
+    },
     {
       "url": "https://myanimelist.net/news/75047797?_location=rss",
       "date": "2026-12-14",
@@ -411,14 +410,6 @@
       "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
       "date": "2026-12-12",
       "title": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
-      "source": "",
-      "tweet": "",
-      "image_hash": ""
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
-      "date": "2026-12-12",
-      "title": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9",
       "source": "",
       "tweet": "",
       "image_hash": ""
