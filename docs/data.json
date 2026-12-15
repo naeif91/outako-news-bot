@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T16:04:16Z",
+  "updated_at": "2026-12-15T16:37:16Z",
   "today_utc": "2026-12-15",
-  "today_tweets": 4,
+  "today_tweets": 5,
   "max_tweets_per_day": 30,
   "queue_count": 0,
   "sources": [
@@ -174,6 +174,14 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://myanimelist.net/news/75058888?_location=rss",
+      "date": "2026-12-15",
+      "title": "'Bai Ri Cheng Wang' Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم الدبلجة اليابانية وشارات البداية والنهاية لأنمي Bai Ri Cheng Wang والمقرر عرضه في 7 يناير.\n#انمي #اخبار_الانمي #BaiRiChengWang",
+      "image_hash": "39344f8f170f8616"
+    },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
       "date": "2026-12-15",
@@ -404,14 +412,6 @@
       "title": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
       "source": "Anime News Network",
       "tweet": "رسمياً | إعلان أنمي الكوميديا Black Night Parade من استوديو LIDEN FILMS في 2027! متحمسين له؟\n#انمي #اخبار_الانمي #BlackNightParade\n\nالعرض الرسمي: https://youtu.be/Zp-ccE0UBpc",
-      "image_hash": ""
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-      "date": "2026-12-12",
-      "title": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الموسم الثاني من أنمي The Unwanted Undead Adventurer قادم في أبريل 2027 مع ملصق تشويقي جديد! متحمسين له؟\n#انمي #اخبار_الانمي #TheUnwantedUndeadAdventurer\n\nالعرض الرسمي: https://youtu.be/sHQhpH6n0Uc",
       "image_hash": ""
     }
   ],
