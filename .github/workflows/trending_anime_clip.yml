@@ -1,0 +1,59 @@
+name: Trending Anime 12s Clip Tweet
+
+on:
+  schedule:
+    # Twice daily at peak Saudi time: 5:15 PM & 10:15 PM Riyadh (14:15 & 19:15 UTC)
+    - cron: "15 14,19 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: outako-x-token
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  tweet-trending-clip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run trending anime clip bot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          MAX_CLIPS_PER_DAY: "2"
+          CLIP_DURATION_SECONDS: "12"
+        run: python anime_clip_bot.py
+
+      - name: Rotate X_REFRESH_TOKEN secret
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -n "$GH_TOKEN" ] && [ -f .new_refresh_token ]; then
+            gh secret set X_REFRESH_TOKEN --body "$(cat .new_refresh_token)"
+            rm -f .new_refresh_token
+          fi
+
+      - name: Save posted clips history
+        run: |
+          rm -f .new_refresh_token
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add posted_clips.json
+          git diff --staged --quiet || git commit -m "chore: update posted anime clips history"
+          git push
