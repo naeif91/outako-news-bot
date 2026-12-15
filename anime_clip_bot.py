@@ -135,8 +135,12 @@ def download_and_slice_clip(youtube_url: str, work_dir: Path) -> Path:
     cmd = [
         "yt-dlp",
         "--no-playlist",
+        "--js-runtimes",
+        "node",
+        "--remote-components",
+        "ejs:github",
         "-f",
-        "bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/best[height<=720]",
+        "bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/best[height<=720]/best",
         "--merge-output-format",
         "mp4",
         "-o",
