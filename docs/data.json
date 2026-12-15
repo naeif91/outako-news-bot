@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T15:02:24Z",
+  "updated_at": "2026-12-15T15:30:50Z",
   "today_utc": "2026-12-15",
   "today_tweets": 4,
   "max_tweets_per_day": 30,
-  "queue_count": 14,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,120 +172,7 @@
       "url": "https://anilist.co/anime/189123"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime News Network",
-      "title": "New Digimon TV Anime's Video Unveils  Cast, Staff, Digimon Crest Azul Title, April 4 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/new-digimon-tv-anime-video-unveils-cast-staff-digimon-crest-azul-title-april-4-debut/.244807",
-      "age_minutes": 161,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "“ギャンブラー”なキャラといえば？ アンケート〆切は12月21日【#勝負事の日】",
-      "link": "https://animeanime.jp/article/2026/12/15/105660.html",
-      "age_minutes": 295,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「春の嵐とモンスター」TVアニメ化＆27年放送！上田麗奈＆内山昂輝がメインキャストに“この激メロ男子、とんでもない猛獣《モンスター》でした。”",
-      "link": "https://animeanime.jp/article/2026/12/15/105643.html",
-      "age_minutes": 745,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「capeta broad band edition」アニメの配信はどこで見れる？U-NEXTなどで見放題",
-      "link": "https://animeanime.jp/article/2026/12/15/105640.html",
-      "age_minutes": 791,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "WOWOWは無料で見られる？無料トライアルの有無と無料放送・無料配信の見方を解説",
-      "link": "https://animeanime.jp/article/2026/12/15/105638.html",
-      "age_minutes": 794,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "K Manga Adds Downtime in the Dragon's Belly Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/k-manga-adds-downtime-in-the-dragon-belly-manga/.244783",
-      "age_minutes": 960,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Tokyopop's Manga Quest Imprint Educational Licenses Dangerous Beasts, The Great Depression and WWII, 1 More Title",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/tokyopop-manga-quest-imprint-educational-licenses-dangerous-beasts-the-great-depression-and-wwii-1-/.244784",
-      "age_minutes": 1020,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "KOCCA Survey Reveals 72.7% of Koreans Read Webtoons at Least Once a Week",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
-      "age_minutes": 1305,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Japan's Video Game Rankings, November 30-December 6",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/japan-video-game-rankings-november-30-december-6/.244737",
-      "age_minutes": 1365,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「超かぐや姫！」「我々は宇宙人」「ちいかわ」 …2026年アニメ映画の現状は？  “ヒットアニメ”の変化を考える【藤津亮太のアニメの門V 137回】",
-      "link": "https://animeanime.jp/article/2026/12/14/105636.html",
-      "age_minutes": 1695,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "田丸篤志＆日笠陽子が追加キャスト！「茉莉花官吏伝」1月5日より放送、ED聞けるPV第2弾が公開",
-      "link": "https://animeanime.jp/article/2026/12/14/105634.html",
-      "age_minutes": 1740,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "返し忘れた1冊から始まる「税金で買った本」27年4月より放送！KENN、茅野愛衣、小西克幸が出演",
-      "link": "https://animeanime.jp/article/2026/12/14/105633.html",
-      "age_minutes": 1770,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメファンが選ぶ2026年『今年の漢字』は？ 3位「煙」「神」「戦」、2位「薬」、1位は…「名探偵コナン」「超かぐや姫！」「ちいかわ」など話題作にちなんだ一文字がトップ！",
-      "link": "https://animeanime.jp/article/2026/12/14/105632.html",
-      "age_minutes": 1795,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo",
-      "link": "https://myanimelist.net/news/75051384?_location=rss",
-      "age_minutes": 3250,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
