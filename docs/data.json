@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T19:00:51Z",
+  "updated_at": "2026-12-15T19:30:46Z",
   "today_utc": "2026-12-15",
   "today_tweets": 5,
   "max_tweets_per_day": 30,
-  "queue_count": 1,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -172,16 +172,7 @@
       "url": "https://anilist.co/anime/191656"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime News Network",
-      "title": "GKIDS to Screen Chiikawa Anime Film in N. America on April 9",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/gkids-to-screen-chiikawa-anime-film-in-n-america-on-april-9/.244815",
-      "age_minutes": 75,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75058888?_location=rss",
