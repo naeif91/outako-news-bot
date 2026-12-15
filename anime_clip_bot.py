@@ -5,11 +5,11 @@ YouTube Trending Fresh Anime AMV Bot for X (Twitter).
 Workflow:
   1. Searches YouTube directly for fresh, trending anime AMVs uploaded in the
      past 7 days (sorted by YouTube Popularity; automatic fallback to past 30 days).
-  2. Filters candidates by duration (15s–135s, safely under X's 140s limit),
+  2. Filters candidates by duration (12s–138s, safely under X's 140s limit),
      minimum views, like ratio, and non-AMV title exclusions.
-  3. Pulls the top 15 viewer comments via yt-dlp and asks Gemini to verify that
-     commenters genuinely love the edit (praising sync/animation/vibe) and to
-     identify the exact anime title.
+  3. Pulls the top 15 viewer comments via yt-dlp (--ignore-no-formats-error so
+     metadata/comment extraction never fails on format checks) and asks Gemini
+     to verify that commenters genuinely love the edit and to identify the anime.
   4. Downloads the full AMV intact (NO slicing) and converts it cleanly to an
      X-compatible H.264/AAC MP4 (<= 720p, faststart).
   5. Extracts 4 evenly spaced keyframes across the full AMV and uses Gemini Vision
@@ -43,9 +43,9 @@ POSTED_CLIPS_FILE = BASE_DIR / "posted_clips.json"
 NEW_REFRESH_TOKEN_FILE = BASE_DIR / ".new_refresh_token"
 
 MAX_CLIPS_PER_DAY = int(os.environ.get("MAX_CLIPS_PER_DAY", "2"))
-MIN_AMV_DURATION_SECONDS = int(os.environ.get("MIN_AMV_DURATION_SECONDS", "15"))
-# X standard API video limit is 140s; cap at 135s so full AMVs never fail upload
-MAX_AMV_DURATION_SECONDS = int(os.environ.get("MAX_AMV_DURATION_SECONDS", "135"))
+MIN_AMV_DURATION_SECONDS = int(os.environ.get("MIN_AMV_DURATION_SECONDS", "12"))
+# X standard API video limit is 140s; cap at 138s so full AMVs never fail upload
+MAX_AMV_DURATION_SECONDS = int(os.environ.get("MAX_AMV_DURATION_SECONDS", "138"))
 MIN_VIEWS = int(os.environ.get("MIN_AMV_VIEWS", "500"))
 MIN_LIKE_RATIO = float(os.environ.get("MIN_AMV_LIKE_RATIO", "0.03"))
 MIN_COMMENTS_REQUIRED = int(os.environ.get("MIN_AMV_COMMENTS", "3"))
@@ -177,7 +177,7 @@ def discover_trending_youtube_amvs(
 
             seen_ids.add(vid_id)
             rank_score = view_count
-            if 15 <= duration <= 75:
+            if 12 <= duration <= 75:
                 rank_score = int(rank_score * 1.2)
 
             candidates.append(
@@ -204,6 +204,7 @@ def fetch_video_metadata_and_comments(
     cmd = [
         "yt-dlp",
         "--skip-download",
+        "--ignore-no-formats-error",
         "--dump-single-json",
         "--write-comments",
         "--extractor-args",
@@ -227,14 +228,24 @@ def fetch_video_metadata_and_comments(
             timeout=90,
         )
     except subprocess.TimeoutExpired:
+        print("Metadata/comments fetch timed out.")
         return None
 
-    if proc.returncode != 0 or not proc.stdout.strip():
+    stdout_text = proc.stdout.strip()
+    if not stdout_text:
+        err_preview = " | ".join(
+            line.strip() for line in proc.stderr.splitlines() if line.strip()
+        )[:260]
+        print(f"Metadata/comments fetch failed (rc={proc.returncode}): {err_preview}")
         return None
 
     try:
-        info = json.loads(proc.stdout)
+        info = json.loads(stdout_text)
     except json.JSONDecodeError:
+        err_preview = " | ".join(
+            line.strip() for line in proc.stderr.splitlines() if line.strip()
+        )[:260]
+        print(f"Invalid metadata JSON (rc={proc.returncode}): {err_preview}")
         return None
 
     raw_comments = info.get("comments") or []
@@ -408,7 +419,7 @@ def download_full_amv(youtube_url: str, work_dir: Path, cookies_file: Path | Non
         check=True,
     )
     duration = float(probe.stdout.strip() or "0")
-    if duration > 139.0:
+    if duration > 140.0:
         raise ValueError(f"Downloaded AMV duration ({duration:.1f}s) exceeds X 140s limit.")
 
     # Convert full video intact (no slicing) to X-compatible H.264/AAC MP4
@@ -695,7 +706,6 @@ def main() -> int:
 
                 meta = fetch_video_metadata_and_comments(cand["youtube_url"], cookies_file)
                 if not meta:
-                    print("Could not fetch metadata/comments. Skipping.")
                     continue
 
                 if not is_fresh_upload(meta["upload_date"], max_age_days):
