@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T10:00:44Z",
+  "updated_at": "2026-12-15T10:49:40Z",
   "today_utc": "2026-12-15",
-  "today_tweets": 2,
+  "today_tweets": 3,
   "max_tweets_per_day": 30,
   "queue_count": 0,
   "sources": [
@@ -75,7 +75,7 @@
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 613479,
+      "popularity": 613760,
       "trending": 71,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
@@ -174,6 +174,14 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://myanimelist.net/news/75058168?_location=rss",
+      "date": "2026-12-15",
+      "title": "New 'Digimon' TV Anime 'Digimon Ao no Akashi' Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم العمل لأنمي الديجيتال الجديد Digimon Ao no Akashi من إنتاج Toei Animation والمقرر عرضه في ربيع 2027.\n\n#انمي #اخبار_الانمي #DigimonAoNoAkashi",
+      "image_hash": "3b390d4b72ae8ed2"
+    },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
       "date": "2026-12-15",
@@ -402,14 +410,6 @@
       "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
       "date": "2026-12-12",
       "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
-      "source": "",
-      "tweet": "",
-      "image_hash": ""
-    },
-    {
-      "url": "https://myanimelist.net/news/75047425?_location=rss",
-      "date": "2026-12-12",
-      "title": "Web Manga 'Futsuu no Keion-bu' Gets TV Anime in Summer 2027",
       "source": "",
       "tweet": "",
       "image_hash": ""
