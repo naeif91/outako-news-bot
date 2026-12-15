@@ -1,20 +1,19 @@
 #!/usr/bin/env python3
 """
-Trending Anime AMV Clip Bot for X (Twitter).
+Trending Anime Full AMV Bot for X (Twitter).
 
 Workflow:
   1. Fetches currently trending SFW anime (all genres) from AniList GraphQL API,
      prioritizing well-known trending titles with high popularity so YouTube has
      strong AMV edits for them.
-  2. Searches YouTube via yt-dlp for high-view AMV edits (12s–4m), filtering out
-     trailers, PVs, reactions, openings/endings, reviews, and full episodes.
-  3. Downloads the top AMV and slices the best 12–15s moment:
-       - If the AMV is already 12–16s: keeps it intact without cutting.
-       - If longer: uses YouTube's Most Replayed heatmap peak (or ~35% drop point
-         as fallback) with smooth audio fade-in/fade-out.
-  4. Extracts 4 keyframes from the final clip and sends them to Gemini Vision
-     to write an engaging, natural Arabic tweet (link-free, hashtag-free).
-  5. Uploads the MP4 natively via X API v2 chunked tweet_video upload and posts it.
+  2. Searches YouTube via yt-dlp for complete, high-view AMV edits (15s–135s,
+     within X's 140s standard video limit), filtering out trailers, PVs,
+     reactions, openings/endings, reviews, and full episodes.
+  3. Downloads the full AMV intact (NO slicing) and converts it cleanly to an
+     X-compatible H.264/AAC MP4 (<= 720p, faststart).
+  4. Extracts 4 evenly spaced keyframes across the full AMV and sends them to
+     Gemini Vision to write an engaging, natural Arabic tweet (link-free, hashtag-free).
+  5. Uploads the full MP4 natively via X API v2 chunked tweet_video upload and posts it.
 """
 
 from __future__ import annotations
@@ -42,10 +41,9 @@ POSTED_CLIPS_FILE = BASE_DIR / "posted_clips.json"
 NEW_REFRESH_TOKEN_FILE = BASE_DIR / ".new_refresh_token"
 
 MAX_CLIPS_PER_DAY = int(os.environ.get("MAX_CLIPS_PER_DAY", "2"))
-CLIP_DURATION_SECONDS = int(os.environ.get("CLIP_DURATION_SECONDS", "12"))
-KEEP_WHOLE_MAX_SECONDS = int(os.environ.get("KEEP_WHOLE_MAX_SECONDS", "16"))
-MIN_AMV_DURATION_SECONDS = int(os.environ.get("MIN_AMV_DURATION_SECONDS", "12"))
-MAX_AMV_DURATION_SECONDS = int(os.environ.get("MAX_AMV_DURATION_SECONDS", "240"))
+MIN_AMV_DURATION_SECONDS = int(os.environ.get("MIN_AMV_DURATION_SECONDS", "15"))
+# X standard API video limit is 140s; cap at 135s so full AMVs never fail upload
+MAX_AMV_DURATION_SECONDS = int(os.environ.get("MAX_AMV_DURATION_SECONDS", "135"))
 ANIME_COOLDOWN_DAYS = int(os.environ.get("ANIME_COOLDOWN_DAYS", "14"))
 
 JAPANESE_CHAR_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
@@ -183,11 +181,11 @@ def search_best_amv(
     posted_youtube_ids: set[str],
     work_dir: Path,
 ) -> dict[str, Any] | None:
-    """Search YouTube for the best AMV edit for a trending anime using yt-dlp metadata."""
+    """Search YouTube for the best complete AMV edit (15s–135s) using yt-dlp metadata."""
     base_name = clean_search_title(anime["title"])
     queries = [
-        f"ytsearch10:{base_name} AMV",
-        f"ytsearch8:{base_name} anime edit",
+        f"ytsearch12:{base_name} AMV",
+        f"ytsearch10:{base_name} anime edit",
     ]
     cookies_file = get_yt_cookies_file(work_dir)
 
@@ -246,10 +244,10 @@ def search_best_amv(
             if not POSITIVE_AMV_RE.search(vid_title):
                 continue
 
-            # Rank by views with slight preference for clean AMV/edit lengths
+            # Rank by views with slight preference for snappy 15–75s complete edits
             score = view_count
-            if 12 <= duration <= 180:
-                score = int(score * 1.15)
+            if 15 <= duration <= 75:
+                score = int(score * 1.2)
 
             valid_entries.append(
                 {
@@ -266,59 +264,12 @@ def search_best_amv(
             valid_entries.sort(key=lambda x: x["rank_score"], reverse=True)
             best = valid_entries[0]
             print(
-                f"Selected AMV for {anime['title']}: '{best['video_title']}' "
+                f"Selected full AMV for {anime['title']}: '{best['video_title']}' "
                 f"({best['duration']:.0f}s, {best['view_count']:,} views)"
             )
             return best
 
     return None
-
-
-def pick_best_slice_window(
-    duration: float,
-    info_json: dict[str, Any] | None,
-) -> tuple[float, float, bool]:
-    """
-    Determine (start_sec, slice_duration, was_sliced).
-    - If video is <= KEEP_WHOLE_MAX_SECONDS (default 16s), keep it whole.
-    - Otherwise, center CLIP_DURATION_SECONDS around YouTube's Most Replayed heatmap peak.
-    - Fallback: start around 35% of duration (typical AMV chorus/drop).
-    """
-    if duration <= KEEP_WHOLE_MAX_SECONDS:
-        return 0.0, duration, False
-
-    clip_len = float(min(CLIP_DURATION_SECONDS, max(8.0, duration - 1.0)))
-    heatmap = (info_json or {}).get("heatmap")
-
-    if isinstance(heatmap, list) and heatmap:
-        best_bucket: dict[str, Any] | None = None
-        best_val = -1.0
-        for bucket in heatmap:
-            if not isinstance(bucket, dict):
-                continue
-            b_start = float(bucket.get("start_time", 0.0))
-            b_end = float(bucket.get("end_time", b_start))
-            val = float(bucket.get("value", 0.0))
-            # Skip very intro/outro credits when video is long enough
-            if duration >= 35 and (b_start < 5.0 or b_end > duration - 5.0):
-                continue
-            if val > best_val:
-                best_val = val
-                best_bucket = bucket
-
-        if best_bucket is not None and best_val > 0.1:
-            peak_mid = (
-                float(best_bucket.get("start_time", 0.0))
-                + float(best_bucket.get("end_time", 0.0))
-            ) / 2.0
-            start_sec = max(0.0, min(peak_mid - (clip_len / 2.0), duration - clip_len))
-            print(f"Using YouTube Most Replayed peak at {peak_mid:.1f}s -> slicing from {start_sec:.1f}s")
-            return start_sec, clip_len, True
-
-    # Fallback: 35% into the AMV (past slow intro, right into the main drop)
-    start_sec = max(0.0, min(max(8.0, duration * 0.35), duration - clip_len))
-    print(f"No heatmap available -> slicing from 35% mark ({start_sec:.1f}s)")
-    return start_sec, clip_len, True
 
 
 def has_audio_stream(video_path: Path) -> bool:
@@ -342,16 +293,14 @@ def has_audio_stream(video_path: Path) -> bool:
     return bool(probe.stdout.strip())
 
 
-def download_and_slice_amv(youtube_url: str, work_dir: Path, cookies_file: Path | None) -> Path:
-    """Download AMV via yt-dlp (+ info JSON for heatmap) and render X-compatible MP4."""
+def download_full_amv(youtube_url: str, work_dir: Path, cookies_file: Path | None) -> Path:
+    """Download the complete AMV via yt-dlp and convert it intact to an X-compatible MP4."""
     raw_path = work_dir / "source.mp4"
-    info_path = work_dir / "source.info.json"
-    clip_path = work_dir / "clip_amv.mp4"
+    out_path = work_dir / "full_amv.mp4"
 
     cmd = [
         "yt-dlp",
         "--no-playlist",
-        "--write-info-json",
         "--js-runtimes",
         "node",
         "--remote-components",
@@ -369,13 +318,7 @@ def download_and_slice_amv(youtube_url: str, work_dir: Path, cookies_file: Path 
 
     subprocess.run(cmd, check=True, timeout=180)
 
-    info_json: dict[str, Any] | None = None
-    if info_path.exists():
-        try:
-            info_json = json.loads(info_path.read_text(encoding="utf-8"))
-        except (json.JSONDecodeError, OSError):
-            info_json = None
-
+    # Verify actual duration does not exceed X's 140s standard API limit
     probe = subprocess.run(
         [
             "ffprobe",
@@ -391,18 +334,16 @@ def download_and_slice_amv(youtube_url: str, work_dir: Path, cookies_file: Path 
         text=True,
         check=True,
     )
-    duration = float(probe.stdout.strip() or "30")
-    start_sec, clip_len, was_sliced = pick_best_slice_window(duration, info_json)
+    duration = float(probe.stdout.strip() or "0")
+    if duration > 139.0:
+        raise ValueError(f"Downloaded AMV duration ({duration:.1f}s) exceeds X 140s limit.")
 
+    # Convert full video intact (no -ss / -t slicing) to X-compatible H.264/AAC MP4
     ffmpeg_cmd = [
         "ffmpeg",
         "-y",
-        "-ss",
-        f"{start_sec:.2f}",
         "-i",
         str(raw_path),
-        "-t",
-        f"{clip_len:.2f}",
         "-vf",
         "scale='min(1280,iw)':-2",
         "-c:v",
@@ -416,25 +357,17 @@ def download_and_slice_amv(youtube_url: str, work_dir: Path, cookies_file: Path 
     ]
 
     if has_audio_stream(raw_path):
-        if was_sliced and clip_len >= 4.0:
-            fade_out_start = max(0.5, clip_len - 0.6)
-            ffmpeg_cmd.extend(
-                [
-                    "-af",
-                    f"afade=t=in:st=0:d=0.4,afade=t=out:st={fade_out_start:.2f}:d=0.6",
-                ]
-            )
         ffmpeg_cmd.extend(["-c:a", "aac", "-b:a", "128k"])
     else:
         ffmpeg_cmd.append("-an")
 
-    ffmpeg_cmd.extend(["-movflags", "+faststart", str(clip_path)])
-    subprocess.run(ffmpeg_cmd, check=True, timeout=120)
-    return clip_path
+    ffmpeg_cmd.extend(["-movflags", "+faststart", str(out_path)])
+    subprocess.run(ffmpeg_cmd, check=True, timeout=240)
+    return out_path
 
 
 def extract_key_frames(clip_path: Path, work_dir: Path) -> list[bytes]:
-    """Extract 4 evenly spaced keyframes from the clip for Gemini Vision analysis."""
+    """Extract 4 evenly spaced keyframes across the full AMV for Gemini Vision analysis."""
     probe = subprocess.run(
         [
             "ffprobe",
@@ -450,7 +383,7 @@ def extract_key_frames(clip_path: Path, work_dir: Path) -> list[bytes]:
         text=True,
         check=False,
     )
-    dur = float(probe.stdout.strip() or str(CLIP_DURATION_SECONDS))
+    dur = float(probe.stdout.strip() or "30")
     timestamps = [max(0.5, dur * ratio) for ratio in (0.15, 0.40, 0.65, 0.88)]
 
     frames: list[bytes] = []
@@ -502,13 +435,13 @@ def call_gemini_with_retry(client: genai.Client, model_name: str, contents: Any,
 
 
 def generate_clip_tweet(anime: dict[str, Any], frames: list[bytes]) -> str | None:
-    """Analyze the AMV clip frames with Gemini Vision and write an engaging Arabic tweet."""
+    """Analyze the full AMV keyframes with Gemini Vision and write an engaging Arabic tweet."""
     api_key = os.environ["GEMINI_API_KEY"]
     model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     client = genai.Client(api_key=api_key)
 
     prompt = f"""أنت صانع محتوى أنمي محترف على منصة إكس (تويتر).
-شاهد اللقطات الأربع المرفقة من مونتاج أنمي قصير (AMV) لأنمي متصدر حالياً في التريند العالمي، ثم اكتب تغريدة عربية واحدة قصيرة وجذابة تعبّر عن جمالية المشهد أو الأجواء الظاهرة في المونتاج (التحريك، القتال، الإخراج، الفخامة، أو المشاعر):
+شاهد اللقطات الأربع المرفقة من مونتاج أنمي كامل (AMV) لأنمي متصدر حالياً في التريند العالمي، ثم اكتب تغريدة عربية واحدة قصيرة وجذابة تعبّر عن جمالية المونتاج والأجواء الظاهرة فيه (التحريك، القتال، الإخراج، الفخامة، أو المشاعر):
 
 القواعد الصارمة:
 - إذا ظهرت في اللقطات أي مشاهد غير لائقة أو إيحائية (NSFW/Ecchi)، أخرج كلمة `SKIP` فقط.
@@ -608,7 +541,7 @@ def upload_video_v2(clip_path: Path, access_token: str) -> str:
             f"https://api.x.com/2/media/upload/{media_id}/append",
             headers=headers,
             data={"segment_index": str(segment_index)},
-            files={"media": ("clip.mp4", chunk, "video/mp4")},
+            files={"media": ("amv.mp4", chunk, "video/mp4")},
             timeout=60,
         )
         append_resp.raise_for_status()
@@ -624,7 +557,7 @@ def upload_video_v2(clip_path: Path, access_token: str) -> str:
     proc_info = fin_data.get("processing_info")
 
     # Poll until X finishes async video transcoding
-    for _ in range(20):
+    for _ in range(30):
         if not proc_info:
             break
         state = proc_info.get("state")
@@ -632,7 +565,7 @@ def upload_video_v2(clip_path: Path, access_token: str) -> str:
             break
         if state == "failed":
             raise RuntimeError(f"X video processing failed: {proc_info}")
-        wait_secs = int(proc_info.get("check_after_secs", 3))
+        wait_secs = int(proc_info.get("check_after_secs", 4))
         time.sleep(max(2, min(wait_secs, 10)))
         status_resp = requests.get(
             "https://api.x.com/2/media/upload",
@@ -664,8 +597,8 @@ def post_tweet_v2(tweet_text: str, media_id: str, access_token: str) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Trending Anime AMV Clip Bot for X")
-    parser.add_argument("--dry-run", action="store_true", help="Slice AMV and generate tweet without posting.")
+    parser = argparse.ArgumentParser(description="Trending Anime Full AMV Bot for X")
+    parser.add_argument("--dry-run", action="store_true", help="Download AMV and generate tweet without posting.")
     args = parser.parse_args()
 
     now_utc = datetime.now(timezone.utc)
@@ -698,7 +631,7 @@ def main() -> int:
         cookies_file = get_yt_cookies_file(root_tmp)
 
         for anime in eligible[:8]:
-            print(f"\nSearching AMV for trending anime: {anime['title']} (popularity: {anime['popularity']:,})")
+            print(f"\nSearching full AMV for trending anime: {anime['title']} (popularity: {anime['popularity']:,})")
             amv = search_best_amv(anime, posted_youtube_ids, root_tmp)
             if not amv:
                 print(f"No suitable AMV found on YouTube for {anime['title']}. Trying next anime...")
@@ -708,7 +641,7 @@ def main() -> int:
             item_dir.mkdir(parents=True, exist_ok=True)
 
             try:
-                clip_path = download_and_slice_amv(amv["youtube_url"], item_dir, cookies_file)
+                clip_path = download_full_amv(amv["youtube_url"], item_dir, cookies_file)
                 frames = extract_key_frames(clip_path, item_dir)
                 if not frames:
                     print("No frames extracted, skipping.")
@@ -731,7 +664,7 @@ def main() -> int:
                     save_posted_clips(history)
                     continue
 
-                print(f"AMV clip ready ({clip_path.stat().st_size:,} bytes): {anime['title']}")
+                print(f"Full AMV ready ({clip_path.stat().st_size:,} bytes): {anime['title']}")
                 print(f"Tweet:\n{tweet_text}")
 
                 if args.dry_run:
@@ -741,7 +674,7 @@ def main() -> int:
                 access_token = refresh_x_oauth2_tokens()
                 media_id = upload_video_v2(clip_path, access_token)
                 tweet_id = post_tweet_v2(tweet_text, media_id, access_token)
-                print(f"\nPublished AMV clip successfully! Tweet ID: {tweet_id}")
+                print(f"\nPublished full AMV successfully! Tweet ID: {tweet_id}")
 
                 history.append(
                     {
@@ -755,8 +688,8 @@ def main() -> int:
                 )
                 save_posted_clips(history)
                 return 0
-            except subprocess.CalledProcessError as exc:
-                print(f"Download/slice failed for {anime['title']} ({amv['youtube_url']}): {exc}")
+            except (subprocess.CalledProcessError, ValueError) as exc:
+                print(f"Download/convert failed for {anime['title']} ({amv['youtube_url']}): {exc}")
                 continue
             except Exception as exc:
                 msg = str(exc)
@@ -766,7 +699,7 @@ def main() -> int:
                 print(f"Error processing {anime['title']}: {exc}")
                 continue
 
-    print("Could not process any trending AMV clip in this run.")
+    print("Could not process any trending AMV in this run.")
     return 0
 
 
