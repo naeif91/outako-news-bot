@@ -378,29 +378,65 @@ def has_audio_stream(video_path: Path) -> bool:
 
 
 def download_full_amv(youtube_url: str, work_dir: Path, cookies_file: Path | None) -> Path:
-    """Download the complete AMV via yt-dlp and convert it intact to an X-compatible MP4."""
+    """Download the complete AMV via yt-dlp with multi-client fallbacks and convert intact to X MP4."""
     raw_path = work_dir / "source.mp4"
     out_path = work_dir / "full_amv.mp4"
+    fmt = "bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/bestvideo[height<=720]+bestaudio/best[height<=720]/best"
 
-    cmd = [
-        "yt-dlp",
-        "--no-playlist",
-        "--js-runtimes",
-        "node",
-        "--remote-components",
-        "ejs:github",
-        "-f",
-        "bestvideo[height<=720][ext=mp4]+bestaudio[ext=m4a]/best[height<=720][ext=mp4]/best[height<=720]/best",
-        "--merge-output-format",
-        "mp4",
-        "-o",
-        str(raw_path),
-    ]
+    strategies: list[tuple[str, list[str]]] = []
     if cookies_file:
-        cmd.extend(["--cookies", str(cookies_file)])
-    cmd.append(youtube_url)
+        strategies.append(
+            (
+                "cookies+default",
+                ["--cookies", str(cookies_file)],
+            )
+        )
+        strategies.append(
+            (
+                "cookies+tv_safari",
+                ["--cookies", str(cookies_file), "--extractor-args", "youtube:player_client=tv,web_safari"],
+            )
+        )
+    strategies.append(
+        (
+            "nocookies+android_vr",
+            ["--extractor-args", "youtube:player_client=android_vr,tv_embedded"],
+        )
+    )
 
-    subprocess.run(cmd, check=True, timeout=180)
+    last_err = ""
+    downloaded = False
+    for label, extra_args in strategies:
+        if raw_path.exists():
+            raw_path.unlink(missing_ok=True)
+        cmd = [
+            "yt-dlp",
+            "--no-playlist",
+            "--js-runtimes",
+            "node",
+            "--remote-components",
+            "ejs:github",
+            "-f",
+            fmt,
+            "--merge-output-format",
+            "mp4",
+            "-o",
+            str(raw_path),
+            *extra_args,
+            youtube_url,
+        ]
+        proc = subprocess.run(cmd, capture_output=True, text=True, check=False, timeout=180)
+        if proc.returncode == 0 and raw_path.exists() and raw_path.stat().st_size > 0:
+            print(f"Downloaded AMV via strategy: {label}")
+            downloaded = True
+            break
+        err_lines = [ln.strip() for ln in proc.stderr.splitlines() if ln.strip()]
+        err_focus = [ln for ln in err_lines if "ERROR:" in ln] or err_lines[-3:]
+        last_err = " | ".join(err_focus)[:260]
+        print(f"yt-dlp strategy '{label}' failed (rc={proc.returncode}): {last_err}")
+
+    if not downloaded:
+        raise ValueError(f"All yt-dlp download strategies failed: {last_err}")
 
     # Verify actual duration does not exceed X's 140s standard API limit
     probe = subprocess.run(
@@ -676,6 +712,8 @@ def post_tweet_v2(tweet_text: str, media_id: str, access_token: str) -> str:
 
 
 def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(line_buffering=True)
     parser = argparse.ArgumentParser(description="YouTube Trending Fresh AMV Bot for X")
     parser.add_argument("--dry-run", action="store_true", help="Inspect comments, download AMV, and generate tweet without posting.")
     args = parser.parse_args()
