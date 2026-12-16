@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T20:00:47Z",
+  "updated_at": "2026-12-16T20:11:22Z",
   "today_utc": "2026-12-16",
   "today_tweets": 6,
   "max_tweets_per_day": 30,
-  "today_clips": 0,
+  "today_clips": 5,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 0,
+      "today": 5,
       "limit": 12,
-      "last_post_at": "",
-      "last_title": "",
-      "total_tracked": 0
+      "last_post_at": "2026-12-16",
+      "last_title": "My Dress-Up Darling",
+      "total_tracked": 5
     }
   },
   "analytics": {
@@ -205,6 +205,100 @@
   "queue_preview": [],
   "recent_posts": [
     {
+      "type": "amv",
+      "tweet_id": "2133293000222470526",
+      "youtube_id": "PinargAK_rc",
+      "title": "The Shiunji Family Children",
+      "video_title": "Let Go, Baby....Then Bite Me!!「AMV」",
+      "channel": "Mizu 波",
+      "duration": 134.0,
+      "upload_date": "20261209",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-16T20:07:40Z",
+      "caption_style": "najdi_reaction",
+      "tweet": "مونتاج عائله شيونجي حوسه",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-16T20:11:20Z"
+      },
+      "source": "Mizu 波",
+      "sort_ts": "2026-12-16T20:07:40Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2133289640635269592",
+      "youtube_id": "N9w0s0tcW7E",
+      "title": "An Archdemon's Dilemma: How to Love Your Elf Bride",
+      "video_title": "He Bought a Beautiful Elf Slave... to Be His Bride [AMV] How to Love Your Elf Bride",
+      "channel": "Neko Ai-SH",
+      "duration": 101.0,
+      "upload_date": "20261210",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-16T19:54:19Z",
+      "caption_style": "short_question",
+      "tweet": "يستاهل المتابعة ولا لا؟\n\nالمونتاج من قناة: Neko Ai-SH",
+      "source": "Neko Ai-SH",
+      "sort_ts": "2026-12-16T19:54:19Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2133286180145844504",
+      "youtube_id": "RYrc0OwNi7A",
+      "title": "Jujutsu Kaisen",
+      "video_title": "Gojo VS Toji AMV But It Took Me 10+ Hours",
+      "channel": "Molob",
+      "duration": 24.0,
+      "upload_date": "20261209",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-16T19:40:34Z",
+      "caption_style": "najdi_reaction",
+      "tweet": "جوجوتسو ما يرحم\n\nالمونتاج من قناة: Molob",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-16T20:11:20Z"
+      },
+      "source": "Molob",
+      "sort_ts": "2026-12-16T19:40:34Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2133283839862546507",
+      "youtube_id": "_WLNGWwizPM",
+      "title": "Mixed Anime",
+      "video_title": "SNOWMAN – ANIME MIX AMV EDIT | [AMV/EDIT]",
+      "channel": "ADH7",
+      "duration": 32.0,
+      "upload_date": "20261129",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-16T19:31:16Z",
+      "caption_style": "short_question",
+      "tweet": "أفضل لقطة بالمقطع؟\n\nالمونتاج من قناة: ADH7",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-16T20:11:20Z"
+      },
+      "source": "ADH7",
+      "sort_ts": "2026-12-16T19:31:16Z"
+    },
+    {
       "url": "https://animeanime.jp/article/2026/12/16/105663.html",
       "date": "2026-12-16",
       "title": "『SAKAMOTO DAYS』第2期がABEMAで放送！クール期間中は最新話まで全話配信",
@@ -262,6 +356,18 @@
       "tweet": "رسمياً | الكشف عن العرض التشويقي الأول لأنمي The Greatest Magicmaster's Retirement Plan وموعد العرض في أبريل 2027! متحمسين له؟\n\n#انمي #اخبار_الانمي #TheGreatestMagicmastersRetirementPlan\n\nالعرض الرسمي: https://youtu.be/SDG9-cdTJGE",
       "image_hash": "c6c6cfcec6e6e1e4",
       "type": "news",
+      "sort_ts": "2026-12-16"
+    },
+    {
+      "youtube_id": "aqNKHpiI4jI",
+      "title": "My Dress-Up Darling",
+      "video_title": "Dilruba Dilnasheen [QUICK AMV EDIT] 4K! By Zyime - FREE PF",
+      "channel": "Zyime",
+      "upload_date": "20261213",
+      "date": "2026-12-16",
+      "tweet": "مونتاج أنمي مكتنزة حبيبي رايق مرة، اللقطات راكبة صح وأجواء مارين فيه حلوة وشغل نظيف. وش رأيكم بالشغل؟\n\nالمونتاج من قناة: Zyime",
+      "type": "amv",
+      "source": "Zyime",
       "sort_ts": "2026-12-16"
     },
     {
