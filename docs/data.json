@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T11:00:52Z",
+  "updated_at": "2026-12-16T11:30:44Z",
   "today_utc": "2026-12-16",
-  "today_tweets": 4,
+  "today_tweets": 5,
   "max_tweets_per_day": 30,
   "queue_count": 0,
   "sources": [
@@ -16,7 +16,7 @@
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 73,
       "popularity": 62969,
-      "trending": 160,
+      "trending": 166,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
@@ -26,7 +26,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 91214,
-      "trending": 154,
+      "trending": 152,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -36,7 +36,7 @@
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 778150,
-      "trending": 131,
+      "trending": 130,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -46,7 +46,7 @@
       "romaji": "Kyouran Reijou Nia Liston",
       "score": 74,
       "popularity": 37667,
-      "trending": 90,
+      "trending": 89,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
       "url": "https://anilist.co/anime/206949"
@@ -56,7 +56,7 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 120832,
-      "trending": 77,
+      "trending": 78,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -66,7 +66,7 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 85,
       "popularity": 124238,
-      "trending": 71,
+      "trending": 72,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
@@ -86,7 +86,7 @@
       "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "score": 77,
       "popularity": 40679,
-      "trending": 57,
+      "trending": 56,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "url": "https://anilist.co/anime/207191"
@@ -96,40 +96,40 @@
       "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
       "score": 78,
       "popularity": 19016,
-      "trending": 51,
+      "trending": 50,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
       "url": "https://anilist.co/anime/198727"
-    },
-    {
-      "title": "Even the Student Council Has Its Holes!",
-      "romaji": "Seitokai ni mo Ana wa Aru!",
-      "score": 75,
-      "popularity": 65452,
-      "trending": 47,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
-      "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 59414,
-      "trending": 46,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "The Cold Sato-san is Only Sweet to Me",
       "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
       "score": 65,
       "popularity": 27394,
-      "trending": 45,
+      "trending": 46,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
       "url": "https://anilist.co/anime/209502"
+    },
+    {
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 59414,
+      "trending": 45,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
+    },
+    {
+      "title": "Even the Student Council Has Its Holes!",
+      "romaji": "Seitokai ni mo Ana wa Aru!",
+      "score": 75,
+      "popularity": 65452,
+      "trending": 44,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
+      "url": "https://anilist.co/anime/191656"
     },
     {
       "title": "Firefly Wedding",
@@ -156,7 +156,7 @@
       "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
       "score": 68,
       "popularity": 36377,
-      "trending": 40,
+      "trending": 39,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
       "url": "https://anilist.co/anime/186541"
@@ -174,6 +174,14 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://myanimelist.net/news/75061030?_location=rss",
+      "date": "2026-12-16",
+      "title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | إعلان إنتاج أنمي لمانغا الفانتازيا Ochikobore Eishi Minarai no Shounen مع الكشف عن رسمة احتفالية! متحمسين له؟\n\n#انمي #اخبار_الانمي",
+      "image_hash": "6ccceca6e7cd99d2"
+    },
     {
       "url": "https://animeanime.jp/article/2026/12/16/105685.html",
       "date": "2026-12-16",
@@ -405,14 +413,6 @@
       "source": "Anime News Network",
       "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني للموسم الثاني من أنمي I Got a Cheat Skill in Another World والقادم في 12 يناير 2027!\n\n#انمي #اخبار_الانمي #IGotACheatSkill\n\nالعرض الرسمي: https://youtu.be/Ym-Wgdx_hvk",
       "image_hash": "cc342c6c4c4cead0"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
-      "date": "2026-12-12",
-      "title": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الإعلان عن الموسم الثامن عشر من أنمي Yamishibai: Japanese Ghost Stories للمقرر عرضه في 10 يناير 2027.\n\n#انمي #اخبار_الانمي #Yamishibai",
-      "image_hash": "dc6b1d6125293737"
     }
   ],
   "config": {
