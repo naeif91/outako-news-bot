@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T12:30:50Z",
+  "updated_at": "2026-12-16T13:31:29Z",
   "today_utc": "2026-12-16",
   "today_tweets": 5,
   "max_tweets_per_day": 30,
-  "queue_count": 0,
+  "queue_count": 9,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -16,7 +16,7 @@
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 73,
       "popularity": 62969,
-      "trending": 202,
+      "trending": 200,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
@@ -26,7 +26,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 91214,
-      "trending": 151,
+      "trending": 173,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -36,7 +36,7 @@
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 778150,
-      "trending": 105,
+      "trending": 124,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -46,7 +46,7 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 85,
       "popularity": 124238,
-      "trending": 75,
+      "trending": 94,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
@@ -56,123 +56,196 @@
       "romaji": "Black Clover",
       "score": 79,
       "popularity": 614014,
-      "trending": 74,
+      "trending": 85,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
       "url": "https://anilist.co/anime/97940"
-    },
-    {
-      "title": "Black Clover Season 2",
-      "romaji": "Black Clover 2nd Season",
-      "score": 88,
-      "popularity": 120832,
-      "trending": 65,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
-      "url": "https://anilist.co/anime/195604"
     },
     {
       "title": "Nia Liston: The Merciless Maiden",
       "romaji": "Kyouran Reijou Nia Liston",
       "score": 74,
       "popularity": 37667,
-      "trending": 59,
+      "trending": 84,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
       "url": "https://anilist.co/anime/206949"
+    },
+    {
+      "title": "Black Clover Season 2",
+      "romaji": "Black Clover 2nd Season",
+      "score": 88,
+      "popularity": 120832,
+      "trending": 80,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+      "url": "https://anilist.co/anime/195604"
     },
     {
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "score": 77,
       "popularity": 40679,
-      "trending": 58,
+      "trending": 63,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "url": "https://anilist.co/anime/207191"
-    },
-    {
-      "title": "Even the Student Council Has Its Holes!",
-      "romaji": "Seitokai ni mo Ana wa Aru!",
-      "score": 75,
-      "popularity": 65452,
-      "trending": 54,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
-      "url": "https://anilist.co/anime/191656"
     },
     {
       "title": "Fool Night",
       "romaji": "Fool Night",
       "score": 82,
       "popularity": 59414,
-      "trending": 52,
+      "trending": 57,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
+    },
+    {
+      "title": "Even the Student Council Has Its Holes!",
+      "romaji": "Seitokai ni mo Ana wa Aru!",
+      "score": 75,
+      "popularity": 65452,
+      "trending": 53,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
+      "url": "https://anilist.co/anime/191656"
     },
     {
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "score": 65,
       "popularity": 30409,
-      "trending": 47,
+      "trending": 51,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
       "url": "https://anilist.co/anime/205896"
-    },
-    {
-      "title": "Blue Box Season 2",
-      "romaji": "Ao no Hako Season 2",
-      "score": 83,
-      "popularity": 58286,
-      "trending": 45,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
-      "url": "https://anilist.co/anime/189123"
-    },
-    {
-      "title": "So What's Wrong with Getting Reborn as a Goblin?",
-      "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
-      "score": 64,
-      "popularity": 27541,
-      "trending": 42,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
-      "url": "https://anilist.co/anime/209219"
     },
     {
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 77,
       "popularity": 69027,
-      "trending": 41,
+      "trending": 50,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
-    },
-    {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 544464,
-      "trending": 40,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
     },
     {
       "title": "The Cold Sato-san is Only Sweet to Me",
       "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
       "score": 65,
       "popularity": 27394,
-      "trending": 40,
+      "trending": 50,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
       "url": "https://anilist.co/anime/209502"
+    },
+    {
+      "title": "Chitose Is in the Ramune Bottle 2nd Cour",
+      "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
+      "score": 78,
+      "popularity": 19016,
+      "trending": 49,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
+      "url": "https://anilist.co/anime/198727"
+    },
+    {
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+      "score": 64,
+      "popularity": 27541,
+      "trending": 49,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
+      "url": "https://anilist.co/anime/209219"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 68,
+      "popularity": 82670,
+      "trending": 46,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "“糸目”キャラといえば？ アンケート〆切は12月23日",
+      "link": "https://animeanime.jp/article/2026/12/16/105691.html",
+      "age_minutes": 205,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Code Geass: Hoshi Oi no Aspal' Reveals Additional Cast, First Promo",
+      "link": "https://myanimelist.net/news/75061028?_location=rss",
+      "age_minutes": 239,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "アニメ化してほしいゲームは？【アプリ編】「DREAM!ing」「崩壊：スターレイル」「恋と深空」などに熱いラブコール！「私たちファンは何一つ諦めていません！」「ぜひアニメで味わいたい」　＜26年下半期版＞",
+      "link": "https://animeanime.jp/article/2026/12/16/105688.html",
+      "age_minutes": 240,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ツイステ エピソード オブ サバナクロー」配信記念で前章が期間限定無料！ 追いつくチャンス♪ アニメイト池袋本店ではサンドアートも",
+      "link": "https://animeanime.jp/article/2026/12/16/105686.html",
+      "age_minutes": 270,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "平成・少年ジャンプっ子、集まれー!! “いちごパンツ”の美少女にまた心を奪われる…♡「いちご100％」約4年ぶりに全話無料で配信【ABEMA】",
+      "link": "https://animeanime.jp/article/2026/12/16/105679.html",
+      "age_minutes": 360,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年秋アニメ（10月クール）で一番良かった作品は？ アンケート〆切は12月22日",
+      "link": "https://animeanime.jp/article/2026/12/16/105677.html",
+      "age_minutes": 403,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Digimon Story Time Stranger Game Posts Story Trailer for 'A Hero's Eternal Legacy' DLC Expansion",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-15/digimon-story-time-stranger-game-posts-story-trailer-for-a-hero-eternal-legacy-dlc-expansion/.244826",
+      "age_minutes": 671,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「シティーハンター」の配信はどこで見れる？鈴木亮平主演の実写映画とアニメ版を見られるサブスクを調査",
+      "link": "https://animeanime.jp/article/2026/12/16/105669.html",
+      "age_minutes": 698,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "OceanVeil Streams English Dub for My Girlfriend's Friend Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-15/oceanveil-streams-english-dub-for-my-girlfriend-friend-anime/.244789",
+      "age_minutes": 870,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "url": "https://myanimelist.net/news/75061030?_location=rss",
