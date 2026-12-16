@@ -47,6 +47,7 @@ jobs:
           rm -f .new_refresh_token
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add posted_urls.json docs/data.json
+          for f in posted_urls.json posted_clips.json bot_config.json docs/data.json; do [ -f "$f" ] && git add "$f"; done
           git diff --staged --quiet || git commit -m "chore: update posted anime news history"
+          git pull --rebase --autostash origin main
           git push
