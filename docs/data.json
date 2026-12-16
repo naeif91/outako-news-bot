@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-16T19:01:41Z",
+  "updated_at": "2026-12-16T19:30:30Z",
   "today_utc": "2026-12-16",
   "today_tweets": 6,
   "max_tweets_per_day": 30,
+  "today_clips": 0,
+  "max_clips_per_day": 12,
+  "bots": {
+    "news": {
+      "today": 6,
+      "limit": 30,
+      "last_post_at": "2026-12-12",
+      "queue_count": 0
+    },
+    "amv": {
+      "today": 0,
+      "limit": 12,
+      "last_post_at": "",
+      "last_title": "",
+      "total_tracked": 0
+    }
+  },
+  "analytics": {
+    "measured_count": 0,
+    "total_views": 0,
+    "total_likes": 0,
+    "total_retweets": 0,
+    "total_replies": 0,
+    "total_bookmarks": 0,
+    "avg_engagement_rate": 0.0,
+    "news_avg_views": 0,
+    "amv_avg_views": 0,
+    "news_avg_eng": 0.0,
+    "amv_avg_eng": 0.0
+  },
   "queue_count": 0,
   "sources": [
     "Comic Natalie",
@@ -17,7 +47,7 @@
       "score": 75,
       "popularity": 60420,
       "trending": 428,
-      "status": "RELEASING",
+      "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
       "url": "https://anilist.co/anime/159042"
     },
@@ -175,36 +205,14 @@
   "queue_preview": [],
   "recent_posts": [
     {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
+      "url": "https://animeanime.jp/article/2026/12/16/105663.html",
       "date": "2026-12-16",
-      "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض التشويقي الأول لأنمي The Greatest Magicmaster's Retirement Plan وموعد العرض في أبريل 2027! متحمسين له؟\n\n#انمي #اخبار_الانمي #TheGreatestMagicmastersRetirementPlan\n\nالعرض الرسمي: https://youtu.be/SDG9-cdTJGE",
-      "image_hash": "c6c6cfcec6e6e1e4"
-    },
-    {
-      "url": "https://myanimelist.net/news/75061030?_location=rss",
-      "date": "2026-12-16",
-      "title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | إعلان إنتاج أنمي لمانغا الفانتازيا Ochikobore Eishi Minarai no Shounen مع الكشف عن رسمة احتفالية! متحمسين له؟\n\n#انمي #اخبار_الانمي",
-      "image_hash": "6ccceca6e7cd99d2"
-    },
-    {
-      "url": "https://animeanime.jp/article/2026/12/16/105685.html",
-      "date": "2026-12-16",
-      "title": "「みどりのマキバオー」新作アニメ制作決定！「リメイクじゃないの？続編てこと？」「スゴイのね～楽しみすぎるのね～」",
+      "title": "『SAKAMOTO DAYS』第2期がABEMAで放送！クール期間中は最新話まで全話配信",
       "source": "Anime! Anime!",
-      "tweet": "رسمياً | إعلان إنتاج أنمي جديد كلياً للاحتفال بالذكرى السنوية الثلاثين لعرض الأنمي الكلاسيكي Midori no Makibaou مع الكشف عن ملصق احتفالي! متحمسين له؟\n\n#انمي #اخبار_الانمي #MidorinoMakibaou\n\nالعرض الرسمي: https://youtu.be/Ko2yM6T3-WM",
-      "image_hash": "644dc9ae8e9a1929"
-    },
-    {
-      "url": "https://animeanime.jp/article/2026/12/16/105687.html",
-      "date": "2026-12-16",
-      "title": "「劇場版ハイキュー!! VS小さな巨人」烏野と鴎台、激突の瞬間描く！ティザービジュアルお披露目",
-      "source": "Anime! Anime!",
-      "tweet": "رسمياً | الكشف عن الملصق التشويقي الأول لفيلم Haikyu!! VS Chiisana Kyojin المقرر عرضه في صاعات السينما عام 2027! متحمسين له؟\n#انمي #اخبار_الانمي #Haikyu",
-      "image_hash": "96651b133336e6d6"
+      "tweet": "رسمياً | الكشف عن تفاصيل عرض الموسم الثاني من أنمي SAKAMOTO DAYS عبر منصة ABEMA بدءاً من 18 يناير 2027 مع خدمة البث المجاني! متحمسون له؟\n#انمي #اخبار_الانمي #SAKAMOTODAYS",
+      "image_hash": "c253531331911b53",
+      "type": "news",
+      "sort_ts": "2026-12-16"
     },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824",
@@ -212,47 +220,49 @@
       "title": "New Code Geass Star Chaser Aspal Anime Reveals Teaser Trailer, More Cast, Premiere Dates",
       "source": "Anime News Network",
       "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل لأنمي Code Geass Star Chaser Aspal المقسم لـ 4 أجزاء ابتداءً من 5 مارس! متحمسين له؟\n\n#انمي #اخبار_الانمي #CodeGeass\n\nالعرض الرسمي: https://youtu.be/G9pJfW749sQ",
-      "image_hash": "38bf1e92dcecd8ec"
+      "image_hash": "38bf1e92dcecd8ec",
+      "type": "news",
+      "sort_ts": "2026-12-16"
     },
     {
-      "url": "https://animeanime.jp/article/2026/12/16/105663.html",
+      "url": "https://animeanime.jp/article/2026/12/16/105687.html",
       "date": "2026-12-16",
-      "title": "『SAKAMOTO DAYS』第2期がABEMAで放送！クール期間中は最新話まで全話配信",
+      "title": "「劇場版ハイキュー!! VS小さな巨人」烏野と鴎台、激突の瞬間描く！ティザービジュアルお披露目",
       "source": "Anime! Anime!",
-      "tweet": "رسمياً | الكشف عن تفاصيل عرض الموسم الثاني من أنمي SAKAMOTO DAYS عبر منصة ABEMA بدءاً من 18 يناير 2027 مع خدمة البث المجاني! متحمسون له؟\n#انمي #اخبار_الانمي #SAKAMOTODAYS",
-      "image_hash": "c253531331911b53"
+      "tweet": "رسمياً | الكشف عن الملصق التشويقي الأول لفيلم Haikyu!! VS Chiisana Kyojin المقرر عرضه في صاعات السينما عام 2027! متحمسين له؟\n#انمي #اخبار_الانمي #Haikyu",
+      "image_hash": "96651b133336e6d6",
+      "type": "news",
+      "sort_ts": "2026-12-16"
     },
     {
-      "url": "https://myanimelist.net/news/75058888?_location=rss",
-      "date": "2026-12-15",
-      "title": "'Bai Ri Cheng Wang' Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo",
+      "url": "https://animeanime.jp/article/2026/12/16/105685.html",
+      "date": "2026-12-16",
+      "title": "「みどりのマキバオー」新作アニメ制作決定！「リメイクじゃないの？続編てこと？」「スゴイのね～楽しみすぎるのね～」",
+      "source": "Anime! Anime!",
+      "tweet": "رسمياً | إعلان إنتاج أنمي جديد كلياً للاحتفال بالذكرى السنوية الثلاثين لعرض الأنمي الكلاسيكي Midori no Makibaou مع الكشف عن ملصق احتفالي! متحمسين له؟\n\n#انمي #اخبار_الانمي #MidorinoMakibaou\n\nالعرض الرسمي: https://youtu.be/Ko2yM6T3-WM",
+      "image_hash": "644dc9ae8e9a1929",
+      "type": "news",
+      "sort_ts": "2026-12-16"
+    },
+    {
+      "url": "https://myanimelist.net/news/75061030?_location=rss",
+      "date": "2026-12-16",
+      "title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
       "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم الدبلجة اليابانية وشارات البداية والنهاية لأنمي Bai Ri Cheng Wang والمقرر عرضه في 7 يناير.\n#انمي #اخبار_الانمي #BaiRiChengWang",
-      "image_hash": "39344f8f170f8616"
+      "tweet": "رسمياً | إعلان إنتاج أنمي لمانغا الفانتازيا Ochikobore Eishi Minarai no Shounen مع الكشف عن رسمة احتفالية! متحمسين له؟\n\n#انمي #اخبار_الانمي",
+      "image_hash": "6ccceca6e7cd99d2",
+      "type": "news",
+      "sort_ts": "2026-12-16"
     },
     {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
-      "date": "2026-12-15",
-      "title": "Heavily Armed High School Girls TV Anime's New Video Unveils Cast, More Staff, Opening Song, April 2027 Debut",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
+      "date": "2026-12-16",
+      "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
       "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم العمل لأنمي Heavily Armed High School Girls والمقرر عرضه في أبريل 2027.\n\n#انمي #اخبار_الانمي #HeavilyArmedHighSchoolGirls\n\nالعرض الرسمي: https://youtu.be/GrNN3uWLyKI",
-      "image_hash": "a4a49c8c8c981e26"
-    },
-    {
-      "url": "https://myanimelist.net/news/75058168?_location=rss",
-      "date": "2026-12-15",
-      "title": "New 'Digimon' TV Anime 'Digimon Ao no Akashi' Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم العمل لأنمي الديجيتال الجديد Digimon Ao no Akashi من إنتاج Toei Animation والمقرر عرضه في ربيع 2027.\n\n#انمي #اخبار_الانمي #DigimonAoNoAkashi",
-      "image_hash": "3b390d4b72ae8ed2"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
-      "date": "2026-12-15",
-      "title": "Necromancer Isekai Anime Streams Teaser",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض التشويقي لأنمي الفانتازيا Necromancer Isekai المقرر عرضه في 2027 من إخراج Masahiko Komino وإنتاج l-a-unch BOX.\n\n#انمي #اخبار_الانمي #NecromancerIsekai\n\nالعرض الرسمي: https://youtu.be/9dLKNxWn7ro",
-      "image_hash": "74f293838fc6ce4a"
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الأول لأنمي The Greatest Magicmaster's Retirement Plan وموعد العرض في أبريل 2027! متحمسين له؟\n\n#انمي #اخبار_الانمي #TheGreatestMagicmastersRetirementPlan\n\nالعرض الرسمي: https://youtu.be/SDG9-cdTJGE",
+      "image_hash": "c6c6cfcec6e6e1e4",
+      "type": "news",
+      "sort_ts": "2026-12-16"
     },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-walking-dead-franchise-orders-2-season-anime-series/.244790",
@@ -260,63 +270,49 @@
       "title": "The Walking Dead Franchise Orders 2-Season Anime Series",
       "source": "Anime News Network",
       "tweet": "رسمياً | الإعلان عن إنتاج مسلسل أنمي جديد من عالم The Walking Dead لمدّة موسمين في اليابان وبأحداث تدور في طوكيو!\n\n#انمي #اخبار_الانمي #TheWalkingDead",
-      "image_hash": "8666b6a2c6461192"
+      "image_hash": "8666b6a2c6461192",
+      "type": "news",
+      "sort_ts": "2026-12-15"
     },
     {
-      "url": "https://myanimelist.net/news/75047797?_location=rss",
-      "date": "2026-12-14",
-      "title": "'Neko to Ryuu 2nd Season' Unveils Additional Cast, Ending Theme, Second Promo",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني وطاقم التمثيل وشارة النهاية للموسم الثاني من أنمي Neko to Ryuu المقرر عرضه في 9 يناير 2027.\n\n#انمي #اخبار_الانمي #NekotoRyuu",
-      "image_hash": "642ccabcbc6c954c"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-world-finest-assassin-2nd-season-anime-reveals-new-video-theme-songs-january-13-debut/.244774",
-      "date": "2026-12-14",
-      "title": "The World's Finest Assassin 2nd Season Anime Reveals New Video, Theme Songs, January 13 Debut",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
+      "date": "2026-12-15",
+      "title": "Necromancer Isekai Anime Streams Teaser",
       "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني وموعد العرض في 13 يناير للموسم الثاني من أنمي The Worlds Finest Assassin.\n\n#انمي #اخبار_الانمي #WorldsFinestAssassin\n\nالعرض الرسمي: https://youtu.be/pxV0H9-rVuo",
-      "image_hash": "4b5b654d0d491b37"
+      "tweet": "رسمياً | الكشف عن العرض التشويقي لأنمي الفانتازيا Necromancer Isekai المقرر عرضه في 2027 من إخراج Masahiko Komino وإنتاج l-a-unch BOX.\n\n#انمي #اخبار_الانمي #NecromancerIsekai\n\nالعرض الرسمي: https://youtu.be/9dLKNxWn7ro",
+      "image_hash": "74f293838fc6ce4a",
+      "type": "news",
+      "sort_ts": "2026-12-15"
     },
     {
-      "url": "https://myanimelist.net/news/75055758?_location=rss",
-      "date": "2026-12-14",
-      "title": "Manga 'Haru no Arashi to Monster' Gets TV Anime in 2027",
+      "url": "https://myanimelist.net/news/75058168?_location=rss",
+      "date": "2026-12-15",
+      "title": "New 'Digimon' TV Anime 'Digimon Ao no Akashi' Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut",
       "source": "MyAnimeList",
-      "tweet": "رسمياً | إعلان أنمي الرومانسية Haru no Arashi to Monster القادم في 2027 من إنتاج Kadokawa مع الكشف عن الملصق التشويقي الأول!\n\n#انمي #اخبار_الانمي #HarunoArashitoMonster",
-      "image_hash": "f8f48e969c9d9d9b"
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم العمل لأنمي الديجيتال الجديد Digimon Ao no Akashi من إنتاج Toei Animation والمقرر عرضه في ربيع 2027.\n\n#انمي #اخبار_الانمي #DigimonAoNoAkashi",
+      "image_hash": "3b390d4b72ae8ed2",
+      "type": "news",
+      "sort_ts": "2026-12-15"
     },
     {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
-      "date": "2026-12-14",
-      "title": "Magical Buffs Anime Casts Ryōta Takeuchi, Niina Nakabayashi",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
+      "date": "2026-12-15",
+      "title": "Heavily Armed High School Girls TV Anime's New Video Unveils Cast, More Staff, Opening Song, April 2027 Debut",
       "source": "Anime News Network",
-      "tweet": "رسمياً | انضمام Ryota Takeuchi و Niina Nakabayashi لطاقم عمل أنمي Magical Buffs والمقرر عرضه في 4 يناير 2027!\n\n#انمي #اخبار_الانمي #MagicalBuffs",
-      "image_hash": "b0b2f0b270e9e8f0"
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم العمل لأنمي Heavily Armed High School Girls والمقرر عرضه في أبريل 2027.\n\n#انمي #اخبار_الانمي #HeavilyArmedHighSchoolGirls\n\nالعرض الرسمي: https://youtu.be/GrNN3uWLyKI",
+      "image_hash": "a4a49c8c8c981e26",
+      "type": "news",
+      "sort_ts": "2026-12-15"
     },
     {
-      "url": "https://myanimelist.net/news/75055299?_location=rss",
-      "date": "2026-12-14",
-      "title": "'Houkago Kitaku Biyori' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Premiere",
+      "url": "https://myanimelist.net/news/75058888?_location=rss",
+      "date": "2026-12-15",
+      "title": "'Bai Ri Cheng Wang' Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo",
       "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن طاقم العمل، العرض التشويقي وملصق أنمي Houkago Kitaku Biyori المقرر عرضه في أبريل 2027.\n\n#انمي #اخبار_الانمي #HoukagoKitakuBiyori",
-      "image_hash": "21e0881985c10941"
-    },
-    {
-      "url": "https://myanimelist.net/news/75055087?_location=rss",
-      "date": "2026-12-14",
-      "title": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Unveils Supporting Cast Pair",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن انضمام شخصيات جديدة لطاقم عمل أنمي الفانتازيا Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made!\n\n#انمي #اخبار_الانمي #ZatsuyouFuyoJutsushi",
-      "image_hash": "4652f363cb92730d"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/breakers-performs-detective-conan-anime-new-opening-song/.244759",
-      "date": "2026-12-14",
-      "title": "BREAKERS Performs  Detective Conan Anime's New Opening Song",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | فرقة BREAKERZ تقدم شارة البداية الجديدة بعنوان Luv never die لأنمي Detective Conan والمقرر عرضها في 9 يناير.\n\n#انمي #اخبار_الانمي #DetectiveConan",
-      "image_hash": "697bbcd9e7a7b65b"
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم الدبلجة اليابانية وشارات البداية والنهاية لأنمي Bai Ri Cheng Wang والمقرر عرضه في 7 يناير.\n#انمي #اخبار_الانمي #BaiRiChengWang",
+      "image_hash": "39344f8f170f8616",
+      "type": "news",
+      "sort_ts": "2026-12-15"
     },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/mashle-magic-and-muscles-season-3-casts-daisuke-ono-as-original-character/.244762",
@@ -324,71 +320,79 @@
       "title": "Mashle: Magic and Muscles Season 3 Casts Daisuke Ono as Original Character",
       "source": "Anime News Network",
       "tweet": "رسمياً | انضمام مؤدي الأصوات Daisuke Ono لطاقم عمل الموسم الثالث من أنمي Mashle: Magic and Muscles بدور الشخصية الأصلية Heart Rock.\n\n#انمي #اخبار_الانمي #Mashle",
-      "image_hash": "35253c2c37b7b3f6"
+      "image_hash": "35253c2c37b7b3f6",
+      "type": "news",
+      "sort_ts": "2026-12-14"
     },
     {
-      "url": "https://myanimelist.net/news/75052059?_location=rss",
-      "date": "2026-12-13",
-      "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن طاقم العمل، العرض التشويقي، وملصق أنمي Zeikin de Katta Hon المقرر عرضه في ربيع 2027 من إنتاج NBCUniversal Entertainment Japan.\n\n#انمي #اخبار_الانمي #ZeikindeKattaHon",
-      "image_hash": "cc4d8c27636b6367"
-    },
-    {
-      "url": "https://myanimelist.net/news/75052038?_location=rss",
-      "date": "2026-12-13",
-      "title": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | إعلان أنمي الأكشن والفانتازيا Exorcist no Kiyoshi-kun من إنتاج TOHO animation مع الكشف عن الملصق التشويقي الأول!\n\n#انمي #اخبار_الانمي #ExorcistnoKiyoshikun",
-      "image_hash": "cbd96d2f9f4f871c"
-    },
-    {
-      "url": "https://myanimelist.net/news/75051511?_location=rss",
-      "date": "2026-12-13",
-      "title": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن طاقم التمثيل الإضافي للموسم الثاني من أنمي Ramen Akaneko المقرر عرضه في 10 يناير 2027.\n\n#انمي #اخبار_الانمي #RamenAkaneko",
-      "image_hash": "76b6ccc6cef2b0b6"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
-      "date": "2026-12-13",
-      "title": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/breakers-performs-detective-conan-anime-new-opening-song/.244759",
+      "date": "2026-12-14",
+      "title": "BREAKERS Performs  Detective Conan Anime's New Opening Song",
       "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني لأنمي Matsurika Kanriden مع تحديد موعد العرض في 5 يناير 2027.\n\n#انمي #اخبار_الانمي #MatsurikaKanriden\n\nالعرض الرسمي: https://youtu.be/KM5nCIwvmbQ",
-      "image_hash": "3d2d0f2727270d1b"
+      "tweet": "رسمياً | فرقة BREAKERZ تقدم شارة البداية الجديدة بعنوان Luv never die لأنمي Detective Conan والمقرر عرضها في 9 يناير.\n\n#انمي #اخبار_الانمي #DetectiveConan",
+      "image_hash": "697bbcd9e7a7b65b",
+      "type": "news",
+      "sort_ts": "2026-12-14"
     },
     {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
-      "date": "2026-12-13",
-      "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
+      "url": "https://myanimelist.net/news/75055087?_location=rss",
+      "date": "2026-12-14",
+      "title": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Unveils Supporting Cast Pair",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن انضمام شخصيات جديدة لطاقم عمل أنمي الفانتازيا Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made!\n\n#انمي #اخبار_الانمي #ZatsuyouFuyoJutsushi",
+      "image_hash": "4652f363cb92730d",
+      "type": "news",
+      "sort_ts": "2026-12-14"
+    },
+    {
+      "url": "https://myanimelist.net/news/75055299?_location=rss",
+      "date": "2026-12-14",
+      "title": "'Houkago Kitaku Biyori' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Premiere",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن طاقم العمل، العرض التشويقي وملصق أنمي Houkago Kitaku Biyori المقرر عرضه في أبريل 2027.\n\n#انمي #اخبار_الانمي #HoukagoKitakuBiyori",
+      "image_hash": "21e0881985c10941",
+      "type": "news",
+      "sort_ts": "2026-12-14"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
+      "date": "2026-12-14",
+      "title": "Magical Buffs Anime Casts Ryōta Takeuchi, Niina Nakabayashi",
       "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن موعد العرض في 7 يناير وفنانة شارة النهاية لأنمي الكوميديا الرومانسية Isshiki-san Wants to Know About Love!\n\n#انمي #اخبار_الانمي #IsshikisanWantstoKnowAboutLove",
-      "image_hash": "4c2c3aaea929b9bc"
+      "tweet": "رسمياً | انضمام Ryota Takeuchi و Niina Nakabayashi لطاقم عمل أنمي Magical Buffs والمقرر عرضه في 4 يناير 2027!\n\n#انمي #اخبار_الانمي #MagicalBuffs",
+      "image_hash": "b0b2f0b270e9e8f0",
+      "type": "news",
+      "sort_ts": "2026-12-14"
     },
     {
-      "url": "https://myanimelist.net/news/75040710?_location=rss",
-      "date": "2026-12-13",
-      "title": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+      "url": "https://myanimelist.net/news/75055758?_location=rss",
+      "date": "2026-12-14",
+      "title": "Manga 'Haru no Arashi to Monster' Gets TV Anime in 2027",
       "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن العرض الرئيسي، طاقم العمل، وشارات البداية والنهاية لأنمي Nabe ni Tama wo Ukenagara مع تفاصيل جديدة.\n\n#انمي #اخبار_الانمي #NabenitamawoUkenagara",
-      "image_hash": "92d0c6d4e4ac8469"
+      "tweet": "رسمياً | إعلان أنمي الرومانسية Haru no Arashi to Monster القادم في 2027 من إنتاج Kadokawa مع الكشف عن الملصق التشويقي الأول!\n\n#انمي #اخبار_الانمي #HarunoArashitoMonster",
+      "image_hash": "f8f48e969c9d9d9b",
+      "type": "news",
+      "sort_ts": "2026-12-14"
     },
     {
-      "url": "https://myanimelist.net/news/75040162?_location=rss",
-      "date": "2026-12-13",
-      "title": "Light Novel 'Maydare Tensei Monogatari' Receives Anime Adaptation",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | إعلان انمي الفانتازيا Maydare Tensei Monogatari من إنتاج Kadokawa مع الكشف عن ملصق احترافي جديد.\n\n#انمي #اخبار_الانمي #MaydareTenseiMonogatari",
-      "image_hash": "27630b9b0e8e1812"
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-world-finest-assassin-2nd-season-anime-reveals-new-video-theme-songs-january-13-debut/.244774",
+      "date": "2026-12-14",
+      "title": "The World's Finest Assassin 2nd Season Anime Reveals New Video, Theme Songs, January 13 Debut",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني وموعد العرض في 13 يناير للموسم الثاني من أنمي The Worlds Finest Assassin.\n\n#انمي #اخبار_الانمي #WorldsFinestAssassin\n\nالعرض الرسمي: https://youtu.be/pxV0H9-rVuo",
+      "image_hash": "4b5b654d0d491b37",
+      "type": "news",
+      "sort_ts": "2026-12-14"
     },
     {
-      "url": "https://myanimelist.net/news/75040837?_location=rss",
-      "date": "2026-12-13",
-      "title": "'Futsutsuka na Akujo dewa Gozaimasu ga Part 2' Reveals Additional Cast, Opening Theme, Main Promo",
+      "url": "https://myanimelist.net/news/75047797?_location=rss",
+      "date": "2026-12-14",
+      "title": "'Neko to Ryuu 2nd Season' Unveils Additional Cast, Ending Theme, Second Promo",
       "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم التمثيل الإضافي وشارة البداية للقسم الثاني من أنمي Futsutsuka na Akujo dewa Gozaimasu ga.\n\n#انمي #اخبار_الانمي #FutsutsukanAKujo",
-      "image_hash": "a458c4ce0f8e3a6d"
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني وطاقم التمثيل وشارة النهاية للموسم الثاني من أنمي Neko to Ryuu المقرر عرضه في 9 يناير 2027.\n\n#انمي #اخبار_الانمي #NekotoRyuu",
+      "image_hash": "642ccabcbc6c954c",
+      "type": "news",
+      "sort_ts": "2026-12-14"
     },
     {
       "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
@@ -396,15 +400,249 @@
       "title": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
       "source": "Anime News Network",
       "tweet": "رسمياً | الكشف عن طاقم التمثيل الإضافي وفناني شارات البداية والنهاية لأنمي Arcanadea المقرر عرضه في 9 يناير 2027.\n\n#انمي #اخبار_الانمي #Arcanadea",
-      "image_hash": "296994969692d293"
+      "image_hash": "296994969692d293",
+      "type": "news",
+      "sort_ts": "2026-12-13"
     },
     {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
-      "date": "2026-12-12",
-      "title": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
+      "url": "https://myanimelist.net/news/75040837?_location=rss",
+      "date": "2026-12-13",
+      "title": "'Futsutsuka na Akujo dewa Gozaimasu ga Part 2' Reveals Additional Cast, Opening Theme, Main Promo",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم التمثيل الإضافي وشارة البداية للقسم الثاني من أنمي Futsutsuka na Akujo dewa Gozaimasu ga.\n\n#انمي #اخبار_الانمي #FutsutsukanAKujo",
+      "image_hash": "a458c4ce0f8e3a6d",
+      "type": "news",
+      "sort_ts": "2026-12-13"
+    },
+    {
+      "url": "https://myanimelist.net/news/75040162?_location=rss",
+      "date": "2026-12-13",
+      "title": "Light Novel 'Maydare Tensei Monogatari' Receives Anime Adaptation",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | إعلان انمي الفانتازيا Maydare Tensei Monogatari من إنتاج Kadokawa مع الكشف عن ملصق احترافي جديد.\n\n#انمي #اخبار_الانمي #MaydareTenseiMonogatari",
+      "image_hash": "27630b9b0e8e1812",
+      "type": "news",
+      "sort_ts": "2026-12-13"
+    },
+    {
+      "url": "https://myanimelist.net/news/75040710?_location=rss",
+      "date": "2026-12-13",
+      "title": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي، طاقم العمل، وشارات البداية والنهاية لأنمي Nabe ni Tama wo Ukenagara مع تفاصيل جديدة.\n\n#انمي #اخبار_الانمي #NabenitamawoUkenagara",
+      "image_hash": "92d0c6d4e4ac8469",
+      "type": "news",
+      "sort_ts": "2026-12-13"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
+      "date": "2026-12-13",
+      "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
       "source": "Anime News Network",
-      "tweet": "رسمياً | الإعلان عن فيلم Crayon Shin-chan القادم في صيف 2027 من إخراج Shinobu Sasaki بعالم سحري جديد.\n\n#انمي #اخبار_الانمي #CrayonShinchan\n\nالعرض الرسمي: https://youtu.be/tw5VKWZoMME",
-      "image_hash": "ce564e30b1b7a796"
+      "tweet": "رسمياً | الكشف عن موعد العرض في 7 يناير وفنانة شارة النهاية لأنمي الكوميديا الرومانسية Isshiki-san Wants to Know About Love!\n\n#انمي #اخبار_الانمي #IsshikisanWantstoKnowAboutLove",
+      "image_hash": "4c2c3aaea929b9bc",
+      "type": "news",
+      "sort_ts": "2026-12-13"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+      "date": "2026-12-13",
+      "title": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني لأنمي Matsurika Kanriden مع تحديد موعد العرض في 5 يناير 2027.\n\n#انمي #اخبار_الانمي #MatsurikaKanriden\n\nالعرض الرسمي: https://youtu.be/KM5nCIwvmbQ",
+      "image_hash": "3d2d0f2727270d1b",
+      "type": "news",
+      "sort_ts": "2026-12-13"
+    },
+    {
+      "url": "https://myanimelist.net/news/75051511?_location=rss",
+      "date": "2026-12-13",
+      "title": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن طاقم التمثيل الإضافي للموسم الثاني من أنمي Ramen Akaneko المقرر عرضه في 10 يناير 2027.\n\n#انمي #اخبار_الانمي #RamenAkaneko",
+      "image_hash": "76b6ccc6cef2b0b6",
+      "type": "news",
+      "sort_ts": "2026-12-13"
+    },
+    {
+      "url": "https://myanimelist.net/news/75052038?_location=rss",
+      "date": "2026-12-13",
+      "title": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | إعلان أنمي الأكشن والفانتازيا Exorcist no Kiyoshi-kun من إنتاج TOHO animation مع الكشف عن الملصق التشويقي الأول!\n\n#انمي #اخبار_الانمي #ExorcistnoKiyoshikun",
+      "image_hash": "cbd96d2f9f4f871c",
+      "type": "news",
+      "sort_ts": "2026-12-13"
+    },
+    {
+      "url": "https://myanimelist.net/news/75052059?_location=rss",
+      "date": "2026-12-13",
+      "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
+      "source": "MyAnimeList",
+      "tweet": "رسمياً | الكشف عن طاقم العمل، العرض التشويقي، وملصق أنمي Zeikin de Katta Hon المقرر عرضه في ربيع 2027 من إنتاج NBCUniversal Entertainment Japan.\n\n#انمي #اخبار_الانمي #ZeikindeKattaHon",
+      "image_hash": "cc4d8c27636b6367",
+      "type": "news",
+      "sort_ts": "2026-12-13"
+    },
+    {
+      "url": "https://animeanime.jp/article/2026/12/12/105578.html",
+      "date": "2026-12-12",
+      "title": "",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://animeanime.jp/article/2026/12/12/105577.html",
+      "date": "2026-12-12",
+      "title": "",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://animeanime.jp/article/2026/12/12/105575.html",
+      "date": "2026-12-12",
+      "title": "",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://animeanime.jp/article/2026/12/13/105579.html",
+      "date": "2026-12-12",
+      "title": "",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://myanimelist.net/news/75048919?_location=rss",
+      "date": "2026-12-12",
+      "title": "'Marronnier Oukoku no Shichinin no Kishi' Unveils Supporting Cast",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
+      "date": "2026-12-12",
+      "title": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+      "date": "2026-12-12",
+      "title": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://myanimelist.net/news/75047425?_location=rss",
+      "date": "2026-12-12",
+      "title": "Web Manga 'Futsuu no Keion-bu' Gets TV Anime in Summer 2027",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
+      "date": "2026-12-12",
+      "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
+      "source": "",
+      "tweet": "",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
+      "date": "2026-12-12",
+      "title": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الموسم الثاني من أنمي The Unwanted Undead Adventurer قادم في أبريل 2027 مع ملصق تشويقي جديد! متحمسين له؟\n#انمي #اخبار_الانمي #TheUnwantedUndeadAdventurer\n\nالعرض الرسمي: https://youtu.be/sHQhpH6n0Uc",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+      "date": "2026-12-12",
+      "title": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | إعلان أنمي الكوميديا Black Night Parade من استوديو LIDEN FILMS في 2027! متحمسين له؟\n#انمي #اخبار_الانمي #BlackNightParade\n\nالعرض الرسمي: https://youtu.be/Zp-ccE0UBpc",
+      "image_hash": "",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
+      "date": "2026-12-12",
+      "title": "Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists",
+      "source": "Anime News Network",
+      "tweet": "عاجل | الكشف عن العرض التشويقي الرئيسي والمزيد من التفاصيل للموسم الثاني من أنمي Yaiba: Samurai Legend القادم في 9 يناير 2027! متحمسين له؟\n\n#انمي #اخبار_الانمي #Yaiba\n\nالعرض الرسمي: https://youtu.be/tvlnX7dBve0",
+      "image_hash": "e37a496b36f7474d",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
+      "date": "2026-12-12",
+      "title": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
+      "source": "Anime News Network",
+      "tweet": "عاجل | إعلان أنمي Sumida Penguin Renai Hakusho القادم في أبريل 2027 من استوديو Lesprit! متحمسين له؟\n#انمي #اخبار_الانمي #SumidaPenguinRenaiHakusho\n\nالعرض الرسمي: https://youtu.be/dOanZQ9pzi8",
+      "image_hash": "ced6a2944a71f04c",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
+      "date": "2026-12-12",
+      "title": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | إعلان أنمي المغامرة A Reincarnated Witch Spells Doom قادم في 2027 من استوديو Atelier Peuplier وبإخراج Michihiro Sato.\n#انمي #اخبار_الانمي #AReincarnatedWitchSpellsDoom",
+      "image_hash": "d95c36b6ae4b9b9d",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
+      "date": "2026-12-12",
+      "title": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الإعلان عن الموسم الثامن عشر من أنمي Yamishibai: Japanese Ghost Stories للمقرر عرضه في 10 يناير 2027.\n\n#انمي #اخبار_الانمي #Yamishibai",
+      "image_hash": "dc6b1d6125293737",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
+      "date": "2026-12-12",
+      "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني للموسم الثاني من أنمي I Got a Cheat Skill in Another World والقادم في 12 يناير 2027!\n\n#انمي #اخبار_الانمي #IGotACheatSkill\n\nالعرض الرسمي: https://youtu.be/Ym-Wgdx_hvk",
+      "image_hash": "cc342c6c4c4cead0",
+      "type": "news",
+      "sort_ts": "2026-12-12"
     },
     {
       "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-10/the-fake-alchemist-anime-reveals-visuals-2027-debut/.244655",
@@ -412,14 +650,44 @@
       "title": "The Fake Alchemist Anime Reveals Visuals, 2027 Debut",
       "source": "Anime News Network",
       "tweet": "رسمياً | الإعلان عن أنمي The Fake Alchemist للمقرر عرضه في 2027 مع الكشف عن الملصق الرئيسي وطاقم العمل.\n\n#انمي #اخبار_الانمي #TheFakeAlchemist",
-      "image_hash": "72306868b2b0b1e9"
+      "image_hash": "72306868b2b0b1e9",
+      "type": "news",
+      "sort_ts": "2026-12-12"
+    },
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
+      "date": "2026-12-12",
+      "title": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الإعلان عن فيلم Crayon Shin-chan القادم في صيف 2027 من إخراج Shinobu Sasaki بعالم سحري جديد.\n\n#انمي #اخبار_الانمي #CrayonShinchan\n\nالعرض الرسمي: https://youtu.be/tw5VKWZoMME",
+      "image_hash": "ce564e30b1b7a796",
+      "type": "news",
+      "sort_ts": "2026-12-12"
     }
   ],
   "config": {
     "max_tweets_per_day": 30,
+    "max_clips_per_day": 12,
     "queue_window_hours": 72,
     "tweet_style": "viral_hook",
+    "style_weights": {
+      "viral_hook": 60,
+      "clean_breaking": 40
+    },
     "enable_anilist_trends": true,
+    "quiet_hours_enabled": false,
+    "quiet_hours_start_riyadh": 2,
+    "quiet_hours_end_riyadh": 10,
+    "min_news_gap_minutes": 45,
+    "min_gap_minutes_between_bots": 20,
+    "trailer_reply_mode": "priority_only",
+    "auto_optimize_enabled": true,
+    "last_auto_optimize_at": "",
+    "amv_preferred_duration_range": [
+      12,
+      75
+    ],
+    "optimization_log": [],
     "boost_keywords": [
       "Overgeared",
       "The Ramparts of Ice Season 2",
