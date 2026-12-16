@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>OutakoNews v2 — لوحة النبض والتحليلات</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #080a0f;
+      color: #f1f5f9;
+      padding-bottom: 5.5rem;
+    }
+    @media (min-width: 768px) {
+      body { padding-bottom: 2rem; }
+    }
+    .glass-card {
+      background: linear-gradient(145deg, rgba(16, 20, 32, 0.94), rgba(11, 14, 22, 0.98));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .accent-glow {
+      box-shadow: 0 0 22px rgba(225, 29, 72, 0.22);
+    }
+    .nav-btn[data-active="true"] {
+      color: #ffffff;
+      background: linear-gradient(135deg, #e11d48, #be123c);
+      border-color: transparent;
+    }
+    .mobile-nav-btn[data-active="true"] {
+      color: #fb7185;
+    }
+    .style-card[data-selected="true"] {
+      border-color: #06b6d4;
+      background: rgba(6, 182, 212, 0.12);
+    }
+    .filter-pill[data-active="true"] {
+      background: #06b6d4;
+      color: #080a0f;
+      border-color: transparent;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #080a0f; }
+    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 9999px; }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-rose-600 selection:text-white">
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed top-16 left-4 z-50 flex flex-col gap-2 max-w-sm"></div>
+
+  <!-- Compact Header -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#080a0f]/90 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-rose-600 to-cyan-500 flex items-center justify-center font-extrabold text-xs text-white shadow-lg flex-shrink-0">
+          ON
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <h1 class="text-sm sm:text-base font-extrabold text-white truncate">@OutakoNews</h1>
+            <span id="data-mode-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 whitespace-nowrap">
+              جاري التحميل...
+            </span>
+          </div>
+          <p id="header-updated" class="text-[10px] text-slate-400 truncate">آخر مزامنة: —</p>
+        </div>
+      </div>
+
+      <!-- Desktop Tabs -->
+      <nav class="hidden md:flex items-center gap-1.5 bg-slate-900/80 p-1 rounded-xl border border-white/10">
+        <button type="button" class="nav-btn px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition" data-tab="pulse" data-active="true">
+          النبض والتحليلات
+        </button>
+        <button type="button" class="nav-btn px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition" data-tab="feed" data-active="false">
+          التغريدات والطابور
+        </button>
+        <button type="button" class="nav-btn px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition" data-tab="control" data-active="false">
+          التحكم والتريندات
+        </button>
+      </nav>
+
+      <button id="btn-open-gh" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-rose-600 hover:bg-rose-500 text-white transition flex-shrink-0">
+        <i data-lucide="github" class="w-3.5 h-3.5"></i>
+        <span id="gh-btn-label" class="hidden sm:inline">ربط GitHub</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-5 space-y-5">
+
+    <!-- ==================== TAB 1: PULSE & ANALYTICS ==================== -->
+    <section id="panel-pulse" class="space-y-5">
+      <!-- Bot Health Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <!-- News Bot Card -->
+        <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+          <div class="space-y-1 min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span class="text-xs font-extrabold text-white">بوت الأخبار (GitHub)</span>
+              <span id="gh-run-pill" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-800 text-slate-300">كل 30د</span>
+            </div>
+            <div class="text-xs text-slate-400 truncate">
+              آخر نشر: <span id="health-news-last" class="text-slate-200 font-semibold">—</span>
+            </div>
+            <div class="text-[11px] text-slate-400">
+              الطابور الجاهز: <span id="health-news-queue" class="text-cyan-300 font-bold">0</span> خبر
+            </div>
+          </div>
+          <div class="text-left flex-shrink-0">
+            <div id="health-news-count" class="text-xl font-extrabold text-white">0 / 7</div>
+            <div class="text-[10px] text-slate-400">تغريدات اليوم</div>
+          </div>
+        </div>
+
+        <!-- AMV Bot Card -->
+        <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+          <div class="space-y-1 min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+              <span class="text-xs font-extrabold text-white">بوت المقاطع (Windows)</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300">كل ساعتين</span>
+            </div>
+            <div class="text-xs text-slate-400 truncate">
+              آخر مقطع: <span id="health-amv-last" class="text-slate-200 font-semibold">—</span>
+            </div>
+            <div class="text-[11px] text-slate-400 truncate">
+              آخر مزامنة: <span id="health-amv-sync" class="text-cyan-300 font-bold">—</span>
+            </div>
+          </div>
+          <div class="text-left flex-shrink-0">
+            <div id="health-amv-count" class="text-xl font-extrabold text-white">0 / 12</div>
+            <div class="text-[10px] text-slate-400">مقاطع اليوم</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Engagement KPIs -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="glass-card rounded-2xl p-4">
+          <div class="flex items-center justify-between text-slate-400 text-xs mb-1.5">
+            <span>إجمالي المشاهدات</span>
+            <i data-lucide="eye" class="w-4 h-4 text-cyan-400"></i>
+          </div>
+          <div id="kpi-views" class="text-2xl font-extrabold text-white">0</div>
+          <div class="text-[11px] text-slate-400 mt-1">لآخر <span id="kpi-measured-count">0</span> منشور مقاس</div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-4">
+          <div class="flex items-center justify-between text-slate-400 text-xs mb-1.5">
+            <span>معدل التفاعل</span>
+            <i data-lucide="activity" class="w-4 h-4 text-emerald-400"></i>
+          </div>
+          <div id="kpi-eng-rate" class="text-2xl font-extrabold text-emerald-300">0%</div>
+          <div class="text-[11px] text-slate-400 mt-1">حفظ + ردود + رتويت + إعجاب</div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-4">
+          <div class="flex items-center justify-between text-slate-400 text-xs mb-1.5">
+            <span>الحفظ وإعادة النشر</span>
+            <i data-lucide="bookmark" class="w-4 h-4 text-amber-400"></i>
+          </div>
+          <div id="kpi-bookmarks-rts" class="text-2xl font-extrabold text-white">0</div>
+          <div class="text-[11px] text-slate-400 mt-1">حفظ: <span id="kpi-bookmarks">0</span> • رتويت: <span id="kpi-rts">0</span></div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-4">
+          <div class="flex items-center justify-between text-slate-400 text-xs mb-1.5">
+            <span>مقارنة الأخبار vs AMV</span>
+            <i data-lucide="bar-chart-2" class="w-4 h-4 text-rose-400"></i>
+          </div>
+          <div id="kpi-winner" class="text-base font-extrabold text-white mt-0.5">—</div>
+          <div class="text-[11px] text-slate-400 mt-1" id="kpi-split-detail">أخبار: 0% • مقاطع: 0%</div>
+        </div>
+      </div>
+
+      <!-- Chart + Top Performing -->
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
+        <div class="lg:col-span-3 glass-card rounded-2xl p-4 sm:p-5">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-sm sm:text-base font-extrabold text-white">أداء آخر المنشورات (المشاهدات والتفاعل)</h2>
+              <p class="text-[11px] text-slate-400">مقارنة مباشرة بين الأخبار ومقاطع AMV</p>
+            </div>
+          </div>
+          <div class="relative h-64">
+            <canvas id="engagementChart"></canvas>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 glass-card rounded-2xl p-4 sm:p-5 flex flex-col">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <h2 class="text-sm sm:text-base font-extrabold text-white">الأعلى تفاعلاً</h2>
+            <div class="flex items-center gap-1">
+              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-top-filter="all" data-active="true">الكل</button>
+              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-top-filter="news" data-active="false">أخبار</button>
+              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-top-filter="amv" data-active="false">AMV</button>
+            </div>
+          </div>
+          <div id="top-posts-list" class="space-y-2.5 flex-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: FEED & QUEUE ==================== -->
+    <section id="panel-feed" class="hidden space-y-5">
+      <!-- Published Feed -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold text-white">سجل التغريدات الموحّد</h2>
+            <p class="text-[11px] text-slate-400">جميع تغريدات الأخبار والمقاطع مع أرقام X الحقيقية</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="flex items-center gap-1">
+              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-feed-filter="all" data-active="true">الكل</button>
+              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-feed-filter="news" data-active="false">أخبار</button>
+              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-feed-filter="amv" data-active="false">AMV</button>
+            </div>
+            <input id="feed-search" type="text" placeholder="بحث في التغريدات..." class="bg-slate-900 border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 w-44" />
+          </div>
+        </div>
+        <div id="feed-list" class="space-y-3"></div>
+      </div>
+
+      <!-- Smart Queue -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold text-white">الطابور القادم (Next Up)</h2>
+            <p class="text-[11px] text-slate-400">الخبر رقم #1 هو المرشح الأقوى للنشر في الدورة القادمة</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="queue-source-filter" class="bg-slate-900 border border-white/10 rounded-lg px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-cyan-500">
+              <option value="all">جميع المصادر</option>
+              <option value="Comic Natalie">Comic Natalie</option>
+              <option value="Anime! Anime!">Anime! Anime!</option>
+              <option value="MyAnimeList">MyAnimeList</option>
+              <option value="Anime News Network">Anime News Network</option>
+            </select>
+            <label class="inline-flex items-center gap-1.5 text-xs text-slate-300 bg-slate-900 border border-white/10 rounded-lg px-2.5 py-1.5 cursor-pointer">
+              <input id="queue-priority-only" type="checkbox" class="accent-rose-600" />
+              <span>أولوية/تريند فقط</span>
+            </label>
+          </div>
+        </div>
+        <div id="queue-list" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: CONTROL & TRENDS ==================== -->
+    <section id="panel-control" class="hidden space-y-5">
+      <!-- Remote Bot Actions -->
+      <div class="glass-card rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="text-sm font-extrabold text-white">تشغيل وفحص البوت عن بُعد</div>
+          <div id="gh-last-run-detail" class="text-xs text-slate-400">اربط GitHub لمتابعة حالة آخر تشغيل وتشغيل بوت الأخبار فوراً</div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btn-refresh-trends" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-100 border border-white/10 transition">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+            <span>تحديث التريندات</span>
+          </button>
+          <button id="btn-run-bot" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold bg-cyan-600 hover:bg-cyan-500 text-white transition">
+            <i data-lucide="play" class="w-3.5 h-3.5"></i>
+            <span>تشغيل بوت الأخبار الآن</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Compact AniList Trending Radar -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold text-white">رادار AniList Trending</h2>
+            <p class="text-[11px] text-slate-400">اضغط على أي أنمي لرفعه لقائمة الأولوية القصوى</p>
+          </div>
+          <input id="trend-search" type="text" placeholder="بحث..." class="bg-slate-900 border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 w-40" />
+        </div>
+        <div id="trending-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+
+      <!-- Config & Self-Optimization -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="lg:col-span-2 space-y-5">
+          <!-- Style Picker -->
+          <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
+            <h2 class="text-sm sm:text-base font-extrabold text-white">أسلوب صياغة الأخبار</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <button type="button" class="style-card text-right p-3 rounded-xl border border-white/10 bg-slate-900/60 transition" data-style="viral_hook" data-selected="true">
+                <div class="font-bold text-xs text-white mb-1">هوك تفاعلي</div>
+                <p class="text-[10px] text-slate-400">عاجل + سؤال قصير لرفع الردود</p>
+              </button>
+              <button type="button" class="style-card text-right p-3 rounded-xl border border-white/10 bg-slate-900/60 transition" data-style="clean_breaking" data-selected="false">
+                <div class="font-bold text-xs text-white mb-1">عاجل ورسمي</div>
+                <p class="text-[10px] text-slate-400">صياغة حاسمة بدون أسئلة</p>
+              </button>
+              <button type="button" class="style-card text-right p-3 rounded-xl border border-white/10 bg-slate-900/60 transition" data-style="direct" data-selected="false">
+                <div class="font-bold text-xs text-white mb-1">مختصر جداً</div>
+                <p class="text-[10px] text-slate-400">مباشر بأقل عدد كلمات</p>
+              </button>
+              <button type="button" class="style-card text-right p-3 rounded-xl border border-white/10 bg-slate-900/60 transition" data-style="auto_ab" data-selected="false">
+                <div class="font-bold text-xs text-cyan-300 mb-1">ذكي (A/B)</div>
+                <p class="text-[10px] text-slate-400">يختار الأعلى تفاعلاً تلقائياً</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Caps & Smart Controls -->
+          <div class="glass-card rounded-2xl p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <div class="flex justify-between text-xs mb-1.5">
+                <label for="cfg-max-tweets" class="font-bold text-slate-200">حد الأخبار اليومي</label>
+                <span id="cfg-max-tweets-val" class="text-cyan-400 font-extrabold">7</span>
+              </div>
+              <input id="cfg-max-tweets" type="range" min="2" max="20" value="7" class="w-full accent-rose-600" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs mb-1.5">
+                <label for="cfg-max-clips" class="font-bold text-slate-200">حد مقاطع AMV اليومي</label>
+                <span id="cfg-max-clips-val" class="text-cyan-400 font-extrabold">12</span>
+              </div>
+              <input id="cfg-max-clips" type="range" min="1" max="16" value="12" class="w-full accent-cyan-500" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs mb-1.5">
+                <label for="cfg-window" class="font-bold text-slate-200">نافذة الطابور (ساعات)</label>
+                <span id="cfg-window-val" class="text-cyan-400 font-extrabold">72</span>
+              </div>
+              <input id="cfg-window" type="range" min="12" max="120" step="12" value="72" class="w-full accent-cyan-500" />
+            </div>
+
+            <div>
+              <label for="cfg-trailer-mode" class="block text-xs font-bold text-slate-200 mb-1.5">رد رابط التريلر (لتوفير رصيد X)</label>
+              <select id="cfg-trailer-mode" class="w-full bg-slate-900 border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white focus:outline-none focus:border-cyan-500">
+                <option value="priority_only">للمهم والتريند فقط (موصى به)</option>
+                <option value="all">لكل الأخبار</option>
+                <option value="off">إيقاف الرد بالروابط</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-white/10">
+              <label class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/60 border border-white/5 cursor-pointer">
+                <span class="text-xs font-bold text-slate-200">رادار AniList</span>
+                <input id="cfg-anilist" type="checkbox" class="accent-cyan-500 w-4 h-4" />
+              </label>
+              <label class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/60 border border-white/5 cursor-pointer">
+                <span class="text-xs font-bold text-slate-200">هدوء الفجر (2–10 ص)</span>
+                <input id="cfg-quiet" type="checkbox" class="accent-rose-600 w-4 h-4" />
+              </label>
+              <label class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/60 border border-white/5 cursor-pointer">
+                <span class="text-xs font-bold text-slate-200">تحسين ذاتي أسبوعي</span>
+                <input id="cfg-auto-opt" type="checkbox" class="accent-emerald-500 w-4 h-4" />
+              </label>
+            </div>
+          </div>
+
+          <!-- Keywords -->
+          <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+            <div>
+              <h3 class="text-xs font-extrabold text-white mb-2">كلمات الأولوية القصوى</h3>
+              <div class="flex gap-2 mb-2.5">
+                <input id="input-boost" type="text" placeholder="مثال: Solo Leveling أو MAPPA..." class="flex-1 bg-slate-900 border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500" />
+                <button id="btn-add-boost" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-cyan-600 hover:bg-cyan-500 text-white transition">إضافة</button>
+              </div>
+              <div id="boost-tags" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
+            <div class="pt-3 border-t border-white/10">
+              <h3 class="text-xs font-extrabold text-white mb-2">كلمات مستبعدة إضافية</h3>
+              <div class="flex gap-2 mb-2.5">
+                <input id="input-exclude" type="text" placeholder="أضف كلمة لمنع نشر أخبارها..." class="flex-1 bg-slate-900 border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-rose-500" />
+                <button id="btn-add-exclude" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-700 hover:bg-slate-600 text-white transition">حظر</button>
+              </div>
+              <div id="exclude-tags" class="flex flex-wrap gap-1.5"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Preview & Optimization Log -->
+        <div class="space-y-4">
+          <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-full bg-gradient-to-br from-rose-600 to-cyan-500 flex items-center justify-center font-bold text-xs text-white">ON</div>
+              <div>
+                <div class="text-xs font-extrabold text-white">Anime news</div>
+                <div class="text-[10px] text-slate-400">@OutakoNews • معاينة بدون هاشتاقات</div>
+              </div>
+            </div>
+            <div id="tweet-preview-box" class="bg-slate-950/90 border border-white/10 rounded-xl p-3.5 text-xs leading-relaxed text-slate-100 whitespace-pre-line"></div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-2.5">
+            <h3 class="text-xs font-extrabold text-emerald-300 flex items-center gap-1.5">
+              <i data-lucide="cpu" class="w-4 h-4"></i>
+              <span>سجل التحسين الذاتي</span>
+            </h3>
+            <div id="opt-log-list" class="space-y-2 text-[11px] text-slate-300"></div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-4 space-y-2">
+            <button id="btn-save-github" type="button" class="w-full py-2.5 px-4 rounded-xl text-xs font-extrabold bg-rose-600 hover:bg-rose-500 text-white transition flex items-center justify-center gap-2 accent-glow">
+              <i data-lucide="upload-cloud" class="w-4 h-4"></i>
+              <span>حفظ الإعدادات في GitHub</span>
+            </button>
+            <div class="grid grid-cols-2 gap-2">
+              <button id="btn-copy-json" type="button" class="py-2 px-3 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-white/10 transition">نسخ JSON</button>
+              <button id="btn-download-json" type="button" class="py-2 px-3 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-white/10 transition">تحميل الملف</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Unsaved Changes Bar -->
+  <div id="sticky-save-bar" class="fixed bottom-16 md:bottom-4 left-1/2 -translate-x-1/2 z-40 hidden w-[92%] max-w-lg">
+    <div class="rounded-2xl bg-slate-900/95 backdrop-blur-md border border-rose-500/50 shadow-2xl px-4 py-3 flex items-center justify-between gap-3">
+      <div class="text-xs font-bold text-white">
+        لديك تعديلات غير محفوظة (<span id="dirty-count" class="text-rose-400">0</span>)
+      </div>
+      <button id="btn-sticky-save" type="button" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-rose-600 hover:bg-rose-500 text-white transition accent-glow">
+        حفظ في GitHub الآن
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#080a0f]/95 backdrop-blur-md border-t border-white/10 grid grid-cols-3">
+    <button type="button" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-[11px] font-bold text-slate-400" data-tab="pulse" data-active="true">
+      <i data-lucide="activity" class="w-4 h-4"></i>
+      <span>النبض</span>
+    </button>
+    <button type="button" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-[11px] font-bold text-slate-400" data-tab="feed" data-active="false">
+      <i data-lucide="list" class="w-4 h-4"></i>
+      <span>التغريدات</span>
+    </button>
+    <button type="button" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-[11px] font-bold text-slate-400" data-tab="control" data-active="false">
+      <i data-lucide="sliders" class="w-4 h-4"></i>
+      <span>التحكم</span>
+    </button>
+  </nav>
+
+  <!-- GitHub Connection Modal -->
+  <div id="gh-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="glass-card rounded-2xl max-w-md w-full p-5 space-y-4 border border-white/15">
+      <div class="flex items-center justify-between">
+        <h3 class="text-sm font-extrabold text-white flex items-center gap-2">
+          <i data-lucide="github" class="w-4 h-4 text-rose-400"></i>
+          <span>ربط البورتال بمستودع GitHub</span>
+        </h3>
+        <button id="btn-close-gh" type="button" class="text-slate-400 hover:text-white p-1">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-400 leading-relaxed">
+        يُحفظ التوكن داخل متصفحك فقط ولا يُرسل لأي طرف ثالث. يتطلب صلاحية <strong>Contents: Read & Write</strong> و <strong>Actions: Read & Write</strong>.
+      </p>
+      <div class="space-y-3">
+        <div>
+          <label for="gh-owner" class="block text-xs font-bold text-slate-300 mb-1">اسم المستخدم</label>
+          <input id="gh-owner" type="text" value="naeif91" class="w-full bg-slate-900 border border-white/10 rounded-lg px-3 py-2 text-xs text-white" />
+        </div>
+        <div>
+          <label for="gh-repo" class="block text-xs font-bold text-slate-300 mb-1">اسم المستودع</label>
+          <input id="gh-repo" type="text" value="outako-news-bot" class="w-full bg-slate-900 border border-white/10 rounded-lg px-3 py-2 text-xs text-white" />
+        </div>
+        <div>
+          <label for="gh-token" class="block text-xs font-bold text-slate-300 mb-1">Personal Access Token</label>
+          <input id="gh-token" type="password" placeholder="github_pat_..." class="w-full bg-slate-900 border border-white/10 rounded-lg px-3 py-2 text-xs text-white" />
+        </div>
+      </div>
+      <div class="flex items-center justify-between pt-2 gap-2">
+        <button id="btn-clear-gh" type="button" class="px-3 py-2 rounded-lg text-xs font-bold text-rose-400 hover:bg-rose-500/10">فصل الربط</button>
+        <button id="btn-save-gh-conn" type="button" class="px-5 py-2 rounded-lg text-xs font-extrabold bg-rose-600 hover:bg-rose-500 text-white">حفظ الاتصال</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const FALLBACK_STATE = {
+      updated_at: new Date().toISOString(),
+      bots: {
+        news: { today: 0, limit: 7, last_post_at: "", queue_count: 0 },
+        amv: { today: 0, limit: 12, last_post_at: "", last_title: "", total_tracked: 0 }
+      },
+      analytics: {
+        measured_count: 0,
+        total_views: 0,
+        total_likes: 0,
+        total_retweets: 0,
+        total_replies: 0,
+        total_bookmarks: 0,
+        avg_engagement_rate: 0,
+        news_avg_views: 0,
+        amv_avg_views: 0,
+        news_avg_eng: 0,
+        amv_avg_eng: 0
+      },
+      trending_anime: [],
+      queue_preview: [],
+      recent_posts: [],
+      config: {
+        max_tweets_per_day: 7,
+        max_clips_per_day: 12,
+        queue_window_hours: 72,
+        tweet_style: "viral_hook",
+        enable_anilist_trends: true,
+        quiet_hours_enabled: false,
+        trailer_reply_mode: "priority_only",
+        auto_optimize_enabled: true,
+        optimization_log: [],
+        boost_keywords: ["One Piece", "Jujutsu Kaisen", "Solo Leveling", "Chainsaw Man", "Demon Slayer", "Frieren"],
+        extra_exclude_keywords: []
+      }
+    };
+
+    const STYLE_SAMPLES = {
+      viral_hook: "عاجل | استوديو MAPPA يكشف عن العرض التشويقي الرسمي للموسم الجديد من Jujutsu Kaisen! متحمسين له؟",
+      clean_breaking: "رسمياً | استوديو MAPPA يعلن موعد عرض الموسم الجديد من أنمي Jujutsu Kaisen مع الكشف عن الملصق الرسمي.",
+      direct: "رسمياً: الكشف عن العرض التشويقي الجديد لأنمي Jujutsu Kaisen من إنتاج استوديو MAPPA.",
+      auto_ab: "يبدّل البوت تلقائياً بين الهوك التفاعلي والعاجل الرسمي حسب أعلى معدل تفاعل في آخر 30 تغريدة."
+    };
+
+    let state = JSON.parse(JSON.stringify(FALLBACK_STATE));
+    let ghConn = { owner: "naeif91", repo: "outako-news-bot", token: "" };
+    let chartInstance = null;
+    let dirtyCount = 0;
+    let topFilter = "all";
+    let feedFilter = "all";
+
+    function safeStorageGet(key, fallback) {
+      try {
+        const val = localStorage.getItem(key);
+        return val ? JSON.parse(val) : fallback;
+      } catch (e) { return fallback; }
+    }
+    function safeStorageSet(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+    }
+
+    function markDirty() {
+      dirtyCount += 1;
+      document.getElementById("dirty-count").textContent = String(dirtyCount);
+      document.getElementById("sticky-save-bar").classList.remove("hidden");
+    }
+    function clearDirty() {
+      dirtyCount = 0;
+      document.getElementById("sticky-save-bar").classList.add("hidden");
+    }
+
+    function showToast(message, type = "info") {
+      const container = document.getElementById("toast-container");
+      const el = document.createElement("div");
+      const colors = {
+        success: "bg-emerald-950/95 border-emerald-500/50 text-emerald-200",
+        error: "bg-rose-950/95 border-rose-500/50 text-rose-200",
+        info: "bg-slate-900/95 border-cyan-500/40 text-cyan-100"
+      };
+      el.className = `px-3.5 py-2.5 rounded-xl border text-xs font-bold shadow-xl transition-all ${colors[type] || colors.info}`;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => { el.style.opacity = "0"; setTimeout(() => el.remove(), 300); }, 3500);
+    }
+
+    function formatTime(isoStr) {
+      if (!isoStr) return "—";
+      try {
+        return new Date(isoStr).toLocaleString("ar-SA", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "short" });
+      } catch (e) { return isoStr; }
+    }
+
+    function formatNum(n) {
+      const v = Number(n || 0);
+      if (v >= 1000000) return (v / 1000000).toFixed(1) + "M";
+      if (v >= 1000) return (v / 1000).toFixed(1) + "K";
+      return String(v);
+    }
+
+    async function loadPortalData() {
+      const badge = document.getElementById("data-mode-badge");
+      try {
+        const resp = await fetch("./data.json?t=" + Date.now());
+        if (resp.ok) {
+          const live = await resp.json();
+          if (live && typeof live === "object") {
+            state = {
+              ...FALLBACK_STATE,
+              ...live,
+              bots: { ...FALLBACK_STATE.bots, ...(live.bots || {}) },
+              analytics: { ...FALLBACK_STATE.analytics, ...(live.analytics || {}) },
+              config: { ...FALLBACK_STATE.config, ...(live.config || {}) }
+            };
+            badge.textContent = "بيانات حية";
+            badge.className = "text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 whitespace-nowrap";
+            renderAll();
+            if (!state.trending_anime || !state.trending_anime.length) await fetchLiveAniListTrends(true);
+            if (ghConn.token) fetchLatestActionStatus();
+            return;
+          }
+        }
+      } catch (e) {}
+      badge.textContent = "وضع المعاينة";
+      renderAll();
+      await fetchLiveAniListTrends(true);
+    }
+
+    async function fetchLiveAniListTrends(silent = false) {
+      const query = `query { Page(page: 1, perPage: 12) { media(type: ANIME, sort: TRENDING_DESC, isAdult: false) { title { romaji english } averageScore siteUrl coverImage { large } } } }`;
+      try {
+        const resp = await fetch("https://graphql.anilist.co", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ query })
+        });
+        const json = await resp.json();
+        const media = (json.data && json.data.Page && json.data.Page.media) || [];
+        if (media.length) {
+          state.trending_anime = media.map(m => ({
+            title: (m.title && (m.title.english || m.title.romaji)) || "Unknown",
+            score: m.averageScore || 0,
+            cover: (m.coverImage && m.coverImage.large) || "",
+            url: m.siteUrl || "https://anilist.co"
+          }));
+          renderTrendingGrid();
+          if (!silent) showToast("تم تحديث تريندات AniList", "success");
+        }
+      } catch (e) {
+        if (!silent) showToast("تعذر الاتصال بـ AniList حالياً", "error");
+      }
+    }
+
+    async function fetchLatestActionStatus() {
+      if (!ghConn.token) return;
+      try {
+        const url = `https://api.github.com/repos/${ghConn.owner}/${ghConn.repo}/actions/workflows/daily_anime_tweet.yml/runs?per_page=1`;
+        const resp = await fetch(url, {
+          headers: { "Authorization": `Bearer ${ghConn.token}`, "Accept": "application/vnd.github+json" }
+        });
+        if (!resp.ok) return;
+        const data = await resp.json();
+        const run = (data.workflow_runs || [])[0];
+        if (!run) return;
+        const pill = document.getElementById("gh-run-pill");
+        const detail = document.getElementById("gh-last-run-detail");
+        const ok = run.conclusion === "success";
+        const active = run.status === "in_progress" || run.status === "queued";
+        pill.textContent = active ? "يعمل الآن..." : (ok ? "آخر تشغيل ناجح" : `حالة: ${run.conclusion || run.status}`);
+        pill.className = `text-[10px] font-bold px-2 py-0.5 rounded-full ${active ? "bg-cyan-500/20 text-cyan-300" : (ok ? "bg-emerald-500/20 text-emerald-300" : "bg-rose-500/20 text-rose-300")}`;
+        detail.textContent = `آخر تشغيل على GitHub: ${formatTime(run.updated_at)} (${run.conclusion || run.status})`;
+      } catch (e) {}
+    }
+
+    function renderPulse() {
+      document.getElementById("header-updated").textContent = `آخر مزامنة: ${formatTime(state.updated_at)}`;
+
+      const news = state.bots.news || {};
+      const amv = state.bots.amv || {};
+      document.getElementById("health-news-count").textContent = `${news.today ?? state.today_tweets ?? 0} / ${news.limit ?? state.config.max_tweets_per_day}`;
+      document.getElementById("health-news-last").textContent = formatTime(news.last_post_at);
+      document.getElementById("health-news-queue").textContent = String(news.queue_count ?? (state.queue_preview || []).length);
+
+      document.getElementById("health-amv-count").textContent = `${amv.today ?? state.today_clips ?? 0} / ${amv.limit ?? state.config.max_clips_per_day}`;
+      document.getElementById("health-amv-last").textContent = amv.last_title || "لم يُزامن بعد";
+      document.getElementById("health-amv-sync").textContent = formatTime(amv.last_post_at);
+
+      const an = state.analytics || {};
+      document.getElementById("kpi-views").textContent = formatNum(an.total_views);
+      document.getElementById("kpi-measured-count").textContent = String(an.measured_count || 0);
+      document.getElementById("kpi-eng-rate").textContent = `${an.avg_engagement_rate || 0}%`;
+      document.getElementById("kpi-bookmarks-rts").textContent = formatNum((an.total_bookmarks || 0) + (an.total_retweets || 0));
+      document.getElementById("kpi-bookmarks").textContent = formatNum(an.total_bookmarks);
+      document.getElementById("kpi-rts").textContent = formatNum(an.total_retweets);
+
+      const nEng = Number(an.news_avg_eng || 0);
+      const aEng = Number(an.amv_avg_eng || 0);
+      const winnerEl = document.getElementById("kpi-winner");
+      if (!an.measured_count) {
+        winnerEl.textContent = "بانتظار القياس";
+      } else if (aEng >= nEng) {
+        winnerEl.textContent = "المقاطع متفوقة";
+      } else {
+        winnerEl.textContent = "الأخبار متفوقة";
+      }
+      document.getElementById("kpi-split-detail").textContent = `أخبار: ${nEng}% (${formatNum(an.news_avg_views)}) • مقاطع: ${aEng}% (${formatNum(an.amv_avg_views)})`;
+
+      renderEngagementChart();
+      renderTopPosts();
+    }
+
+    function renderEngagementChart() {
+      const ctx = document.getElementById("engagementChart");
+      if (!ctx || typeof Chart === "undefined") return;
+      const measured = (state.recent_posts || []).filter(p => p.metrics && p.metrics.views > 0).slice(0, 12).reverse();
+      const labels = measured.length ? measured.map((p, i) => (p.type === "amv" ? "AMV " : "خبر ") + "#" + (i + 1)) : ["لا توجد بيانات بعد"];
+      const viewsData = measured.length ? measured.map(p => p.metrics.views) : [0];
+      const colors = measured.length ? measured.map(p => p.type === "amv" ? "#06b6d4" : "#e11d48") : ["#334155"];
+
+      if (chartInstance) chartInstance.destroy();
+      chartInstance = new Chart(ctx, {
+        type: "bar",
+        data: {
+          labels,
+          datasets: [{
+            label: "المشاهدات",
+            data: viewsData,
+            backgroundColor: colors,
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: "#94a3b8", font: { family: "Cairo", size: 10 } }, grid: { display: false } },
+            y: { ticks: { color: "#94a3b8", font: { size: 10 } }, grid: { color: "rgba(255,255,255,0.05)" } }
+          }
+        }
+      });
+    }
+
+    function renderTopPosts() {
+      const container = document.getElementById("top-posts-list");
+      const posts = (state.recent_posts || [])
+        .filter(p => (topFilter === "all" || (p.type || "news") === topFilter) && p.metrics && p.metrics.views > 0)
+        .sort((a, b) => (b.metrics.views || 0) - (a.metrics.views || 0))
+        .slice(0, 5);
+
+      if (!posts.length) {
+        container.innerHTML = `<div class="text-center py-8 text-xs text-slate-400">ستظهر هنا التغريدات الأعلى تفاعلاً بمجرد سحب أرقام X.</div>`;
+        return;
+      }
+
+      container.innerHTML = posts.map((p, idx) => `
+        <div class="p-3 rounded-xl bg-slate-900/75 border border-white/10 space-y-1.5">
+          <div class="flex items-center justify-between gap-2 text-[10px]">
+            <div class="flex items-center gap-1.5">
+              <span class="font-extrabold text-rose-400">#${idx + 1}</span>
+              <span class="px-1.5 py-0.5 rounded font-bold ${p.type === "amv" ? "bg-cyan-500/20 text-cyan-300" : "bg-rose-500/20 text-rose-300"}">${p.type === "amv" ? "AMV" : "خبر"}</span>
+              <span class="text-slate-400">${p.metrics.engagement_rate || 0}% تفاعل</span>
+            </div>
+            ${p.tweet_id ? `<a href="https://x.com/OutakoNews/status/${p.tweet_id}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">فتح على X</a>` : ""}
+          </div>
+          <div class="text-xs text-slate-100 line-clamp-2 leading-relaxed">${p.tweet || p.title}</div>
+          <div class="flex items-center gap-3 text-[10px] text-slate-400 pt-0.5">
+            <span>👁 ${formatNum(p.metrics.views)}</span>
+            <span>♥ ${formatNum(p.metrics.likes)}</span>
+            <span>🔁 ${formatNum(p.metrics.retweets)}</span>
+            <span>🔖 ${formatNum(p.metrics.bookmarks)}</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderFeedList() {
+      const container = document.getElementById("feed-list");
+      const q = (document.getElementById("feed-search").value || "").trim().toLowerCase();
+      const items = (state.recent_posts || []).filter(p => {
+        if (feedFilter !== "all" && (p.type || "news") !== feedFilter) return false;
+        if (q && !(p.title || "").toLowerCase().includes(q) && !(p.tweet || "").toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (!items.length) {
+        container.innerHTML = `<div class="text-center py-8 text-xs text-slate-400">لا توجد تغريدات مطابقة.</div>`;
+        return;
+      }
+
+      container.innerHTML = items.map(p => {
+        const m = p.metrics || {};
+        const isAmv = p.type === "amv";
+        const xUrl = p.tweet_id ? `https://x.com/OutakoNews/status/${p.tweet_id}` : "";
+        return `
+          <div class="p-4 rounded-xl bg-slate-900/75 border border-white/10 space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded font-bold ${isAmv ? "bg-cyan-500/20 text-cyan-300" : "bg-rose-500/20 text-rose-300"}">${isAmv ? "AMV" : "خبر"}</span>
+                <span class="font-semibold text-slate-300">${p.source || p.channel || ""}</span>
+                <span class="text-slate-500">${formatTime(p.posted_at || p.date)}</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                ${xUrl ? `<a href="${xUrl}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">التغريدة على X</a>` : ""}
+                ${p.url ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">المصدر</a>` : ""}
+              </div>
+            </div>
+            <div class="text-xs sm:text-sm text-slate-100 whitespace-pre-line leading-relaxed">${p.tweet || p.title}</div>
+            ${m.views !== undefined ? `
+              <div class="flex flex-wrap items-center gap-4 pt-1 border-t border-white/5 text-[11px] text-slate-300">
+                <span>المشاهدات: <strong>${formatNum(m.views)}</strong></span>
+                <span>إعجاب: <strong>${formatNum(m.likes)}</strong></span>
+                <span>رتويت: <strong>${formatNum(m.retweets)}</strong></span>
+                <span>ردود: <strong>${formatNum(m.replies)}</strong></span>
+                <span>حفظ: <strong>${formatNum(m.bookmarks)}</strong></span>
+                <span class="text-emerald-300 font-bold">${m.engagement_rate || 0}%</span>
+              </div>
+            ` : `<div class="text-[10px] text-slate-500">بانتظار تحديث أرقام التفاعل في الدورة القادمة</div>`}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderQueueList() {
+      const container = document.getElementById("queue-list");
+      const sourceFilter = document.getElementById("queue-source-filter").value;
+      const priorityOnly = document.getElementById("queue-priority-only").checked;
+      const items = (state.queue_preview || []).filter(item => {
+        if (sourceFilter !== "all" && item.source !== sourceFilter) return false;
+        if (priorityOnly && !item.is_boosted && !item.is_trending) return false;
+        return true;
+      });
+      if (!items.length) {
+        container.innerHTML = `<div class="text-center py-6 text-xs text-slate-400">لا توجد أخبار منتظرة حالياً.</div>`;
+        return;
+      }
+      container.innerHTML = items.map((item, idx) => `
+        <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-900/75 border ${idx === 0 ? "border-cyan-500/40" : "border-white/10"}">
+          <div class="space-y-1 min-w-0 flex-1">
+            <div class="flex flex-wrap items-center gap-1.5 text-[10px]">
+              <span class="font-extrabold px-1.5 py-0.5 rounded bg-rose-600/20 text-rose-300">#${idx + 1}</span>
+              <span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">${item.source}</span>
+              ${item.is_trending ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 font-bold">تريند</span>` : ""}
+              ${item.is_boosted ? `<span class="px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 font-bold">أولوية</span>` : ""}
+              <span class="text-slate-500">قبل ${item.age_minutes}د</span>
+            </div>
+            <div class="text-xs font-bold text-white truncate" dir="auto">${item.title}</div>
+          </div>
+          <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-slate-700 text-cyan-300 flex-shrink-0">المصدر</a>
+        </div>
+      `).join("");
+    }
+
+    function renderTrendingGrid() {
+      const grid = document.getElementById("trending-grid");
+      const q = (document.getElementById("trend-search").value || "").trim().toLowerCase();
+      const boosts = (state.config.boost_keywords || []).map(k => k.toLowerCase());
+      const items = (state.trending_anime || []).filter(item => !q || item.title.toLowerCase().includes(q));
+      if (!items.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-6 text-xs text-slate-400">لا توجد نتائج.</div>`;
+        return;
+      }
+      grid.innerHTML = items.map((item, idx) => {
+        const isBoosted = boosts.includes(item.title.toLowerCase());
+        return `
+          <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-900/75 border border-white/10">
+            ${item.cover ? `<img src="${item.cover}" alt="" class="w-11 h-14 object-cover rounded-lg flex-shrink-0" loading="lazy" />` : `<div class="w-11 h-14 rounded-lg bg-slate-800 flex items-center justify-center text-xs font-bold">#${idx + 1}</div>`}
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-bold text-white truncate" dir="ltr">${item.title}</div>
+              <div class="text-[10px] text-amber-300 mb-1.5">${item.score ? `★ ${item.score}%` : ""}</div>
+              <button type="button" data-boost-title="${item.title.replace(/"/g, '&quot;')}" class="btn-toggle-trend-boost px-2 py-0.5 rounded-md text-[10px] font-bold transition ${isBoosted ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40" : "bg-slate-800 hover:bg-cyan-600 text-slate-200"}">
+                ${isBoosted ? "بالأولوية ✓" : "+ أولوية"}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll(".btn-toggle-trend-boost").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const title = btn.getAttribute("data-boost-title");
+          const list = state.config.boost_keywords || [];
+          const idx = list.findIndex(k => k.toLowerCase() === title.toLowerCase());
+          if (idx >= 0) list.splice(idx, 1); else list.unshift(title);
+          state.config.boost_keywords = list;
+          markDirty();
+          renderTrendingGrid();
+          renderConfigPanel();
+        });
+      });
+    }
+
+    function renderConfigPanel() {
+      const cfg = state.config;
+      document.querySelectorAll(".style-card").forEach(card => {
+        card.setAttribute("data-selected", String(card.dataset.style === cfg.tweet_style));
+      });
+      document.getElementById("cfg-max-tweets").value = cfg.max_tweets_per_day || 7;
+      document.getElementById("cfg-max-tweets-val").textContent = cfg.max_tweets_per_day || 7;
+      document.getElementById("cfg-max-clips").value = cfg.max_clips_per_day || 12;
+      document.getElementById("cfg-max-clips-val").textContent = cfg.max_clips_per_day || 12;
+      document.getElementById("cfg-window").value = cfg.queue_window_hours || 72;
+      document.getElementById("cfg-window-val").textContent = cfg.queue_window_hours || 72;
+      document.getElementById("cfg-trailer-mode").value = cfg.trailer_reply_mode || "priority_only";
+      document.getElementById("cfg-anilist").checked = Boolean(cfg.enable_anilist_trends);
+      document.getElementById("cfg-quiet").checked = Boolean(cfg.quiet_hours_enabled);
+      document.getElementById("cfg-auto-opt").checked = cfg.auto_optimize_enabled !== false;
+      document.getElementById("tweet-preview-box").textContent = STYLE_SAMPLES[cfg.tweet_style] || STYLE_SAMPLES.viral_hook;
+
+      const optLog = document.getElementById("opt-log-list");
+      const logs = cfg.optimization_log || [];
+      optLog.innerHTML = logs.length
+        ? logs.slice(0, 4).map(l => `<div class="p-2 rounded-lg bg-slate-900/70 border border-white/5"><span class="text-slate-400">${l.date}:</span> ${l.summary}</div>`).join("")
+        : `<div class="text-slate-500">سيبدأ التحسين الذاتي تلقائياً بعد جمع بيانات تفاعل كافية.</div>`;
+
+      const boostBox = document.getElementById("boost-tags");
+      boostBox.innerHTML = (cfg.boost_keywords || []).map((kw, i) => `
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-cyan-500/15 text-cyan-200 border border-cyan-500/30">
+          <span dir="ltr">${kw}</span>
+          <button type="button" data-remove-boost="${i}" class="hover:text-rose-400">×</button>
+        </span>
+      `).join("") || `<span class="text-xs text-slate-500">لا توجد كلمات.</span>`;
+      boostBox.querySelectorAll("[data-remove-boost]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.config.boost_keywords.splice(Number(btn.dataset.removeBoost), 1);
+          markDirty();
+          renderConfigPanel();
+          renderTrendingGrid();
+        });
+      });
+
+      const exclBox = document.getElementById("exclude-tags");
+      exclBox.innerHTML = (cfg.extra_exclude_keywords || []).map((kw, i) => `
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-rose-500/15 text-rose-200 border border-rose-500/30">
+          <span>${kw}</span>
+          <button type="button" data-remove-exclude="${i}" class="hover:text-white">×</button>
+        </span>
+      `).join("") || `<span class="text-xs text-slate-500">لا توجد كلمات إضافية.</span>`;
+      exclBox.querySelectorAll("[data-remove-exclude]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.config.extra_exclude_keywords.splice(Number(btn.dataset.removeExclude), 1);
+          markDirty();
+          renderConfigPanel();
+        });
+      });
+    }
+
+    function renderAll() {
+      renderPulse();
+      renderFeedList();
+      renderQueueList();
+      renderTrendingGrid();
+      renderConfigPanel();
+      document.getElementById("gh-btn-label").textContent = ghConn.token ? `متصل` : "ربط GitHub";
+      if (typeof lucide !== "undefined") lucide.createIcons();
+    }
+
+    async function saveConfigToGitHub() {
+      if (!ghConn.token) {
+        openGhModal();
+        showToast("اربط GitHub بالتوكن أولاً للحفظ المباشر", "info");
+        return;
+      }
+      const apiUrl = `https://api.github.com/repos/${ghConn.owner}/${ghConn.repo}/contents/bot_config.json`;
+      const headers = {
+        "Authorization": `Bearer ${ghConn.token}`,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      };
+      try {
+        let sha;
+        const getResp = await fetch(apiUrl, { headers });
+        if (getResp.ok) sha = (await getResp.json()).sha;
+        const contentStr = JSON.stringify(state.config, null, 2) + "\n";
+        const contentB64 = btoa(unescape(encodeURIComponent(contentStr)));
+        const putResp = await fetch(apiUrl, {
+          method: "PUT",
+          headers,
+          body: JSON.stringify({ message: "chore: update bot_config.json via Portal v2", content: contentB64, sha })
+        });
+        if (!putResp.ok) throw new Error(`HTTP ${putResp.status}`);
+        clearDirty();
+        showToast("تم حفظ الإعدادات في GitHub بنجاح!", "success");
+      } catch (err) {
+        showToast(`فشل الحفظ (${err.message})`, "error");
+      }
+    }
+
+    async function triggerBotRun() {
+      if (!ghConn.token) { openGhModal(); return; }
+      const url = `https://api.github.com/repos/${ghConn.owner}/${ghConn.repo}/actions/workflows/daily_anime_tweet.yml/dispatches`;
+      try {
+        const resp = await fetch(url, {
+          method: "POST",
+          headers: { "Authorization": `Bearer ${ghConn.token}`, "Accept": "application/vnd.github+json", "Content-Type": "application/json" },
+          body: JSON.stringify({ ref: "main" })
+        });
+        if (!resp.ok && resp.status !== 204) throw new Error(`HTTP ${resp.status}`);
+        showToast("تم تشغيل بوت الأخبار على GitHub Actions!", "success");
+        setTimeout(fetchLatestActionStatus, 4000);
+      } catch (err) {
+        showToast(`تعذر التشغيل (${err.message})`, "error");
+      }
+    }
+
+    function openGhModal() {
+      document.getElementById("gh-owner").value = ghConn.owner || "naeif91";
+      document.getElementById("gh-repo").value = ghConn.repo || "outako-news-bot";
+      document.getElementById("gh-token").value = ghConn.token || "";
+      document.getElementById("gh-modal").classList.replace("hidden", "flex");
+    }
+    function closeGhModal() {
+      document.getElementById("gh-modal").classList.replace("flex", "hidden");
+    }
+
+    function switchTab(target) {
+      document.querySelectorAll(".nav-btn, .mobile-nav-btn").forEach(b => {
+        b.setAttribute("data-active", String(b.dataset.tab === target));
+      });
+      ["pulse", "feed", "control"].forEach(id => {
+        document.getElementById("panel-" + id).classList.toggle("hidden", id !== target);
+      });
+      if (target === "pulse") renderEngagementChart();
+    }
+
+    function initEvents() {
+      document.querySelectorAll(".nav-btn, .mobile-nav-btn").forEach(btn => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+      });
+
+      document.querySelectorAll("[data-top-filter]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          topFilter = btn.dataset.topFilter;
+          document.querySelectorAll("[data-top-filter]").forEach(b => b.setAttribute("data-active", String(b === btn)));
+          renderTopPosts();
+        });
+      });
+
+      document.querySelectorAll("[data-feed-filter]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          feedFilter = btn.dataset.feedFilter;
+          document.querySelectorAll("[data-feed-filter]").forEach(b => b.setAttribute("data-active", String(b === btn)));
+          renderFeedList();
+        });
+      });
+
+      document.getElementById("feed-search").addEventListener("input", renderFeedList);
+      document.getElementById("queue-source-filter").addEventListener("change", renderQueueList);
+      document.getElementById("queue-priority-only").addEventListener("change", renderQueueList);
+      document.getElementById("trend-search").addEventListener("input", renderTrendingGrid);
+
+      document.querySelectorAll(".style-card").forEach(card => {
+        card.addEventListener("click", () => {
+          state.config.tweet_style = card.dataset.style;
+          markDirty();
+          renderConfigPanel();
+        });
+      });
+
+      document.getElementById("cfg-max-tweets").addEventListener("input", e => {
+        state.config.max_tweets_per_day = Number(e.target.value);
+        document.getElementById("cfg-max-tweets-val").textContent = e.target.value;
+        markDirty();
+      });
+      document.getElementById("cfg-max-clips").addEventListener("input", e => {
+        state.config.max_clips_per_day = Number(e.target.value);
+        document.getElementById("cfg-max-clips-val").textContent = e.target.value;
+        markDirty();
+      });
+      document.getElementById("cfg-window").addEventListener("input", e => {
+        state.config.queue_window_hours = Number(e.target.value);
+        document.getElementById("cfg-window-val").textContent = e.target.value;
+        markDirty();
+      });
+      document.getElementById("cfg-trailer-mode").addEventListener("change", e => {
+        state.config.trailer_reply_mode = e.target.value;
+        markDirty();
+      });
+      document.getElementById("cfg-anilist").addEventListener("change", e => {
+        state.config.enable_anilist_trends = e.target.checked;
+        markDirty();
+      });
+      document.getElementById("cfg-quiet").addEventListener("change", e => {
+        state.config.quiet_hours_enabled = e.target.checked;
+        markDirty();
+      });
+      document.getElementById("cfg-auto-opt").addEventListener("change", e => {
+        state.config.auto_optimize_enabled = e.target.checked;
+        markDirty();
+      });
+
+      document.getElementById("btn-add-boost").addEventListener("click", () => {
+        const input = document.getElementById("input-boost");
+        const val = input.value.trim();
+        if (!val) return;
+        if (!state.config.boost_keywords.some(k => k.toLowerCase() === val.toLowerCase())) {
+          state.config.boost_keywords.unshift(val);
+          markDirty();
+        }
+        input.value = "";
+        renderConfigPanel();
+        renderTrendingGrid();
+      });
+
+      document.getElementById("btn-add-exclude").addEventListener("click", () => {
+        const input = document.getElementById("input-exclude");
+        const val = input.value.trim();
+        if (!val) return;
+        if (!state.config.extra_exclude_keywords.some(k => k.toLowerCase() === val.toLowerCase())) {
+          state.config.extra_exclude_keywords.unshift(val);
+          markDirty();
+        }
+        input.value = "";
+        renderConfigPanel();
+      });
+
+      document.getElementById("btn-refresh-trends").addEventListener("click", () => fetchLiveAniListTrends(false));
+      document.getElementById("btn-run-bot").addEventListener("click", triggerBotRun);
+      document.getElementById("btn-save-github").addEventListener("click", saveConfigToGitHub);
+      document.getElementById("btn-sticky-save").addEventListener("click", saveConfigToGitHub);
+
+      document.getElementById("btn-copy-json").addEventListener("click", () => {
+        navigator.clipboard?.writeText(JSON.stringify(state.config, null, 2));
+        showToast("تم نسخ الإعدادات", "success");
+      });
+      document.getElementById("btn-download-json").addEventListener("click", () => {
+        const blob = new Blob([JSON.stringify(state.config, null, 2) + "\n"], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "bot_config.json";
+        a.click();
+      });
+
+      document.getElementById("btn-open-gh").addEventListener("click", openGhModal);
+      document.getElementById("btn-close-gh").addEventListener("click", closeGhModal);
+      document.getElementById("btn-save-gh-conn").addEventListener("click", () => {
+        ghConn = {
+          owner: document.getElementById("gh-owner").value.trim() || "naeif91",
+          repo: document.getElementById("gh-repo").value.trim() || "outako-news-bot",
+          token: document.getElementById("gh-token").value.trim()
+        };
+        safeStorageSet("outako_gh_conn", ghConn);
+        closeGhModal();
+        renderAll();
+        fetchLatestActionStatus();
+        showToast("تم حفظ الربط محلياً", "success");
+      });
+      document.getElementById("btn-clear-gh").addEventListener("click", () => {
+        ghConn = { owner: "naeif91", repo: "outako-news-bot", token: "" };
+        safeStorageSet("outako_gh_conn", ghConn);
+        closeGhModal();
+        renderAll();
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      ghConn = safeStorageGet("outako_gh_conn", ghConn);
+      initEvents();
+      loadPortalData();
+    });
+  </script>
+</body>
+</html>
