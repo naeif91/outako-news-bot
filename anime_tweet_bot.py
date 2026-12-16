@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Live Japanese & Global Anime News Bot for X (Twitter) — Trends & Portal Edition.
+Live Japanese & Global Anime News Bot for X (Twitter) — v2 Analytics & Self-Optimization Edition.
 
 Sources:
   1. Comic Natalie (Japanese)
@@ -9,19 +9,14 @@ Sources:
   4. Anime News Network (News)
   + Live AniList Trending Anime Radar (GraphQL API)
 
-Behavior:
-  - Reads growth & priority settings from bot_config.json (managed via GitHub Pages Portal).
-  - Pulls live trending anime from AniList to automatically prioritize viral/trending franchises.
-  - Collects all unposted anime news from the last QUEUE_WINDOW_HOURS across all 4 sources.
-  - Ranks unposted candidates using Gemini strictly by priority:
-      0) Boosted keywords from bot_config.json & live AniList Trending anime
-      1) High-rated / major popular anime (MAL top & major franchises)
-      2) Renowned high-rated animation studios (MAPPA, ufotable, Madhouse, KyoAni, Wit, etc.)
-      3) Other genuine anime announcements (preferring fresher items on ties)
-  - Filters out NSFW/hentai/ecchi, merch/goods, photobooks, live-action, and video games,
-    and avoids duplicate coverage of the same story across different sources.
-  - Publishes the #1 selected item with its official image via X API v2 (OAuth 2.0).
-  - Exports live dashboard data to docs/data.json for the GitHub Pages Portal.
+v2 Upgrades:
+  - Saves tweet_id & posted_at into posted_urls.json.
+  - Batch-fetches X public_metrics (GET /2/tweets?ids=...) once every ~6h for recent News + AMV tweets (<8 days old)
+    with minimal Pay-Per-Use cost.
+  - Respects Riyadh quiet hours & minimum gap between tweets (overridden for boosted/trending breaking news).
+  - Supports smart trailer reply mode ('priority_only' / 'all' / 'off') to save link-reply credits.
+  - Runs a safe weekly self-optimization pass (every 7 days) updating style weights & AMV duration preference.
+  - Merges News + AMV clips + analytics into docs/data.json for the v2 GitHub Pages Portal.
 """
 
 from __future__ import annotations
@@ -33,8 +28,10 @@ import io
 import json
 import mimetypes
 import os
+import random
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -53,9 +50,9 @@ RSS_FEEDS = [
 ]
 
 ANILIST_GRAPHQL_URL = "https://graphql.anilist.co"
+RIYADH_TZ = timezone(timedelta(hours=3))
 
 ANIME_KEYWORDS = (
-    # Japanese
     "アニメ",
     "TVアニメ",
     "劇場版",
@@ -70,7 +67,6 @@ ANIME_KEYWORDS = (
     "第3期",
     "第4期",
     "最終章",
-    # English (MAL / ANN)
     "anime",
     "season",
     "trailer",
@@ -88,9 +84,7 @@ ANIME_KEYWORDS = (
     "streams",
 )
 
-# Checked on RSS title + summary only (never full page footer)
 EXCLUDE_KEYWORDS = (
-    # Japanese merch, shops, photobooks, stage plays
     "グッズ",
     "ポップアップ",
     "POPUP",
@@ -124,7 +118,6 @@ EXCLUDE_KEYWORDS = (
     "コンサート",
     "トークイベント",
     "握手会",
-    # English non-anime promos, games, live-action, merch
     "live-action",
     "stage play",
     "musical",
@@ -145,7 +138,6 @@ EXCLUDE_KEYWORDS = (
     "english dub cast",
 )
 
-# Strict NSFW / Hentai / 18+ keywords checked on both RSS and article body
 NSFW_KEYWORDS = (
     "R18",
     "R-18",
@@ -181,17 +173,30 @@ REQUEST_HEADERS = {
 
 BASE_DIR = Path(__file__).resolve().parent
 POSTED_FILE = BASE_DIR / "posted_urls.json"
+POSTED_CLIPS_FILE = BASE_DIR / "posted_clips.json"
 CONFIG_FILE = BASE_DIR / "bot_config.json"
 PORTAL_DATA_FILE = BASE_DIR / "docs" / "data.json"
 NEW_REFRESH_TOKEN_FILE = BASE_DIR / ".new_refresh_token"
 MAX_STORED_ITEMS = 400
-MAX_IMAGE_BYTES = 4_800_000  # Safely under X's 5 MB image cap
+MAX_IMAGE_BYTES = 4_800_000
 
 DEFAULT_CONFIG: dict[str, Any] = {
-    "max_tweets_per_day": int(os.environ.get("MAX_TWEETS_PER_DAY", "15")),
+    "max_tweets_per_day": int(os.environ.get("MAX_TWEETS_PER_DAY", "7")),
+    "max_clips_per_day": int(os.environ.get("MAX_CLIPS_PER_DAY", "12")),
     "queue_window_hours": int(os.environ.get("QUEUE_WINDOW_HOURS", "72")),
     "tweet_style": "viral_hook",
+    "style_weights": {"viral_hook": 60, "clean_breaking": 40},
     "enable_anilist_trends": True,
+    "quiet_hours_enabled": False,
+    "quiet_hours_start_riyadh": 2,
+    "quiet_hours_end_riyadh": 10,
+    "min_news_gap_minutes": 45,
+    "min_gap_minutes_between_bots": 20,
+    "trailer_reply_mode": "priority_only",
+    "auto_optimize_enabled": True,
+    "last_auto_optimize_at": "",
+    "amv_preferred_duration_range": [12, 75],
+    "optimization_log": [],
     "boost_keywords": [
         "One Piece",
         "Jujutsu Kaisen",
@@ -205,7 +210,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "Attack on Titan",
     ],
     "extra_exclude_keywords": [],
-    "custom_hashtags": ["#انمي", "#اخبار_الانمي"],
+    "custom_hashtags": [],
 }
 
 YOUTUBE_ID_RE = re.compile(
@@ -217,61 +222,78 @@ MIXED_WORD_RE = re.compile(r"[\u0600-\u06FF][A-Za-z]|[A-Za-z][\u0600-\u06FF]")
 
 def load_bot_config() -> dict[str, Any]:
     """Load growth/priority settings from bot_config.json with safe defaults."""
-    cfg = dict(DEFAULT_CONFIG)
+    cfg = json.loads(json.dumps(DEFAULT_CONFIG))
     if not CONFIG_FILE.exists():
         return cfg
     try:
         raw = json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
         if isinstance(raw, dict):
-            for key in (
-                "max_tweets_per_day",
-                "queue_window_hours",
-                "tweet_style",
-                "enable_anilist_trends",
-                "boost_keywords",
-                "extra_exclude_keywords",
-                "custom_hashtags",
-            ):
+            for key in DEFAULT_CONFIG:
                 if key in raw and raw[key] is not None:
                     cfg[key] = raw[key]
     except (json.JSONDecodeError, OSError):
         pass
-    cfg["max_tweets_per_day"] = max(1, min(50, int(cfg.get("max_tweets_per_day", 15))))
+    cfg["max_tweets_per_day"] = max(1, min(50, int(cfg.get("max_tweets_per_day", 7))))
+    cfg["max_clips_per_day"] = max(1, min(24, int(cfg.get("max_clips_per_day", 12))))
     cfg["queue_window_hours"] = max(6, min(168, int(cfg.get("queue_window_hours", 72))))
     return cfg
 
 
-def load_posted_history() -> list[dict[str, str]]:
+def save_bot_config(cfg: dict[str, Any]) -> None:
+    CONFIG_FILE.write_text(
+        json.dumps(cfg, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+
+def load_posted_history() -> list[dict[str, Any]]:
     if not POSTED_FILE.exists():
         return []
     try:
         data = json.loads(POSTED_FILE.read_text(encoding="utf-8"))
         if not isinstance(data, list):
             return []
-        normalized: list[dict[str, str]] = []
+        normalized: list[dict[str, Any]] = []
         for entry in data:
             if isinstance(entry, str):
                 normalized.append({"url": entry, "date": "", "title": "", "source": "", "tweet": "", "image_hash": ""})
             elif isinstance(entry, dict) and entry.get("url"):
-                normalized.append(
-                    {
-                        "url": str(entry["url"]),
-                        "date": str(entry.get("date", "")),
-                        "title": str(entry.get("title", "")),
-                        "source": str(entry.get("source", "")),
-                        "tweet": str(entry.get("tweet", "")),
-                        "image_hash": str(entry.get("image_hash", "")),
-                    }
-                )
+                item = dict(entry)
+                item.setdefault("date", "")
+                item.setdefault("title", "")
+                item.setdefault("source", "")
+                item.setdefault("tweet", "")
+                item.setdefault("image_hash", "")
+                item.setdefault("type", "news")
+                normalized.append(item)
         return normalized
     except (json.JSONDecodeError, OSError):
         return []
 
 
-def save_posted_history(history: list[dict[str, str]]) -> None:
+def save_posted_history(history: list[dict[str, Any]]) -> None:
     trimmed = history[-MAX_STORED_ITEMS:]
     POSTED_FILE.write_text(
         json.dumps(trimmed, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+
+def load_posted_clips() -> list[dict[str, Any]]:
+    if not POSTED_CLIPS_FILE.exists():
+        return []
+    try:
+        data = json.loads(POSTED_CLIPS_FILE.read_text(encoding="utf-8"))
+        if isinstance(data, list):
+            return [x for x in data if isinstance(x, dict)]
+    except (json.JSONDecodeError, OSError):
+        pass
+    return []
+
+
+def save_posted_clips(clips: list[dict[str, Any]]) -> None:
+    POSTED_CLIPS_FILE.write_text(
+        json.dumps(clips[-300:], ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
@@ -333,7 +355,6 @@ def fetch_anilist_trending(limit: int = 16) -> list[dict[str, Any]]:
 
 
 def parse_entry_timestamp(entry: Any) -> datetime:
-    """Extract publication timestamp in UTC, defaulting to now if unavailable."""
     for attr in ("published_parsed", "updated_parsed"):
         parsed = getattr(entry, attr, None)
         if parsed:
@@ -345,7 +366,6 @@ def parse_entry_timestamp(entry: Any) -> datetime:
 
 
 def extract_youtube_url(soup: BeautifulSoup) -> str | None:
-    """Extract the first official YouTube PV/trailer URL embedded or linked in the article."""
     for iframe in soup.find_all("iframe", src=True):
         match = YOUTUBE_ID_RE.search(str(iframe["src"]))
         if match:
@@ -360,7 +380,6 @@ def extract_youtube_url(soup: BeautifulSoup) -> str | None:
 
 
 def fetch_article_details(url: str) -> tuple[str, str | None, str | None]:
-    """Fetch article body snippet, primary og:image URL, and optional YouTube trailer URL."""
     resp = requests.get(url, headers=REQUEST_HEADERS, timeout=20)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -406,7 +425,6 @@ def collect_candidate_queue(
     config: dict[str, Any],
     trending_anime: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
-    """Collect all unposted anime news from the last queue_window_hours across all feeds."""
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=int(config["queue_window_hours"]))
     candidates: list[dict[str, Any]] = []
@@ -467,12 +485,41 @@ def collect_candidate_queue(
                 }
             )
 
-    # Sort trend/boosted items and freshest first before sending top candidates to AI ranker
     candidates.sort(
         key=lambda item: (item["is_boosted"] or item["is_trending"], item["published_at"]),
         reverse=True,
     )
     return candidates
+
+
+def call_gemini_with_retry(client: genai.Client, model_name: str, prompt: str, attempts: int = 3) -> str:
+    models_to_try = [model_name]
+    for fb in ("gemini-2.5-flash", "gemini-2.5-flash-lite"):
+        if fb not in models_to_try:
+            models_to_try.append(fb)
+    delays = (5, 12, 20)
+    last_exc: Exception | None = None
+    for m_idx, active_model in enumerate(models_to_try):
+        for idx in range(attempts):
+            try:
+                response = client.models.generate_content(model=active_model, contents=prompt)
+                return (response.text or "").strip()
+            except Exception as exc:
+                last_exc = exc
+                msg = str(exc)
+                if any(code_str in msg for code_str in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
+                    if idx < attempts - 1:
+                        wait_s = delays[min(idx, len(delays) - 1)]
+                        print(f"Gemini temporary overload ({active_model}). Retrying in {wait_s}s...")
+                        time.sleep(wait_s)
+                        continue
+                    if m_idx < len(models_to_try) - 1:
+                        print(f"Switching Gemini fallback -> {models_to_try[m_idx + 1]}...")
+                        break
+                raise
+    if last_exc:
+        raise last_exc
+    return ""
 
 
 def rank_candidates_by_priority(
@@ -481,13 +528,6 @@ def rank_candidates_by_priority(
     config: dict[str, Any],
     trending_anime: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
-    """
-    Use Gemini to rank candidate news strictly by:
-      0) Boosted keywords from bot_config.json & live AniList Trending anime
-      1) High-rated / major popular anime
-      2) Renowned high-rated animation studios
-      3) Other genuine anime news (fresher preferred on ties)
-    """
     if not candidates:
         return []
 
@@ -525,6 +565,7 @@ def rank_candidates_by_priority(
 **استبعد تماماً (لا تضع رقمه في القائمة):**
 - أي محتوى للبالغين أو هنتاي (Hentai) أو إيتشي (Ecchi) أو R18 أو جرافيا/ملابس سباحة.
 - البضائع والمجسمات والمتاجر والمقاهي وألبومات الصور والمسرحيات وألعاب الفيديو وأفلام التمثيل الحي (Live-Action).
+- الأخبار الثانوية الضعيفة التي لا تجذب الجمهور العربي (مثل إضافة مؤدي صوت لشخصية فرعية في عمل غير معروف، أو تعديل بسيط في جدول البث المحلي الياباني).
 - أي خبر يغطي **نفس الأنمي ونفس الحدث** لأحد الأخبار المنشورة مؤخراً أدناه، **حتى لو اختلف الاسم بين الياباني والروماجي والإنجليزي** (مثلاً `ふつうの軽音部` و `Futsuu no Keionbu` و `Girl Meets Rock!` هي كلها نفس الأنمي بالضبط).
 
 - **ممنوع تكرار نفس الأنمي داخل القائمة المرشحة نفسها:** إذا وُجد خبران أو أكثر يغطيان نفس العمل ونفس الحدث (حتى لو اختلف العنوان بين الإنجليزية والروماجي واليابانية)، أدرج رقماً **واحداً فقط** في `ranked_ids` واستبعد الباقي.
@@ -540,8 +581,7 @@ def rank_candidates_by_priority(
 """
 
     try:
-        response = client.models.generate_content(model=model_name, contents=prompt)
-        raw_text = (response.text or "").strip()
+        raw_text = call_gemini_with_retry(client, model_name, prompt)
         match = re.search(r"\{.*\}", raw_text, re.DOTALL)
         if match:
             parsed = json.loads(match.group(0))
@@ -562,7 +602,6 @@ def rank_candidates_by_priority(
 
 
 def compute_image_dhash(image_bytes: bytes, hash_size: int = 8) -> str:
-    """Compute a 64-bit perceptual difference hash (dHash) using Pillow to catch duplicate posters across sites."""
     with Image.open(io.BytesIO(image_bytes)) as img:
         gray = img.convert("L").resize((hash_size + 1, hash_size), Image.Resampling.LANCZOS)
         pixels = list(gray.getdata())
@@ -575,7 +614,6 @@ def compute_image_dhash(image_bytes: bytes, hash_size: int = 8) -> str:
 
 
 def is_similar_image_hash(new_hash: str, existing_hashes: list[str], max_distance: int = 10) -> bool:
-    """Return True if new_hash visually matches any previously posted image hash."""
     if not new_hash:
         return False
     try:
@@ -595,7 +633,6 @@ def is_similar_image_hash(new_hash: str, existing_hashes: list[str], max_distanc
 
 
 def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
-    """Download image and ensure it is a valid JPEG/PNG under X's size limit."""
     resp = requests.get(image_url, headers=REQUEST_HEADERS, timeout=25)
     resp.raise_for_status()
     raw = resp.content
@@ -613,21 +650,28 @@ def download_and_prepare_image(image_url: str) -> tuple[bytes, str]:
         return raw, mime
 
 
+def pick_tweet_style(config: dict[str, Any]) -> str:
+    """Pick style from config or weighted A/B split if auto-optimize is active."""
+    base_style = str(config.get("tweet_style", "viral_hook"))
+    if base_style == "auto_ab":
+        weights = config.get("style_weights") or {"viral_hook": 60, "clean_breaking": 40}
+        vh = max(15, int(weights.get("viral_hook", 60)))
+        cb = max(15, int(weights.get("clean_breaking", 40)))
+        return random.choices(["viral_hook", "clean_breaking"], weights=[vh, cb], k=1)[0]
+    return base_style
+
+
 def generate_brief_arabic_tweet(
     news_item: dict[str, Any],
     config: dict[str, Any],
     recent_posted_context: list[str] | None = None,
+    chosen_style: str | None = None,
 ) -> str | None:
-    """
-    Use Gemini API to validate safety/relevance and write an engaging, brief Arabic tweet.
-    Returns None if the news item is NSFW/hentai/ecchi or not genuine anime news.
-    """
     api_key = os.environ["GEMINI_API_KEY"]
     model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     client = genai.Client(api_key=api_key)
 
-    style = str(config.get("tweet_style", "viral_hook"))
-    base_hashtags = " و ".join(config.get("custom_hashtags") or ["#انمي", "#اخبار_الانمي"])
+    style = chosen_style or str(config.get("tweet_style", "viral_hook"))
 
     if style == "viral_hook":
         style_rule = (
@@ -643,106 +687,58 @@ def generate_brief_arabic_tweet(
             "- ادخل في الخبر مباشرة بأسلوب إخباري سريع ومختصر جداً (مثل: «رسمياً: ...» أو «الكشف عن ...»)."
         )
 
-    max_chars = 165 if news_item.get("youtube_url") else 210
-    prompt = f"""أنت محرر أخبار أنمي محترف على منصة إكس (تويتر).
+    max_chars = 220
+    prompt = f"""أنت محرر أخبار أنمي محترف على منصة إكس (تويتر) وتكتب بأسلوب بشري طبيعي وجذاب لرفع التفاعل والوصول.
 
 أولاً — الفحص الإلزامي قبل الكتابة:
 إذا كان الخبر التالي يتعلق بأي من الحالات التالية، أخرج كلمة `SKIP` فقط دون أي نص آخر:
 1. أي محتوى للبالغين أو هنتاي (Hentai) أو إيتشي (Ecchi) أو إيحاءات جنسية أو ملابس سباحة/جرافيا أو تصنيف R18.
 2. بضائع أو منتجات أو مجسمات أو متاجر أو مقاهي تعاونية أو ألعاب فيديو أو أفلام تمثيل حي (Live-Action).
 3. ألبومات صور لمؤدي الأصوات أو حفلات غنائية أو مسرحيات.
-4. إذا كان هذا الخبر مكرراً ويغطي **نفس الأنمي ونفس الإعلان** لأحد الأخبار المنشورة مؤخراً أدناه (حتى لو اختلف الاسم بين الياباني والروماجي والإنجليزي مثل `Futsuu no Keionbu` و `Girl Meets Rock!`).
+4. خبر ثانوي ضعيف جداً لا يهم الجمهور العربي (مثل إضافة شخصية فرعية بسيطة في أنمي غير مشهور).
+5. إذا كان هذا الخبر مكرراً ويغطي **نفس الأنمي ونفس الإعلان** لأحد الأخبار المنشورة مؤخراً أدناه (حتى لو اختلف الاسم بين الياباني والروماجي والإنجليزي مثل `Futsuu no Keionbu` و `Girl Meets Rock!`).
 
 الأخبار المنشورة مؤخراً (أخرج `SKIP` فوراً لو كان الخبر الحالي تكراراً لأي منها):
 {chr(10).join(f"- {x}" for x in (recent_posted_context or [])[-20:]) or "لا يوجد"}
 
-ثانياً — إذا كان خبر أنمي حقيقي وآمن (مسلسل أنمي، موسم جديد، فيلم أنمي، عرض تشويقي، ملصق رسمي، موعد عرض، طاقم عمل):
-اكتب تغريدة عربية واحدة **مختصرة ومباشرة** (بحد أقصى {max_chars} حرفاً شامل الهاشتاقات):
+ثانياً — إذا كان خبر أنمي قوي وآمن (مسلسل أنمي، موسم جديد، فيلم أنمي، عرض تشويقي، ملصق رسمي، موعد عرض، استوديو معروف):
+اكتب تغريدة عربية واحدة **نظيفة، مباشرة، وجذابة** (بحد أقصى {max_chars} حرفاً):
 {style_rule}
-- اكتب أسماء الأنميات والاستوديوهات والأشخاص بالإنجليزية بشكل صحيح وواضح (مثل `Overlord` أو `MAPPA`)، ولا تخلط حروفاً إنجليزية داخل كلمة عربية.
+- إذا كان للأنمي اسم عربي مشهور لدى الجمهور العربي (مثل «ون بيس»، «جوجوتسو كايسن»، «سولو ليفلينغ»، «فريرين»، «قاتل الشياطين»، «بليتش»)، اذكر اسمه العربي مع الإنجليزي بشكل طبيعي لرفع ظهوره في البحث العربي.
+- اكتب أسماء الأنميات والاستوديوهات بالإنجليزية بشكل صحيح وواضح (مثل `MAPPA` أو `Overlord`)، ولا تخلط حروفاً إنجليزية داخل كلمة عربية.
 - **ممنوع منعاً باتاً كتابة أي حرف ياباني (كانجي أو هيراغانا أو كاتاكانا)** في التغريدة.
-- في سطر جديد بنهاية التغريدة أضف **2 إلى 3 هاشتاقات فقط**: دائماً {base_hashtags} وهاشتاق ثالث باسم العمل بالإنجليزي بدون مسافات إن وُجد.
-- لا تضف روابط ولا إيموجي مبالغ فيه، وأخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح.
+- **لا تضف أي هاشتاقات (`#`) ولا روابط خارجية** داخل التغريدة الأساسية حتى لا تقلل خوارزمية إكس من وصولها (النص النظيف يحقق وصولاً أعلى بكثير).
+- لا تستخدم إيموجي مبالغ فيه، وأخرج نص التغريدة النهائي فقط دون علامات تنصيص أو شرح.
 
 المصدر: {news_item["source"]}
 العنوان: {news_item["title"]}
 التفاصيل: {news_item["summary"]} {news_item.get("body", "")[:700]}
 """
 
-    response = client.models.generate_content(model=model_name, contents=prompt)
-    tweet = (response.text or "").strip().strip('"').strip("'")
+    raw_tweet = call_gemini_with_retry(client, model_name, prompt)
+    tweet = raw_tweet.strip().strip('"').strip("'")
 
     if not tweet or tweet.upper().startswith("SKIP"):
         return None
 
+    tweet = re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", tweet).strip()
+
     if JAPANESE_CHAR_RE.search(tweet) or MIXED_WORD_RE.search(tweet):
         clean_prompt = (
             "أعد كتابة التغريدة التالية بتصحيح أي خطأ إملائي وإزالة أي أحرف يابانية أو تداخل حروف إنجليزية داخل كلمات عربية، "
-            "واكتب أسماء الأنميات والشخصيات بالإنجليزية الصحيحة مع الحفاظ على الاختصار والهاشتاقات. "
-            "أخرج التغريدة النهائية فقط:\n\n"
+            "وبدون أي هاشتاقات أو روابط. أخرج التغريدة النهائية فقط:\n\n"
             f"{tweet}"
         )
-        retry_resp = client.models.generate_content(model=model_name, contents=clean_prompt)
-        cleaned = (retry_resp.text or "").strip().strip('"').strip("'")
+        cleaned = call_gemini_with_retry(client, model_name, clean_prompt).strip().strip('"').strip("'")
         if cleaned and not cleaned.upper().startswith("SKIP"):
-            tweet = cleaned
-
-    youtube_url = news_item.get("youtube_url")
-    if youtube_url:
-        suffix = f"\n\nالعرض الرسمي: {youtube_url}"
-        if len(tweet) + len(suffix) <= 275:
-            tweet = f"{tweet}{suffix}"
+            tweet = re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", cleaned).strip()
 
     if len(tweet) > 275:
         tweet = tweet[:272].rstrip() + "..."
     return tweet
 
 
-def export_portal_data(
-    history: list[dict[str, str]],
-    config: dict[str, Any],
-    trending_anime: list[dict[str, Any]],
-    queue_items: list[dict[str, Any]],
-    today_utc: str,
-) -> None:
-    """Export live bot telemetry, trends, queue, and history to docs/data.json for GitHub Pages."""
-    PORTAL_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
-    today_tweets = sum(1 for item in history if item.get("date") == today_utc)
-    recent_posts = [item for item in history if item.get("date")][-30:][::-1]
-
-    queue_preview = []
-    for item in queue_items[:15]:
-        queue_preview.append(
-            {
-                "source": item.get("source", ""),
-                "title": item.get("title", ""),
-                "link": item.get("link", ""),
-                "age_minutes": item.get("age_minutes", 0),
-                "is_boosted": bool(item.get("is_boosted", False)),
-                "is_trending": bool(item.get("is_trending", False)),
-            }
-        )
-
-    payload = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "today_utc": today_utc,
-        "today_tweets": today_tweets,
-        "max_tweets_per_day": int(config["max_tweets_per_day"]),
-        "queue_count": len(queue_items),
-        "sources": [name for name, _ in RSS_FEEDS],
-        "trending_anime": trending_anime[:16],
-        "queue_preview": queue_preview,
-        "recent_posts": recent_posts,
-        "config": config,
-    }
-    PORTAL_DATA_FILE.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-
-
 def refresh_x_oauth2_tokens() -> str:
-    """Exchange X_REFRESH_TOKEN for a fresh OAuth 2.0 access token and save rotated refresh token."""
     client_id = os.environ["X_CLIENT_ID"]
     client_secret = os.environ["X_CLIENT_SECRET"]
     refresh_token = os.environ["X_REFRESH_TOKEN"]
@@ -772,8 +768,304 @@ def refresh_x_oauth2_tokens() -> str:
     return access_token
 
 
+def refresh_metrics_batch(
+    history: list[dict[str, Any]],
+    clips: list[dict[str, Any]],
+    access_token: str | None = None,
+) -> tuple[bool, str | None]:
+    """
+    Fetch X public_metrics for recent News + AMV tweets (< 8 days old) in ONE batch call.
+    Runs at most once every 6 hours to keep Pay-Per-Use costs negligible.
+    """
+    now = datetime.now(timezone.utc)
+    cutoff_age = now - timedelta(days=8)
+    stale_cutoff = now - timedelta(hours=6)
+
+    candidates: list[tuple[str, dict[str, Any]]] = []
+    for item in history + clips:
+        tid = str(item.get("tweet_id") or "").strip()
+        if not tid or not item.get("date"):
+            continue
+        posted_str = str(item.get("posted_at") or "")
+        if posted_str:
+            try:
+                p_dt = datetime.fromisoformat(posted_str.replace("Z", "+00:00"))
+                if p_dt < cutoff_age:
+                    continue
+            except ValueError:
+                pass
+        else:
+            try:
+                d_dt = datetime.strptime(str(item["date"]), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+                if d_dt < cutoff_age:
+                    continue
+            except ValueError:
+                continue
+
+        metrics = item.get("metrics") or {}
+        last_upd = str(metrics.get("updated_at") or "")
+        if last_upd:
+            try:
+                u_dt = datetime.fromisoformat(last_upd.replace("Z", "+00:00"))
+                if u_dt > stale_cutoff:
+                    continue
+            except ValueError:
+                pass
+
+        candidates.append((tid, item))
+
+    if not candidates:
+        return False, access_token
+
+    if not access_token:
+        try:
+            access_token = refresh_x_oauth2_tokens()
+        except Exception as exc:
+            print(f"Skipping X metrics batch (token refresh failed): {exc}")
+            return False, None
+
+    batch = candidates[-90:]
+    ids_param = ",".join(tid for tid, _ in batch)
+    try:
+        resp = requests.get(
+            "https://api.x.com/2/tweets",
+            headers={"Authorization": f"Bearer {access_token}"},
+            params={"ids": ids_param, "tweet.fields": "public_metrics,created_at"},
+            timeout=25,
+        )
+        if not resp.ok:
+            print(f"X metrics batch returned HTTP {resp.status_code}: {resp.text[:200]}")
+            return False, access_token
+
+        data_map = {str(t["id"]): t for t in resp.json().get("data", []) if t.get("id")}
+        now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        updated_any = False
+        for tid, item in batch:
+            t_obj = data_map.get(tid)
+            if not t_obj:
+                continue
+            pm = t_obj.get("public_metrics") or {}
+            views = int(pm.get("impression_count") or 0)
+            likes = int(pm.get("like_count") or 0)
+            rts = int(pm.get("retweet_count") or 0)
+            replies = int(pm.get("reply_count") or 0)
+            bookmarks = int(pm.get("bookmark_count") or 0)
+            quotes = int(pm.get("quote_count") or 0)
+            eng_total = likes + rts + replies + bookmarks + quotes
+            eng_rate = round((eng_total / views) * 100, 2) if views > 0 else 0.0
+            item["metrics"] = {
+                "views": views,
+                "likes": likes,
+                "retweets": rts,
+                "replies": replies,
+                "bookmarks": bookmarks,
+                "quotes": quotes,
+                "engagement_rate": eng_rate,
+                "updated_at": now_iso,
+            }
+            if not item.get("posted_at") and t_obj.get("created_at"):
+                item["posted_at"] = str(t_obj["created_at"])
+            updated_any = True
+
+        if updated_any:
+            print(f"Updated X engagement metrics for {len(data_map)} tweets in 1 batch call.")
+        return updated_any, access_token
+    except Exception as exc:
+        print(f"X metrics batch error: {exc}")
+        return False, access_token
+
+
+def maybe_run_weekly_self_optimization(
+    history: list[dict[str, Any]],
+    clips: list[dict[str, Any]],
+    config: dict[str, Any],
+) -> bool:
+    """Safely adjust style weights & AMV duration preference once every 7 days based on real metrics."""
+    if not config.get("auto_optimize_enabled", True):
+        return False
+
+    now = datetime.now(timezone.utc)
+    last_opt = str(config.get("last_auto_optimize_at") or "")
+    if last_opt:
+        try:
+            last_dt = datetime.fromisoformat(last_opt.replace("Z", "+00:00"))
+            if (now - last_dt).days < 7:
+                return False
+        except ValueError:
+            pass
+
+    def weighted_score(item: dict[str, Any]) -> float:
+        m = item.get("metrics") or {}
+        views = max(1, int(m.get("views") or 0))
+        return (
+            int(m.get("likes") or 0)
+            + int(m.get("retweets") or 0) * 2
+            + int(m.get("replies") or 0) * 2
+            + int(m.get("bookmarks") or 0) * 3
+        ) / views
+
+    scored_news = [
+        p for p in history[-60:]
+        if p.get("date") and (p.get("metrics") or {}).get("views", 0) >= 50 and p.get("style") in ("viral_hook", "clean_breaking")
+    ]
+    scored_amvs = [
+        c for c in clips[-60:]
+        if c.get("date") and (c.get("metrics") or {}).get("views", 0) >= 50 and c.get("duration")
+    ]
+
+    if len(scored_news) < 8 and len(scored_amvs) < 8:
+        return False
+
+    notes: list[str] = []
+    if len(scored_news) >= 8:
+        vh_scores = [weighted_score(p) for p in scored_news if p.get("style") == "viral_hook"]
+        cb_scores = [weighted_score(p) for p in scored_news if p.get("style") == "clean_breaking"]
+        if vh_scores and cb_scores:
+            vh_avg = sum(vh_scores) / len(vh_scores)
+            cb_avg = sum(cb_scores) / len(cb_scores)
+            if vh_avg > cb_avg * 1.15:
+                config["style_weights"] = {"viral_hook": 75, "clean_breaking": 25}
+                notes.append("رفع وزن أسلوب الهوك التفاعلي إلى 75%")
+            elif cb_avg > vh_avg * 1.15:
+                config["style_weights"] = {"viral_hook": 30, "clean_breaking": 70}
+                notes.append("رفع وزن أسلوب العاجل الرسمي إلى 70%")
+            else:
+                config["style_weights"] = {"viral_hook": 55, "clean_breaking": 45}
+                notes.append("أداء أساليب الأخبار متقارب (توزيع 55/45)")
+
+    if len(scored_amvs) >= 8:
+        short_scores = [weighted_score(c) for c in scored_amvs if float(c.get("duration") or 0) <= 50]
+        long_scores = [weighted_score(c) for c in scored_amvs if float(c.get("duration") or 0) > 50]
+        if short_scores and long_scores:
+            if (sum(short_scores) / len(short_scores)) >= (sum(long_scores) / len(long_scores)):
+                config["amv_preferred_duration_range"] = [12, 55]
+                notes.append("تفضيل مقاطع AMV القصيرة (12–55 ثانية)")
+            else:
+                config["amv_preferred_duration_range"] = [45, 110]
+                notes.append("تفضيل مقاطع AMV المتوسطة/الطويلة (45–110 ثانية)")
+
+    config["last_auto_optimize_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    if notes:
+        log = list(config.get("optimization_log") or [])
+        log.insert(0, {"date": now.strftime("%Y-%m-%d"), "summary": " • ".join(notes)})
+        config["optimization_log"] = log[:10]
+    save_bot_config(config)
+    print(f"Weekly self-optimization completed: {notes}")
+    return True
+
+
+def export_portal_data(
+    history: list[dict[str, Any]],
+    clips: list[dict[str, Any]],
+    config: dict[str, Any],
+    trending_anime: list[dict[str, Any]],
+    queue_items: list[dict[str, Any]],
+    today_utc: str,
+) -> None:
+    """Export unified News + AMV telemetry, analytics, trends, and queue to docs/data.json."""
+    PORTAL_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+    today_news = sum(1 for item in history if item.get("date") == today_utc)
+    today_clips = sum(1 for item in clips if item.get("date") == today_utc)
+
+    news_posts = [
+        {**item, "type": "news", "sort_ts": item.get("posted_at") or item.get("date", "")}
+        for item in history
+        if item.get("date")
+    ]
+    amv_posts = [
+        {**item, "type": "amv", "source": item.get("channel") or "YouTube AMV", "sort_ts": item.get("posted_at") or item.get("date", "")}
+        for item in clips
+        if item.get("date")
+    ]
+    combined_posts = sorted(
+        news_posts + amv_posts,
+        key=lambda x: str(x.get("sort_ts", "")),
+        reverse=True,
+    )[:60]
+
+    # Compute analytics summary over posts that have X metrics
+    measured_news = [p for p in news_posts if (p.get("metrics") or {}).get("views", 0) > 0]
+    measured_amvs = [p for p in amv_posts if (p.get("metrics") or {}).get("views", 0) > 0]
+    all_measured = measured_news + measured_amvs
+
+    total_views = sum(int(p["metrics"]["views"]) for p in all_measured)
+    total_likes = sum(int(p["metrics"].get("likes", 0)) for p in all_measured)
+    total_rts = sum(int(p["metrics"].get("retweets", 0)) for p in all_measured)
+    total_replies = sum(int(p["metrics"].get("replies", 0)) for p in all_measured)
+    total_bookmarks = sum(int(p["metrics"].get("bookmarks", 0)) for p in all_measured)
+    avg_eng = round(
+        sum(float(p["metrics"].get("engagement_rate", 0)) for p in all_measured) / len(all_measured), 2
+    ) if all_measured else 0.0
+
+    news_avg_views = round(sum(int(p["metrics"]["views"]) for p in measured_news) / len(measured_news)) if measured_news else 0
+    amv_avg_views = round(sum(int(p["metrics"]["views"]) for p in measured_amvs) / len(measured_amvs)) if measured_amvs else 0
+    news_avg_eng = round(sum(float(p["metrics"].get("engagement_rate", 0)) for p in measured_news) / len(measured_news), 2) if measured_news else 0.0
+    amv_avg_eng = round(sum(float(p["metrics"].get("engagement_rate", 0)) for p in measured_amvs) / len(measured_amvs), 2) if measured_amvs else 0.0
+
+    last_amv_sync = amv_posts[0].get("posted_at") or amv_posts[0].get("date") if amv_posts else ""
+    last_news_post = news_posts[0].get("posted_at") or news_posts[0].get("date") if news_posts else ""
+
+    queue_preview = [
+        {
+            "source": item.get("source", ""),
+            "title": item.get("title", ""),
+            "link": item.get("link", ""),
+            "age_minutes": item.get("age_minutes", 0),
+            "is_boosted": bool(item.get("is_boosted", False)),
+            "is_trending": bool(item.get("is_trending", False)),
+        }
+        for item in queue_items[:15]
+    ]
+
+    payload = {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "today_utc": today_utc,
+        "today_tweets": today_news,
+        "max_tweets_per_day": int(config["max_tweets_per_day"]),
+        "today_clips": today_clips,
+        "max_clips_per_day": int(config.get("max_clips_per_day", 12)),
+        "bots": {
+            "news": {
+                "today": today_news,
+                "limit": int(config["max_tweets_per_day"]),
+                "last_post_at": last_news_post,
+                "queue_count": len(queue_items),
+            },
+            "amv": {
+                "today": today_clips,
+                "limit": int(config.get("max_clips_per_day", 12)),
+                "last_post_at": last_amv_sync,
+                "last_title": amv_posts[0].get("title", "") if amv_posts else "",
+                "total_tracked": len(amv_posts),
+            },
+        },
+        "analytics": {
+            "measured_count": len(all_measured),
+            "total_views": total_views,
+            "total_likes": total_likes,
+            "total_retweets": total_rts,
+            "total_replies": total_replies,
+            "total_bookmarks": total_bookmarks,
+            "avg_engagement_rate": avg_eng,
+            "news_avg_views": news_avg_views,
+            "amv_avg_views": amv_avg_views,
+            "news_avg_eng": news_avg_eng,
+            "amv_avg_eng": amv_avg_eng,
+        },
+        "queue_count": len(queue_items),
+        "sources": [name for name, _ in RSS_FEEDS],
+        "trending_anime": trending_anime[:16],
+        "queue_preview": queue_preview,
+        "recent_posts": combined_posts,
+        "config": config,
+    }
+    PORTAL_DATA_FILE.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+
 def upload_media_v2(image_bytes: bytes, mime_type: str, access_token: str) -> str:
-    """Upload image via X API v2 media upload endpoint using OAuth 2.0 Bearer token."""
     ext = "png" if mime_type == "image/png" else "jpg"
     headers = {"Authorization": f"Bearer {access_token}"}
 
@@ -822,7 +1114,6 @@ def upload_media_v2(image_bytes: bytes, mime_type: str, access_token: str) -> st
 
 
 def post_tweet_v2(tweet_text: str, media_id: str, access_token: str) -> str:
-    """Publish tweet with attached media via X API v2 using OAuth 2.0 Bearer token."""
     resp = requests.post(
         "https://api.x.com/2/tweets",
         headers={
@@ -839,8 +1130,55 @@ def post_tweet_v2(tweet_text: str, media_id: str, access_token: str) -> str:
     return str(resp.json()["data"]["id"])
 
 
+def reply_tweet_v2(reply_text: str, in_reply_to_tweet_id: str, access_token: str) -> str:
+    resp = requests.post(
+        "https://api.x.com/2/tweets",
+        headers={
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+        },
+        json={
+            "text": reply_text,
+            "reply": {"in_reply_to_tweet_id": in_reply_to_tweet_id},
+        },
+        timeout=30,
+    )
+    resp.raise_for_status()
+    return str(resp.json()["data"]["id"])
+
+
+def is_in_riyadh_quiet_hours(config: dict[str, Any]) -> bool:
+    if not config.get("quiet_hours_enabled", False):
+        return False
+    start_h = int(config.get("quiet_hours_start_riyadh", 2))
+    end_h = int(config.get("quiet_hours_end_riyadh", 10))
+    now_hour = datetime.now(RIYADH_TZ).hour
+    if start_h < end_h:
+        return start_h <= now_hour < end_h
+    return now_hour >= start_h or now_hour < end_h
+
+
+def check_min_news_gap(history: list[dict[str, Any]], min_gap_minutes: int) -> bool:
+    if min_gap_minutes <= 0:
+        return False
+    now_utc = datetime.now(timezone.utc)
+    for item in reversed(history):
+        if not item.get("date") or not item.get("posted_at"):
+            continue
+        try:
+            dt = datetime.fromisoformat(str(item["posted_at"]).replace("Z", "+00:00"))
+            diff = (now_utc - dt).total_seconds() / 60.0
+            if 0 <= diff < min_gap_minutes:
+                print(f"Last news tweet was {diff:.1f}m ago (< {min_gap_minutes}m cooldown).")
+                return True
+        except ValueError:
+            continue
+        break
+    return False
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Live Anime News Bot — Trends & Portal Edition")
+    parser = argparse.ArgumentParser(description="Live Anime News Bot — v2 Analytics & Portal Edition")
     parser.add_argument(
         "--dry-run",
         action="store_true",
@@ -851,6 +1189,7 @@ def main() -> int:
     config = load_bot_config()
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     history = load_posted_history()
+    clips = load_posted_clips()
     today_count = sum(1 for item in history if item.get("date") == today_utc)
 
     trending_anime = fetch_anilist_trending() if config.get("enable_anilist_trends", True) else []
@@ -859,16 +1198,36 @@ def main() -> int:
     print(f"AniList trending loaded: {len(trending_anime)}")
     print(f"Queue candidates found across {len(RSS_FEEDS)} sources: {len(candidates)}")
 
+    shared_access_token: str | None = None
+    if not args.dry_run:
+        metrics_updated, shared_access_token = refresh_metrics_batch(history, clips, shared_access_token)
+        if metrics_updated:
+            save_posted_history(history)
+            save_posted_clips(clips)
+        maybe_run_weekly_self_optimization(history, clips, config)
+
+    in_quiet = not args.dry_run and is_in_riyadh_quiet_hours(config)
+    in_cooldown = not args.dry_run and check_min_news_gap(history, int(config.get("min_news_gap_minutes", 45)))
+
     if not args.dry_run and today_count >= int(config["max_tweets_per_day"]):
         print(f"Daily cap reached ({today_count}/{config['max_tweets_per_day']}). Skipping.")
-        export_portal_data(history, config, trending_anime, candidates, today_utc)
+        export_portal_data(history, clips, config, trending_anime, candidates, today_utc)
         return 0
 
     if not candidates:
         print("No new anime news candidates found.")
         if not args.dry_run:
-            export_portal_data(history, config, trending_anime, [], today_utc)
+            export_portal_data(history, clips, config, trending_anime, [], today_utc)
         return 0
+
+    # If in quiet hours or cooldown, only allow breaking boosted/trending items
+    if in_quiet or in_cooldown:
+        urgent = [c for c in candidates if c.get("is_boosted") or c.get("is_trending")]
+        if not urgent:
+            print("Quiet hours or cooldown active and no urgent boosted/trending news. Skipping post.")
+            export_portal_data(history, clips, config, trending_anime, candidates, today_utc)
+            return 0
+        candidates = urgent
 
     recent_context = [
         f"{item.get('title', '')} | {item.get('tweet', '').splitlines()[0] if item.get('tweet') else ''}".strip(" |")
@@ -879,6 +1238,7 @@ def main() -> int:
     ranked = rank_candidates_by_priority(candidates, recent_context, config, trending_anime)
     print(f"Ranked eligible candidates: {len(ranked)}")
 
+    chosen_style = pick_tweet_style(config)
     selected_item: dict[str, Any] | None = None
     tweet_text: str | None = None
     selected_image_bytes: bytes | None = None
@@ -916,7 +1276,14 @@ def main() -> int:
         item["image_url"] = image_url
         item["youtube_url"] = youtube_url
 
-        candidate_tweet = generate_brief_arabic_tweet(item, config, recent_context)
+        try:
+            candidate_tweet = generate_brief_arabic_tweet(item, config, recent_context, chosen_style=chosen_style)
+        except Exception as exc:
+            msg = str(exc)
+            if any(code_str in msg for code_str in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
+                print(f"Gemini temporarily overloaded after retries. Exiting cleanly for next run: {exc}")
+                return 0
+            raise
         if candidate_tweet is None:
             print(f"Skipped (filtered by safety/relevance/duplicate gate): {item['link']}")
             history.append({"url": item["link"], "date": "", "title": item["title"], "source": item["source"], "tweet": "", "image_hash": img_hash})
@@ -934,7 +1301,7 @@ def main() -> int:
         if not args.dry_run:
             if skipped_any:
                 save_posted_history(history)
-            export_portal_data(history, config, trending_anime, ranked, today_utc)
+            export_portal_data(history, clips, config, trending_anime, ranked, today_utc)
         print("No eligible safe anime news found.")
         return 0
 
@@ -945,30 +1312,54 @@ def main() -> int:
     print(f"Image ({mime_type}, {len(image_bytes)} bytes): {selected_item['image_url']}")
     if selected_item.get("youtube_url"):
         print(f"Trailer: {selected_item['youtube_url']}")
-    print(f"Tweet:\n{tweet_text}")
+    print(f"Tweet ({chosen_style}):\n{tweet_text}")
 
     if args.dry_run:
         print("\n[Dry Run] Skipping X upload and publish.")
         return 0
 
-    access_token = refresh_x_oauth2_tokens()
+    access_token = shared_access_token or refresh_x_oauth2_tokens()
     media_id = upload_media_v2(image_bytes, mime_type, access_token)
     tweet_id = post_tweet_v2(tweet_text, media_id, access_token)
     print(f"\nPublished successfully! Tweet ID: {tweet_id}")
 
+    reply_mode = str(config.get("trailer_reply_mode", "priority_only"))
+    should_reply_trailer = bool(selected_item.get("youtube_url")) and (
+        reply_mode == "all"
+        or (reply_mode == "priority_only" and (selected_item.get("is_boosted") or selected_item.get("is_trending")))
+    )
+
+    has_trailer_reply = False
+    if should_reply_trailer:
+        try:
+            reply_id = reply_tweet_v2(
+                f"العرض الرسمي: {selected_item['youtube_url']}",
+                tweet_id,
+                access_token,
+            )
+            has_trailer_reply = True
+            print(f"Posted YouTube trailer reply! Reply ID: {reply_id}")
+        except Exception as exc:
+            print(f"Trailer reply skipped (main tweet already published): {exc}")
+
     history.append(
         {
+            "type": "news",
+            "tweet_id": tweet_id,
             "url": selected_item["link"],
             "date": today_utc,
+            "posted_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "title": selected_item["title"],
             "source": selected_item["source"],
+            "style": chosen_style,
+            "has_trailer_reply": has_trailer_reply,
             "tweet": tweet_text,
             "image_hash": selected_image_hash,
         }
     )
     save_posted_history(history)
     remaining_queue = [c for c in ranked if c["link"] != selected_item["link"]]
-    export_portal_data(history, config, trending_anime, remaining_queue, today_utc)
+    export_portal_data(history, clips, config, trending_anime, remaining_queue, today_utc)
     return 0
 
 
