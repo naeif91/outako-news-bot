@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T20:11:22Z",
+  "updated_at": "2026-12-16T20:30:55Z",
   "today_utc": "2026-12-16",
   "today_tweets": 6,
   "max_tweets_per_day": 30,
-  "today_clips": 5,
+  "today_clips": 6,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 5,
+      "today": 6,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 5
+      "total_tracked": 6
     }
   },
   "analytics": {
@@ -204,6 +204,32 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2133295782077886534",
+      "youtube_id": "BLEP-5FOPFI",
+      "title": "Mixed Anime",
+      "video_title": "This Christmas Edit took me 20+ Hours | Snowman ❄️⛄",
+      "channel": "Minxd湊",
+      "duration": 32.0,
+      "upload_date": "20261128",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-16T20:18:44Z",
+      "caption_style": "short_question",
+      "tweet": "كم تعطون المونتاج؟",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-16T20:30:51Z"
+      },
+      "source": "Minxd湊",
+      "sort_ts": "2026-12-16T20:18:44Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2133293000222470526",
