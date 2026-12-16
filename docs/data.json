@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:51:11Z",
+  "updated_at": "2026-12-16T17:00:59Z",
   "today_utc": "2026-12-16",
   "today_tweets": 5,
   "max_tweets_per_day": 30,
@@ -12,11 +12,21 @@
   ],
   "trending_anime": [
     {
+      "title": "Reincarnated as a Sword Season 2",
+      "romaji": "Tensei Shitara Ken Deshita 2nd Season",
+      "score": 75,
+      "popularity": 60420,
+      "trending": 399,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
+      "url": "https://anilist.co/anime/159042"
+    },
+    {
       "title": "The World's Strongest Witch",
       "romaji": "Sekai Saikyou no Majo, Hajimemashita",
       "score": 71,
       "popularity": 27314,
-      "trending": 287,
+      "trending": 288,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
       "url": "https://anilist.co/anime/211778"
@@ -26,7 +36,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 91214,
-      "trending": 239,
+      "trending": 230,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -36,7 +46,7 @@
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 73,
       "popularity": 62969,
-      "trending": 217,
+      "trending": 204,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
@@ -46,7 +56,7 @@
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 778150,
-      "trending": 157,
+      "trending": 153,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -56,57 +66,27 @@
       "romaji": "Sasaki to Pii-chan Season 2",
       "score": 70,
       "popularity": 17901,
-      "trending": 140,
+      "trending": 132,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176314-lpvca6vjmkeO.jpg",
       "url": "https://anilist.co/anime/176314"
-    },
-    {
-      "title": "Reincarnated as a Sword Season 2",
-      "romaji": "Tensei Shitara Ken Deshita 2nd Season",
-      "score": 75,
-      "popularity": 60420,
-      "trending": 126,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
-      "url": "https://anilist.co/anime/159042"
     },
     {
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 120832,
-      "trending": 95,
+      "trending": 105,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 85,
-      "popularity": 124238,
-      "trending": 94,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
-    },
-    {
-      "title": "Black Clover",
-      "romaji": "Black Clover",
-      "score": 79,
-      "popularity": 614014,
-      "trending": 85,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-      "url": "https://anilist.co/anime/97940"
     },
     {
       "title": "Nia Liston: The Merciless Maiden",
       "romaji": "Kyouran Reijou Nia Liston",
       "score": 74,
       "popularity": 37667,
-      "trending": 82,
+      "trending": 103,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
       "url": "https://anilist.co/anime/206949"
@@ -116,17 +96,47 @@
       "romaji": "Fool Night",
       "score": 82,
       "popularity": 59414,
-      "trending": 82,
+      "trending": 91,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
+    },
+    {
+      "title": "Black Clover",
+      "romaji": "Black Clover",
+      "score": 79,
+      "popularity": 614014,
+      "trending": 84,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
+    },
+    {
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "score": 85,
+      "popularity": 124238,
+      "trending": 79,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "Even the Student Council Has Its Holes!",
+      "romaji": "Seitokai ni mo Ana wa Aru!",
+      "score": 75,
+      "popularity": 65452,
+      "trending": 75,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
+      "url": "https://anilist.co/anime/191656"
     },
     {
       "title": "The Detective Is Already Dead Season 2",
       "romaji": "Tantei wa Mou, Shindeiru. Season 2",
       "score": 69,
       "popularity": 28689,
-      "trending": 75,
+      "trending": 71,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
       "url": "https://anilist.co/anime/152677"
@@ -136,40 +146,30 @@
       "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "score": 77,
       "popularity": 40679,
-      "trending": 63,
+      "trending": 68,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "url": "https://anilist.co/anime/207191"
     },
     {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 544464,
-      "trending": 62,
+      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+      "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "score": 71,
+      "popularity": 34895,
+      "trending": 60,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
+      "url": "https://anilist.co/anime/185756"
     },
     {
-      "title": "Even the Student Council Has Its Holes!",
-      "romaji": "Seitokai ni mo Ana wa Aru!",
-      "score": 75,
-      "popularity": 65452,
-      "trending": 53,
+      "title": "Blue Box Season 2",
+      "romaji": "Ao no Hako Season 2",
+      "score": 83,
+      "popularity": 58286,
+      "trending": 58,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
-      "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "The Cold Sato-san is Only Sweet to Me",
-      "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-      "score": 65,
-      "popularity": 27394,
-      "trending": 53,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
-      "url": "https://anilist.co/anime/209502"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
+      "url": "https://anilist.co/anime/189123"
     }
   ],
   "queue_preview": [],
