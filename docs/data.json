@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T10:00:57Z",
+  "updated_at": "2026-12-16T10:30:45Z",
   "today_utc": "2026-12-16",
-  "today_tweets": 3,
+  "today_tweets": 4,
   "max_tweets_per_day": 30,
   "queue_count": 1,
   "sources": [
@@ -65,7 +65,7 @@
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 613760,
+      "popularity": 614014,
       "trending": 68,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
@@ -174,15 +174,23 @@
   ],
   "queue_preview": [
     {
-      "source": "Anime! Anime!",
-      "title": "これ、応援イラストです☆「薬屋のひとりごと」名探偵コナンの青山剛昌、葬送のフリーレンのアベツカサ…豪華メンバーが劇場版公開をお祝い♪ 前半11名の美麗イラストを一挙紹介！",
-      "link": "https://animeanime.jp/article/2026/12/16/105689.html",
-      "age_minutes": 15,
+      "source": "MyAnimeList",
+      "title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
+      "link": "https://myanimelist.net/news/75061030?_location=rss",
+      "age_minutes": 57,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "url": "https://animeanime.jp/article/2026/12/16/105685.html",
+      "date": "2026-12-16",
+      "title": "「みどりのマキバオー」新作アニメ制作決定！「リメイクじゃないの？続編てこと？」「スゴイのね～楽しみすぎるのね～」",
+      "source": "Anime! Anime!",
+      "tweet": "رسمياً | إعلان إنتاج أنمي جديد كلياً للاحتفال بالذكرى السنوية الثلاثين لعرض الأنمي الكلاسيكي Midori no Makibaou مع الكشف عن ملصق احتفالي! متحمسين له؟\n\n#انمي #اخبار_الانمي #MidorinoMakibaou\n\nالعرض الرسمي: https://youtu.be/Ko2yM6T3-WM",
+      "image_hash": "644dc9ae8e9a1929"
+    },
     {
       "url": "https://animeanime.jp/article/2026/12/16/105687.html",
       "date": "2026-12-16",
@@ -414,14 +422,6 @@
       "source": "Anime News Network",
       "tweet": "رسمياً | الإعلان عن الموسم الثامن عشر من أنمي Yamishibai: Japanese Ghost Stories للمقرر عرضه في 10 يناير 2027.\n\n#انمي #اخبار_الانمي #Yamishibai",
       "image_hash": "dc6b1d6125293737"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
-      "date": "2026-12-12",
-      "title": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | إعلان أنمي المغامرة A Reincarnated Witch Spells Doom قادم في 2027 من استوديو Atelier Peuplier وبإخراج Michihiro Sato.\n#انمي #اخبار_الانمي #AReincarnatedWitchSpellsDoom",
-      "image_hash": "d95c36b6ae4b9b9d"
     }
   ],
   "config": {
