@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T17:00:59Z",
+  "updated_at": "2026-12-16T17:30:50Z",
   "today_utc": "2026-12-16",
-  "today_tweets": 5,
+  "today_tweets": 6,
   "max_tweets_per_day": 30,
   "queue_count": 0,
   "sources": [
@@ -174,6 +174,14 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
+      "date": "2026-12-16",
+      "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
+      "source": "Anime News Network",
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الأول لأنمي The Greatest Magicmaster's Retirement Plan وموعد العرض في أبريل 2027! متحمسين له؟\n\n#انمي #اخبار_الانمي #TheGreatestMagicmastersRetirementPlan\n\nالعرض الرسمي: https://youtu.be/SDG9-cdTJGE",
+      "image_hash": "c6c6cfcec6e6e1e4"
+    },
     {
       "url": "https://myanimelist.net/news/75061030?_location=rss",
       "date": "2026-12-16",
@@ -405,14 +413,6 @@
       "source": "Anime News Network",
       "tweet": "رسمياً | الإعلان عن أنمي The Fake Alchemist للمقرر عرضه في 2027 مع الكشف عن الملصق الرئيسي وطاقم العمل.\n\n#انمي #اخبار_الانمي #TheFakeAlchemist",
       "image_hash": "72306868b2b0b1e9"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
-      "date": "2026-12-12",
-      "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني للموسم الثاني من أنمي I Got a Cheat Skill in Another World والقادم في 12 يناير 2027!\n\n#انمي #اخبار_الانمي #IGotACheatSkill\n\nالعرض الرسمي: https://youtu.be/Ym-Wgdx_hvk",
-      "image_hash": "cc342c6c4c4cead0"
     }
   ],
   "config": {
