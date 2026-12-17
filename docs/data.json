@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T07:00:57Z",
+  "updated_at": "2026-12-17T07:30:48Z",
   "today_utc": "2026-12-17",
   "today_tweets": 3,
   "max_tweets_per_day": 30,
-  "today_clips": 2,
+  "today_clips": 3,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 2,
+      "today": 3,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 8
+      "total_tracked": 9
     }
   },
   "analytics": {
@@ -204,6 +204,32 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2133457600721166557",
+      "youtube_id": "Hfow9eNH8jE",
+      "title": "Jujutsu Kaisen",
+      "video_title": "Satoru Gojo Manga Animation | Twixtor Clips | Jujutsu Kaisen",
+      "channel": "Musstq Twixtor",
+      "duration": 68.0,
+      "upload_date": "20261130",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T07:01:44Z",
+      "caption_style": "najdi_reaction",
+      "tweet": "هالقتال ما ينمل منه\n\nالمونتاج من قناة: Musstq Twixtor",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-17T07:30:44Z"
+      },
+      "source": "Musstq Twixtor",
+      "sort_ts": "2026-12-17T07:01:44Z"
+    },
     {
       "type": "news",
       "tweet_id": "2133442311304421574",
