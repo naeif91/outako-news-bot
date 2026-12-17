@@ -926,5 +926,18 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-17T04:30:45Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2133442311304421574",
+    "url": "https://myanimelist.net/news/75063464?_location=rss",
+    "date": "2026-12-17",
+    "posted_at": "2026-12-17T06:00:59Z",
+    "title": "Makoto Shinkai Announces 'Mado' Anime Movie for 2027",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | المخرج الإبداعي ماكوتو شينكاي يعلن عن فيلم الأنمي الجديد Mado والمقرر عرضه في صالات السينما خلال عام 2027 مع نشر العرض التشويقي الأول! متحمسين له؟",
+    "image_hash": "4b17170f868f4e83"
   }
 ]
