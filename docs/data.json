@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:00:59Z",
+  "updated_at": "2026-12-17T06:30:46Z",
   "today_utc": "2026-12-17",
   "today_tweets": 3,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 0
+      "queue_count": 1
     },
     "amv": {
       "today": 2,
@@ -33,7 +33,7 @@
     "news_avg_eng": 0.0,
     "amv_avg_eng": 0.0
   },
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -50,6 +50,16 @@
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
+    },
+    {
+      "title": "Window between us",
+      "romaji": "Mado (2027)",
+      "score": 0,
+      "popularity": 0,
+      "trending": 171,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221222-GtK7iULfcpkf.jpg",
+      "url": "https://anilist.co/anime/221222"
     },
     {
       "title": "Reincarnated as a Sword Season 2",
@@ -190,19 +200,18 @@
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
       "url": "https://anilist.co/anime/209219"
-    },
-    {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "score": 65,
-      "popularity": 30409,
-      "trending": 41,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-      "url": "https://anilist.co/anime/205896"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime News Network",
+      "title": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
+      "age_minutes": 44,
+      "is_boosted": false,
+      "is_trending": true
+    }
+  ],
   "recent_posts": [
     {
       "type": "news",
@@ -216,6 +225,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | المخرج الإبداعي ماكوتو شينكاي يعلن عن فيلم الأنمي الجديد Mado والمقرر عرضه في صالات السينما خلال عام 2027 مع نشر العرض التشويقي الأول! متحمسين له؟",
       "image_hash": "4b17170f868f4e83",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-17T06:30:44Z"
+      },
       "sort_ts": "2026-12-17T06:00:59Z"
     },
     {

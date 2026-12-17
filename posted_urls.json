@@ -938,6 +938,24 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | المخرج الإبداعي ماكوتو شينكاي يعلن عن فيلم الأنمي الجديد Mado والمقرر عرضه في صالات السينما خلال عام 2027 مع نشر العرض التشويقي الأول! متحمسين له؟",
-    "image_hash": "4b17170f868f4e83"
+    "image_hash": "4b17170f868f4e83",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-17T06:30:44Z"
+    }
+  },
+  {
+    "url": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
+    "date": "",
+    "title": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening",
+    "source": "Anime News Network",
+    "tweet": "",
+    "image_hash": "868b832c8fcec584"
   }
 ]
