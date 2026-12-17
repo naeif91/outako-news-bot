@@ -915,6 +915,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن الملصق التشويقي وطاقم العمل الرئيسي لأنمي الفانتازيا Would you like to be a tanuki? والمقرر عرضه في يوليو 2027! متحمسين له؟",
-    "image_hash": "525b2f242585c78f"
+    "image_hash": "525b2f242585c78f",
+    "metrics": {
+      "views": 1,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-17T04:30:45Z"
+    }
   }
 ]

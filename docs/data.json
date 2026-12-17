@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:00:59Z",
+  "updated_at": "2026-12-17T04:30:45Z",
   "today_utc": "2026-12-17",
   "today_tweets": 2,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 2,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 0
+      "queue_count": 6
     },
     "amv": {
       "today": 0,
@@ -21,19 +21,19 @@
     }
   },
   "analytics": {
-    "measured_count": 3,
-    "total_views": 9,
+    "measured_count": 4,
+    "total_views": 10,
     "total_likes": 0,
     "total_retweets": 0,
     "total_replies": 0,
     "total_bookmarks": 0,
     "avg_engagement_rate": 0.0,
-    "news_avg_views": 0,
+    "news_avg_views": 1,
     "amv_avg_views": 3,
     "news_avg_eng": 0.0,
     "amv_avg_eng": 0.0
   },
-  "queue_count": 0,
+  "queue_count": 6,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -202,7 +202,56 @@
       "url": "https://anilist.co/anime/191656"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "「お前、タヌキにならねーか？」2027年7月放送！ こがね丸役は矢野奨吾、野々原雪役は鈴代紗弓♪ 「あなたもタヌキになりたくなるはず」",
+      "link": "https://animeanime.jp/article/2026/12/17/105701.html",
+      "age_minutes": 60,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "【2027冬アニメ】1月放送のアニメ一覧（放送開始日＆配信情報＆声優・スタッフ＆あらすじ）",
+      "link": "https://animeanime.jp/article/2026/12/17/105699.html",
+      "age_minutes": 75,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "K Manga Adds Aging Villainess Seeks Precious Grandchild Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
+      "age_minutes": 540,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027",
+      "link": "https://myanimelist.net/news/75061644?_location=rss",
+      "age_minutes": 745,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
+      "age_minutes": 760,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Midori no Makibao Gets New Anime Project in Spring 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
+      "age_minutes": 781,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "type": "news",
@@ -216,6 +265,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الكشف عن الملصق التشويقي وطاقم العمل الرئيسي لأنمي الفانتازيا Would you like to be a tanuki? والمقرر عرضه في يوليو 2027! متحمسين له؟",
       "image_hash": "525b2f242585c78f",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-17T04:30:45Z"
+      },
       "sort_ts": "2026-12-17T04:00:59Z"
     },
     {
