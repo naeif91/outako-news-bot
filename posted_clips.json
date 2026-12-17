@@ -108,14 +108,14 @@
     "caption_style": "short_question",
     "tweet": "كم تعطون المونتاج؟",
     "metrics": {
-      "views": 3,
+      "views": 6,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T02:50:01Z"
+      "updated_at": "2026-12-17T09:31:01Z"
     }
   },
   {
@@ -202,6 +202,16 @@
     "date": "2026-12-17",
     "posted_at": "2026-12-17T09:01:01Z",
     "caption_style": "short_question",
-    "tweet": "كم تعطون المونتاج؟\n\nالمونتاج من قناة: Ryukk"
+    "tweet": "كم تعطون المونتاج؟\n\nالمونتاج من قناة: Ryukk",
+    "metrics": {
+      "views": 1,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-17T09:31:01Z"
+    }
   }
 ]

@@ -894,14 +894,14 @@
     "tweet": "رسمياً | الكشف عن عرض تشويقي جديد لأنمي بوكو نو هيرو أكاديميا سبينوف My Hero Academia: Vigilantes يبرز رحلة تطور الشخصية الرئيسية، والمقرر عرضه في حدث Jump Festa 2027. متحمسين له؟",
     "image_hash": "2723258d0e4e4e65",
     "metrics": {
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T03:30:46Z"
+      "updated_at": "2026-12-17T09:31:01Z"
     }
   },
   {
@@ -970,6 +970,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | إعلان إنتاج أنمي الخيال العلمي Hoshitabi Shounen المقرر عرضه في 2027 من إنتاج استوديو Ajia-do مع الكشف عن العرض التشويقي وطاقم العمل! متحمسين له؟",
-    "image_hash": "4f878f8f47466747"
+    "image_hash": "4f878f8f47466747",
+    "metrics": {
+      "views": 1,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-17T09:31:01Z"
+    }
   }
 ]

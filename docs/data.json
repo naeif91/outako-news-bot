@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-17T09:00:51Z",
+  "updated_at": "2026-12-17T09:31:02Z",
   "today_utc": "2026-12-17",
   "today_tweets": 4,
   "max_tweets_per_day": 30,
-  "today_clips": 3,
+  "today_clips": 4,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
       "today": 4,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 1
+      "queue_count": 9
     },
     "amv": {
-      "today": 3,
+      "today": 4,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 9
+      "total_tracked": 10
     }
   },
   "analytics": {
-    "measured_count": 4,
-    "total_views": 18,
+    "measured_count": 7,
+    "total_views": 24,
     "total_likes": 0,
     "total_retweets": 0,
     "total_replies": 0,
     "total_bookmarks": 0,
     "avg_engagement_rate": 0.0,
-    "news_avg_views": 1,
-    "amv_avg_views": 6,
+    "news_avg_views": 2,
+    "amv_avg_views": 4,
     "news_avg_eng": 0.0,
     "amv_avg_eng": 0.0
   },
-  "queue_count": 1,
+  "queue_count": 9,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -55,7 +55,7 @@
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
-      "popularity": 91214,
+      "popularity": 92144,
       "trending": 177,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
@@ -65,7 +65,7 @@
       "title": "Reincarnated as a Sword Season 2",
       "romaji": "Tensei Shitara Ken Deshita 2nd Season",
       "score": 75,
-      "popularity": 60420,
+      "popularity": 60696,
       "trending": 145,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
@@ -85,7 +85,7 @@
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 73,
-      "popularity": 62969,
+      "popularity": 63353,
       "trending": 111,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
@@ -95,7 +95,7 @@
       "title": "A Returner's Magic Should be Special Season 2",
       "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
       "score": 69,
-      "popularity": 39696,
+      "popularity": 39893,
       "trending": 100,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
@@ -105,7 +105,7 @@
       "title": "The World's Strongest Witch",
       "romaji": "Sekai Saikyou no Majo, Hajimemashita",
       "score": 71,
-      "popularity": 27314,
+      "popularity": 27581,
       "trending": 100,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
@@ -115,7 +115,7 @@
       "title": "The Apothecary Diaries Season 3",
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 85,
-      "popularity": 124238,
+      "popularity": 124513,
       "trending": 73,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
@@ -135,7 +135,7 @@
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
-      "popularity": 65452,
+      "popularity": 65728,
       "trending": 57,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
@@ -145,7 +145,7 @@
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
-      "popularity": 120832,
+      "popularity": 121072,
       "trending": 57,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
@@ -165,7 +165,7 @@
       "title": "Fool Night",
       "romaji": "Fool Night",
       "score": 82,
-      "popularity": 59414,
+      "popularity": 60068,
       "trending": 53,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
@@ -174,8 +174,8 @@
     {
       "title": "Nia Liston: The Merciless Maiden",
       "romaji": "Kyouran Reijou Nia Liston",
-      "score": 74,
-      "popularity": 37667,
+      "score": 73,
+      "popularity": 37825,
       "trending": 52,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
@@ -185,7 +185,7 @@
       "title": "Sasaki and Peeps Season 2",
       "romaji": "Sasaki to Pii-chan Season 2",
       "score": 70,
-      "popularity": 17901,
+      "popularity": 17976,
       "trending": 50,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176314-lpvca6vjmkeO.jpg",
@@ -195,7 +195,7 @@
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 77,
-      "popularity": 69027,
+      "popularity": 69341,
       "trending": 41,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
@@ -204,15 +204,105 @@
   ],
   "queue_preview": [
     {
+      "source": "Anime! Anime!",
+      "title": "アニメ化してほしいゲームは？【家庭用編】「ぽこ あ ポケモン」「ゼルダの伝説」「大逆転裁判」…新展開が続く人気シリーズに注目！＜26年下半期版＞",
+      "link": "https://animeanime.jp/article/2026/12/17/105707.html",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "Anime News Network",
       "title": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
       "link": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
-      "age_minutes": 0,
+      "age_minutes": 31,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
+      "link": "https://myanimelist.net/news/75063379?_location=rss",
+      "age_minutes": 298,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「お前、タヌキにならねーか？」2027年7月放送！ こがね丸役は矢野奨吾、野々原雪役は鈴代紗弓♪ 「あなたもタヌキになりたくなるはず」",
+      "link": "https://animeanime.jp/article/2026/12/17/105701.html",
+      "age_minutes": 360,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "【2027冬アニメ】1月放送のアニメ一覧（放送開始日＆配信情報＆声優・スタッフ＆あらすじ）",
+      "link": "https://animeanime.jp/article/2026/12/17/105699.html",
+      "age_minutes": 375,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "K Manga Adds Aging Villainess Seeks Precious Grandchild Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
+      "age_minutes": 841,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027",
+      "link": "https://myanimelist.net/news/75061644?_location=rss",
+      "age_minutes": 1045,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
+      "age_minutes": 1060,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Midori no Makibao Gets New Anime Project in Spring 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
+      "age_minutes": 1082,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2133487620558626841",
+      "youtube_id": "z8CyMcmejrE",
+      "title": "Chainsaw Man",
+      "video_title": "Chainsaw Man \"Reze x Denji\" - The Reason [Edit/AMV]!",
+      "channel": "Ryukk",
+      "duration": 45.0,
+      "upload_date": "20261215",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T09:01:01Z",
+      "caption_style": "short_question",
+      "tweet": "كم تعطون المونتاج؟\n\nالمونتاج من قناة: Ryukk",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-17T09:31:01Z"
+      },
+      "source": "Ryukk",
+      "sort_ts": "2026-12-17T09:01:01Z"
+    },
     {
       "type": "news",
       "tweet_id": "2133487578158449100",
@@ -225,6 +315,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | إعلان إنتاج أنمي الخيال العلمي Hoshitabi Shounen المقرر عرضه في 2027 من إنتاج استوديو Ajia-do مع الكشف عن العرض التشويقي وطاقم العمل! متحمسين له؟",
       "image_hash": "4f878f8f47466747",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-17T09:31:01Z"
+      },
       "sort_ts": "2026-12-17T09:00:51Z"
     },
     {
@@ -366,14 +466,14 @@
       "tweet": "رسمياً | الكشف عن عرض تشويقي جديد لأنمي بوكو نو هيرو أكاديميا سبينوف My Hero Academia: Vigilantes يبرز رحلة تطور الشخصية الرئيسية، والمقرر عرضه في حدث Jump Festa 2027. متحمسين له؟",
       "image_hash": "2723258d0e4e4e65",
       "metrics": {
-        "views": 0,
+        "views": 4,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T03:30:46Z"
+        "updated_at": "2026-12-17T09:31:01Z"
       },
       "sort_ts": "2026-12-17T03:00:59Z"
     },
@@ -398,7 +498,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T09:00:46Z"
+        "updated_at": "2026-12-17T09:31:01Z"
       },
       "source": "Minxd湊",
       "sort_ts": "2026-12-16T20:18:44Z"
