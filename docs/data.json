@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:30:49Z",
+  "updated_at": "2026-12-17T02:50:04Z",
   "today_utc": "2026-12-17",
   "today_tweets": 0,
   "max_tweets_per_day": 30,
@@ -21,8 +21,8 @@
     }
   },
   "analytics": {
-    "measured_count": 2,
-    "total_views": 6,
+    "measured_count": 3,
+    "total_views": 9,
     "total_likes": 0,
     "total_retweets": 0,
     "total_replies": 0,
@@ -218,14 +218,14 @@
       "caption_style": "short_question",
       "tweet": "كم تعطون المونتاج؟",
       "metrics": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-16T20:30:51Z"
+        "updated_at": "2026-12-17T02:50:01Z"
       },
       "source": "Minxd湊",
       "sort_ts": "2026-12-16T20:18:44Z"
