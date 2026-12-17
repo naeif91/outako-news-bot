@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-17T13:01:02Z",
+  "updated_at": "2026-12-17T13:30:55Z",
   "today_utc": "2026-12-17",
   "today_tweets": 7,
   "max_tweets_per_day": 30,
-  "today_clips": 5,
+  "today_clips": 6,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
       "today": 7,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 13
+      "queue_count": 1
     },
     "amv": {
-      "today": 5,
+      "today": 6,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 11
+      "total_tracked": 12
     }
   },
   "analytics": {
-    "measured_count": 10,
-    "total_views": 34,
+    "measured_count": 11,
+    "total_views": 37,
     "total_likes": 0,
     "total_retweets": 0,
     "total_replies": 0,
@@ -33,7 +33,7 @@
     "news_avg_eng": 0.0,
     "amv_avg_eng": 0.0
   },
-  "queue_count": 13,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -204,111 +204,41 @@
   ],
   "queue_preview": [
     {
-      "source": "MyAnimeList",
-      "title": "'Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre' Reveals Production Staff, Opening Theme, Second Promo",
-      "link": "https://myanimelist.net/news/75064057?_location=rss",
-      "age_minutes": 39,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
-      "link": "https://myanimelist.net/news/75063997?_location=rss",
-      "age_minutes": 75,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
-      "link": "https://myanimelist.net/news/75063822?_location=rss",
-      "age_minutes": 197,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
-      "age_minutes": 200,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメ化してほしいゲームは？【家庭用編】「ぽこ あ ポケモン」「ゼルダの伝説」「大逆転裁判」…新展開が続く人気シリーズに注目！＜26年下半期版＞",
-      "link": "https://animeanime.jp/article/2026/12/17/105707.html",
-      "age_minutes": 225,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
       "source": "Anime News Network",
       "title": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
       "link": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
-      "age_minutes": 241,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
-      "link": "https://myanimelist.net/news/75063379?_location=rss",
-      "age_minutes": 508,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「お前、タヌキにならねーか？」2027年7月放送！ こがね丸役は矢野奨吾、野々原雪役は鈴代紗弓♪ 「あなたもタヌキになりたくなるはず」",
-      "link": "https://animeanime.jp/article/2026/12/17/105701.html",
-      "age_minutes": 570,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "【2027冬アニメ】1月放送のアニメ一覧（放送開始日＆配信情報＆声優・スタッフ＆あらすじ）",
-      "link": "https://animeanime.jp/article/2026/12/17/105699.html",
-      "age_minutes": 585,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "K Manga Adds Aging Villainess Seeks Precious Grandchild Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
-      "age_minutes": 1051,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027",
-      "link": "https://myanimelist.net/news/75061644?_location=rss",
-      "age_minutes": 1255,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
-      "age_minutes": 1270,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Midori no Makibao Gets New Anime Project in Spring 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
-      "age_minutes": 1292,
+      "age_minutes": 270,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2133548866410594540",
+      "youtube_id": "mMSEtBFZ0po",
+      "title": "I Want to Eat Your Pancreas",
+      "video_title": "I Spent 3600 Minutes on This | Jannatein Kahan [AMV/EDIT] 4K! By Zyime",
+      "channel": "Zyime",
+      "duration": 37.0,
+      "upload_date": "20261129",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T13:04:24Z",
+      "caption_style": "short_question",
+      "tweet": "مؤلم ولا لا؟\n\nالمونتاج من قناة: Zyime",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-17T13:30:48Z"
+      },
+      "source": "Zyime",
+      "sort_ts": "2026-12-17T13:04:24Z"
+    },
     {
       "type": "news",
       "tweet_id": "2133540413692657855",
@@ -471,14 +401,14 @@
       "caption_style": "najdi_reaction",
       "tweet": "هالقتال ما ينمل منه\n\nالمونتاج من قناة: Musstq Twixtor",
       "metrics": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T07:30:44Z"
+        "updated_at": "2026-12-17T13:30:48Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T07:01:44Z"
@@ -1146,16 +1076,6 @@
       "source": "Anime News Network",
       "tweet": "عاجل | إعلان أنمي Sumida Penguin Renai Hakusho القادم في أبريل 2027 من استوديو Lesprit! متحمسين له؟\n#انمي #اخبار_الانمي #SumidaPenguinRenaiHakusho\n\nالعرض الرسمي: https://youtu.be/dOanZQ9pzi8",
       "image_hash": "ced6a2944a71f04c",
-      "type": "news",
-      "sort_ts": "2026-12-12"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
-      "date": "2026-12-12",
-      "title": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | إعلان أنمي المغامرة A Reincarnated Witch Spells Doom قادم في 2027 من استوديو Atelier Peuplier وبإخراج Michihiro Sato.\n#انمي #اخبار_الانمي #AReincarnatedWitchSpellsDoom",
-      "image_hash": "d95c36b6ae4b9b9d",
       "type": "news",
       "sort_ts": "2026-12-12"
     }

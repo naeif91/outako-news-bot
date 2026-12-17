@@ -180,14 +180,14 @@
     "caption_style": "najdi_reaction",
     "tweet": "هالقتال ما ينمل منه\n\nالمونتاج من قناة: Musstq Twixtor",
     "metrics": {
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T07:30:44Z"
+      "updated_at": "2026-12-17T13:30:48Z"
     }
   },
   {
@@ -258,6 +258,16 @@
     "date": "2026-12-17",
     "posted_at": "2026-12-17T13:04:24Z",
     "caption_style": "short_question",
-    "tweet": "مؤلم ولا لا؟\n\nالمونتاج من قناة: Zyime"
+    "tweet": "مؤلم ولا لا؟\n\nالمونتاج من قناة: Zyime",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-17T13:30:48Z"
+    }
   }
 ]
