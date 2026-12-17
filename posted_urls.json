@@ -1048,6 +1048,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض الرئيسي والملصق للأنمي المرتقب BanG Dream! It's MyGo!!!!! // Ave Mujica والمقرر عرضه في 8 يناير! متحمسين له؟",
-    "image_hash": "f6f6f7fb99b1baee"
+    "image_hash": "f6f6f7fb99b1baee",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-17T13:01:01Z"
+    }
   }
 ]
