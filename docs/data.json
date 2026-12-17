@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T05:00:58Z",
+  "updated_at": "2026-12-17T05:30:47Z",
   "today_utc": "2026-12-17",
   "today_tweets": 2,
   "max_tweets_per_day": 30,
-  "today_clips": 1,
+  "today_clips": 2,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 1,
+      "today": 2,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 7
+      "total_tracked": 8
     }
   },
   "analytics": {
@@ -206,6 +206,32 @@
   "recent_posts": [
     {
       "type": "amv",
+      "tweet_id": "2133427243208577428",
+      "youtube_id": "WfLSUmGEqKw",
+      "title": "The Fragrant Flower Blooms with Dignity",
+      "video_title": "Kaoruko Waguri  💗 | Bare Minimum | 4K EDIT AMV",
+      "channel": "OrewaChan",
+      "duration": 48.0,
+      "upload_date": "20261214",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T05:01:06Z",
+      "caption_style": "short_question",
+      "tweet": "كم تقييمكم للمونتاج؟\n\nالمونتاج من قناة: OrewaChan",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-17T05:30:46Z"
+      },
+      "source": "OrewaChan",
+      "sort_ts": "2026-12-17T05:01:06Z"
+    },
+    {
+      "type": "amv",
       "tweet_id": "2133423730474807299",
       "youtube_id": "GAmYJyOcgoo",
       "title": "Naruto",
@@ -225,7 +251,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T05:00:57Z"
+        "updated_at": "2026-12-17T05:30:46Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T04:47:09Z"
