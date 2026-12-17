@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:00:59Z",
+  "updated_at": "2026-12-17T03:30:46Z",
   "today_utc": "2026-12-17",
   "today_tweets": 1,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 1,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 0
+      "queue_count": 7
     },
     "amv": {
       "today": 0,
@@ -33,7 +33,7 @@
     "news_avg_eng": 0.0,
     "amv_avg_eng": 0.0
   },
-  "queue_count": 0,
+  "queue_count": 7,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -202,7 +202,64 @@
       "url": "https://anilist.co/anime/205896"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "「お前、タヌキにならねーか？」2027年7月放送！ こがね丸役は矢野奨吾、野々原雪役は鈴代紗弓♪ 「あなたもタヌキになりたくなるはず」",
+      "link": "https://animeanime.jp/article/2026/12/17/105701.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "【2027冬アニメ】1月放送のアニメ一覧（放送開始日＆配信情報＆声優・スタッフ＆あらすじ）",
+      "link": "https://animeanime.jp/article/2026/12/17/105699.html",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "'Would you like to be a tanuki?' TV Anime Unveils Main Cast Members, July 2027 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
+      "age_minutes": 30,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "K Manga Adds Aging Villainess Seeks Precious Grandchild Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
+      "age_minutes": 480,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027",
+      "link": "https://myanimelist.net/news/75061644?_location=rss",
+      "age_minutes": 685,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
+      "age_minutes": 700,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Midori no Makibao Gets New Anime Project in Spring 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
+      "age_minutes": 721,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "type": "news",
@@ -216,6 +273,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الكشف عن عرض تشويقي جديد لأنمي بوكو نو هيرو أكاديميا سبينوف My Hero Academia: Vigilantes يبرز رحلة تطور الشخصية الرئيسية، والمقرر عرضه في حدث Jump Festa 2027. متحمسين له؟",
       "image_hash": "2723258d0e4e4e65",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-17T03:30:46Z"
+      },
       "sort_ts": "2026-12-17T03:00:59Z"
     },
     {
