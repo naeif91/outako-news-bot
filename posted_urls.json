@@ -903,5 +903,18 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-17T03:30:46Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2133412114727567533",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
+    "date": "2026-12-17",
+    "posted_at": "2026-12-17T04:00:59Z",
+    "title": "'Would you like to be a tanuki?' TV Anime Unveils Main Cast Members, July 2027 Debut",
+    "source": "Anime News Network",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن الملصق التشويقي وطاقم العمل الرئيسي لأنمي الفانتازيا Would you like to be a tanuki? والمقرر عرضه في يوليو 2027! متحمسين له؟",
+    "image_hash": "525b2f242585c78f"
   }
 ]
