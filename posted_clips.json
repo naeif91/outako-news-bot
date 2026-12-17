@@ -108,14 +108,14 @@
     "caption_style": "short_question",
     "tweet": "كم تعطون المونتاج؟",
     "metrics": {
-      "views": 6,
+      "views": 3,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T09:00:46Z"
+      "updated_at": "2026-12-17T02:50:01Z"
     }
   },
   {
@@ -189,5 +189,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-17T07:30:44Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2133487620558626841",
+    "youtube_id": "z8CyMcmejrE",
+    "title": "Chainsaw Man",
+    "video_title": "Chainsaw Man \"Reze x Denji\" - The Reason [Edit/AMV]!",
+    "channel": "Ryukk",
+    "duration": 45.0,
+    "upload_date": "20261215",
+    "date": "2026-12-17",
+    "posted_at": "2026-12-17T09:01:01Z",
+    "caption_style": "short_question",
+    "tweet": "كم تعطون المونتاج؟\n\nالمونتاج من قناة: Ryukk"
   }
 ]
