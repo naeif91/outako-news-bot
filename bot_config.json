@@ -1,16 +1,33 @@
 {
   "max_tweets_per_day": 30,
+  "max_clips_per_day": 12,
   "queue_window_hours": 72,
-  "tweet_style": "viral_hook",
+  "tweet_style": "auto_ab",
   "enable_anilist_trends": true,
+  "quiet_hours_enabled": false,
+  "trailer_reply_mode": "priority_only",
+  "auto_optimize_enabled": true,
+  "optimization_log": [],
   "boost_keywords": [
-    "Overgeared",
     "The Ramparts of Ice Season 2",
     "Black Clover Season 2",
     "The Apothecary Diaries Season 3",
     "bleach"
   ],
   "extra_exclude_keywords": [],
+  "style_weights": {
+    "viral_hook": 60,
+    "clean_breaking": 40
+  },
+  "quiet_hours_start_riyadh": 2,
+  "quiet_hours_end_riyadh": 10,
+  "min_news_gap_minutes": 45,
+  "min_gap_minutes_between_bots": 20,
+  "last_auto_optimize_at": "",
+  "amv_preferred_duration_range": [
+    12,
+    75
+  ],
   "custom_hashtags": [
     "#انمي",
     "#اخبار_الانمي"
