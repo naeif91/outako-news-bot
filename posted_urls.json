@@ -917,14 +917,14 @@
     "tweet": "رسمياً | الكشف عن الملصق التشويقي وطاقم العمل الرئيسي لأنمي الفانتازيا Would you like to be a tanuki? والمقرر عرضه في يوليو 2027! متحمسين له؟",
     "image_hash": "525b2f242585c78f",
     "metrics": {
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T04:30:45Z"
+      "updated_at": "2026-12-17T10:30:47Z"
     }
   },
   {
@@ -993,6 +993,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن عرض تشويقي جديد لحلقة Karen Ogre من أنمي Monogatari Series: Off & Monster Season مع تحديد موعد العرض في 31 ديسمبر! متحمسين لها؟",
-    "image_hash": "3b796b6b6b322d79"
+    "image_hash": "3b796b6b6b322d79",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-17T10:30:47Z"
+    }
   }
 ]
