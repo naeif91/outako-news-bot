@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-16T23:30:41Z",
-  "today_utc": "2026-12-16",
-  "today_tweets": 6,
+  "updated_at": "2026-12-17T00:00:54Z",
+  "today_utc": "2026-12-17",
+  "today_tweets": 0,
   "max_tweets_per_day": 30,
-  "today_clips": 6,
+  "today_clips": 0,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 6,
+      "today": 0,
       "limit": 30,
       "last_post_at": "2026-12-12",
       "queue_count": 0
     },
     "amv": {
-      "today": 6,
+      "today": 0,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
