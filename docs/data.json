@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:00:59Z",
+  "updated_at": "2026-12-17T08:30:55Z",
   "today_utc": "2026-12-17",
   "today_tweets": 3,
   "max_tweets_per_day": 30,
@@ -22,14 +22,14 @@
   },
   "analytics": {
     "measured_count": 4,
-    "total_views": 10,
+    "total_views": 15,
     "total_likes": 0,
     "total_retweets": 0,
     "total_replies": 0,
     "total_bookmarks": 0,
     "avg_engagement_rate": 0.0,
     "news_avg_views": 1,
-    "amv_avg_views": 3,
+    "amv_avg_views": 5,
     "news_avg_eng": 0.0,
     "amv_avg_eng": 0.0
   },
@@ -436,14 +436,14 @@
       "caption_style": "najdi_reaction",
       "tweet": "جوجوتسو ما يرحم\n\nالمونتاج من قناة: Molob",
       "metrics": {
-        "views": 3,
+        "views": 6,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T02:30:48Z"
+        "updated_at": "2026-12-17T08:30:48Z"
       },
       "source": "Molob",
       "sort_ts": "2026-12-16T19:40:34Z"
@@ -462,14 +462,14 @@
       "caption_style": "short_question",
       "tweet": "أفضل لقطة بالمقطع؟\n\nالمونتاج من قناة: ADH7",
       "metrics": {
-        "views": 3,
+        "views": 5,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T02:30:48Z"
+        "updated_at": "2026-12-17T08:30:48Z"
       },
       "source": "ADH7",
       "sort_ts": "2026-12-16T19:31:16Z"
