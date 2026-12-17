@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T12:00:59Z",
+  "updated_at": "2026-12-17T12:30:48Z",
   "today_utc": "2026-12-17",
-  "today_tweets": 6,
+  "today_tweets": 7,
   "max_tweets_per_day": 30,
   "today_clips": 5,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 6,
+      "today": 7,
       "limit": 30,
       "last_post_at": "2026-12-12",
       "queue_count": 1
@@ -21,14 +21,14 @@
     }
   },
   "analytics": {
-    "measured_count": 9,
-    "total_views": 32,
+    "measured_count": 10,
+    "total_views": 34,
     "total_likes": 0,
     "total_retweets": 0,
     "total_replies": 0,
     "total_bookmarks": 0,
     "avg_engagement_rate": 0.0,
-    "news_avg_views": 3,
+    "news_avg_views": 2,
     "amv_avg_views": 4,
     "news_avg_eng": 0.0,
     "amv_avg_eng": 0.0
@@ -205,14 +205,28 @@
   "queue_preview": [
     {
       "source": "Anime News Network",
-      "title": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
-      "age_minutes": 115,
+      "title": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2133540413692657855",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T12:30:48Z",
+      "title": "BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer",
+      "source": "Anime News Network",
+      "style": "viral_hook",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | الكشف عن العرض الرئيسي والملصق للأنمي المرتقب BanG Dream! It's MyGo!!!!! // Ave Mujica والمقرر عرضه في 8 يناير! متحمسين له؟",
+      "image_hash": "f6f6f7fb99b1baee",
+      "sort_ts": "2026-12-17T12:30:48Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2133518059121906033",
@@ -376,14 +390,14 @@
       "tweet": "رسمياً | المخرج الإبداعي ماكوتو شينكاي يعلن عن فيلم الأنمي الجديد Mado والمقرر عرضه في صالات السينما خلال عام 2027 مع نشر العرض التشويقي الأول! متحمسين له؟",
       "image_hash": "4b17170f868f4e83",
       "metrics": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T06:30:44Z"
+        "updated_at": "2026-12-17T12:30:46Z"
       },
       "sort_ts": "2026-12-17T06:00:59Z"
     },
@@ -1036,16 +1050,6 @@
       "source": "Anime News Network",
       "tweet": "رسمياً | إعلان أنمي المغامرة A Reincarnated Witch Spells Doom قادم في 2027 من استوديو Atelier Peuplier وبإخراج Michihiro Sato.\n#انمي #اخبار_الانمي #AReincarnatedWitchSpellsDoom",
       "image_hash": "d95c36b6ae4b9b9d",
-      "type": "news",
-      "sort_ts": "2026-12-12"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
-      "date": "2026-12-12",
-      "title": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الإعلان عن الموسم الثامن عشر من أنمي Yamishibai: Japanese Ghost Stories للمقرر عرضه في 10 يناير 2027.\n\n#انمي #اخبار_الانمي #Yamishibai",
-      "image_hash": "dc6b1d6125293737",
       "type": "news",
       "sort_ts": "2026-12-12"
     }

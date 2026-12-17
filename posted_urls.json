@@ -940,14 +940,14 @@
     "tweet": "رسمياً | المخرج الإبداعي ماكوتو شينكاي يعلن عن فيلم الأنمي الجديد Mado والمقرر عرضه في صالات السينما خلال عام 2027 مع نشر العرض التشويقي الأول! متحمسين له؟",
     "image_hash": "4b17170f868f4e83",
     "metrics": {
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T06:30:44Z"
+      "updated_at": "2026-12-17T12:30:46Z"
     }
   },
   {
@@ -1034,6 +1034,20 @@
     "title": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": ""
+    "image_hash": "",
+    "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2133540413692657855",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924",
+    "date": "2026-12-17",
+    "posted_at": "2026-12-17T12:30:48Z",
+    "title": "BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer",
+    "source": "Anime News Network",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن العرض الرئيسي والملصق للأنمي المرتقب BanG Dream! It's MyGo!!!!! // Ave Mujica والمقرر عرضه في 8 يناير! متحمسين له؟",
+    "image_hash": "f6f6f7fb99b1baee"
   }
 ]
