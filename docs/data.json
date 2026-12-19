@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-18T03:31:02Z",
-  "today_utc": "2026-12-18",
-  "today_tweets": 0,
+  "updated_at": "2026-12-19T10:43:38Z",
+  "today_utc": "2026-12-19",
+  "today_tweets": 1,
   "max_tweets_per_day": 30,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 1
+      "queue_count": 7
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 16
+      "total_tracked": 20
     }
   },
   "analytics": {
-    "measured_count": 11,
-    "total_views": 37,
-    "total_likes": 0,
+    "measured_count": 19,
+    "total_views": 110,
+    "total_likes": 2,
     "total_retweets": 0,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 0.0,
-    "news_avg_views": 2,
-    "amv_avg_views": 4,
-    "news_avg_eng": 0.0,
-    "amv_avg_eng": 0.0
+    "avg_engagement_rate": 3.29,
+    "news_avg_views": 4,
+    "amv_avg_views": 7,
+    "news_avg_eng": 7.14,
+    "amv_avg_eng": 1.04
   },
-  "queue_count": 1,
+  "queue_count": 7,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -42,31 +42,41 @@
   ],
   "trending_anime": [
     {
-      "title": "The Ramparts of Ice Season 2",
-      "romaji": "Koori no Jouheki 2nd Season",
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
-      "popularity": 46802,
-      "trending": 305,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
-      "url": "https://anilist.co/anime/213805"
+      "popularity": 125443,
+      "trending": 410,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
     },
     {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 68,
-      "popularity": 82793,
-      "trending": 267,
+      "title": "Boku no Hero Academia Movie (Provisional Title)",
+      "romaji": "Boku no Hero Academia Movie (Provisional Title)",
+      "score": 0,
+      "popularity": 310,
+      "trending": 248,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221311-vY4rvkd7FxSO.jpg",
+      "url": "https://anilist.co/anime/221311"
+    },
+    {
+      "title": "Firefly Wedding",
+      "romaji": "Hotaru no Yomeiri",
+      "score": 77,
+      "popularity": 70167,
+      "trending": 154,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://anilist.co/anime/180136"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
+      "url": "https://anilist.co/anime/205909"
     },
     {
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
-      "popularity": 92144,
-      "trending": 161,
+      "popularity": 93726,
+      "trending": 139,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -75,144 +85,290 @@
       "title": "ONE PIECE",
       "romaji": "ONE PIECE",
       "score": 87,
-      "popularity": 778383,
-      "trending": 118,
+      "popularity": 778618,
+      "trending": 115,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
     },
     {
-      "title": "The Iceblade Sorcerer Shall Rule the World II",
-      "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-      "score": 65,
-      "popularity": 26814,
-      "trending": 109,
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 68,
+      "popularity": 83262,
+      "trending": 107,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
-      "url": "https://anilist.co/anime/212503"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
     },
     {
-      "title": "Window between us",
-      "romaji": "Mado (2027)",
-      "score": 0,
-      "popularity": 1508,
-      "trending": 91,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221222-ggBkzocO2NYk.jpg",
-      "url": "https://anilist.co/anime/221222"
+      "title": "Tokyo Revengers: War of the Three Titans Arc",
+      "romaji": "Tokyo Revengers: Santen Sensou-hen",
+      "score": 78,
+      "popularity": 44040,
+      "trending": 105,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
+      "url": "https://anilist.co/anime/178083"
+    },
+    {
+      "title": "The Ramparts of Ice Season 2",
+      "romaji": "Koori no Jouheki 2nd Season",
+      "score": 84,
+      "popularity": 47435,
+      "trending": 80,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
+      "url": "https://anilist.co/anime/213805"
+    },
+    {
+      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+      "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
+      "score": 72,
+      "popularity": 25497,
+      "trending": 73,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
+      "url": "https://anilist.co/anime/204650"
     },
     {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 73,
-      "popularity": 63353,
-      "trending": 86,
+      "popularity": 63867,
+      "trending": 70,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
     },
     {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 85,
-      "popularity": 124513,
-      "trending": 81,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
-    },
-    {
-      "title": "FX Fighter Kurumi-chan",
-      "romaji": "FX Senshi Kurumi-chan",
-      "score": 67,
-      "popularity": 21947,
-      "trending": 81,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png",
-      "url": "https://anilist.co/anime/206401"
-    },
-    {
-      "title": "Reincarnated as a Sword Season 2",
-      "romaji": "Tensei Shitara Ken Deshita 2nd Season",
-      "score": 75,
-      "popularity": 60696,
-      "trending": 79,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
-      "url": "https://anilist.co/anime/159042"
-    },
-    {
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 614275,
-      "trending": 67,
+      "popularity": 614759,
+      "trending": 63,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
       "url": "https://anilist.co/anime/97940"
     },
     {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 544668,
-      "trending": 65,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
-    },
-    {
       "title": "Fool Night",
       "romaji": "Fool Night",
       "score": 82,
-      "popularity": 60068,
-      "trending": 64,
+      "popularity": 61223,
+      "trending": 62,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
     },
     {
+      "title": "Reincarnated as a Sword Season 2",
+      "romaji": "Tensei Shitara Ken Deshita 2nd Season",
+      "score": 75,
+      "popularity": 61100,
+      "trending": 56,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
+      "url": "https://anilist.co/anime/159042"
+    },
+    {
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
-      "popularity": 121072,
-      "trending": 62,
+      "popularity": 121598,
+      "trending": 55,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
     },
     {
-      "title": "The World's Strongest Witch",
-      "romaji": "Sekai Saikyou no Majo, Hajimemashita",
-      "score": 71,
-      "popularity": 27581,
-      "trending": 61,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
-      "url": "https://anilist.co/anime/211778"
+      "title": "Bleach",
+      "romaji": "BLEACH",
+      "score": 79,
+      "popularity": 544889,
+      "trending": 53,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
+      "url": "https://anilist.co/anime/269"
     },
     {
-      "title": "A Returner's Magic Should be Special Season 2",
-      "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-      "score": 69,
-      "popularity": 39893,
-      "trending": 60,
+      "title": "Even the Student Council Has Its Holes!",
+      "romaji": "Seitokai ni mo Ana wa Aru!",
+      "score": 75,
+      "popularity": 66246,
+      "trending": 49,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
-      "url": "https://anilist.co/anime/172192"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
+      "url": "https://anilist.co/anime/191656"
     }
   ],
   "queue_preview": [
     {
+      "source": "MyAnimeList",
+      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
+      "link": "https://myanimelist.net/news/75069587?_location=rss",
+      "age_minutes": 171,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "Anime! Anime!",
-      "title": "「劇場版 薬屋のひとりごと」が証明した、原作付きアニメ映画における“オリジナル脚本”の正解【コラム】",
-      "link": "https://animeanime.jp/article/2026/12/18/105724.html",
-      "age_minutes": 0,
+      "title": "「呪術廻戦」第4期「死滅回游 後編」27年10月より放送！PV第1弾公開 来栖華／天使役は小清水亜美&沢城みゆき",
+      "link": "https://animeanime.jp/article/2026/12/19/105772.html",
+      "age_minutes": 228,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "27年春アニメ「カグラバチ」ABEMAにて無料で地上波同時・世界最速放送が決定！4月3日より",
+      "link": "https://animeanime.jp/article/2026/12/19/105767.html",
+      "age_minutes": 388,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "テレ東新アニメ枠「ドアニ」2027年4月より始動！「カグラバチ」&「幼稚園WARS」の2作品で幕開け",
+      "link": "https://animeanime.jp/article/2026/12/19/105760.html",
+      "age_minutes": 453,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「忘却バッテリー」八代拓、赤羽根健治、山下誠一郎、江頭宏哉が追加キャスト 第2期キービジュアルも公開",
+      "link": "https://animeanime.jp/article/2026/12/19/105771.html",
+      "age_minutes": 268,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
+      "link": "https://myanimelist.net/news/75069499?_location=rss",
+      "age_minutes": 216,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
+      "link": "https://myanimelist.net/news/75069736?_location=rss",
+      "age_minutes": 80,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2134238218132324658",
+      "url": "https://myanimelist.net/news/75069606?_location=rss",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T10:43:38Z",
+      "title": "Fifth 'Boku no Hero Academia' Anime Movie Announced",
+      "source": "MyAnimeList",
+      "style": "clean_breaking",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | الإعلان عن إنتاج فيلم خامس لسلسلة أنمي بوكو نو هيرو أكاديميا My Hero Academia خلال فعاليات Jump Festa 2027 مع الكشف عن العرض التشويقي الأول وطاقم العمل الرئيسي بقيادة المخرج Kenji Nagasaki.",
+      "image_hash": "b2b2aa9b359494ca",
+      "sort_ts": "2026-12-19T10:43:38Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2134121816419344867",
+      "youtube_id": "KVGYXH731Tk",
+      "title": "Mixed Anime",
+      "video_title": "Snowman - Sia | Christmas Anime Edit 4K (Gojo, Giyu, Marin)",
+      "channel": "Yash",
+      "duration": 32.0,
+      "upload_date": "20261208",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T03:01:06Z",
+      "caption_style": "short_question",
+      "tweet": "أفضل لقطة بالمقطع؟\n\nالمونتاج من قناة: Yash",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T10:43:35Z"
+      },
+      "source": "Yash",
+      "sort_ts": "2026-12-19T03:01:06Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2133940722881421781",
+      "youtube_id": "fwPT0fgHygA",
+      "title": "Mixed Anime",
+      "video_title": "Snowman - Sia [4K Edit] - 10+ hours",
+      "channel": "Fuwa",
+      "duration": 32.0,
+      "upload_date": "20261201",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T15:01:29Z",
+      "caption_style": "najdi_reaction",
+      "tweet": "مارين دايم غير\n\nالمونتاج من قناة: Fuwa",
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T10:43:35Z"
+      },
+      "source": "Fuwa",
+      "sort_ts": "2026-12-18T15:01:29Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2133880382781043146",
+      "youtube_id": "LZn3XYgRAU4",
+      "title": "Naruto Shippuden",
+      "video_title": "FA FA FA | Naruto × Sasuke Tamil Edit  | Anime Edit #Shorts",
+      "channel": "@AAX_EDITZ",
+      "duration": 94.0,
+      "upload_date": "20261208",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T11:01:43Z",
+      "caption_style": "short_question",
+      "tweet": "كم تعطون المونتاج؟\n\nالمونتاج من قناة: @AAX_EDITZ",
+      "source": "@AAX_EDITZ",
+      "sort_ts": "2026-12-18T11:01:43Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2133789706697502796",
+      "youtube_id": "t2KCUvjWl4M",
+      "title": "Mixed Anime",
+      "video_title": "Winter Anime Mix ❄️☃️ - Snowman [AMV/EDIT] 4K!",
+      "channel": "K4bir",
+      "duration": 40.0,
+      "upload_date": "20261217",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T05:01:24Z",
+      "caption_style": "najdi_reaction",
+      "tweet": "المونتاج جامع كل الزين\n\nالمونتاج من قناة: K4bir",
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T10:43:35Z"
+      },
+      "source": "K4bir",
+      "sort_ts": "2026-12-18T05:01:24Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2133699142643806218",
@@ -226,6 +382,16 @@
       "posted_at": "2026-12-17T23:01:32Z",
       "caption_style": "short_question",
       "tweet": "كم تعطون المونتاج؟\n\nالمونتاج من قناة: Musstq Twixtor",
+      "metrics": {
+        "views": 11,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T10:43:35Z"
+      },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T23:01:32Z"
     },
@@ -275,14 +441,14 @@
       "caption_style": "najdi_reaction",
       "tweet": "مونتاج منوّع يفوز\n\nالمونتاج من قناة: neptun.",
       "metrics": {
-        "views": 0,
+        "views": 12,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T15:30:46Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "neptun.",
       "sort_ts": "2026-12-17T15:02:27Z"
@@ -326,14 +492,14 @@
       "tweet": "رسمياً | الكشف عن العرض الرئيسي والملصق للأنمي المرتقب BanG Dream! It's MyGo!!!!! // Ave Mujica والمقرر عرضه في 8 يناير! متحمسين له؟",
       "image_hash": "f6f6f7fb99b1baee",
       "metrics": {
-        "views": 0,
+        "views": 7,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T13:01:01Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "sort_ts": "2026-12-17T12:30:48Z"
     },
@@ -351,14 +517,14 @@
       "caption_style": "najdi_reaction",
       "tweet": "جوجو ما يرحم\n\nالمونتاج من قناة: MuyoXplosion",
       "metrics": {
-        "views": 0,
-        "likes": 0,
+        "views": 8,
+        "likes": 1,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T11:30:43Z"
+        "engagement_rate": 12.5,
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T11:01:59Z"
@@ -376,14 +542,14 @@
       "tweet": "رسمياً | الكشف عن العرض التشويقي الأول والملصق للموسم الثاني من أنمي The Wrong Way to Use Healing Magic مع تحديد موعد العرض في يوليو 2027! متحمسين له؟",
       "image_hash": "ebf05bc9cc840825",
       "metrics": {
-        "views": 0,
+        "views": 4,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T11:30:43Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "sort_ts": "2026-12-17T11:00:57Z"
     },
@@ -400,14 +566,14 @@
       "tweet": "رسمياً | الكشف عن عرض تشويقي جديد لحلقة Karen Ogre من أنمي Monogatari Series: Off & Monster Season مع تحديد موعد العرض في 31 ديسمبر! متحمسين لها؟",
       "image_hash": "3b796b6b6b322d79",
       "metrics": {
-        "views": 0,
-        "likes": 0,
+        "views": 2,
+        "likes": 1,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T10:30:47Z"
+        "engagement_rate": 50.0,
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "sort_ts": "2026-12-17T10:00:58Z"
     },
@@ -425,14 +591,14 @@
       "caption_style": "short_question",
       "tweet": "كم تعطون المونتاج؟\n\nالمونتاج من قناة: Ryukk",
       "metrics": {
-        "views": 1,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T09:31:01Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "Ryukk",
       "sort_ts": "2026-12-17T09:01:01Z"
@@ -450,14 +616,14 @@
       "tweet": "رسمياً | إعلان إنتاج أنمي الخيال العلمي Hoshitabi Shounen المقرر عرضه في 2027 من إنتاج استوديو Ajia-do مع الكشف عن العرض التشويقي وطاقم العمل! متحمسين له؟",
       "image_hash": "4f878f8f47466747",
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T09:31:01Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "sort_ts": "2026-12-17T09:00:51Z"
     },
@@ -475,14 +641,14 @@
       "caption_style": "najdi_reaction",
       "tweet": "هالقتال ما ينمل منه\n\nالمونتاج من قناة: Musstq Twixtor",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T13:30:48Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T07:01:44Z"
@@ -500,14 +666,14 @@
       "tweet": "رسمياً | المخرج الإبداعي ماكوتو شينكاي يعلن عن فيلم الأنمي الجديد Mado والمقرر عرضه في صالات السينما خلال عام 2027 مع نشر العرض التشويقي الأول! متحمسين له؟",
       "image_hash": "4b17170f868f4e83",
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T12:30:46Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "sort_ts": "2026-12-17T06:00:59Z"
     },
@@ -525,14 +691,14 @@
       "caption_style": "short_question",
       "tweet": "كم تقييمكم للمونتاج؟\n\nالمونتاج من قناة: OrewaChan",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T12:00:54Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "OrewaChan",
       "sort_ts": "2026-12-17T05:01:06Z"
@@ -551,14 +717,14 @@
       "caption_style": "najdi_reaction",
       "tweet": "قصة أوبيتو توجع القلب\n\nالمونتاج من قناة: MuyoXplosion",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T12:00:54Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T04:47:09Z"
@@ -576,14 +742,14 @@
       "tweet": "رسمياً | الكشف عن الملصق التشويقي وطاقم العمل الرئيسي لأنمي الفانتازيا Would you like to be a tanuki? والمقرر عرضه في يوليو 2027! متحمسين له؟",
       "image_hash": "525b2f242585c78f",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T10:30:47Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "sort_ts": "2026-12-17T04:00:59Z"
     },
@@ -600,14 +766,14 @@
       "tweet": "رسمياً | الكشف عن عرض تشويقي جديد لأنمي بوكو نو هيرو أكاديميا سبينوف My Hero Academia: Vigilantes يبرز رحلة تطور الشخصية الرئيسية، والمقرر عرضه في حدث Jump Festa 2027. متحمسين له؟",
       "image_hash": "2723258d0e4e4e65",
       "metrics": {
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T09:31:01Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "sort_ts": "2026-12-17T03:00:59Z"
     },
@@ -625,14 +791,14 @@
       "caption_style": "short_question",
       "tweet": "كم تعطون المونتاج؟",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T09:31:01Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "Minxd湊",
       "sort_ts": "2026-12-16T20:18:44Z"
@@ -693,14 +859,14 @@
       "caption_style": "najdi_reaction",
       "tweet": "جوجوتسو ما يرحم\n\nالمونتاج من قناة: Molob",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T15:30:46Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "Molob",
       "sort_ts": "2026-12-16T19:40:34Z"
@@ -719,14 +885,14 @@
       "caption_style": "short_question",
       "tweet": "أفضل لقطة بالمقطع؟\n\nالمونتاج من قناة: ADH7",
       "metrics": {
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T15:30:46Z"
+        "updated_at": "2026-12-19T10:43:35Z"
       },
       "source": "ADH7",
       "sort_ts": "2026-12-16T19:31:16Z"
@@ -1057,56 +1223,6 @@
       "url": "https://animeanime.jp/article/2026/12/13/105579.html",
       "date": "2026-12-12",
       "title": "",
-      "source": "",
-      "tweet": "",
-      "image_hash": "",
-      "type": "news",
-      "sort_ts": "2026-12-12"
-    },
-    {
-      "url": "https://myanimelist.net/news/75048919?_location=rss",
-      "date": "2026-12-12",
-      "title": "'Marronnier Oukoku no Shichinin no Kishi' Unveils Supporting Cast",
-      "source": "",
-      "tweet": "",
-      "image_hash": "",
-      "type": "news",
-      "sort_ts": "2026-12-12"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
-      "date": "2026-12-12",
-      "title": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9",
-      "source": "",
-      "tweet": "",
-      "image_hash": "",
-      "type": "news",
-      "sort_ts": "2026-12-12"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
-      "date": "2026-12-12",
-      "title": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
-      "source": "",
-      "tweet": "",
-      "image_hash": "",
-      "type": "news",
-      "sort_ts": "2026-12-12"
-    },
-    {
-      "url": "https://myanimelist.net/news/75047425?_location=rss",
-      "date": "2026-12-12",
-      "title": "Web Manga 'Futsuu no Keion-bu' Gets TV Anime in Summer 2027",
-      "source": "",
-      "tweet": "",
-      "image_hash": "",
-      "type": "news",
-      "sort_ts": "2026-12-12"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
-      "date": "2026-12-12",
-      "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
       "source": "",
       "tweet": "",
       "image_hash": "",

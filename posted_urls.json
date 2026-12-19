@@ -894,14 +894,14 @@
     "tweet": "رسمياً | الكشف عن عرض تشويقي جديد لأنمي بوكو نو هيرو أكاديميا سبينوف My Hero Academia: Vigilantes يبرز رحلة تطور الشخصية الرئيسية، والمقرر عرضه في حدث Jump Festa 2027. متحمسين له؟",
     "image_hash": "2723258d0e4e4e65",
     "metrics": {
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T09:31:01Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -917,14 +917,14 @@
     "tweet": "رسمياً | الكشف عن الملصق التشويقي وطاقم العمل الرئيسي لأنمي الفانتازيا Would you like to be a tanuki? والمقرر عرضه في يوليو 2027! متحمسين له؟",
     "image_hash": "525b2f242585c78f",
     "metrics": {
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T10:30:47Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -940,14 +940,14 @@
     "tweet": "رسمياً | المخرج الإبداعي ماكوتو شينكاي يعلن عن فيلم الأنمي الجديد Mado والمقرر عرضه في صالات السينما خلال عام 2027 مع نشر العرض التشويقي الأول! متحمسين له؟",
     "image_hash": "4b17170f868f4e83",
     "metrics": {
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T12:30:46Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -972,14 +972,14 @@
     "tweet": "رسمياً | إعلان إنتاج أنمي الخيال العلمي Hoshitabi Shounen المقرر عرضه في 2027 من إنتاج استوديو Ajia-do مع الكشف عن العرض التشويقي وطاقم العمل! متحمسين له؟",
     "image_hash": "4f878f8f47466747",
     "metrics": {
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T09:31:01Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -995,14 +995,14 @@
     "tweet": "رسمياً | الكشف عن عرض تشويقي جديد لحلقة Karen Ogre من أنمي Monogatari Series: Off & Monster Season مع تحديد موعد العرض في 31 ديسمبر! متحمسين لها؟",
     "image_hash": "3b796b6b6b322d79",
     "metrics": {
-      "views": 0,
-      "likes": 0,
+      "views": 2,
+      "likes": 1,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T10:30:47Z"
+      "engagement_rate": 50.0,
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -1018,14 +1018,14 @@
     "tweet": "رسمياً | الكشف عن العرض التشويقي الأول والملصق للموسم الثاني من أنمي The Wrong Way to Use Healing Magic مع تحديد موعد العرض في يوليو 2027! متحمسين له؟",
     "image_hash": "ebf05bc9cc840825",
     "metrics": {
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T11:30:43Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -1050,14 +1050,14 @@
     "tweet": "رسمياً | الكشف عن العرض الرئيسي والملصق للأنمي المرتقب BanG Dream! It's MyGo!!!!! // Ave Mujica والمقرر عرضه في 8 يناير! متحمسين له؟",
     "image_hash": "f6f6f7fb99b1baee",
     "metrics": {
-      "views": 0,
+      "views": 7,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-17T13:01:01Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -1075,6 +1075,20 @@
     "title": "「劇場版 薬屋のひとりごと」が証明した、原作付きアニメ映画における“オリジナル脚本”の正解【コラム】",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "f0e0686868c868f8"
+    "image_hash": "f0e0686868c868f8",
+    "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134238218132324658",
+    "url": "https://myanimelist.net/news/75069606?_location=rss",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T10:43:38Z",
+    "title": "Fifth 'Boku no Hero Academia' Anime Movie Announced",
+    "source": "MyAnimeList",
+    "style": "clean_breaking",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الإعلان عن إنتاج فيلم خامس لسلسلة أنمي بوكو نو هيرو أكاديميا My Hero Academia خلال فعاليات Jump Festa 2027 مع الكشف عن العرض التشويقي الأول وطاقم العمل الرئيسي بقيادة المخرج Kenji Nagasaki.",
+    "image_hash": "b2b2aa9b359494ca"
   }
 ]
