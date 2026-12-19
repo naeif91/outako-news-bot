@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-19T17:00:59Z",
+  "updated_at": "2026-12-19T17:30:46Z",
   "today_utc": "2026-12-19",
   "today_tweets": 7,
   "max_tweets_per_day": 30,
-  "today_clips": 4,
+  "today_clips": 5,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
       "today": 7,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 23
+      "queue_count": 2
     },
     "amv": {
-      "today": 4,
+      "today": 5,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 23
+      "total_tracked": 24
     }
   },
   "analytics": {
@@ -33,7 +33,7 @@
     "news_avg_eng": 5.56,
     "amv_avg_eng": 4.46
   },
-  "queue_count": 23,
+  "queue_count": 2,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -204,66 +204,10 @@
   ],
   "queue_preview": [
     {
-      "source": "Anime! Anime!",
-      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
-      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
-      "age_minutes": 390,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
-      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
-      "age_minutes": 480,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
-      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
-      "age_minutes": 480,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
       "source": "MyAnimeList",
       "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
       "link": "https://myanimelist.net/news/75069587?_location=rss",
-      "age_minutes": 549,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
-      "link": "https://animeanime.jp/article/2026/12/19/105774.html",
-      "age_minutes": 585,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「夏目友人帳」の配信はどこで見れる？DMM TVなど8社で見放題",
-      "link": "https://animeanime.jp/article/2026/12/19/105765.html",
-      "age_minutes": 781,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
-      "link": "https://myanimelist.net/news/75069199?_location=rss",
-      "age_minutes": 784,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年アニメ主題歌約700曲を数えてみた【第2弾】　“キャラソン”10年で4分の1に、歌い手の8割が“一度きり”",
-      "link": "https://animeanime.jp/article/2026/12/19/105764.html",
-      "age_minutes": 794,
+      "age_minutes": 578,
       "is_boosted": false,
       "is_trending": false
     },
@@ -271,60 +215,38 @@
       "source": "MyAnimeList",
       "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
       "link": "https://myanimelist.net/news/75069182?_location=rss",
-      "age_minutes": 796,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
-      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
-      "age_minutes": 835,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメ「藤本タツキ 17-26」の配信はどこで見れる？全8作品を見放題で楽しめるサブスクを調査",
-      "link": "https://animeanime.jp/article/2026/12/19/105753.html",
-      "age_minutes": 955,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Winter 2027 Preview",
-      "link": "https://myanimelist.net/news/75067521?_location=rss",
-      "age_minutes": 1476,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
-      "link": "https://myanimelist.net/news/75067044?_location=rss",
-      "age_minutes": 1758,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
-      "link": "https://myanimelist.net/news/75066938?_location=rss",
-      "age_minutes": 1854,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Kekkaishi no Ichirinka' Reveals Supporting Cast, Ending Theme, Second Promo",
-      "link": "https://myanimelist.net/news/75066917?_location=rss",
-      "age_minutes": 1874,
+      "age_minutes": 826,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134333376769237354",
+      "youtube_id": "q5R4kEk8Qqs",
+      "title": "Black Clover",
+      "video_title": "Best Black Clover Edit You'll Ever See!!",
+      "channel": "Unique.",
+      "duration": 81.0,
+      "upload_date": "20261206",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T17:01:45Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Unique.",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T17:30:44Z"
+      },
+      "source": "Unique.",
+      "sort_ts": "2026-12-19T17:01:45Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134325629411606620",
@@ -592,7 +514,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "Yash",
       "sort_ts": "2026-12-19T03:01:06Z"
@@ -618,7 +540,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "Fuwa",
       "sort_ts": "2026-12-18T15:01:29Z"
@@ -660,7 +582,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "K4bir",
       "sort_ts": "2026-12-18T05:01:24Z"
@@ -686,7 +608,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T23:01:32Z"
@@ -744,7 +666,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "neptun.",
       "sort_ts": "2026-12-17T15:02:27Z"
@@ -820,7 +742,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 12.5,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T11:01:59Z"
@@ -894,7 +816,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "Ryukk",
       "sort_ts": "2026-12-17T09:01:01Z"
@@ -944,7 +866,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T07:01:44Z"
@@ -994,7 +916,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "OrewaChan",
       "sort_ts": "2026-12-17T05:01:06Z"
@@ -1020,7 +942,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T04:47:09Z"
@@ -1094,7 +1016,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "Minxd湊",
       "sort_ts": "2026-12-16T20:18:44Z"
@@ -1162,7 +1084,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "Molob",
       "sort_ts": "2026-12-16T19:40:34Z"
@@ -1188,7 +1110,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T17:30:44Z"
       },
       "source": "ADH7",
       "sort_ts": "2026-12-16T19:31:16Z"
@@ -1422,16 +1344,6 @@
       "source": "MyAnimeList",
       "tweet": "رسمياً | إعلان انمي الفانتازيا Maydare Tensei Monogatari من إنتاج Kadokawa مع الكشف عن ملصق احترافي جديد.\n\n#انمي #اخبار_الانمي #MaydareTenseiMonogatari",
       "image_hash": "27630b9b0e8e1812",
-      "type": "news",
-      "sort_ts": "2026-12-13"
-    },
-    {
-      "url": "https://myanimelist.net/news/75040710?_location=rss",
-      "date": "2026-12-13",
-      "title": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن العرض الرئيسي، طاقم العمل، وشارات البداية والنهاية لأنمي Nabe ni Tama wo Ukenagara مع تفاصيل جديدة.\n\n#انمي #اخبار_الانمي #NabenitamawoUkenagara",
-      "image_hash": "92d0c6d4e4ac8469",
       "type": "news",
       "sort_ts": "2026-12-13"
     }
