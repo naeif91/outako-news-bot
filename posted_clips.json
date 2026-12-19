@@ -455,5 +455,19 @@
       "engagement_rate": 50.0,
       "updated_at": "2026-12-19T11:30:49Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134273080641954079",
+    "youtube_id": "32pmpeGn-BA",
+    "title": "Chainsaw Man",
+    "video_title": "MTG NEFARIO (BEST VERSION) | MAKIMA EDIT | CHAINSAW MAN",
+    "channel": "Chalupa",
+    "duration": 86.0,
+    "upload_date": "20261208",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T13:02:10Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Chalupa"
   }
 ]
