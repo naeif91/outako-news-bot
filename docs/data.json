@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-19T16:00:55Z",
+  "updated_at": "2026-12-19T16:30:58Z",
   "today_utc": "2026-12-19",
-  "today_tweets": 6,
+  "today_tweets": 7,
   "max_tweets_per_day": 30,
   "today_clips": 4,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 6,
+      "today": 7,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 26
+      "queue_count": 3
     },
     "amv": {
       "today": 4,
@@ -33,7 +33,7 @@
     "news_avg_eng": 6.25,
     "amv_avg_eng": 4.81
   },
-  "queue_count": 26,
+  "queue_count": 3,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -77,7 +77,7 @@
       "score": 74,
       "popularity": 24743,
       "trending": 248,
-      "status": "RELEASING",
+      "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
       "url": "https://anilist.co/anime/180894"
     },
@@ -205,113 +205,17 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
-      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
-      "age_minutes": 330,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
-      "link": "https://myanimelist.net/news/75069736?_location=rss",
-      "age_minutes": 397,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
-      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
-      "age_minutes": 420,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
-      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
-      "age_minutes": 420,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
-      "link": "https://myanimelist.net/news/75069587?_location=rss",
-      "age_minutes": 489,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
-      "link": "https://animeanime.jp/article/2026/12/19/105774.html",
-      "age_minutes": 525,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「夏目友人帳」の配信はどこで見れる？DMM TVなど8社で見放題",
-      "link": "https://animeanime.jp/article/2026/12/19/105765.html",
-      "age_minutes": 721,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
-      "link": "https://myanimelist.net/news/75069199?_location=rss",
-      "age_minutes": 724,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年アニメ主題歌約700曲を数えてみた【第2弾】　“キャラソン”10年で4分の1に、歌い手の8割が“一度きり”",
-      "link": "https://animeanime.jp/article/2026/12/19/105764.html",
-      "age_minutes": 734,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
-      "link": "https://myanimelist.net/news/75069182?_location=rss",
-      "age_minutes": 736,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
       "title": "テレ東新アニメ枠「ドアニ」2027年4月より始動！「カグラバチ」&「幼稚園WARS」の2作品で幕開け",
       "link": "https://animeanime.jp/article/2026/12/19/105760.html",
-      "age_minutes": 770,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
-      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
-      "age_minutes": 775,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメ「藤本タツキ 17-26」の配信はどこで見れる？全8作品を見放題で楽しめるサブスクを調査",
-      "link": "https://animeanime.jp/article/2026/12/19/105753.html",
-      "age_minutes": 895,
+      "age_minutes": 800,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "MyAnimeList",
-      "title": "Winter 2027 Preview",
-      "link": "https://myanimelist.net/news/75067521?_location=rss",
-      "age_minutes": 1416,
+      "title": "'Kekkaishi no Ichirinka' Reveals Supporting Cast, Ending Theme, Second Promo",
+      "link": "https://myanimelist.net/news/75066917?_location=rss",
+      "age_minutes": 1843,
       "is_boosted": false,
       "is_trending": false
     },
@@ -319,12 +223,26 @@
       "source": "MyAnimeList",
       "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
       "link": "https://myanimelist.net/news/75067044?_location=rss",
-      "age_minutes": 1698,
+      "age_minutes": 1728,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2134325629411606620",
+      "url": "https://myanimelist.net/news/75069736?_location=rss",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T16:30:58Z",
+      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
+      "source": "MyAnimeList",
+      "style": "viral_hook",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لأنمي Gokigen You, Ikkyoku Ikaga? والمقرر عرضه في عام 2027! متحمسين له؟",
+      "image_hash": "cc84808b9791e868",
+      "sort_ts": "2026-12-19T16:30:58Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134310520627056992",
@@ -1408,16 +1326,6 @@
       "source": "MyAnimeList",
       "tweet": "رسمياً | الكشف عن العرض الرئيسي، طاقم العمل، وشارات البداية والنهاية لأنمي Nabe ni Tama wo Ukenagara مع تفاصيل جديدة.\n\n#انمي #اخبار_الانمي #NabenitamawoUkenagara",
       "image_hash": "92d0c6d4e4ac8469",
-      "type": "news",
-      "sort_ts": "2026-12-13"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
-      "date": "2026-12-13",
-      "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن موعد العرض في 7 يناير وفنانة شارة النهاية لأنمي الكوميديا الرومانسية Isshiki-san Wants to Know About Love!\n\n#انمي #اخبار_الانمي #IsshikisanWantstoKnowAboutLove",
-      "image_hash": "4c2c3aaea929b9bc",
       "type": "news",
       "sort_ts": "2026-12-13"
     }
