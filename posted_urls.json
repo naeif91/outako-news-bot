@@ -1190,7 +1190,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T15:00:55Z"
+      "updated_at": "2026-12-19T21:30:46Z"
     }
   },
   {
@@ -1350,7 +1350,8 @@
     "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "f069379fcde55719"
+    "image_hash": "f069379fcde55719",
+    "type": "news"
   },
   {
     "url": "https://myanimelist.net/news/75064057?_location=rss",
@@ -1358,7 +1359,8 @@
     "title": "'Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre' Reveals Production Staff, Opening Theme, Second Promo",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "4c686b8b5b301b9c"
+    "image_hash": "4c686b8b5b301b9c",
+    "type": "news"
   },
   {
     "url": "https://myanimelist.net/news/75063997?_location=rss",
@@ -1366,7 +1368,8 @@
     "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "fff34c8c2036cb7b"
+    "image_hash": "fff34c8c2036cb7b",
+    "type": "news"
   },
   {
     "url": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
@@ -1374,7 +1377,8 @@
     "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": "190d0d8dcbc7f3e5"
+    "image_hash": "190d0d8dcbc7f3e5",
+    "type": "news"
   },
   {
     "url": "https://myanimelist.net/news/75063379?_location=rss",
@@ -1382,6 +1386,31 @@
     "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "55392587264b0dcd"
+    "image_hash": "55392587264b0dcd",
+    "type": "news"
+  },
+  {
+    "url": "https://animeanime.jp/article/2026/12/19/105759.html",
+    "date": "",
+    "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
+    "source": "Anime! Anime!",
+    "tweet": "",
+    "image_hash": "191b1a9331339bd2"
+  },
+  {
+    "url": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
+    "date": "",
+    "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
+    "source": "Anime News Network",
+    "tweet": "",
+    "image_hash": "b2f03069696cd4d4"
+  },
+  {
+    "url": "https://myanimelist.net/news/75066938?_location=rss",
+    "date": "",
+    "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
+    "source": "MyAnimeList",
+    "tweet": "",
+    "image_hash": "162cd4e4a6e5786d"
   }
 ]

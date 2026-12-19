@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-19T21:01:00Z",
+  "updated_at": "2026-12-19T21:30:51Z",
   "today_utc": "2026-12-19",
   "today_tweets": 10,
   "max_tweets_per_day": 30,
-  "today_clips": 6,
+  "today_clips": 7,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
       "today": 10,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 5
+      "queue_count": 3
     },
     "amv": {
-      "today": 6,
+      "today": 7,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 25
+      "total_tracked": 26
     }
   },
   "analytics": {
@@ -33,7 +33,7 @@
     "news_avg_eng": 5.56,
     "amv_avg_eng": 7.83
   },
-  "queue_count": 5,
+  "queue_count": 3,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -204,47 +204,57 @@
   ],
   "queue_preview": [
     {
-      "source": "MyAnimeList",
-      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
-      "link": "https://myanimelist.net/news/75069199?_location=rss",
-      "age_minutes": 1024,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre' Reveals Production Staff, Opening Theme, Second Promo",
-      "link": "https://myanimelist.net/news/75064057?_location=rss",
-      "age_minutes": 3399,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
-      "link": "https://myanimelist.net/news/75063997?_location=rss",
-      "age_minutes": 3435,
+      "source": "Anime! Anime!",
+      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
+      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
+      "age_minutes": 1105,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime News Network",
-      "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
-      "age_minutes": 3560,
+      "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
+      "age_minutes": 3192,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "MyAnimeList",
-      "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
-      "link": "https://myanimelist.net/news/75063379?_location=rss",
-      "age_minutes": 3868,
+      "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
+      "link": "https://myanimelist.net/news/75066938?_location=rss",
+      "age_minutes": 2124,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134394040628003197",
+      "youtube_id": "aBw3mkE1Cfg",
+      "title": "Original Animation / OC AMV",
+      "video_title": "Ride (twenty one pilots) || OC AMV || Ft. Silver",
+      "channel": "Someone Fishy",
+      "duration": 137.0,
+      "upload_date": "20260312",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T21:02:49Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Someone Fishy",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T21:30:46Z"
+      },
+      "source": "Someone Fishy",
+      "sort_ts": "2026-12-19T21:02:49Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134375595098112343",
@@ -463,7 +473,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T15:00:55Z"
+        "updated_at": "2026-12-19T21:30:46Z"
       },
       "sort_ts": "2026-12-19T14:30:51Z"
     },
@@ -1416,16 +1426,6 @@
       "source": "MyAnimeList",
       "tweet": "رسمياً | إعلان أنمي الرومانسية Haru no Arashi to Monster القادم في 2027 من إنتاج Kadokawa مع الكشف عن الملصق التشويقي الأول!\n\n#انمي #اخبار_الانمي #HarunoArashitoMonster",
       "image_hash": "f8f48e969c9d9d9b",
-      "type": "news",
-      "sort_ts": "2026-12-14"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-world-finest-assassin-2nd-season-anime-reveals-new-video-theme-songs-january-13-debut/.244774",
-      "date": "2026-12-14",
-      "title": "The World's Finest Assassin 2nd Season Anime Reveals New Video, Theme Songs, January 13 Debut",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني وموعد العرض في 13 يناير للموسم الثاني من أنمي The Worlds Finest Assassin.\n\n#انمي #اخبار_الانمي #WorldsFinestAssassin\n\nالعرض الرسمي: https://youtu.be/pxV0H9-rVuo",
-      "image_hash": "4b5b654d0d491b37",
       "type": "news",
       "sort_ts": "2026-12-14"
     }

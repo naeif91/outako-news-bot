@@ -564,6 +564,16 @@
     "date": "2026-12-19",
     "posted_at": "2026-12-19T21:02:49Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: Someone Fishy"
+    "tweet": "المونتاج من قناة: Someone Fishy",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T21:30:46Z"
+    }
   }
 ]
