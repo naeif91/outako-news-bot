@@ -444,6 +444,16 @@
     "date": "2026-12-19",
     "posted_at": "2026-12-19T11:01:00Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: Maniac"
+    "tweet": "المونتاج من قناة: Maniac",
+    "metrics": {
+      "views": 2,
+      "likes": 1,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 50.0,
+      "updated_at": "2026-12-19T11:30:49Z"
+    }
   }
 ]
