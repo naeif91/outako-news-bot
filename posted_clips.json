@@ -479,5 +479,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-19T13:30:48Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134303292477919306",
+    "youtube_id": "fmjWF8nrcmA",
+    "title": "Blue Lock",
+    "video_title": "FUNK FUEGO (SLOWED + REVERB) | \"Vivien Hugo\" Edit | Blue Lock",
+    "channel": "Yoriichi",
+    "duration": 92.0,
+    "upload_date": "20261214",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T15:02:13Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Yoriichi"
   }
 ]
