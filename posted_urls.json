@@ -1192,5 +1192,18 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-19T15:00:55Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134310520627056992",
+    "url": "https://animeanime.jp/article/2026/12/19/105771.html",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T15:30:56Z",
+    "title": "「忘却バッテリー」八代拓、赤羽根健治、山下誠一郎、江頭宏哉が追加キャスト 第2期キービジュアルも公開",
+    "source": "Anime! Anime!",
+    "style": "clean_breaking",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن الملصق الرئيسي والمزيد من طاقم العمل للموسم الثاني من أنمي Boukyaku Battery المقرر عرضه في أبريل 2027",
+    "image_hash": "f069379fcde55719"
   }
 ]
