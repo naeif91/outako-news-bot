@@ -901,7 +901,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T10:43:35Z"
+      "updated_at": "2026-12-19T17:00:59Z"
     }
   },
   {
@@ -924,7 +924,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T10:43:35Z"
+      "updated_at": "2026-12-19T17:00:59Z"
     }
   },
   {
@@ -947,7 +947,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T10:43:35Z"
+      "updated_at": "2026-12-19T17:00:59Z"
     }
   },
   {
@@ -979,7 +979,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T10:43:35Z"
+      "updated_at": "2026-12-19T17:00:59Z"
     }
   },
   {
@@ -1002,7 +1002,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 50.0,
-      "updated_at": "2026-12-19T10:43:35Z"
+      "updated_at": "2026-12-19T17:00:59Z"
     }
   },
   {
@@ -1025,7 +1025,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T10:43:35Z"
+      "updated_at": "2026-12-19T17:00:59Z"
     }
   },
   {
@@ -1057,7 +1057,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T10:43:35Z"
+      "updated_at": "2026-12-19T17:00:59Z"
     }
   },
   {
@@ -1091,14 +1091,14 @@
     "tweet": "رسمياً | الإعلان عن إنتاج فيلم خامس لسلسلة أنمي بوكو نو هيرو أكاديميا My Hero Academia خلال فعاليات Jump Festa 2027 مع الكشف عن العرض التشويقي الأول وطاقم العمل الرئيسي بقيادة المخرج Kenji Nagasaki.",
     "image_hash": "b2b2aa9b359494ca",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T11:00:57Z"
+      "updated_at": "2026-12-19T17:00:59Z"
     }
   },
   {
@@ -1222,7 +1222,8 @@
     "title": "テレ東新アニメ枠「ドアニ」2027年4月より始動！「カグラバチ」&「幼稚園WARS」の2作品で幕開け",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "6424446463262624"
+    "image_hash": "6424446463262624",
+    "type": "news"
   },
   {
     "type": "news",
@@ -1235,6 +1236,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لأنمي Gokigen You, Ikkyoku Ikaga? والمقرر عرضه في عام 2027! متحمسين له؟",
-    "image_hash": "cc84808b9791e868"
+    "image_hash": "cc84808b9791e868",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T17:00:59Z"
+    }
   }
 ]
