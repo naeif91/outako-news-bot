@@ -470,14 +470,14 @@
     "caption_style": "credit_only",
     "tweet": "المونتاج من قناة: Chalupa",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 1,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T13:30:48Z"
+      "engagement_rate": 100.0,
+      "updated_at": "2026-12-19T19:30:51Z"
     }
   },
   {
@@ -540,6 +540,16 @@
     "date": "2026-12-19",
     "posted_at": "2026-12-19T19:00:52Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: HERO_Edits"
+    "tweet": "المونتاج من قناة: HERO_Edits",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T19:30:51Z"
+    }
   }
 ]

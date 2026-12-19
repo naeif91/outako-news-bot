@@ -1295,7 +1295,8 @@
     "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "3a322f3b2b3d3399"
+    "image_hash": "3a322f3b2b3d3399",
+    "type": "news"
   },
   {
     "type": "news",
@@ -1308,6 +1309,16 @@
     "style": "clean_breaking",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني، الملصق الجديد، وطاقم المؤدين الإضافيين لأنمي الرومانسي والخارق للطبيعة Kekkaishi no Ichirinka.",
-    "image_hash": "f12291cca0e5e663"
+    "image_hash": "f12291cca0e5e663",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T19:30:51Z"
+    }
   }
 ]

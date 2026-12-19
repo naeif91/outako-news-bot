@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-19T19:01:03Z",
+  "updated_at": "2026-12-19T19:30:52Z",
   "today_utc": "2026-12-19",
   "today_tweets": 9,
   "max_tweets_per_day": 30,
-  "today_clips": 5,
+  "today_clips": 6,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
       "today": 9,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 3
+      "queue_count": 16
     },
     "amv": {
-      "today": 5,
+      "today": 6,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 24
+      "total_tracked": 25
     }
   },
   "analytics": {
-    "measured_count": 23,
-    "total_views": 133,
+    "measured_count": 24,
+    "total_views": 134,
     "total_likes": 3,
-    "total_retweets": 0,
+    "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 2.93,
+    "avg_engagement_rate": 6.98,
     "news_avg_views": 3,
     "amv_avg_views": 7,
     "news_avg_eng": 5.56,
-    "amv_avg_eng": 1.25
+    "amv_avg_eng": 7.83
   },
-  "queue_count": 3,
+  "queue_count": 16,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -205,17 +205,65 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
-      "link": "https://animeanime.jp/article/2026/12/19/105774.html",
-      "age_minutes": 705,
+      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
+      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
     {
-      "source": "Anime News Network",
-      "title": "The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
-      "age_minutes": 3085,
+      "source": "Anime! Anime!",
+      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
+      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
+      "age_minutes": 630,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
+      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
+      "age_minutes": 630,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「夏目友人帳」の配信はどこで見れる？DMM TVなど8社で見放題",
+      "link": "https://animeanime.jp/article/2026/12/19/105765.html",
+      "age_minutes": 931,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
+      "link": "https://myanimelist.net/news/75069199?_location=rss",
+      "age_minutes": 934,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年アニメ主題歌約700曲を数えてみた【第2弾】　“キャラソン”10年で4分の1に、歌い手の8割が“一度きり”",
+      "link": "https://animeanime.jp/article/2026/12/19/105764.html",
+      "age_minutes": 944,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
+      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
+      "age_minutes": 985,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Winter 2027 Preview",
+      "link": "https://myanimelist.net/news/75067521?_location=rss",
+      "age_minutes": 1626,
       "is_boosted": false,
       "is_trending": false
     },
@@ -223,7 +271,55 @@
       "source": "MyAnimeList",
       "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
       "link": "https://myanimelist.net/news/75066938?_location=rss",
-      "age_minutes": 1974,
+      "age_minutes": 2004,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
+      "age_minutes": 3072,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
+      "age_minutes": 3115,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre' Reveals Production Staff, Opening Theme, Second Promo",
+      "link": "https://myanimelist.net/news/75064057?_location=rss",
+      "age_minutes": 3309,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
+      "link": "https://myanimelist.net/news/75063997?_location=rss",
+      "age_minutes": 3345,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
+      "link": "https://myanimelist.net/news/75063822?_location=rss",
+      "age_minutes": 3467,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
+      "age_minutes": 3470,
       "is_boosted": false,
       "is_trending": false
     }
@@ -241,7 +337,43 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني، الملصق الجديد، وطاقم المؤدين الإضافيين لأنمي الرومانسي والخارق للطبيعة Kekkaishi no Ichirinka.",
       "image_hash": "f12291cca0e5e663",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T19:30:51Z"
+      },
       "sort_ts": "2026-12-19T19:01:03Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2134363352017039735",
+      "youtube_id": "UPuJ0jFYg6k",
+      "title": "Solo Leveling",
+      "video_title": "This Solo Leveling Edit took too long... | Raging Wolf | [Edit | AMV | 4k]",
+      "channel": "HERO_Edits",
+      "duration": 19.0,
+      "upload_date": "20261213",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T19:00:52Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: HERO_Edits",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T19:30:51Z"
+      },
+      "source": "HERO_Edits",
+      "sort_ts": "2026-12-19T19:00:52Z"
     },
     {
       "type": "news",
@@ -429,14 +561,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: Chalupa",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 1,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T13:30:48Z"
+        "engagement_rate": 100.0,
+        "updated_at": "2026-12-19T19:30:51Z"
       },
       "source": "Chalupa",
       "sort_ts": "2026-12-19T13:02:10Z"
@@ -1362,16 +1494,6 @@
       "image_hash": "642ccabcbc6c954c",
       "type": "news",
       "sort_ts": "2026-12-14"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
-      "date": "2026-12-13",
-      "title": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن طاقم التمثيل الإضافي وفناني شارات البداية والنهاية لأنمي Arcanadea المقرر عرضه في 9 يناير 2027.\n\n#انمي #اخبار_الانمي #Arcanadea",
-      "image_hash": "296994969692d293",
-      "type": "news",
-      "sort_ts": "2026-12-13"
     }
   ],
   "config": {
