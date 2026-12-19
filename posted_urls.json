@@ -1320,5 +1320,18 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-19T19:30:51Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134375595098112343",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T19:49:31Z",
+    "title": "The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song",
+    "source": "Anime News Network",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني للموسم الثاني من أنمي الأكشن مع استعراض أغنية شارة النهاية بعنوان من أداء الفرقة، والمقرر من إنتاج الاستوديو. متحمسين له؟",
+    "image_hash": "60c6c6c6cccc6e33"
   }
 ]
