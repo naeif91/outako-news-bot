@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:30:56Z",
+  "updated_at": "2026-12-19T15:53:47Z",
   "today_utc": "2026-12-19",
   "today_tweets": 6,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 6,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 4
+      "queue_count": 26
     },
     "amv": {
       "today": 4,
@@ -33,7 +33,7 @@
     "news_avg_eng": 6.25,
     "amv_avg_eng": 4.81
   },
-  "queue_count": 4,
+  "queue_count": 26,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -67,7 +67,7 @@
       "score": 69,
       "popularity": 23237,
       "trending": 280,
-      "status": "RELEASING",
+      "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
       "url": "https://anilist.co/anime/187402"
     },
@@ -204,10 +204,114 @@
   ],
   "queue_preview": [
     {
+      "source": "Anime! Anime!",
+      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
+      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
+      "age_minutes": 323,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "MyAnimeList",
       "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
       "link": "https://myanimelist.net/news/75069736?_location=rss",
-      "age_minutes": 367,
+      "age_minutes": 390,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
+      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
+      "age_minutes": 413,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
+      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
+      "age_minutes": 413,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
+      "link": "https://myanimelist.net/news/75069587?_location=rss",
+      "age_minutes": 481,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
+      "link": "https://animeanime.jp/article/2026/12/19/105774.html",
+      "age_minutes": 518,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「夏目友人帳」の配信はどこで見れる？DMM TVなど8社で見放題",
+      "link": "https://animeanime.jp/article/2026/12/19/105765.html",
+      "age_minutes": 714,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
+      "link": "https://myanimelist.net/news/75069199?_location=rss",
+      "age_minutes": 717,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年アニメ主題歌約700曲を数えてみた【第2弾】　“キャラソン”10年で4分の1に、歌い手の8割が“一度きり”",
+      "link": "https://animeanime.jp/article/2026/12/19/105764.html",
+      "age_minutes": 727,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
+      "link": "https://myanimelist.net/news/75069182?_location=rss",
+      "age_minutes": 729,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "テレ東新アニメ枠「ドアニ」2027年4月より始動！「カグラバチ」&「幼稚園WARS」の2作品で幕開け",
+      "link": "https://animeanime.jp/article/2026/12/19/105760.html",
+      "age_minutes": 763,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
+      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
+      "age_minutes": 768,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "アニメ「藤本タツキ 17-26」の配信はどこで見れる？全8作品を見放題で楽しめるサブスクを調査",
+      "link": "https://animeanime.jp/article/2026/12/19/105753.html",
+      "age_minutes": 888,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Winter 2027 Preview",
+      "link": "https://myanimelist.net/news/75067521?_location=rss",
+      "age_minutes": 1409,
       "is_boosted": false,
       "is_trending": false
     },
@@ -215,23 +319,7 @@
       "source": "MyAnimeList",
       "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
       "link": "https://myanimelist.net/news/75067044?_location=rss",
-      "age_minutes": 1668,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
-      "link": "https://myanimelist.net/news/75066938?_location=rss",
-      "age_minutes": 1764,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Kekkaishi no Ichirinka' Reveals Supporting Cast, Ending Theme, Second Promo",
-      "link": "https://myanimelist.net/news/75066917?_location=rss",
-      "age_minutes": 1783,
+      "age_minutes": 1690,
       "is_boosted": false,
       "is_trending": false
     }
@@ -249,6 +337,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الكشف عن الملصق الرئيسي والمزيد من طاقم العمل للموسم الثاني من أنمي Boukyaku Battery المقرر عرضه في أبريل 2027",
       "image_hash": "f069379fcde55719",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T15:53:47Z"
+      },
       "sort_ts": "2026-12-19T15:30:56Z"
     },
     {

@@ -1204,6 +1204,16 @@
     "style": "clean_breaking",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن الملصق الرئيسي والمزيد من طاقم العمل للموسم الثاني من أنمي Boukyaku Battery المقرر عرضه في أبريل 2027",
-    "image_hash": "f069379fcde55719"
+    "image_hash": "f069379fcde55719",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T15:53:47Z"
+    }
   }
 ]
