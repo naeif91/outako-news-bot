@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:00:59Z",
+  "updated_at": "2026-12-19T18:30:51Z",
   "today_utc": "2026-12-19",
   "today_tweets": 8,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 8,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 4
+      "queue_count": 20
     },
     "amv": {
       "today": 5,
@@ -33,7 +33,7 @@
     "news_avg_eng": 5.56,
     "amv_avg_eng": 1.25
   },
-  "queue_count": 4,
+  "queue_count": 20,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -204,10 +204,90 @@
   ],
   "queue_preview": [
     {
+      "source": "Anime! Anime!",
+      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
+      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
+      "age_minutes": 480,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
+      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
+      "age_minutes": 570,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
+      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
+      "age_minutes": 570,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
+      "link": "https://animeanime.jp/article/2026/12/19/105774.html",
+      "age_minutes": 675,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「夏目友人帳」の配信はどこで見れる？DMM TVなど8社で見放題",
+      "link": "https://animeanime.jp/article/2026/12/19/105765.html",
+      "age_minutes": 871,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
+      "link": "https://myanimelist.net/news/75069199?_location=rss",
+      "age_minutes": 874,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年アニメ主題歌約700曲を数えてみた【第2弾】　“キャラソン”10年で4分の1に、歌い手の8割が“一度きり”",
+      "link": "https://animeanime.jp/article/2026/12/19/105764.html",
+      "age_minutes": 884,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
+      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
+      "age_minutes": 925,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "アニメ「藤本タツキ 17-26」の配信はどこで見れる？全8作品を見放題で楽しめるサブスクを調査",
+      "link": "https://animeanime.jp/article/2026/12/19/105753.html",
+      "age_minutes": 1045,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Winter 2027 Preview",
+      "link": "https://myanimelist.net/news/75067521?_location=rss",
+      "age_minutes": 1566,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "MyAnimeList",
       "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
       "link": "https://myanimelist.net/news/75066938?_location=rss",
-      "age_minutes": 1914,
+      "age_minutes": 1944,
       "is_boosted": false,
       "is_trending": false
     },
@@ -215,7 +295,7 @@
       "source": "MyAnimeList",
       "title": "'Kekkaishi no Ichirinka' Reveals Supporting Cast, Ending Theme, Second Promo",
       "link": "https://myanimelist.net/news/75066917?_location=rss",
-      "age_minutes": 1934,
+      "age_minutes": 1963,
       "is_boosted": false,
       "is_trending": false
     },
@@ -223,7 +303,7 @@
       "source": "Anime News Network",
       "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
-      "age_minutes": 2982,
+      "age_minutes": 3012,
       "is_boosted": false,
       "is_trending": false
     },
@@ -231,7 +311,15 @@
       "source": "Anime News Network",
       "title": "The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
-      "age_minutes": 3025,
+      "age_minutes": 3055,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre' Reveals Production Staff, Opening Theme, Second Promo",
+      "link": "https://myanimelist.net/news/75064057?_location=rss",
+      "age_minutes": 3249,
       "is_boosted": false,
       "is_trending": false
     }
@@ -249,6 +337,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي لأنمي الفانتازيا 7-nin no Nemurihime والمقرر عرضه في أبريل 2027! متحمسين له؟",
       "image_hash": "5c5b99ce15ed4c14",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T18:30:50Z"
+      },
       "sort_ts": "2026-12-19T18:00:59Z"
     },
     {

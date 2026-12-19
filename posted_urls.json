@@ -1277,6 +1277,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي لأنمي الفانتازيا 7-nin no Nemurihime والمقرر عرضه في أبريل 2027! متحمسين له؟",
-    "image_hash": "5c5b99ce15ed4c14"
+    "image_hash": "5c5b99ce15ed4c14",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T18:30:50Z"
+    }
   }
 ]
