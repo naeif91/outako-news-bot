@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T23:01:13Z",
+  "updated_at": "2026-12-19T23:30:50Z",
   "today_utc": "2026-12-19",
   "today_tweets": 10,
   "max_tweets_per_day": 30,
-  "today_clips": 7,
+  "today_clips": 8,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 7,
+      "today": 8,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 26
+      "total_tracked": 27
     }
   },
   "analytics": {
@@ -206,6 +206,32 @@
   "recent_posts": [
     {
       "type": "amv",
+      "tweet_id": "2134424141990187470",
+      "youtube_id": "anTsfUY83K0",
+      "title": "Jujutsu Kaisen",
+      "video_title": "Yuta Okkotsu - LUZ ROJA [Edit/AMV] 4k!",
+      "channel": "Flimzy :)",
+      "duration": 63.0,
+      "upload_date": "20260507",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T23:02:26Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Flimzy :)",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T23:30:49Z"
+      },
+      "source": "Flimzy :)",
+      "sort_ts": "2026-12-19T23:02:26Z"
+    },
+    {
+      "type": "amv",
       "tweet_id": "2134394040628003197",
       "youtube_id": "aBw3mkE1Cfg",
       "title": "Original Animation / OC AMV",
@@ -349,7 +375,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "Unique.",
       "sort_ts": "2026-12-19T17:01:45Z"
@@ -621,7 +647,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "Yash",
       "sort_ts": "2026-12-19T03:01:06Z"
@@ -647,7 +673,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "Fuwa",
       "sort_ts": "2026-12-18T15:01:29Z"
@@ -689,7 +715,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "K4bir",
       "sort_ts": "2026-12-18T05:01:24Z"
@@ -715,7 +741,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T23:01:32Z"
@@ -773,7 +799,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "neptun.",
       "sort_ts": "2026-12-17T15:02:27Z"
@@ -849,7 +875,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 12.5,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T11:01:59Z"
@@ -923,7 +949,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "Ryukk",
       "sort_ts": "2026-12-17T09:01:01Z"
@@ -973,7 +999,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T07:01:44Z"
@@ -1023,7 +1049,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "OrewaChan",
       "sort_ts": "2026-12-17T05:01:06Z"
@@ -1049,7 +1075,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T04:47:09Z"
@@ -1123,7 +1149,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "Minxd湊",
       "sort_ts": "2026-12-16T20:18:44Z"
@@ -1191,7 +1217,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "Molob",
       "sort_ts": "2026-12-16T19:40:34Z"
@@ -1217,7 +1243,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:30:44Z"
+        "updated_at": "2026-12-19T23:30:49Z"
       },
       "source": "ADH7",
       "sort_ts": "2026-12-16T19:31:16Z"
@@ -1391,16 +1417,6 @@
       "source": "Anime News Network",
       "tweet": "رسمياً | انضمام Ryota Takeuchi و Niina Nakabayashi لطاقم عمل أنمي Magical Buffs والمقرر عرضه في 4 يناير 2027!\n\n#انمي #اخبار_الانمي #MagicalBuffs",
       "image_hash": "b0b2f0b270e9e8f0",
-      "type": "news",
-      "sort_ts": "2026-12-14"
-    },
-    {
-      "url": "https://myanimelist.net/news/75055758?_location=rss",
-      "date": "2026-12-14",
-      "title": "Manga 'Haru no Arashi to Monster' Gets TV Anime in 2027",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | إعلان أنمي الرومانسية Haru no Arashi to Monster القادم في 2027 من إنتاج Kadokawa مع الكشف عن الملصق التشويقي الأول!\n\n#انمي #اخبار_الانمي #HarunoArashitoMonster",
-      "image_hash": "f8f48e969c9d9d9b",
       "type": "news",
       "sort_ts": "2026-12-14"
     }
