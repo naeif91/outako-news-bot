@@ -29,7 +29,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -53,7 +53,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -115,7 +115,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -139,7 +139,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -163,7 +163,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -187,7 +187,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -211,7 +211,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -235,7 +235,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 12.5,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -291,7 +291,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -343,7 +343,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -367,7 +367,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -405,7 +405,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -422,14 +422,14 @@
     "caption_style": "short_question",
     "tweet": "أفضل لقطة بالمقطع؟\n\nالمونتاج من قناة: Yash",
     "metrics": {
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T17:00:59Z"
+      "updated_at": "2026-12-19T10:43:35Z"
     }
   },
   {
@@ -503,5 +503,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-19T15:30:53Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134333376769237354",
+    "youtube_id": "q5R4kEk8Qqs",
+    "title": "Black Clover",
+    "video_title": "Best Black Clover Edit You'll Ever See!!",
+    "channel": "Unique.",
+    "duration": 81.0,
+    "upload_date": "20261206",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T17:01:45Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Unique."
   }
 ]
