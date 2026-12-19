@@ -431,5 +431,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-19T10:43:35Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134242590958436785",
+    "youtube_id": "mqJnN57klx0",
+    "title": "Chainsaw Man",
+    "video_title": "Forgiveness - Chainsaw Man [Edit/AMV] (4K)",
+    "channel": "Maniac",
+    "duration": 53.0,
+    "upload_date": "20261214",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T11:01:00Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Maniac"
   }
 ]
