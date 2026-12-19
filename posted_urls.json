@@ -1135,6 +1135,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن تفاصيل عرض أنمي الكشن والقتال المرتقب Kagurabachi بدءاً من 3 أبريل 2027 من إنتاج استوديو Cypic عبر منصة ABEMA بالتزامن مع البث التلفزيوني! متحمسون له؟",
-    "image_hash": "f1d15a5b5b4c8b0d"
+    "image_hash": "f1d15a5b5b4c8b0d",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T13:00:56Z"
+    }
   }
 ]
