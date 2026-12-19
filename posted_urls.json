@@ -1123,5 +1123,18 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-19T12:00:56Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134265206230454430",
+    "url": "https://animeanime.jp/article/2026/12/19/105767.html",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T12:30:52Z",
+    "title": "27年春アニメ「カグラバチ」ABEMAにて無料で地上波同時・世界最速放送が決定！4月3日より",
+    "source": "Anime! Anime!",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن تفاصيل عرض أنمي الكشن والقتال المرتقب Kagurabachi بدءاً من 3 أبريل 2027 من إنتاج استوديو Cypic عبر منصة ABEMA بالتزامن مع البث التلفزيوني! متحمسون له؟",
+    "image_hash": "f1d15a5b5b4c8b0d"
   }
 ]

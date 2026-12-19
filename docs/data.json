@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-19T12:00:57Z",
+  "updated_at": "2026-12-19T12:30:52Z",
   "today_utc": "2026-12-19",
-  "today_tweets": 2,
+  "today_tweets": 3,
   "max_tweets_per_day": 30,
   "today_clips": 2,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 2,
+      "today": 3,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 32
+      "queue_count": 7
     },
     "amv": {
       "today": 2,
@@ -33,7 +33,7 @@
     "news_avg_eng": 7.14,
     "amv_avg_eng": 4.81
   },
-  "queue_count": 32,
+  "queue_count": 7,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -205,97 +205,9 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
-      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
-      "age_minutes": 90,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
-      "link": "https://myanimelist.net/news/75069736?_location=rss",
-      "age_minutes": 157,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
-      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
-      "age_minutes": 180,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
-      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
-      "age_minutes": 180,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
-      "link": "https://myanimelist.net/news/75069587?_location=rss",
-      "age_minutes": 249,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
-      "link": "https://animeanime.jp/article/2026/12/19/105774.html",
-      "age_minutes": 285,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
-      "link": "https://myanimelist.net/news/75069499?_location=rss",
-      "age_minutes": 293,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「忘却バッテリー」八代拓、赤羽根健治、山下誠一郎、江頭宏哉が追加キャスト 第2期キービジュアルも公開",
-      "link": "https://animeanime.jp/article/2026/12/19/105771.html",
-      "age_minutes": 345,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "27年春アニメ「カグラバチ」ABEMAにて無料で地上波同時・世界最速放送が決定！4月3日より",
-      "link": "https://animeanime.jp/article/2026/12/19/105767.html",
-      "age_minutes": 465,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「夏目友人帳」の配信はどこで見れる？DMM TVなど8社で見放題",
-      "link": "https://animeanime.jp/article/2026/12/19/105765.html",
-      "age_minutes": 481,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
-      "link": "https://myanimelist.net/news/75069199?_location=rss",
-      "age_minutes": 484,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年アニメ主題歌約700曲を数えてみた【第2弾】　“キャラソン”10年で4分の1に、歌い手の8割が“一度きり”",
-      "link": "https://animeanime.jp/article/2026/12/19/105764.html",
-      "age_minutes": 494,
+      "title": "テレ東新アニメ枠「ドアニ」2027年4月より始動！「カグラバチ」&「幼稚園WARS」の2作品で幕開け",
+      "link": "https://animeanime.jp/article/2026/12/19/105760.html",
+      "age_minutes": 560,
       "is_boosted": false,
       "is_trending": false
     },
@@ -303,28 +215,66 @@
       "source": "MyAnimeList",
       "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
       "link": "https://myanimelist.net/news/75069182?_location=rss",
-      "age_minutes": 496,
+      "age_minutes": 526,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
+      "link": "https://myanimelist.net/news/75069499?_location=rss",
+      "age_minutes": 323,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime! Anime!",
-      "title": "テレ東新アニメ枠「ドアニ」2027年4月より始動！「カグラバチ」&「幼稚園WARS」の2作品で幕開け",
-      "link": "https://animeanime.jp/article/2026/12/19/105760.html",
-      "age_minutes": 530,
+      "title": "「忘却バッテリー」八代拓、赤羽根健治、山下誠一郎、江頭宏哉が追加キャスト 第2期キービジュアルも公開",
+      "link": "https://animeanime.jp/article/2026/12/19/105771.html",
+      "age_minutes": 375,
       "is_boosted": false,
       "is_trending": false
     },
     {
-      "source": "Anime! Anime!",
-      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
-      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
-      "age_minutes": 535,
+      "source": "MyAnimeList",
+      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
+      "link": "https://myanimelist.net/news/75069199?_location=rss",
+      "age_minutes": 514,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
+      "link": "https://myanimelist.net/news/75068788?_location=rss",
+      "age_minutes": 689,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
+      "link": "https://myanimelist.net/news/75069736?_location=rss",
+      "age_minutes": 187,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2134265206230454430",
+      "url": "https://animeanime.jp/article/2026/12/19/105767.html",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T12:30:52Z",
+      "title": "27年春アニメ「カグラバチ」ABEMAにて無料で地上波同時・世界最速放送が決定！4月3日より",
+      "source": "Anime! Anime!",
+      "style": "viral_hook",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | الكشف عن تفاصيل عرض أنمي الكشن والقتال المرتقب Kagurabachi بدءاً من 3 أبريل 2027 من إنتاج استوديو Cypic عبر منصة ABEMA بالتزامن مع البث التلفزيوني! متحمسون له؟",
+      "image_hash": "f1d15a5b5b4c8b0d",
+      "sort_ts": "2026-12-19T12:30:52Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134250109286183356",
@@ -1315,16 +1265,6 @@
     },
     {
       "url": "https://animeanime.jp/article/2026/12/12/105578.html",
-      "date": "2026-12-12",
-      "title": "",
-      "source": "",
-      "tweet": "",
-      "image_hash": "",
-      "type": "news",
-      "sort_ts": "2026-12-12"
-    },
-    {
-      "url": "https://animeanime.jp/article/2026/12/12/105577.html",
       "date": "2026-12-12",
       "title": "",
       "source": "",
