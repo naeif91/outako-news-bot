@@ -1121,7 +1121,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T12:00:56Z"
+      "updated_at": "2026-12-19T18:00:56Z"
     }
   },
   {
@@ -1254,7 +1254,8 @@
     "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "12262e1e4d96060e"
+    "image_hash": "12262e1e4d96060e",
+    "type": "news"
   },
   {
     "url": "https://myanimelist.net/news/75069182?_location=rss",
@@ -1262,6 +1263,20 @@
     "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "1f4f3b1b2c593337"
+    "image_hash": "1f4f3b1b2c593337",
+    "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134348282730356971",
+    "url": "https://myanimelist.net/news/75067044?_location=rss",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T18:00:59Z",
+    "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي لأنمي الفانتازيا 7-nin no Nemurihime والمقرر عرضه في أبريل 2027! متحمسين له؟",
+    "image_hash": "5c5b99ce15ed4c14"
   }
 ]
