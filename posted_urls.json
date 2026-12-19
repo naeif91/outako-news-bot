@@ -1167,7 +1167,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T14:00:53Z"
+      "updated_at": "2026-12-19T20:01:06Z"
     }
   },
   {
@@ -1332,6 +1332,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني للموسم الثاني من أنمي الأكشن مع استعراض أغنية شارة النهاية بعنوان من أداء الفرقة، والمقرر من إنتاج الاستوديو. متحمسين له؟",
-    "image_hash": "60c6c6c6cccc6e33"
+    "image_hash": "60c6c6c6cccc6e33",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T20:01:06Z"
+    }
   }
 ]
