@@ -1181,6 +1181,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | إعلان إنتاج أنمي لمانغا الفانتازيا Last Boss Shoujo Akari مع الكشف عن العرض التشويقي الأول وطاقم العمل! متحمسين له؟",
-    "image_hash": "0d29313529692927"
+    "image_hash": "0d29313529692927",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T15:00:55Z"
+    }
   }
 ]
