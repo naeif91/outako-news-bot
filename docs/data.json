@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:00:08Z",
+  "updated_at": "2026-12-19T23:01:13Z",
   "today_utc": "2026-12-19",
   "today_tweets": 10,
   "max_tweets_per_day": 30,
@@ -46,7 +46,7 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 121598,
-      "trending": 730,
+      "trending": 680,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -56,7 +56,7 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 125443,
-      "trending": 442,
+      "trending": 441,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
@@ -66,7 +66,7 @@
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 66246,
-      "trending": 407,
+      "trending": 403,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
@@ -86,37 +86,37 @@
       "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
       "score": 69,
       "popularity": 31954,
-      "trending": 318,
+      "trending": 276,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "url": "https://anilist.co/anime/169581"
-    },
-    {
-      "title": "Romelia War Chronicle",
-      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-      "score": 74,
-      "popularity": 24743,
-      "trending": 240,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
-      "url": "https://anilist.co/anime/180894"
     },
     {
       "title": "A Tale of the Secret Saint",
       "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
       "score": 69,
       "popularity": 23237,
-      "trending": 229,
+      "trending": 239,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
       "url": "https://anilist.co/anime/187402"
+    },
+    {
+      "title": "Romelia War Chronicle",
+      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+      "score": 74,
+      "popularity": 24743,
+      "trending": 205,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
+      "url": "https://anilist.co/anime/180894"
     },
     {
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 93726,
-      "trending": 166,
+      "trending": 173,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -126,7 +126,7 @@
       "romaji": "Ranma 1/2 (2024) 3rd Season",
       "score": 79,
       "popularity": 20478,
-      "trending": 159,
+      "trending": 152,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
       "url": "https://anilist.co/anime/209872"
@@ -136,7 +136,7 @@
       "romaji": "Hotaru no Yomeiri",
       "score": 77,
       "popularity": 70167,
-      "trending": 158,
+      "trending": 147,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
@@ -146,7 +146,7 @@
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 778803,
-      "trending": 149,
+      "trending": 139,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -156,50 +156,50 @@
       "romaji": "Koori no Jouheki 2nd Season",
       "score": 84,
       "popularity": 47435,
-      "trending": 134,
+      "trending": 131,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "url": "https://anilist.co/anime/213805"
-    },
-    {
-      "title": "Boku no Hero Academia Movie (Provisional Title)",
-      "romaji": "Boku no Hero Academia Movie (Provisional Title)",
-      "score": 0,
-      "popularity": 310,
-      "trending": 110,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221311-vY4rvkd7FxSO.jpg",
-      "url": "https://anilist.co/anime/221311"
     },
     {
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
       "score": 68,
       "popularity": 83262,
-      "trending": 104,
+      "trending": 109,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
       "url": "https://anilist.co/anime/180136"
     },
     {
-      "title": "Black Clover",
-      "romaji": "Black Clover",
-      "score": 79,
-      "popularity": 614759,
-      "trending": 98,
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 61223,
+      "trending": 105,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-      "url": "https://anilist.co/anime/97940"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "romaji": "Tokyo Revengers: Santen Sensou-hen",
       "score": 78,
       "popularity": 44040,
-      "trending": 86,
+      "trending": 103,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
       "url": "https://anilist.co/anime/178083"
+    },
+    {
+      "title": "Boku no Hero Academia Movie (Provisional Title)",
+      "romaji": "Boku no Hero Academia Movie (Provisional Title)",
+      "score": 0,
+      "popularity": 310,
+      "trending": 100,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221311-vY4rvkd7FxSO.jpg",
+      "url": "https://anilist.co/anime/221311"
     }
   ],
   "queue_preview": [],
@@ -374,7 +374,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-19T16:30:58Z"
     },
@@ -596,7 +596,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-19T10:43:38Z"
     },
@@ -824,7 +824,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-17T12:30:48Z"
     },
@@ -874,7 +874,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-17T11:00:57Z"
     },
@@ -898,7 +898,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 50.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-17T10:00:58Z"
     },
@@ -948,7 +948,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-17T09:00:51Z"
     },
@@ -998,7 +998,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-17T06:00:59Z"
     },
@@ -1074,7 +1074,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-17T04:00:59Z"
     },
@@ -1098,7 +1098,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T17:00:59Z"
+        "updated_at": "2026-12-19T23:01:12Z"
       },
       "sort_ts": "2026-12-17T03:00:59Z"
     },
