@@ -1089,6 +1089,16 @@
     "style": "clean_breaking",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الإعلان عن إنتاج فيلم خامس لسلسلة أنمي بوكو نو هيرو أكاديميا My Hero Academia خلال فعاليات Jump Festa 2027 مع الكشف عن العرض التشويقي الأول وطاقم العمل الرئيسي بقيادة المخرج Kenji Nagasaki.",
-    "image_hash": "b2b2aa9b359494ca"
+    "image_hash": "b2b2aa9b359494ca",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T11:00:57Z"
+    }
   }
 ]
