@@ -1213,7 +1213,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T15:53:47Z"
+      "updated_at": "2026-12-19T22:00:52Z"
     }
   },
   {
@@ -1395,7 +1395,8 @@
     "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "191b1a9331339bd2"
+    "image_hash": "191b1a9331339bd2",
+    "type": "news"
   },
   {
     "url": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
@@ -1403,7 +1404,8 @@
     "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": "b2f03069696cd4d4"
+    "image_hash": "b2f03069696cd4d4",
+    "type": "news"
   },
   {
     "url": "https://myanimelist.net/news/75066938?_location=rss",
@@ -1411,6 +1413,7 @@
     "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "162cd4e4a6e5786d"
+    "image_hash": "162cd4e4a6e5786d",
+    "type": "news"
   }
 ]
