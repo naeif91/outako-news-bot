@@ -1158,6 +1158,16 @@
     "style": "clean_breaking",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي لأنمي الخارق للطبيعة Nue no Onmyouji خلال فعاليات Jump Festa 2027.",
-    "image_hash": "d1aa2bc794f3d5b4"
+    "image_hash": "d1aa2bc794f3d5b4",
+    "metrics": {
+      "views": 1,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-19T14:00:53Z"
+    }
   }
 ]

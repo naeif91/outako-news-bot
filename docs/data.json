@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:30:52Z",
+  "updated_at": "2026-12-19T14:00:53Z",
   "today_utc": "2026-12-19",
   "today_tweets": 4,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 3
+      "queue_count": 30
     },
     "amv": {
       "today": 3,
@@ -21,19 +21,19 @@
     }
   },
   "analytics": {
-    "measured_count": 20,
-    "total_views": 112,
+    "measured_count": 21,
+    "total_views": 113,
     "total_likes": 3,
     "total_retweets": 0,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 5.62,
+    "avg_engagement_rate": 5.36,
     "news_avg_views": 4,
     "amv_avg_views": 7,
-    "news_avg_eng": 7.14,
+    "news_avg_eng": 6.25,
     "amv_avg_eng": 4.81
   },
-  "queue_count": 3,
+  "queue_count": 30,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -46,7 +46,7 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 125443,
-      "trending": 393,
+      "trending": 438,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
@@ -56,7 +56,7 @@
       "romaji": "Boku no Hero Academia Movie (Provisional Title)",
       "score": 0,
       "popularity": 310,
-      "trending": 197,
+      "trending": 223,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221311-vY4rvkd7FxSO.jpg",
       "url": "https://anilist.co/anime/221311"
@@ -66,47 +66,67 @@
       "romaji": "Hotaru no Yomeiri",
       "score": 77,
       "popularity": 70167,
-      "trending": 156,
+      "trending": 169,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
+    },
+    {
+      "title": "Romelia War Chronicle",
+      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+      "score": 74,
+      "popularity": 24743,
+      "trending": 156,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
+      "url": "https://anilist.co/anime/180894"
     },
     {
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 93726,
-      "trending": 152,
+      "trending": 153,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
     },
     {
-      "title": "ONE PIECE",
-      "romaji": "ONE PIECE",
-      "score": 87,
-      "popularity": 778803,
-      "trending": 145,
+      "title": "A Tale of the Secret Saint",
+      "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
+      "score": 69,
+      "popularity": 23237,
+      "trending": 151,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-      "url": "https://anilist.co/anime/21"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
+      "url": "https://anilist.co/anime/187402"
     },
     {
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "romaji": "Tokyo Revengers: Santen Sensou-hen",
       "score": 78,
       "popularity": 44040,
-      "trending": 129,
+      "trending": 141,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
       "url": "https://anilist.co/anime/178083"
+    },
+    {
+      "title": "ONE PIECE",
+      "romaji": "ONE PIECE",
+      "score": 87,
+      "popularity": 778803,
+      "trending": 139,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://anilist.co/anime/21"
     },
     {
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
       "score": 68,
       "popularity": 83262,
-      "trending": 108,
+      "trending": 124,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
       "url": "https://anilist.co/anime/180136"
@@ -116,47 +136,17 @@
       "romaji": "Koori no Jouheki 2nd Season",
       "score": 84,
       "popularity": 47435,
-      "trending": 92,
+      "trending": 110,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "url": "https://anilist.co/anime/213805"
-    },
-    {
-      "title": "The Vermilion Mask",
-      "romaji": "Shuiro no Kamen",
-      "score": 67,
-      "popularity": 21216,
-      "trending": 84,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
-      "url": "https://anilist.co/anime/195571"
-    },
-    {
-      "title": "Black Clover Season 2",
-      "romaji": "Black Clover 2nd Season",
-      "score": 88,
-      "popularity": 121598,
-      "trending": 76,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
-      "url": "https://anilist.co/anime/195604"
-    },
-    {
-      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-      "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
-      "score": 72,
-      "popularity": 25497,
-      "trending": 75,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
-      "url": "https://anilist.co/anime/204650"
     },
     {
       "title": "Fool Night",
       "romaji": "Fool Night",
       "score": 82,
       "popularity": 61223,
-      "trending": 74,
+      "trending": 82,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
@@ -166,37 +156,47 @@
       "romaji": "Black Clover",
       "score": 79,
       "popularity": 614759,
-      "trending": 67,
+      "trending": 80,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
       "url": "https://anilist.co/anime/97940"
     },
     {
-      "title": "Reincarnated as a Sword Season 2",
-      "romaji": "Tensei Shitara Ken Deshita 2nd Season",
-      "score": 75,
-      "popularity": 61100,
-      "trending": 66,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
-      "url": "https://anilist.co/anime/159042"
+      "title": "The Vermilion Mask",
+      "romaji": "Shuiro no Kamen",
+      "score": 67,
+      "popularity": 21216,
+      "trending": 79,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
+      "url": "https://anilist.co/anime/195571"
     },
     {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 545097,
-      "trending": 64,
+      "title": "Black Clover Season 2",
+      "romaji": "Black Clover 2nd Season",
+      "score": 88,
+      "popularity": 121598,
+      "trending": 77,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+      "url": "https://anilist.co/anime/195604"
+    },
+    {
+      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+      "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
+      "score": 72,
+      "popularity": 25497,
+      "trending": 65,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
+      "url": "https://anilist.co/anime/204650"
     },
     {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 73,
       "popularity": 63867,
-      "trending": 60,
+      "trending": 65,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
@@ -204,10 +204,10 @@
   ],
   "queue_preview": [
     {
-      "source": "MyAnimeList",
-      "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
-      "link": "https://myanimelist.net/news/75068788?_location=rss",
-      "age_minutes": 749,
+      "source": "Anime! Anime!",
+      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
+      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -215,15 +215,111 @@
       "source": "MyAnimeList",
       "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
       "link": "https://myanimelist.net/news/75069736?_location=rss",
-      "age_minutes": 247,
+      "age_minutes": 277,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
+      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
+      "age_minutes": 300,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
+      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
+      "age_minutes": 300,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "MyAnimeList",
-      "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
-      "link": "https://myanimelist.net/news/75067044?_location=rss",
-      "age_minutes": 1548,
+      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
+      "link": "https://myanimelist.net/news/75069587?_location=rss",
+      "age_minutes": 369,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
+      "link": "https://animeanime.jp/article/2026/12/19/105774.html",
+      "age_minutes": 405,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「忘却バッテリー」八代拓、赤羽根健治、山下誠一郎、江頭宏哉が追加キャスト 第2期キービジュアルも公開",
+      "link": "https://animeanime.jp/article/2026/12/19/105771.html",
+      "age_minutes": 465,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「夏目友人帳」の配信はどこで見れる？DMM TVなど8社で見放題",
+      "link": "https://animeanime.jp/article/2026/12/19/105765.html",
+      "age_minutes": 601,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
+      "link": "https://myanimelist.net/news/75069199?_location=rss",
+      "age_minutes": 604,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年アニメ主題歌約700曲を数えてみた【第2弾】　“キャラソン”10年で4分の1に、歌い手の8割が“一度きり”",
+      "link": "https://animeanime.jp/article/2026/12/19/105764.html",
+      "age_minutes": 614,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
+      "link": "https://myanimelist.net/news/75069182?_location=rss",
+      "age_minutes": 616,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "テレ東新アニメ枠「ドアニ」2027年4月より始動！「カグラバチ」&「幼稚園WARS」の2作品で幕開け",
+      "link": "https://animeanime.jp/article/2026/12/19/105760.html",
+      "age_minutes": 650,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
+      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
+      "age_minutes": 655,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "アニメ「藤本タツキ 17-26」の配信はどこで見れる？全8作品を見放題で楽しめるサブスクを調査",
+      "link": "https://animeanime.jp/article/2026/12/19/105753.html",
+      "age_minutes": 775,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
+      "link": "https://myanimelist.net/news/75068788?_location=rss",
+      "age_minutes": 779,
       "is_boosted": false,
       "is_trending": false
     }
@@ -241,6 +337,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي لأنمي الخارق للطبيعة Nue no Onmyouji خلال فعاليات Jump Festa 2027.",
       "image_hash": "d1aa2bc794f3d5b4",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T14:00:53Z"
+      },
       "sort_ts": "2026-12-19T13:30:52Z"
     },
     {
