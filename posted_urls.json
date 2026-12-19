@@ -1169,5 +1169,18 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-19T14:00:53Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134295399255199858",
+    "url": "https://myanimelist.net/news/75068788?_location=rss",
+    "date": "2026-12-19",
+    "posted_at": "2026-12-19T14:30:51Z",
+    "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | إعلان إنتاج أنمي لمانغا الفانتازيا Last Boss Shoujo Akari مع الكشف عن العرض التشويقي الأول وطاقم العمل! متحمسين له؟",
+    "image_hash": "0d29313529692927"
   }
 ]
