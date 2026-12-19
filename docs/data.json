@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-19T13:00:56Z",
+  "updated_at": "2026-12-19T13:30:52Z",
   "today_utc": "2026-12-19",
-  "today_tweets": 3,
+  "today_tweets": 4,
   "max_tweets_per_day": 30,
-  "today_clips": 2,
+  "today_clips": 3,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 3,
+      "today": 4,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 31
+      "queue_count": 3
     },
     "amv": {
-      "today": 2,
+      "today": 3,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 21
+      "total_tracked": 22
     }
   },
   "analytics": {
@@ -33,7 +33,7 @@
     "news_avg_eng": 7.14,
     "amv_avg_eng": 4.81
   },
-  "queue_count": 31,
+  "queue_count": 3,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -204,10 +204,10 @@
   ],
   "queue_preview": [
     {
-      "source": "Anime! Anime!",
-      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
-      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
-      "age_minutes": 150,
+      "source": "MyAnimeList",
+      "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
+      "link": "https://myanimelist.net/news/75068788?_location=rss",
+      "age_minutes": 749,
       "is_boosted": false,
       "is_trending": false
     },
@@ -215,116 +215,60 @@
       "source": "MyAnimeList",
       "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
       "link": "https://myanimelist.net/news/75069736?_location=rss",
-      "age_minutes": 217,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
-      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
-      "age_minutes": 240,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
-      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
-      "age_minutes": 240,
+      "age_minutes": 247,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "MyAnimeList",
-      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
-      "link": "https://myanimelist.net/news/75069587?_location=rss",
-      "age_minutes": 309,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "これ、ファンアートです♪「薬屋のひとりごと」作画監督、原画、レイアウト…劇場版参加スタッフが公開をお祝い☆ 本編とちょっと違った猫猫に注目！",
-      "link": "https://animeanime.jp/article/2026/12/19/105774.html",
-      "age_minutes": 345,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
-      "link": "https://myanimelist.net/news/75069499?_location=rss",
-      "age_minutes": 353,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「忘却バッテリー」八代拓、赤羽根健治、山下誠一郎、江頭宏哉が追加キャスト 第2期キービジュアルも公開",
-      "link": "https://animeanime.jp/article/2026/12/19/105771.html",
-      "age_minutes": 405,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「夏目友人帳」の配信はどこで見れる？DMM TVなど8社で見放題",
-      "link": "https://animeanime.jp/article/2026/12/19/105765.html",
-      "age_minutes": 541,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
-      "link": "https://myanimelist.net/news/75069199?_location=rss",
-      "age_minutes": 544,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年アニメ主題歌約700曲を数えてみた【第2弾】　“キャラソン”10年で4分の1に、歌い手の8割が“一度きり”",
-      "link": "https://animeanime.jp/article/2026/12/19/105764.html",
-      "age_minutes": 554,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
-      "link": "https://myanimelist.net/news/75069182?_location=rss",
-      "age_minutes": 556,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "テレ東新アニメ枠「ドアニ」2027年4月より始動！「カグラバチ」&「幼稚園WARS」の2作品で幕開け",
-      "link": "https://animeanime.jp/article/2026/12/19/105760.html",
-      "age_minutes": 590,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「やべーもん見せられてる」「チッスした!?」「まだ23時ですよ！」壬猫の熱い夜にファン大興奮！馬閃とのすれ違いコントには「アンジャッシュw」「バカタレ空間w」と爆笑の嵐【第60話ネタバレあり反応まとめ】「",
-      "link": "https://animeanime.jp/article/2026/12/19/105759.html",
-      "age_minutes": 595,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメ「藤本タツキ 17-26」の配信はどこで見れる？全8作品を見放題で楽しめるサブスクを調査",
-      "link": "https://animeanime.jp/article/2026/12/19/105753.html",
-      "age_minutes": 715,
+      "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
+      "link": "https://myanimelist.net/news/75067044?_location=rss",
+      "age_minutes": 1548,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2134280304445792341",
+      "url": "https://myanimelist.net/news/75069499?_location=rss",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T13:30:52Z",
+      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
+      "source": "MyAnimeList",
+      "style": "clean_breaking",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي لأنمي الخارق للطبيعة Nue no Onmyouji خلال فعاليات Jump Festa 2027.",
+      "image_hash": "d1aa2bc794f3d5b4",
+      "sort_ts": "2026-12-19T13:30:52Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2134273080641954079",
+      "youtube_id": "32pmpeGn-BA",
+      "title": "Chainsaw Man",
+      "video_title": "MTG NEFARIO (BEST VERSION) | MAKIMA EDIT | CHAINSAW MAN",
+      "channel": "Chalupa",
+      "duration": 86.0,
+      "upload_date": "20261208",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T13:02:10Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Chalupa",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-19T13:30:48Z"
+      },
+      "source": "Chalupa",
+      "sort_ts": "2026-12-19T13:02:10Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134265206230454430",
@@ -1326,26 +1270,6 @@
       "image_hash": "cbd96d2f9f4f871c",
       "type": "news",
       "sort_ts": "2026-12-13"
-    },
-    {
-      "url": "https://myanimelist.net/news/75052059?_location=rss",
-      "date": "2026-12-13",
-      "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن طاقم العمل، العرض التشويقي، وملصق أنمي Zeikin de Katta Hon المقرر عرضه في ربيع 2027 من إنتاج NBCUniversal Entertainment Japan.\n\n#انمي #اخبار_الانمي #ZeikindeKattaHon",
-      "image_hash": "cc4d8c27636b6367",
-      "type": "news",
-      "sort_ts": "2026-12-13"
-    },
-    {
-      "url": "https://animeanime.jp/article/2026/12/12/105578.html",
-      "date": "2026-12-12",
-      "title": "",
-      "source": "",
-      "tweet": "",
-      "image_hash": "",
-      "type": "news",
-      "sort_ts": "2026-12-12"
     }
   ],
   "config": {
