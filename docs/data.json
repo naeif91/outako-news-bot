@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:01:00Z",
+  "updated_at": "2026-12-20T04:30:48Z",
   "today_utc": "2026-12-20",
   "today_tweets": 2,
   "max_tweets_per_day": 30,
@@ -102,6 +102,16 @@
       "url": "https://anilist.co/anime/212888"
     },
     {
+      "title": "Katekyou Hitman REBORN! (Shin Anime)",
+      "romaji": "Katekyou Hitman REBORN! (Shin Anime)",
+      "score": 0,
+      "popularity": 0,
+      "trending": 128,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221343-BEBMZUOx6sDc.jpg",
+      "url": "https://anilist.co/anime/221343"
+    },
+    {
       "title": "A Tale of the Secret Saint",
       "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
       "score": 69,
@@ -190,16 +200,6 @@
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
-    },
-    {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 545097,
-      "trending": 62,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
     }
   ],
   "queue_preview": [],
@@ -216,6 +216,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الكشف عن العرض التشويقي الثالث وطاقم المؤدين الإضافيين لآرك قتلة الأساطير من أنمي تشينصو مان Chainsaw Man: Shikaku-hen والمقرر عرضه في صيف 2027! متحمسين له؟",
       "image_hash": "e9f3731bf3929291",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T04:30:47Z"
+      },
       "sort_ts": "2026-12-20T04:01:00Z"
     },
     {

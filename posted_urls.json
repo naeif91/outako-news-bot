@@ -1450,6 +1450,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض التشويقي الثالث وطاقم المؤدين الإضافيين لآرك قتلة الأساطير من أنمي تشينصو مان Chainsaw Man: Shikaku-hen والمقرر عرضه في صيف 2027! متحمسين له؟",
-    "image_hash": "e9f3731bf3929291"
+    "image_hash": "e9f3731bf3929291",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T04:30:47Z"
+    }
   }
 ]
