@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-20T17:00:54Z",
+  "updated_at": "2026-12-20T17:31:23Z",
   "today_utc": "2026-12-20",
-  "today_tweets": 8,
+  "today_tweets": 9,
   "max_tweets_per_day": 30,
-  "today_clips": 7,
+  "today_clips": 8,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 8,
+      "today": 9,
       "limit": 30,
       "last_post_at": "2026-12-12",
       "queue_count": 0
     },
     "amv": {
-      "today": 7,
+      "today": 8,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 34
+      "total_tracked": 35
     }
   },
   "analytics": {
@@ -205,6 +205,46 @@
   "queue_preview": [],
   "recent_posts": [
     {
+      "type": "news",
+      "tweet_id": "2134703218374672745",
+      "url": "https://myanimelist.net/news/75073792?_location=rss",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T17:31:23Z",
+      "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
+      "source": "MyAnimeList",
+      "style": "viral_hook",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لفيلم ون بيس الجديد One Piece Film: God Valley والمقرر عرضه في 6 أغسطس 2027! متحمسين له؟",
+      "image_hash": "9e96c7e7b6507373",
+      "sort_ts": "2026-12-20T17:31:23Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2134695777624584457",
+      "youtube_id": "cirqEcmL7zs",
+      "title": "Chainsaw Man",
+      "video_title": "Into It💕 - Chainsaw Man - [Edit/AMV]",
+      "channel": "odxm",
+      "duration": 31.0,
+      "upload_date": "20261216",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T17:01:49Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: odxm",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T17:30:53Z"
+      },
+      "source": "odxm",
+      "sort_ts": "2026-12-20T17:01:49Z"
+    },
+    {
       "type": "amv",
       "tweet_id": "2134665732025626808",
       "youtube_id": "ddw0cFNYwwU",
@@ -301,7 +341,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Zan_edits",
       "sort_ts": "2026-12-20T11:02:32Z"
@@ -475,7 +515,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Blubz",
       "sort_ts": "2026-12-20T05:01:49Z"
@@ -500,7 +540,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-20T05:01:02Z"
     },
@@ -599,7 +639,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Flimzy :)",
       "sort_ts": "2026-12-19T23:02:26Z"
@@ -625,7 +665,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T17:00:53Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Someone Fishy",
       "sort_ts": "2026-12-19T21:02:49Z"
@@ -749,7 +789,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Unique.",
       "sort_ts": "2026-12-19T17:01:45Z"
@@ -774,7 +814,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-19T16:30:58Z"
     },
@@ -823,7 +863,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T17:00:53Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Yoriichi",
       "sort_ts": "2026-12-19T15:02:13Z"
@@ -996,7 +1036,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-19T10:43:38Z"
     },
@@ -1021,7 +1061,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Yash",
       "sort_ts": "2026-12-19T03:01:06Z"
@@ -1047,7 +1087,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Fuwa",
       "sort_ts": "2026-12-18T15:01:29Z"
@@ -1089,7 +1129,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "K4bir",
       "sort_ts": "2026-12-18T05:01:24Z"
@@ -1115,7 +1155,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T23:01:32Z"
@@ -1173,7 +1213,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "neptun.",
       "sort_ts": "2026-12-17T15:02:27Z"
@@ -1224,7 +1264,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-17T12:30:48Z"
     },
@@ -1249,7 +1289,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 12.5,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T11:01:59Z"
@@ -1274,7 +1314,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-17T11:00:57Z"
     },
@@ -1298,7 +1338,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 50.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-17T10:00:58Z"
     },
@@ -1323,7 +1363,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Ryukk",
       "sort_ts": "2026-12-17T09:01:01Z"
@@ -1348,7 +1388,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-17T09:00:51Z"
     },
@@ -1373,7 +1413,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T07:01:44Z"
@@ -1398,7 +1438,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-17T06:00:59Z"
     },
@@ -1423,7 +1463,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "OrewaChan",
       "sort_ts": "2026-12-17T05:01:06Z"
@@ -1449,7 +1489,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T04:47:09Z"
@@ -1474,7 +1514,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-17T04:00:59Z"
     },
@@ -1498,7 +1538,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "sort_ts": "2026-12-17T03:00:59Z"
     },
@@ -1523,7 +1563,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Minxd湊",
       "sort_ts": "2026-12-16T20:18:44Z"
@@ -1591,7 +1631,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "Molob",
       "sort_ts": "2026-12-16T19:40:34Z"
@@ -1617,30 +1657,10 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T11:30:50Z"
+        "updated_at": "2026-12-20T17:30:53Z"
       },
       "source": "ADH7",
       "sort_ts": "2026-12-16T19:31:16Z"
-    },
-    {
-      "url": "https://animeanime.jp/article/2026/12/16/105663.html",
-      "date": "2026-12-16",
-      "title": "『SAKAMOTO DAYS』第2期がABEMAで放送！クール期間中は最新話まで全話配信",
-      "source": "Anime! Anime!",
-      "tweet": "رسمياً | الكشف عن تفاصيل عرض الموسم الثاني من أنمي SAKAMOTO DAYS عبر منصة ABEMA بدءاً من 18 يناير 2027 مع خدمة البث المجاني! متحمسون له؟\n#انمي #اخبار_الانمي #SAKAMOTODAYS",
-      "image_hash": "c253531331911b53",
-      "type": "news",
-      "sort_ts": "2026-12-16"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824",
-      "date": "2026-12-16",
-      "title": "New Code Geass Star Chaser Aspal Anime Reveals Teaser Trailer, More Cast, Premiere Dates",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل لأنمي Code Geass Star Chaser Aspal المقسم لـ 4 أجزاء ابتداءً من 5 مارس! متحمسين له؟\n\n#انمي #اخبار_الانمي #CodeGeass\n\nالعرض الرسمي: https://youtu.be/G9pJfW749sQ",
-      "image_hash": "38bf1e92dcecd8ec",
-      "type": "news",
-      "sort_ts": "2026-12-16"
     }
   ],
   "config": {

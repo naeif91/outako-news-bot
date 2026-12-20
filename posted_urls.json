@@ -901,7 +901,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -924,7 +924,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -947,7 +947,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -979,7 +979,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -1002,7 +1002,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 50.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -1025,7 +1025,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -1057,7 +1057,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -1098,7 +1098,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -1245,7 +1245,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -1482,7 +1482,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T11:30:50Z"
+      "updated_at": "2026-12-20T17:30:53Z"
     }
   },
   {
@@ -1635,5 +1635,18 @@
     "tweet": "",
     "image_hash": "9e9a9ab6cec4848c",
     "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134703218374672745",
+    "url": "https://myanimelist.net/news/75073792?_location=rss",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T17:31:23Z",
+    "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لفيلم ون بيس الجديد One Piece Film: God Valley والمقرر عرضه في 6 أغسطس 2027! متحمسين له؟",
+    "image_hash": "9e96c7e7b6507373"
   }
 ]
