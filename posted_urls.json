@@ -1318,7 +1318,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T01:55:01Z"
+      "updated_at": "2026-12-20T08:00:57Z"
     }
   },
   {
@@ -1523,7 +1523,8 @@
     "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "24e475b29a6879d0"
+    "image_hash": "24e475b29a6879d0",
+    "type": "news"
   },
   {
     "type": "news",
@@ -1536,6 +1537,29 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الإعلان عن بدء بث حلقات الموسم الثاني من أنمي الأكشن SAKAMOTO Days عبر منصة ABEMA مجاناً بالتزامن مع عرضه بدءاً من 18 يناير 2027، مع توفير الموسم الأول مجاناً بالكامل! متحمسون له؟",
-    "image_hash": "42cadadacbdbab6b"
+    "image_hash": "42cadadacbdbab6b",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T08:00:57Z"
+    }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134559679397101824",
+    "url": "https://myanimelist.net/news/75072040?_location=rss",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T08:01:00Z",
+    "title": "'Haikyuu!! Bakemono-tachi no Iku Tokoro' Reveals Cast Pair, Teaser Promo",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم المؤدين لأنمي هايكيو الجديد Haikyuu!! Bakemono-tachi no Iku Tokoro المقرر عرضه في عام 2027! متحمسين له؟",
+    "image_hash": "69616ccc8d2de5ca"
   }
 ]
