@@ -1121,7 +1121,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T06:31:07Z"
+      "updated_at": "2026-12-20T13:00:54Z"
     }
   },
   {
@@ -1286,7 +1286,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T06:31:07Z"
+      "updated_at": "2026-12-20T13:00:54Z"
     }
   },
   {
@@ -1498,14 +1498,14 @@
     "tweet": "رسمياً | الإعلان عن الموسم الثاني من أنمي الكوميديا والفانتازيا Witch Watch والمقرر عرضه في أكتوبر 2027 مع الكشف عن العرض التشويقي الأول!",
     "image_hash": "c4d4dc6c474963d3",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T06:31:07Z"
+      "updated_at": "2026-12-20T13:00:54Z"
     }
   },
   {
@@ -1601,6 +1601,7 @@
     "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "966d1b133336d6ce"
+    "image_hash": "966d1b133336d6ce",
+    "type": "news"
   }
 ]
