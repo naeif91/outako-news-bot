@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:00:59Z",
+  "updated_at": "2026-12-20T18:30:55Z",
   "today_utc": "2026-12-20",
   "today_tweets": 9,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 9,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 9
+      "queue_count": 0
     },
     "amv": {
       "today": 8,
@@ -33,7 +33,7 @@
     "news_avg_eng": 2.5,
     "amv_avg_eng": 5.1
   },
-  "queue_count": 9,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -202,80 +202,7 @@
       "url": "https://anilist.co/anime/21"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "MyAnimeList",
-      "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
-      "link": "https://myanimelist.net/news/75073547?_location=rss",
-      "age_minutes": 152,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Tank Chair' Gets Second Season in 2027",
-      "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 189,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
-      "link": "https://animeanime.jp/article/2026/12/20/105811.html",
-      "age_minutes": 510,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
-      "link": "https://animeanime.jp/article/2026/12/20/105808.html",
-      "age_minutes": 585,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
-      "link": "https://animeanime.jp/article/2026/12/20/105806.html",
-      "age_minutes": 615,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
-      "link": "https://animeanime.jp/article/2026/12/20/105795.html",
-      "age_minutes": 864,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
-      "link": "https://animeanime.jp/article/2026/12/20/105794.html",
-      "age_minutes": 870,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
-      "link": "https://animeanime.jp/article/2026/12/20/105792.html",
-      "age_minutes": 895,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Winter 2027 Preview",
-      "link": "https://myanimelist.net/news/75067521?_location=rss",
-      "age_minutes": 2976,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
     {
       "type": "news",
