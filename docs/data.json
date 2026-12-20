@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:30:51Z",
+  "updated_at": "2026-12-20T17:00:54Z",
   "today_utc": "2026-12-20",
   "today_tweets": 8,
   "max_tweets_per_day": 30,
@@ -46,7 +46,7 @@
       "romaji": "Dandadan Movie",
       "score": 0,
       "popularity": 2745,
-      "trending": 459,
+      "trending": 449,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
       "url": "https://anilist.co/anime/221347"
@@ -56,17 +56,27 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 122092,
-      "trending": 390,
+      "trending": 418,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
+    },
+    {
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "score": 65,
+      "popularity": 31045,
+      "trending": 411,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+      "url": "https://anilist.co/anime/205896"
     },
     {
       "title": "Aoashi Season 2",
       "romaji": "Aoashi 2nd Season",
       "score": 82,
       "popularity": 31392,
-      "trending": 374,
+      "trending": 383,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "url": "https://anilist.co/anime/191788"
@@ -76,7 +86,7 @@
       "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
       "score": 68,
       "popularity": 36846,
-      "trending": 370,
+      "trending": 351,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
       "url": "https://anilist.co/anime/186541"
@@ -86,97 +96,97 @@
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 58762,
-      "trending": 359,
+      "trending": 341,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
     },
     {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "score": 65,
-      "popularity": 31045,
-      "trending": 349,
+      "title": "Dragon Ball Super: Beerus",
+      "romaji": "Dragon Ball Super: Beerus",
+      "score": 80,
+      "popularity": 35414,
+      "trending": 295,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-      "url": "https://anilist.co/anime/205896"
-    },
-    {
-      "title": "SPY×FAMILY THE MOVIE 2",
-      "romaji": "SPY×FAMILY THE MOVIE 2",
-      "score": 0,
-      "popularity": 1665,
-      "trending": 319,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
-      "url": "https://anilist.co/anime/221348"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
+      "url": "https://anilist.co/anime/206814"
     },
     {
       "title": "The Apothecary Diaries Season 3",
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 126034,
-      "trending": 305,
+      "trending": 287,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "SPY×FAMILY THE MOVIE 2",
+      "romaji": "SPY×FAMILY THE MOVIE 2",
+      "score": 0,
+      "popularity": 1665,
+      "trending": 280,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
+      "url": "https://anilist.co/anime/221348"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 66729,
-      "trending": 241,
+      "trending": 227,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-      "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-      "score": 62,
-      "popularity": 33197,
-      "trending": 192,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
-      "url": "https://anilist.co/anime/202250"
-    },
-    {
-      "title": "ONE PIECE",
-      "romaji": "ONE PIECE",
-      "score": 87,
-      "popularity": 779001,
-      "trending": 173,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-      "url": "https://anilist.co/anime/21"
-    },
-    {
-      "title": "Overgeared",
-      "romaji": "Tempal: Item no Chikara",
-      "score": 80,
-      "popularity": 94490,
-      "trending": 167,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
-      "url": "https://anilist.co/anime/212888"
     },
     {
       "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
       "score": 66,
       "popularity": 17027,
-      "trending": 165,
+      "trending": 219,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
       "url": "https://anilist.co/anime/200455"
+    },
+    {
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+      "score": 62,
+      "popularity": 33197,
+      "trending": 194,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
+      "url": "https://anilist.co/anime/202250"
+    },
+    {
+      "title": "Overgeared",
+      "romaji": "Tempal: Item no Chikara",
+      "score": 80,
+      "popularity": 94490,
+      "trending": 189,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
+      "url": "https://anilist.co/anime/212888"
+    },
+    {
+      "title": "ONE PIECE",
+      "romaji": "ONE PIECE",
+      "score": 87,
+      "popularity": 779001,
+      "trending": 175,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://anilist.co/anime/21"
     },
     {
       "title": "Aoashi 2nd Season Part 2",
       "romaji": "Aoashi 2nd Season Part 2",
       "score": 0,
       "popularity": 0,
-      "trending": 164,
+      "trending": 161,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221350-hmQWMqWWKQdH.jpg",
       "url": "https://anilist.co/anime/221350"
@@ -186,20 +196,10 @@
       "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
       "score": 70,
       "popularity": 32355,
-      "trending": 152,
+      "trending": 150,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "url": "https://anilist.co/anime/169581"
-    },
-    {
-      "title": "Firefly Wedding",
-      "romaji": "Hotaru no Yomeiri",
-      "score": 77,
-      "popularity": 70638,
-      "trending": 136,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
-      "url": "https://anilist.co/anime/205909"
     }
   ],
   "queue_preview": [],
@@ -524,7 +524,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T10:30:49Z"
+        "updated_at": "2026-12-20T17:00:53Z"
       },
       "sort_ts": "2026-12-20T04:01:00Z"
     },
@@ -548,7 +548,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T10:30:49Z"
+        "updated_at": "2026-12-20T17:00:53Z"
       },
       "sort_ts": "2026-12-20T03:30:48Z"
     },
@@ -625,7 +625,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T10:30:49Z"
+        "updated_at": "2026-12-20T17:00:53Z"
       },
       "source": "Someone Fishy",
       "sort_ts": "2026-12-19T21:02:49Z"
@@ -798,7 +798,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T10:30:49Z"
+        "updated_at": "2026-12-20T17:00:53Z"
       },
       "sort_ts": "2026-12-19T15:30:56Z"
     },
@@ -823,7 +823,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T10:30:49Z"
+        "updated_at": "2026-12-20T17:00:53Z"
       },
       "source": "Yoriichi",
       "sort_ts": "2026-12-19T15:02:13Z"
@@ -848,7 +848,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T10:30:49Z"
+        "updated_at": "2026-12-20T17:00:53Z"
       },
       "sort_ts": "2026-12-19T14:30:51Z"
     },
