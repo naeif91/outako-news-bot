@@ -1461,5 +1461,18 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-20T04:30:47Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134514386861707613",
+    "url": "https://animeanime.jp/article/2026/12/20/105800.html",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T05:01:02Z",
+    "title": "「ダンダダン」小原好美がバモラ役、小林ゆうがカシマレイコ役に！ 第3期は2027年7月より放送",
+    "source": "Anime! Anime!",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الإعلان عن الموسم الثالث من أنمي داندادان Dandadan والمقرر عرضه في يوليو 2027، مع كشف الملصق الرئيسي وانضمام Konomi Kohara و Yu Kobayashi لطاقم الصوت! متحمسين له؟",
+    "image_hash": "24e475b29a6879d0"
   }
 ]
