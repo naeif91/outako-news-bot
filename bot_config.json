@@ -1,10 +1,10 @@
 {
-  "max_tweets_per_day": 30,
-  "max_clips_per_day": 12,
+  "max_tweets_per_day": 4,
+  "max_clips_per_day": 4,
   "queue_window_hours": 72,
   "tweet_style": "auto_ab",
   "enable_anilist_trends": true,
-  "quiet_hours_enabled": false,
+  "quiet_hours_enabled": true,
   "trailer_reply_mode": "priority_only",
   "auto_optimize_enabled": true,
   "optimization_log": [],
