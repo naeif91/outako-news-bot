@@ -3,180 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>OutakoNews v2 — لوحة النبض والتحليلات</title>
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
-    body {
-      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
-      background-color: #080a0f;
-      color: #f1f5f9;
-      padding-bottom: 5.5rem;
-    }
-    @media (min-width: 768px) {
-      body { padding-bottom: 2rem; }
-    }
-    .glass-card {
-      background: linear-gradient(145deg, rgba(16, 20, 32, 0.94), rgba(11, 14, 22, 0.98));
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .accent-glow {
-      box-shadow: 0 0 22px rgba(225, 29, 72, 0.22);
-    }
-    .nav-btn[data-active="true"] {
-      color: #ffffff;
-      background: linear-gradient(135deg, #e11d48, #be123c);
-      border-color: transparent;
-    }
-    .mobile-nav-btn[data-active="true"] {
-      color: #fb7185;
-    }
-    .style-card[data-selected="true"] {
-      border-color: #06b6d4;
-      background: rgba(6, 182, 212, 0.12);
-    }
-    .filter-pill[data-active="true"] {
-      background: #06b6d4;
-      color: #080a0f;
-      border-color: transparent;
-    }
-    ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: #080a0f; }
-    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 9999px; }
-  </style>
+  <title>OutakoNews — نبض الحساب</title>
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 </head>
 <body class="min-h-screen antialiased selection:bg-rose-600 selection:text-white">
   <!-- Toast Container -->
   <div id="toast-container" class="fixed top-16 left-4 z-50 flex flex-col gap-2 max-w-sm"></div>
 
-  <!-- Compact Header -->
-  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#080a0f]/90 border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-rose-600 to-cyan-500 flex items-center justify-center font-extrabold text-xs text-white shadow-lg flex-shrink-0">
-          ON
-        </div>
-        <div class="min-w-0">
-          <div class="flex items-center gap-2">
-            <h1 class="text-sm sm:text-base font-extrabold text-white truncate">@OutakoNews</h1>
-            <span id="data-mode-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 whitespace-nowrap">
-              جاري التحميل...
-            </span>
-          </div>
-          <p id="header-updated" class="text-[10px] text-slate-400 truncate">آخر مزامنة: —</p>
-        </div>
-      </div>
-
-      <!-- Desktop Tabs -->
-      <nav class="hidden md:flex items-center gap-1.5 bg-slate-900/80 p-1 rounded-xl border border-white/10">
-        <button type="button" class="nav-btn px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition" data-tab="pulse" data-active="true">
-          النبض والتحليلات
-        </button>
-        <button type="button" class="nav-btn px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition" data-tab="feed" data-active="false">
-          التغريدات والطابور
-        </button>
-        <button type="button" class="nav-btn px-4 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition" data-tab="control" data-active="false">
-          التحكم والتريندات
-        </button>
-      </nav>
-
-      <button id="btn-open-gh" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-rose-600 hover:bg-rose-500 text-white transition flex-shrink-0">
-        <i data-lucide="github" class="w-3.5 h-3.5"></i>
-        <span id="gh-btn-label" class="hidden sm:inline">ربط GitHub</span>
-      </button>
-    </div>
-  </header>
-
-  <main class="max-w-6xl mx-auto px-4 py-5 space-y-5">
-
-    <!-- ==================== TAB 1: PULSE & ANALYTICS ==================== -->
-    <section id="panel-pulse" class="space-y-5">
-      <!-- Bot Health Strip -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <!-- News Bot Card -->
-        <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
-          <div class="space-y-1 min-w-0">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-              <span class="text-xs font-extrabold text-white">بوت الأخبار (GitHub)</span>
-              <span id="gh-run-pill" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-800 text-slate-300">كل 30د</span>
-            </div>
-            <div class="text-xs text-slate-400 truncate">
-              آخر نشر: <span id="health-news-last" class="text-slate-200 font-semibold">—</span>
-            </div>
-            <div class="text-[11px] text-slate-400">
-              الطابور الجاهز: <span id="health-news-queue" class="text-cyan-300 font-bold">0</span> خبر
-            </div>
-          </div>
-          <div class="text-left flex-shrink-0">
-            <div dir="ltr" id="health-news-count" class="text-xl font-extrabold text-white">0 / 7</div>
-            <div class="text-[10px] text-slate-400">أخبار يوم المزامنة UTC</div>
-          </div>
-        </div>
-
-        <!-- AMV Bot Card -->
-        <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
-          <div class="space-y-1 min-w-0">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
-              <span class="text-xs font-extrabold text-white">بوت المقاطع (Windows)</span>
-              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300">كل ساعتين</span>
-            </div>
-            <div class="text-xs text-slate-400 truncate">
-              آخر مقطع: <span id="health-amv-last" class="text-slate-200 font-semibold">—</span>
-            </div>
-            <div class="text-[11px] text-slate-400 truncate">
-              آخر مزامنة: <span id="health-amv-sync" class="text-cyan-300 font-bold">—</span>
-            </div>
-          </div>
-          <div class="text-left flex-shrink-0">
-            <div dir="ltr" id="health-amv-count" class="text-xl font-extrabold text-white">0 / 12</div>
-            <div class="text-[10px] text-slate-400">مقاطع يوم المزامنة UTC</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Engagement KPIs -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-        <div class="glass-card rounded-2xl p-4">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1.5">
-            <span>إجمالي المشاهدات</span>
-            <i data-lucide="eye" class="w-4 h-4 text-cyan-400"></i>
-          </div>
-          <div id="kpi-views" class="text-2xl font-extrabold text-white">0</div>
-          <div class="text-[11px] text-slate-400 mt-1">لآخر <span id="kpi-measured-count">0</span> منشور مقاس</div>
-        </div>
-
-        <div class="glass-card rounded-2xl p-4">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1.5">
-            <span>معدل التفاعل</span>
-            <i data-lucide="activity" class="w-4 h-4 text-emerald-400"></i>
-          </div>
-          <div id="kpi-eng-rate" class="text-2xl font-extrabold text-emerald-300">0%</div>
-          <div class="text-[11px] text-slate-400 mt-1">إعجابات وردود وحفظ وإعادة نشر واقتباس ÷ المشاهدات</div>
-        </div>
-
-        <div class="glass-card rounded-2xl p-4">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1.5">
-            <span>الحفظ وإعادة النشر</span>
-            <i data-lucide="bookmark" class="w-4 h-4 text-amber-400"></i>
-          </div>
-          <div id="kpi-bookmarks-rts" class="text-2xl font-extrabold text-white">0</div>
-          <div class="text-[11px] text-slate-400 mt-1">حفظ: <span id="kpi-bookmarks">0</span> • رتويت: <span id="kpi-rts">0</span></div>
-        </div>
-
-        <div class="glass-card rounded-2xl p-4">
-          <div class="flex items-center justify-between text-slate-400 text-xs mb-1.5">
-            <span>مقارنة الأخبار vs AMV</span>
-            <i data-lucide="bar-chart-2" class="w-4 h-4 text-rose-400"></i>
-          </div>
-          <div id="kpi-winner" class="text-base font-extrabold text-white mt-0.5">—</div>
-          <div class="text-[11px] text-slate-400 mt-1" id="kpi-split-detail">أخبار: 0% • مقاطع: 0%</div>
-        </div>
-      </div>
-
+<header class="mast">
+ <div class="wrap bar">
+  <a class="brand" href="#pulse" aria-label="OutakoNews الرئيسية"><svg width="42" height="42" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><path d="M3 4 17 12Q24 10 31 12L45 4 42 26 34 38 24 44 14 38 6 26Z"/><path fill="#101017" d="M9 19 22 24 20 29 13 26ZM39 19 26 24 28 29 35 26ZM21 34H27L24 37Z"/></svg><span dir="ltr">Outako<b>News</b></span></a>
+  <nav aria-label="التنقل">
+   <button class="nav-btn" data-tab="pulse" data-active="true"><i data-lucide="layout-dashboard"></i>نظرة عامة</button>
+   <button class="nav-btn" data-tab="feed"><i data-lucide="layers"></i>المنشورات</button>
+   <button class="nav-btn" data-tab="control"><i data-lucide="sliders-horizontal"></i>التحكم</button>
+  </nav>
+  <div class="tools"><button id="btn-open-gh" aria-label="إعدادات GitHub"><i data-lucide="github"></i><span id="gh-btn-label">ربط GitHub</span></button>
+  <button id="reload" aria-label="تحديث البيانات" title="تحديث البيانات"><i data-lucide="refresh-cw"></i></button></div>
+ </div>
+</header>
+<main class="wrap">
+ <section id="panel-pulse" class="dash">
+  <div class="hero">
+   <div class="hero-body">
+    <a href="https://x.com/OutakoNews" target="_blank" rel="noopener" class="handle" dir="ltr"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2h3.7l-8.1 9.3L24 22h-7.5l-5.9-7.7L3.8 22H.1l8.8-10L0 2h7.8l5.3 7zM17.6 20h2L6.7 4H4.6z"/></svg>@OutakoNews<i data-lucide="arrow-up-right"></i></a>
+    <h1>نبض الحساب<span>.</span></h1>
+    <div class="stamp"><span id="data-mode-badge">جارٍ التحميل</span><span id="header-updated"></span></div>
+   </div>
+  </div>
+  <div class="stats">
+    <article><i data-lucide="eye"></i>إجمالي المشاهدات<strong id="kpi-views">—</strong><small><b id="kpi-measured-count"></b> منشورًا بمشاهدات</small></article>
+    <article><i data-lucide="activity"></i>معدل التفاعل<strong id="kpi-eng-rate">—</strong><small><b id="actions">—</b> تفاعلات إجمالًا</small></article>
+    <article><i data-lucide="heart"></i>الإعجابات<strong id="likes">—</strong><small><b id="replies">—</b> ردود واقتباسات</small></article>
+    <article><i data-lucide="repeat-2"></i>الحفظ وإعادة النشر<strong id="kpi-bookmarks-rts">—</strong><small>حفظ <b id="kpi-bookmarks"></b>　 إعادة نشر <b id="kpi-rts"></b></small></article>
+  </div>
+  <div class="analysis-grid">
+   <section class="plate plot">
+    <div class="row"><h2>أداء المنشورات</h2><select id="range" aria-label="عدد المنشورات"><option value="12">آخر 12 منشورًا</option><option value="24">آخر 24 منشورًا</option><option value="36" selected>آخر 36 منشورًا</option></select></div>
+    <div class="key"><span>الأخبار</span><span>مقاطع AMV</span><small>المشاهدات من الأقدم إلى الأحدث</small></div>
+    <div id="graph" dir="ltr"></div>
+    <div class="compare"><i data-lucide="chart-no-axes-combined"></i><b id="kpi-winner"></b><span id="kpi-split-detail"></span></div>
+   </section>
+   <section class="plate ranking">
+    <div class="row"><h2>الأعلى تفاعلًا</h2><div class="segments">
+     <button data-top-filter="all" data-active="true">الكل</button><button data-top-filter="news">أخبار</button><button data-top-filter="amv">AMV</button>
+    </div></div>
+    <div id="top-posts-list"></div>
+    <button class="allPosts" id="more">كل المنشورات <i data-lucide="arrow-left"></i></button>
+   </section>
+  </div>
+  <div class="row sectionTitle"><h2>حالة البوتات</h2><small>المنشور والحد اليومي عند المزامنة · UTC</small></div>
+  <div class="bots">
+   <article class="plate"><i data-lucide="newspaper"></i><div><h3>بوت الأخبار <small id="gh-run-pill">كل 30 دقيقة</small></h3><p>آخر نشر <b id="health-news-last"></b> · <button id="queueJump">الطابور (<b id="health-news-queue"></b>)</button></p></div><strong id="health-news-count" dir="ltr"></strong></article>
+   <article class="plate"><i data-lucide="clapperboard"></i><div><h3>بوت المقاطع <small>كل ساعتين</small></h3><p><b id="health-amv-last" dir="auto"></b> · <span id="health-amv-sync"></span></p></div><strong id="health-amv-count" dir="ltr"></strong></article>
+  </div>
       <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
         <section class="lg:col-span-3 glass-card rounded-2xl p-5 space-y-3">
           <h2 class="font-extrabold text-white">تجربة صياغة الخبر</h2>
@@ -206,42 +87,14 @@
         <p id="topic" class="text-sm text-slate-200 leading-relaxed"></p>
         <p class="text-xs text-slate-400">للمراجعة اليدوية فقط. أضف رأيك قبل النشر وتجنّب حرق الأحداث.</p>
       </section>
-      <!-- Chart + Top Performing -->
-      <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
-        <div class="lg:col-span-3 glass-card rounded-2xl p-4 sm:p-5">
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <div>
-              <h2 class="text-sm sm:text-base font-extrabold text-white">مشاهدات آخر المنشورات</h2>
-              <p class="text-[11px] text-slate-400">مقارنة مباشرة بين الأخبار ومقاطع AMV</p>
-            </div>
-          </div>
-          <div class="relative h-64">
-            <canvas id="engagementChart"></canvas>
-          </div>
-        </div>
-
-        <div class="lg:col-span-2 glass-card rounded-2xl p-4 sm:p-5 flex flex-col">
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <h2 class="text-sm sm:text-base font-extrabold text-white">الأعلى تفاعلاً</h2>
-            <div class="flex items-center gap-1">
-              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-top-filter="all" data-active="true">الكل</button>
-              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-top-filter="news" data-active="false">أخبار</button>
-              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-top-filter="amv" data-active="false">AMV</button>
-            </div>
-          </div>
-          <div id="top-posts-list" class="space-y-2.5 flex-1"></div>
-        </div>
-      </div>
     </section>
-
-    <!-- ==================== TAB 2: FEED & QUEUE ==================== -->
     <section id="panel-feed" class="hidden space-y-5">
       <!-- Published Feed -->
       <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 class="text-sm sm:text-base font-extrabold text-white">سجل التغريدات الموحّد</h2>
-            <p class="text-[11px] text-slate-400">جميع تغريدات الأخبار والمقاطع مع أرقام X الحقيقية</p>
+            <h2 class="text-sm sm:text-base font-extrabold text-white">سجل المنشورات</h2>
+            <p class="text-[11px] text-slate-400">آخر الأخبار والمقاطع ونتائجها على X</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <div class="flex items-center gap-1">
@@ -259,8 +112,8 @@
       <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 class="text-sm sm:text-base font-extrabold text-white">الطابور القادم (Next Up)</h2>
-            <p class="text-[11px] text-slate-400">الخبر رقم #1 هو المرشح الأقوى للنشر في الدورة القادمة</p>
+            <h2 class="text-sm sm:text-base font-extrabold text-white">طابور الأخبار</h2>
+            <p class="text-[11px] text-slate-400">الأخبار المرشحة للنشر حسب الأولوية</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <select id="queue-source-filter" class="bg-slate-900 border border-white/10 rounded-lg px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-cyan-500">
@@ -304,7 +157,7 @@
       <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 class="text-sm sm:text-base font-extrabold text-white">رادار AniList Trending</h2>
+            <h2 class="text-sm sm:text-base font-extrabold text-white">الرائج على AniList</h2>
             <p class="text-[11px] text-slate-400">اضغط على أي أنمي لرفعه لقائمة الأولوية القصوى</p>
           </div>
           <input id="trend-search" type="text" placeholder="بحث..." class="bg-slate-900 border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 w-40" />
@@ -463,11 +316,11 @@
   <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#080a0f]/95 backdrop-blur-md border-t border-white/10 grid grid-cols-3">
     <button type="button" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-[11px] font-bold text-slate-400" data-tab="pulse" data-active="true">
       <i data-lucide="activity" class="w-4 h-4"></i>
-      <span>النبض</span>
+      <span>نظرة عامة</span>
     </button>
     <button type="button" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-[11px] font-bold text-slate-400" data-tab="feed" data-active="false">
       <i data-lucide="list" class="w-4 h-4"></i>
-      <span>التغريدات</span>
+      <span>المنشورات</span>
     </button>
     <button type="button" class="mobile-nav-btn py-2.5 flex flex-col items-center gap-1 text-[11px] font-bold text-slate-400" data-tab="control" data-active="false">
       <i data-lucide="sliders" class="w-4 h-4"></i>
@@ -513,7 +366,7 @@
 
   <script>
     const FALLBACK_STATE = {
-      updated_at: new Date().toISOString(),
+      updated_at: null,
       bots: {
         news: { today: 0, limit: 7, last_post_at: "", queue_count: 0 },
         amv: { today: 0, limit: 12, last_post_at: "", last_title: "", total_tracked: 0 }
@@ -558,7 +411,7 @@
 
     let state = JSON.parse(JSON.stringify(FALLBACK_STATE));
     let ghConn = { owner: "naeif91", repo: "outako-news-bot", token: "" };
-    let chartInstance = null;
+
     let dirtyCount = 0;
     let topFilter = "all";
     let feedFilter = "all";
@@ -600,7 +453,7 @@
     function formatTime(isoStr) {
       if (!isoStr) return "—";
       try {
-        return new Date(isoStr).toLocaleString("ar-SA", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "short" });
+        return new Date(isoStr).toLocaleString("ar-SA-u-ca-gregory-nu-latn", { timeZone:"Asia/Riyadh",hour: "2-digit", minute: "2-digit", day: "numeric", month: "short" });
       } catch (e) { return isoStr; }
     }
 
@@ -635,7 +488,8 @@
             return;
           }
         }
-      } catch (e) {}
+      } catch (e) {console.warn("Sync failed",e);}
+      if(state.updated_at){badge.textContent="تعذّر التحديث";badge.className="text-amber-300";return;}
       badge.textContent = "وضع المعاينة";
       renderAll();
       await fetchLiveAniListTrends(true);
@@ -720,7 +574,7 @@
 
     function renderPulse() {
       renderGrowth();
-      document.getElementById("header-updated").textContent = `آخر مزامنة: ${formatTime(state.updated_at)}`;
+      document.getElementById("header-updated").textContent = `آخر مزامنة ${state.updated_at ? formatTime(state.updated_at) : "—"}`;
 
       const news = state.bots.news || {};
       const amv = state.bots.amv || {};
@@ -748,76 +602,80 @@
         aEng > nEng ? "تفاعل المقاطع أعلى" : "تفاعل الأخبار أعلى";
       document.getElementById("kpi-split-detail").textContent = comparable ? `أخبار ${nEng}% • مقاطع ${aEng}%` : "تحتاج المقارنة إلى قياس النوعين";
 
+      el('likes').textContent=formatNum(an.total_likes);
+      el('replies').textContent=formatNum((an.total_replies||0)+(an.total_quotes||0));
+      el('actions').textContent=formatNum(["likes","replies","bookmarks","retweets","quotes"].reduce((n,k)=>n+Number(an["total_"+k]||0),0));
       renderEngagementChart();
       renderTopPosts();
     }
 
+    const el = id => document.getElementById(id);
     function renderEngagementChart() {
-      const ctx = document.getElementById("engagementChart");
-      if (!ctx || typeof Chart === "undefined") return;
-      const measured = (state.recent_posts || []).filter(p => p.metrics && p.metrics.views > 0).slice(0, 12).reverse();
-      const labels = measured.length ? measured.map((p, i) => (p.type === "amv" ? "AMV " : "خبر ") + "#" + (i + 1)) : ["لا توجد بيانات بعد"];
-      const viewsData = measured.length ? measured.map(p => p.metrics.views) : [0];
-      const colors = measured.length ? measured.map(p => p.type === "amv" ? "#06b6d4" : "#e11d48") : ["#334155"];
-
-      if (chartInstance) chartInstance.destroy();
-      chartInstance = new Chart(ctx, {
-        type: "bar",
-        data: {
-          labels,
-          datasets: [{
-            label: "المشاهدات",
-            data: viewsData,
-            backgroundColor: colors,
-            borderRadius: 6
-          }]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: { legend: { display: false } },
-          scales: {
-            x: { ticks: { color: "#94a3b8", font: { family: "Cairo", size: 10 } }, grid: { display: false } },
-            y: { ticks: { color: "#94a3b8", font: { size: 10 } }, grid: { color: "rgba(255,255,255,0.05)" } }
-          }
-        }
+      const graph = el("graph");
+      graph.replaceChildren();
+      const posts = (state.recent_posts || []).filter(p => p.metrics?.views != null)
+        .slice(0, Number(el("range").value)).reverse();
+      if(!posts.length){graph.textContent = 'بانتظار أول قياس'; return;}
+      const max = Math.max(4,...posts.map(p=>p.metrics.views));
+      const step = Math.ceil(max/4);
+      const grid=document.createElement("div");
+      grid.className="axis";
+      for(let n=4;n>=0;n--){
+        const line=document.createElement('div');
+        line.textContent=formatNum(n*step);
+        grid.append(line);
+      }
+      graph.append(grid);
+      const bars=document.createElement("div");bars.className="bars";
+      posts.forEach((p,i)=>{
+        const b=document.createElement('button');
+        b.className=p.type==='amv'?'clip':'story';
+        if(!Number(p.metrics.views))b.classList.add('zero');
+        b.style.setProperty('--height',p.metrics.views/(4*step)*100+'%');
+        const tip=document.createElement("span");
+        tip.dir="rtl";
+        tip.textContent=(p.type==="amv"?"مقطع":"خبر")+" · "+p.metrics.views+" مشاهدة · "+formatTime(p.posted_at||p.date)+" — "+(p.title||p.tweet||"").slice(0,65);
+        b.setAttribute("aria-label",tip.textContent);
+        b.append(tip);
+        if(i===0||i===posts.length-1||((i+1)%Math.ceil(posts.length/6)===0 && i<posts.length-2 && i>1)) b.dataset.tick=i+1;
+        if(i<posts.length*.35)b.classList.add('start');
+        if(i>posts.length*.65)b.classList.add('end');
+        b.onclick=()=>{const was=b.classList.contains("pinned");bars.querySelectorAll(".pinned").forEach(v=>v.classList.remove("pinned"));b.classList.toggle("pinned",!was);};
+        b.onblur=()=>b.classList.remove('pinned');
+        bars.append(b);
       });
+      graph.append(bars);
     }
 
     function renderTopPosts() {
-      const container = document.getElementById("top-posts-list");
-      const posts = (state.recent_posts || [])
-        .filter(p => (topFilter === "all" || (p.type || "news") === topFilter) && p.metrics && p.metrics.views > 0)
-        .filter(p => actionCount(p.metrics) > 0)
-        .sort((a, b) => actionCount(b.metrics) - actionCount(a.metrics) || b.metrics.views - a.metrics.views)
-        .slice(0, 5);
-
-      if (!posts.length) {
-        container.innerHTML = `<div class="text-center py-8 text-xs text-slate-400">ستظهر هنا التغريدات الأعلى تفاعلاً بمجرد سحب أرقام X.</div>`;
-        return;
-      }
-
-      container.innerHTML = posts.map((p, idx) => `
-        <div class="p-3 rounded-xl bg-slate-900/75 border border-white/10 space-y-1.5">
-          <div class="flex items-center justify-between gap-2 text-[10px]">
-            <div class="flex items-center gap-1.5">
-              <span class="font-extrabold text-rose-400">#${idx + 1}</span>
-              <span class="px-1.5 py-0.5 rounded font-bold ${p.type === "amv" ? "bg-cyan-500/20 text-cyan-300" : "bg-rose-500/20 text-rose-300"}">${p.type === "amv" ? "AMV" : "خبر"}</span>
-              <span class="text-slate-400">${actionCount(p.metrics)} تفاعل • ${p.metrics.engagement_rate || 0}%</span>
-            </div>
-            ${p.tweet_id ? `<a href="https://x.com/OutakoNews/status/${p.tweet_id}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">فتح على X</a>` : ""}
-          </div>
-          <div class="text-xs text-slate-100 line-clamp-2 leading-relaxed">${p.tweet || p.title}</div>
-          <div class="flex items-center gap-3 text-[10px] text-slate-400 pt-0.5">
-            <span>👁 ${formatNum(p.metrics.views)}</span>
-            <span>♥ ${formatNum(p.metrics.likes)}</span>
-            <span>🔁 ${formatNum(p.metrics.retweets)}</span>
-            <span>🔖 ${formatNum(p.metrics.bookmarks)}</span>
-          </div>
-        </div>
-      `).join("");
+      const list=el('top-posts-list');
+      list.replaceChildren();
+      const posts=(state.recent_posts||[]).filter(p=>(topFilter==="all"||p.type===topFilter)&&p.metrics&&actionCount(p.metrics)>0)
+        .sort((a,b)=>actionCount(b.metrics)-actionCount(a.metrics)||b.metrics.views-a.metrics.views).slice(0,5);
+      if(!posts.length) list.textContent="لا توجد تفاعلات مسجّلة لهذا النوع بعد.";
+      posts.forEach((p,i)=>{
+        const a=document.createElement('a');
+        a.className="rank "+(p.type==='amv'?'clip':'story');
+        if(/^\d+$/.test(p.tweet_id)){a.href="https://x.com/OutakoNews/status/"+p.tweet_id; a.target="_blank";a.rel="noopener";}
+        a.innerHTML='<strong></strong><div><b dir="auto"></b><small><em></em><span></span></small></div><i data-lucide="arrow-up-left"></i>';
+        a.querySelector("strong").textContent=String(i+1).padStart(2,"0");
+        a.querySelector("b").textContent=p.type==='amv'?(p.title||p.tweet):(p.tweet||p.title);
+        a.querySelector("em").textContent=p.type==='amv'?'AMV':'خبر';
+        a.querySelector("span").textContent=p.metrics.views+" مشاهدة  ·  "+actionCount(p.metrics)+" تفاعل";
+        a.title=p.tweet||p.title;
+        list.append(a);
+      });
+      if(window.lucide)lucide.createIcons();
     }
 
+    function html(value) {
+      const node=document.createElement('span');
+      node.textContent=String(value ?? "");
+      return node.innerHTML.replaceAll('"','&quot;');
+    }
+    function external(url) {
+      return /^https?:\/\//i.test(url) ? html(url) : "#";
+    }
     function renderFeedList() {
       const container = document.getElementById("feed-list");
       const q = (document.getElementById("feed-search").value || "").trim().toLowerCase();
@@ -835,21 +693,21 @@
       container.innerHTML = items.map(p => {
         const m = p.metrics || {};
         const isAmv = p.type === "amv";
-        const xUrl = p.tweet_id ? `https://x.com/OutakoNews/status/${p.tweet_id}` : "";
+        const xUrl = p.tweet_id ? `https://x.com/OutakoNews/status/${html(p.tweet_id)}` : "";
         return `
           <div class="p-4 rounded-xl bg-slate-900/75 border border-white/10 space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
               <div class="flex items-center gap-2">
                 <span class="px-2 py-0.5 rounded font-bold ${isAmv ? "bg-cyan-500/20 text-cyan-300" : "bg-rose-500/20 text-rose-300"}">${isAmv ? "AMV" : "خبر"}</span>
-                <span class="font-semibold text-slate-300">${p.source || p.channel || ""}</span>
+                <span class="font-semibold text-slate-300">${html(p.source || p.channel || "")}</span>
                 <span class="text-slate-500">${formatTime(p.posted_at || p.date)}</span>
               </div>
               <div class="flex items-center gap-2.5">
                 ${xUrl ? `<a href="${xUrl}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">التغريدة على X</a>` : ""}
-                ${p.url ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">المصدر</a>` : ""}
+                ${p.url ? `<a href="${external(p.url)}" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">المصدر</a>` : ""}
               </div>
             </div>
-            <div class="text-xs sm:text-sm text-slate-100 whitespace-pre-line leading-relaxed">${p.tweet || p.title}</div>
+            <div class="text-xs sm:text-sm text-slate-100 whitespace-pre-line leading-relaxed">${html(p.tweet || p.title)}</div>
             ${m.views !== undefined ? `
               <div class="flex flex-wrap items-center gap-4 pt-1 border-t border-white/5 text-[11px] text-slate-300">
                 <span>المشاهدات: <strong>${formatNum(m.views)}</strong></span>
@@ -883,14 +741,14 @@
           <div class="space-y-1 min-w-0 flex-1">
             <div class="flex flex-wrap items-center gap-1.5 text-[10px]">
               <span class="font-extrabold px-1.5 py-0.5 rounded bg-rose-600/20 text-rose-300">#${idx + 1}</span>
-              <span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">${item.source}</span>
+              <span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">${html(item.source)}</span>
               ${item.is_trending ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 font-bold">تريند</span>` : ""}
               ${item.is_boosted ? `<span class="px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 font-bold">أولوية</span>` : ""}
               <span class="text-slate-500">قبل ${item.age_minutes}د</span>
             </div>
-            <div class="text-xs font-bold text-white truncate" dir="auto">${item.title}</div>
+            <div class="text-xs font-bold text-white truncate" dir="auto">${html(item.title)}</div>
           </div>
-          <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-slate-700 text-cyan-300 flex-shrink-0">المصدر</a>
+          <a href="${external(item.link)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-slate-700 text-cyan-300 flex-shrink-0">المصدر</a>
         </div>
       `).join("");
     }
@@ -925,9 +783,9 @@
         const isBoosted = boosts.includes(item.title.toLowerCase());
         return `
           <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-900/75 border border-white/10">
-            ${item.cover ? `<img src="${item.cover}" alt="" class="w-11 h-14 object-cover rounded-lg flex-shrink-0" loading="lazy" />` : `<div class="w-11 h-14 rounded-lg bg-slate-800 flex items-center justify-center text-xs font-bold">#${idx + 1}</div>`}
+            ${item.cover ? `<img src="${external(item.cover)}" alt="" class="w-11 h-14 object-cover rounded-lg flex-shrink-0" loading="lazy" />` : `<div class="w-11 h-14 rounded-lg bg-slate-800 flex items-center justify-center text-xs font-bold">#${idx + 1}</div>`}
             <div class="min-w-0 flex-1">
-              <div class="text-xs font-bold text-white truncate" dir="ltr">${item.title}</div>
+              <div class="text-xs font-bold text-white truncate" dir="ltr">${html(item.title)}</div>
               <div class="text-[10px] text-amber-300 mb-1.5">${item.score ? `★ ${item.score}%` : ""}</div>
               <button type="button" data-boost-title="${item.title.replace(/"/g, '&quot;')}" class="btn-toggle-trend-boost px-2 py-0.5 rounded-md text-[10px] font-bold transition ${isBoosted ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40" : "bg-slate-800 hover:bg-cyan-600 text-slate-200"}">
                 ${isBoosted ? "بالأولوية ✓" : "+ أولوية"}
@@ -937,6 +795,9 @@
         `;
       }).join("");
 
+      grid.querySelectorAll("img").forEach((img, i) => {
+        img.onerror=()=>{const tile=document.createElement("span");tile.className="w-11 h-14 rounded-lg bg-slate-800 flex items-center justify-center text-xs font-bold";tile.textContent=String(i+1).padStart(2,"0");img.replaceWith(tile);};
+      });
       grid.querySelectorAll(".btn-toggle-trend-boost").forEach(btn => {
         btn.addEventListener("click", () => {
           const title = btn.getAttribute("data-boost-title");
@@ -971,13 +832,13 @@
       const optLog = document.getElementById("opt-log-list");
       const logs = cfg.optimization_log || [];
       optLog.innerHTML = logs.length
-        ? logs.slice(0, 4).map(l => `<div class="p-2 rounded-lg bg-slate-900/70 border border-white/5"><span class="text-slate-400">${l.date}:</span> ${l.summary}</div>`).join("")
+        ? logs.slice(0, 4).map(l => `<div class="p-2 rounded-lg bg-slate-900/70 border border-white/5"><span class="text-slate-400">${html(l.date)}:</span> ${html(l.summary)}</div>`).join("")
         : `<div class="text-slate-500">سيبدأ التحسين الذاتي تلقائياً بعد جمع بيانات تفاعل كافية.</div>`;
 
       const boostBox = document.getElementById("boost-tags");
       boostBox.innerHTML = (cfg.boost_keywords || []).map((kw, i) => `
         <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-cyan-500/15 text-cyan-200 border border-cyan-500/30">
-          <span dir="ltr">${kw}</span>
+          <span dir="ltr">${html(kw)}</span>
           <button type="button" data-remove-boost="${i}" class="hover:text-rose-400">×</button>
         </span>
       `).join("") || `<span class="text-xs text-slate-500">لا توجد كلمات.</span>`;
@@ -993,7 +854,7 @@
       const exclBox = document.getElementById("exclude-tags");
       exclBox.innerHTML = (cfg.extra_exclude_keywords || []).map((kw, i) => `
         <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-rose-500/15 text-rose-200 border border-rose-500/30">
-          <span>${kw}</span>
+          <span>${html(kw)}</span>
           <button type="button" data-remove-exclude="${i}" class="hover:text-white">×</button>
         </span>
       `).join("") || `<span class="text-xs text-slate-500">لا توجد كلمات إضافية.</span>`;
@@ -1037,7 +898,7 @@
         const putResp = await fetch(apiUrl, {
           method: "PUT",
           headers,
-          body: JSON.stringify({ message: "chore: update bot_config.json via Portal v2", content: contentB64, sha })
+          body: JSON.stringify({ message: "chore: update bot_config.json via OutakoNews Portal", content: contentB64, sha })
         });
         if (!putResp.ok) throw new Error(`HTTP ${putResp.status}`);
         clearDirty();
@@ -1075,6 +936,7 @@
     }
 
     function switchTab(target) {
+      window.scrollTo(0,0);
       document.querySelectorAll(".nav-btn, .mobile-nav-btn").forEach(b => {
         b.setAttribute("data-active", String(b.dataset.tab === target));
       });
@@ -1085,6 +947,22 @@
     }
 
     function initEvents() {
+      el("range").onchange=renderEngagementChart;
+      el("more").onclick=()=>switchTab("feed");
+      el("queueJump").onclick=()=>{
+        switchTab("feed");
+        el("queue-list").parentElement.style.scrollMarginTop="90px";
+        el("queue-list").parentElement.scrollIntoView();
+      };
+      el("reload").onclick=async()=>{
+        if(dirtyCount && !confirm("تحديث البيانات سيلغي التغييرات غير المحفوظة. متابعة؟"))return;
+        el("reload").disabled=true;
+        try{await loadPortalData(); if(el("data-mode-badge").textContent.endsWith("حديثة") || el("data-mode-badge").textContent.endsWith("قديمة"))clearDirty();}
+        finally{el("reload").disabled=false;}
+      };
+      document.querySelector('.brand').onclick=e=>{e.preventDefault();switchTab('pulse');};
+      window.addEventListener('keydown',e=>{if(e.key==='Escape')closeGhModal()});
+
       document.getElementById("next-topic").onclick = () => { topicIndex++; renderTopic(); };
       document.getElementById("growth-form").addEventListener("submit", e => {
         e.preventDefault();
@@ -1234,3 +1112,4 @@
   </script>
 </body>
 </html>
+
