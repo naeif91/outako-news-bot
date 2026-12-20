@@ -1121,7 +1121,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T13:00:54Z"
+      "updated_at": "2026-12-20T19:01:05Z"
     }
   },
   {
@@ -1286,7 +1286,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T13:00:54Z"
+      "updated_at": "2026-12-20T19:01:05Z"
     }
   },
   {
@@ -1505,7 +1505,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T13:00:54Z"
+      "updated_at": "2026-12-20T19:01:05Z"
     }
   },
   {
@@ -1665,6 +1665,7 @@
     "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "e5c19993c3133b3b"
+    "image_hash": "e5c19993c3133b3b",
+    "type": "news"
   }
 ]
