@@ -791,5 +791,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-20T17:30:53Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134725746450927806",
+    "youtube_id": "9dxm6Z6ziLw",
+    "title": "Hunter x Hunter",
+    "video_title": "Espresso - Hunter x Hunter [AMV/Edit]",
+    "channel": "Feyzer",
+    "duration": 19.0,
+    "upload_date": "20261218",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T19:00:54Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Feyzer"
   }
 ]
