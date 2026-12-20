@@ -16,8 +16,8 @@
   ],
   "extra_exclude_keywords": [],
   "style_weights": {
-    "viral_hook": 60,
-    "clean_breaking": 40
+    "viral_hook": 50,
+    "clean_breaking": 50
   },
   "quiet_hours_start_riyadh": 2,
   "quiet_hours_end_riyadh": 10,
