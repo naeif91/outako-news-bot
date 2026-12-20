@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T05:01:02Z",
+  "updated_at": "2026-12-20T05:30:51Z",
   "today_utc": "2026-12-20",
   "today_tweets": 3,
   "max_tweets_per_day": 30,
-  "today_clips": 1,
+  "today_clips": 2,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,25 +13,25 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 1,
+      "today": 2,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 28
+      "total_tracked": 29
     }
   },
   "analytics": {
-    "measured_count": 32,
-    "total_views": 145,
+    "measured_count": 35,
+    "total_views": 151,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 5.23,
+    "avg_engagement_rate": 4.79,
     "news_avg_views": 2,
     "amv_avg_views": 6,
-    "news_avg_eng": 3.57,
-    "amv_avg_eng": 6.53
+    "news_avg_eng": 3.33,
+    "amv_avg_eng": 5.88
   },
   "queue_count": 0,
   "sources": [
@@ -50,6 +50,16 @@
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
+    },
+    {
+      "title": "Dandadan Movie",
+      "romaji": "Dandadan Movie",
+      "score": 0,
+      "popularity": 0,
+      "trending": 253,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
+      "url": "https://anilist.co/anime/221347"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
@@ -190,20 +200,36 @@
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
       "url": "https://anilist.co/anime/178083"
-    },
-    {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 61223,
-      "trending": 57,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
     }
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134514585616986314",
+      "youtube_id": "HnNbYbcHRbw",
+      "title": "Black Clover",
+      "video_title": "Black Clover \"MAGNA VS DANTE\" 👊🔥 - I'M LEFT I'M RIGHT [Edit/AMV] 4K!",
+      "channel": "Blubz",
+      "duration": 48.0,
+      "upload_date": "20261205",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T05:01:49Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Blubz",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T05:30:50Z"
+      },
+      "source": "Blubz",
+      "sort_ts": "2026-12-20T05:01:49Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134514386861707613",
@@ -216,6 +242,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الإعلان عن الموسم الثالث من أنمي داندادان Dandadan والمقرر عرضه في يوليو 2027، مع كشف الملصق الرئيسي وانضمام Konomi Kohara و Yu Kobayashi لطاقم الصوت! متحمسين له؟",
       "image_hash": "24e475b29a6879d0",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T05:30:50Z"
+      },
       "sort_ts": "2026-12-20T05:01:02Z"
     },
     {
@@ -306,14 +342,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: Flimzy :)",
       "metrics": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Flimzy :)",
       "sort_ts": "2026-12-19T23:02:26Z"
@@ -456,14 +492,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: Unique.",
       "metrics": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Unique.",
       "sort_ts": "2026-12-19T17:01:45Z"
@@ -481,14 +517,14 @@
       "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لأنمي Gokigen You, Ikkyoku Ikaga? والمقرر عرضه في عام 2027! متحمسين له؟",
       "image_hash": "cc84808b9791e868",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-19T16:30:58Z"
     },
@@ -710,7 +746,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-19T10:43:38Z"
     },
@@ -735,7 +771,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Yash",
       "sort_ts": "2026-12-19T03:01:06Z"
@@ -761,7 +797,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Fuwa",
       "sort_ts": "2026-12-18T15:01:29Z"
@@ -803,7 +839,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "K4bir",
       "sort_ts": "2026-12-18T05:01:24Z"
@@ -829,7 +865,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T23:01:32Z"
@@ -887,7 +923,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "neptun.",
       "sort_ts": "2026-12-17T15:02:27Z"
@@ -938,7 +974,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-17T12:30:48Z"
     },
@@ -963,7 +999,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 12.5,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T11:01:59Z"
@@ -988,7 +1024,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-17T11:00:57Z"
     },
@@ -1012,7 +1048,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 50.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-17T10:00:58Z"
     },
@@ -1037,7 +1073,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Ryukk",
       "sort_ts": "2026-12-17T09:01:01Z"
@@ -1062,7 +1098,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-17T09:00:51Z"
     },
@@ -1087,7 +1123,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T07:01:44Z"
@@ -1112,7 +1148,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-17T06:00:59Z"
     },
@@ -1137,7 +1173,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "OrewaChan",
       "sort_ts": "2026-12-17T05:01:06Z"
@@ -1163,7 +1199,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T04:47:09Z"
@@ -1188,7 +1224,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-17T04:00:59Z"
     },
@@ -1212,7 +1248,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:01:12Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "sort_ts": "2026-12-17T03:00:59Z"
     },
@@ -1237,7 +1273,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Minxd湊",
       "sort_ts": "2026-12-16T20:18:44Z"
@@ -1305,7 +1341,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "Molob",
       "sort_ts": "2026-12-16T19:40:34Z"
@@ -1331,7 +1367,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T23:30:49Z"
+        "updated_at": "2026-12-20T05:30:50Z"
       },
       "source": "ADH7",
       "sort_ts": "2026-12-16T19:31:16Z"
@@ -1457,16 +1493,6 @@
       "image_hash": "39344f8f170f8616",
       "type": "news",
       "sort_ts": "2026-12-15"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-13/mashle-magic-and-muscles-season-3-casts-daisuke-ono-as-original-character/.244762",
-      "date": "2026-12-14",
-      "title": "Mashle: Magic and Muscles Season 3 Casts Daisuke Ono as Original Character",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | انضمام مؤدي الأصوات Daisuke Ono لطاقم عمل الموسم الثالث من أنمي Mashle: Magic and Muscles بدور الشخصية الأصلية Heart Rock.\n\n#انمي #اخبار_الانمي #Mashle",
-      "image_hash": "35253c2c37b7b3f6",
-      "type": "news",
-      "sort_ts": "2026-12-14"
     }
   ],
   "config": {

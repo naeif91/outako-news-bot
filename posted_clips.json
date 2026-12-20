@@ -29,7 +29,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -53,7 +53,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -115,7 +115,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -139,7 +139,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -163,7 +163,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -187,7 +187,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -211,7 +211,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -235,7 +235,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 12.5,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -291,7 +291,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -343,7 +343,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -367,7 +367,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -405,7 +405,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -429,7 +429,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -518,14 +518,14 @@
     "caption_style": "credit_only",
     "tweet": "المونتاج من قناة: Unique.",
     "metrics": {
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -590,14 +590,14 @@
     "caption_style": "credit_only",
     "tweet": "المونتاج من قناة: Flimzy :)",
     "metrics": {
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:30:49Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -636,6 +636,16 @@
     "date": "2026-12-20",
     "posted_at": "2026-12-20T05:01:49Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: Blubz"
+    "tweet": "المونتاج من قناة: Blubz",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T05:30:50Z"
+    }
   }
 ]

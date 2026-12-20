@@ -901,7 +901,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -924,7 +924,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -947,7 +947,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -979,7 +979,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -1002,7 +1002,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 50.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -1025,7 +1025,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -1057,7 +1057,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -1098,7 +1098,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -1238,14 +1238,14 @@
     "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لأنمي Gokigen You, Ikkyoku Ikaga? والمقرر عرضه في عام 2027! متحمسين له؟",
     "image_hash": "cc84808b9791e868",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T23:01:12Z"
+      "updated_at": "2026-12-20T05:30:50Z"
     }
   },
   {
@@ -1473,6 +1473,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الإعلان عن الموسم الثالث من أنمي داندادان Dandadan والمقرر عرضه في يوليو 2027، مع كشف الملصق الرئيسي وانضمام Konomi Kohara و Yu Kobayashi لطاقم الصوت! متحمسين له؟",
-    "image_hash": "24e475b29a6879d0"
+    "image_hash": "24e475b29a6879d0",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T05:30:50Z"
+    }
   }
 ]
