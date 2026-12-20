@@ -1121,7 +1121,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T00:01:02Z"
+      "updated_at": "2026-12-20T06:31:07Z"
     }
   },
   {
@@ -1286,7 +1286,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T00:31:02Z"
+      "updated_at": "2026-12-20T06:31:07Z"
     }
   },
   {
@@ -1496,6 +1496,16 @@
     "style": "clean_breaking",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الإعلان عن الموسم الثاني من أنمي الكوميديا والفانتازيا Witch Watch والمقرر عرضه في أكتوبر 2027 مع الكشف عن العرض التشويقي الأول!",
-    "image_hash": "c4d4dc6c474963d3"
+    "image_hash": "c4d4dc6c474963d3",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T06:31:07Z"
+    }
   }
 ]

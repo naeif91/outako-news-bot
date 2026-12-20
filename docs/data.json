@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:00:58Z",
+  "updated_at": "2026-12-20T06:31:11Z",
   "today_utc": "2026-12-20",
   "today_tweets": 4,
   "max_tweets_per_day": 30,
@@ -22,16 +22,16 @@
   },
   "analytics": {
     "measured_count": 35,
-    "total_views": 151,
+    "total_views": 152,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 4.79,
+    "avg_engagement_rate": 4.78,
     "news_avg_views": 2,
     "amv_avg_views": 6,
     "news_avg_eng": 3.33,
-    "amv_avg_eng": 5.88
+    "amv_avg_eng": 5.86
   },
   "queue_count": 0,
   "sources": [
@@ -60,6 +60,16 @@
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
+    },
+    {
+      "title": "SPY×FAMILY THE MOVIE 2",
+      "romaji": "SPY×FAMILY THE MOVIE 2",
+      "score": 0,
+      "popularity": 0,
+      "trending": 317,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
+      "url": "https://anilist.co/anime/221348"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
@@ -190,16 +200,6 @@
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "url": "https://anilist.co/anime/213805"
-    },
-    {
-      "title": "Tokyo Revengers: War of the Three Titans Arc",
-      "romaji": "Tokyo Revengers: Santen Sensou-hen",
-      "score": 78,
-      "popularity": 44040,
-      "trending": 75,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
-      "url": "https://anilist.co/anime/178083"
     }
   ],
   "queue_preview": [],
@@ -216,6 +216,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الإعلان عن الموسم الثاني من أنمي الكوميديا والفانتازيا Witch Watch والمقرر عرضه في أكتوبر 2027 مع الكشف عن العرض التشويقي الأول!",
       "image_hash": "c4d4dc6c474963d3",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T06:31:07Z"
+      },
       "sort_ts": "2026-12-20T06:00:58Z"
     },
     {
@@ -488,7 +498,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T00:31:02Z"
+        "updated_at": "2026-12-20T06:31:07Z"
       },
       "sort_ts": "2026-12-19T18:00:59Z"
     },
@@ -710,7 +720,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T00:01:02Z"
+        "updated_at": "2026-12-20T06:31:07Z"
       },
       "sort_ts": "2026-12-19T11:30:53Z"
     },
@@ -728,14 +738,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: Maniac",
       "metrics": {
-        "views": 20,
+        "views": 21,
         "likes": 1,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
-        "engagement_rate": 5.0,
-        "updated_at": "2026-12-20T00:01:02Z"
+        "engagement_rate": 4.76,
+        "updated_at": "2026-12-20T06:31:07Z"
       },
       "source": "Maniac",
       "sort_ts": "2026-12-19T11:01:00Z"
