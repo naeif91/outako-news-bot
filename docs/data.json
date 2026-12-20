@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:30:53Z",
+  "updated_at": "2026-12-20T12:00:55Z",
   "today_utc": "2026-12-20",
   "today_tweets": 7,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 7,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 1
+      "queue_count": 0
     },
     "amv": {
       "today": 5,
@@ -33,7 +33,7 @@
     "news_avg_eng": 3.12,
     "amv_avg_eng": 5.58
   },
-  "queue_count": 1,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -46,17 +46,27 @@
       "romaji": "Dandadan Movie",
       "score": 0,
       "popularity": 2745,
-      "trending": 537,
+      "trending": 499,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
       "url": "https://anilist.co/anime/221347"
+    },
+    {
+      "title": "Black Clover Season 2",
+      "romaji": "Black Clover 2nd Season",
+      "score": 88,
+      "popularity": 122092,
+      "trending": 378,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+      "url": "https://anilist.co/anime/195604"
     },
     {
       "title": "Aoashi Season 2",
       "romaji": "Aoashi 2nd Season",
       "score": 82,
       "popularity": 31392,
-      "trending": 371,
+      "trending": 365,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "url": "https://anilist.co/anime/191788"
@@ -66,27 +76,17 @@
       "romaji": "SPY×FAMILY THE MOVIE 2",
       "score": 0,
       "popularity": 1665,
-      "trending": 369,
+      "trending": 340,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
       "url": "https://anilist.co/anime/221348"
-    },
-    {
-      "title": "Black Clover Season 2",
-      "romaji": "Black Clover 2nd Season",
-      "score": 88,
-      "popularity": 122092,
-      "trending": 365,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
-      "url": "https://anilist.co/anime/195604"
     },
     {
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 58762,
-      "trending": 262,
+      "trending": 288,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
@@ -96,27 +96,17 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 126034,
-      "trending": 230,
+      "trending": 263,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
-    },
-    {
-      "title": "Aoashi 2nd Season Part 2",
-      "romaji": "Aoashi 2nd Season Part 2",
-      "score": 0,
-      "popularity": 0,
-      "trending": 207,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221350-hmQWMqWWKQdH.jpg",
-      "url": "https://anilist.co/anime/221350"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 66729,
-      "trending": 187,
+      "trending": 197,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
@@ -126,17 +116,27 @@
       "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
       "score": 62,
       "popularity": 33197,
-      "trending": 185,
+      "trending": 191,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
       "url": "https://anilist.co/anime/202250"
+    },
+    {
+      "title": "Aoashi 2nd Season Part 2",
+      "romaji": "Aoashi 2nd Season Part 2",
+      "score": 0,
+      "popularity": 0,
+      "trending": 167,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221350-hmQWMqWWKQdH.jpg",
+      "url": "https://anilist.co/anime/221350"
     },
     {
       "title": "ONE PIECE",
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 779001,
-      "trending": 161,
+      "trending": 146,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -146,7 +146,7 @@
       "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
       "score": 70,
       "popularity": 32355,
-      "trending": 119,
+      "trending": 121,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "url": "https://anilist.co/anime/169581"
@@ -156,62 +156,53 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 94490,
-      "trending": 110,
+      "trending": 120,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
-    },
-    {
-      "title": "Romelia War Chronicle",
-      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-      "score": 75,
-      "popularity": 25142,
-      "trending": 96,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
-      "url": "https://anilist.co/anime/180894"
     },
     {
       "title": "A Tale of the Secret Saint",
       "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
       "score": 70,
       "popularity": 23538,
-      "trending": 96,
+      "trending": 102,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
       "url": "https://anilist.co/anime/187402"
+    },
+    {
+      "title": "Romelia War Chronicle",
+      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
+      "score": 75,
+      "popularity": 25142,
+      "trending": 97,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
+      "url": "https://anilist.co/anime/180894"
+    },
+    {
+      "title": "Ranma1/2 (2024) Season 3",
+      "romaji": "Ranma 1/2 (2024) 3rd Season",
+      "score": 79,
+      "popularity": 20594,
+      "trending": 89,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
+      "url": "https://anilist.co/anime/209872"
     },
     {
       "title": "Katekyou Hitman REBORN! (Shin Anime)",
       "romaji": "Katekyou Hitman REBORN! (Shin Anime)",
       "score": 0,
       "popularity": 657,
-      "trending": 91,
+      "trending": 87,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221343-BEBMZUOx6sDc.jpg",
       "url": "https://anilist.co/anime/221343"
-    },
-    {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 68,
-      "popularity": 83406,
-      "trending": 88,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://anilist.co/anime/180136"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "MyAnimeList",
-      "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
-      "link": "https://myanimelist.net/news/75072432?_location=rss",
-      "age_minutes": 279,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
     {
       "type": "amv",
