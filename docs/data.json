@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:30:55Z",
+  "updated_at": "2026-12-20T18:50:33Z",
   "today_utc": "2026-12-20",
   "today_tweets": 9,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 9,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 0
+      "queue_count": 1
     },
     "amv": {
       "today": 8,
@@ -33,7 +33,7 @@
     "news_avg_eng": 2.5,
     "amv_avg_eng": 5.1
   },
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -202,7 +202,16 @@
       "url": "https://anilist.co/anime/21"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "MyAnimeList",
+      "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
+      "link": "https://myanimelist.net/news/75073547?_location=rss",
+      "age_minutes": 202,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "type": "news",
