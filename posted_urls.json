@@ -1560,6 +1560,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم المؤدين لأنمي هايكيو الجديد Haikyuu!! Bakemono-tachi no Iku Tokoro المقرر عرضه في عام 2027! متحمسين له؟",
-    "image_hash": "69616ccc8d2de5ca"
+    "image_hash": "69616ccc8d2de5ca",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T08:06:43Z"
+    }
   }
 ]
