@@ -1183,14 +1183,14 @@
     "tweet": "رسمياً | إعلان إنتاج أنمي لمانغا الفانتازيا Last Boss Shoujo Akari مع الكشف عن العرض التشويقي الأول وطاقم العمل! متحمسين له؟",
     "image_hash": "0d29313529692927",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T21:30:46Z"
+      "updated_at": "2026-12-20T04:00:57Z"
     }
   },
   {
@@ -1206,14 +1206,14 @@
     "tweet": "رسمياً | الكشف عن الملصق الرئيسي والمزيد من طاقم العمل للموسم الثاني من أنمي Boukyaku Battery المقرر عرضه في أبريل 2027",
     "image_hash": "f069379fcde55719",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-19T22:00:52Z"
+      "updated_at": "2026-12-20T04:00:57Z"
     }
   },
   {
@@ -1427,6 +1427,29 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | إعلان إنتاج مشروع أنمي جديد كلياً لسلسلة الأسطورة Katekyou Hitman Reborn للاحتفال بالذكرى السنوية العشرين! متحمسين له؟",
-    "image_hash": "ac2e64e464e6c8c2"
+    "image_hash": "ac2e64e464e6c8c2",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T04:00:57Z"
+    }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134499280446435833",
+    "url": "https://myanimelist.net/news/75072092?_location=rss",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T04:01:00Z",
+    "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الكشف عن العرض التشويقي الثالث وطاقم المؤدين الإضافيين لآرك قتلة الأساطير من أنمي تشينصو مان Chainsaw Man: Shikaku-hen والمقرر عرضه في صيف 2027! متحمسين له؟",
+    "image_hash": "e9f3731bf3929291"
   }
 ]
