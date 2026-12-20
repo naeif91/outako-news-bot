@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:31:23Z",
+  "updated_at": "2026-12-20T18:00:59Z",
   "today_utc": "2026-12-20",
   "today_tweets": 9,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 9,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 0
+      "queue_count": 9
     },
     "amv": {
       "today": 8,
@@ -33,7 +33,7 @@
     "news_avg_eng": 2.5,
     "amv_avg_eng": 5.1
   },
-  "queue_count": 0,
+  "queue_count": 9,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -42,31 +42,51 @@
   ],
   "trending_anime": [
     {
+      "title": "Black Clover Season 2",
+      "romaji": "Black Clover 2nd Season",
+      "score": 88,
+      "popularity": 122092,
+      "trending": 424,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+      "url": "https://anilist.co/anime/195604"
+    },
+    {
       "title": "Dandadan Movie",
       "romaji": "Dandadan Movie",
       "score": 0,
       "popularity": 2745,
-      "trending": 449,
+      "trending": 407,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
       "url": "https://anilist.co/anime/221347"
     },
     {
-      "title": "Black Clover Season 2",
-      "romaji": "Black Clover 2nd Season",
-      "score": 88,
-      "popularity": 122092,
-      "trending": 418,
+      "title": "Dragon Ball Super: Beerus",
+      "romaji": "Dragon Ball Super: Beerus",
+      "score": 80,
+      "popularity": 35414,
+      "trending": 381,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
-      "url": "https://anilist.co/anime/195604"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
+      "url": "https://anilist.co/anime/206814"
+    },
+    {
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+      "score": 68,
+      "popularity": 36846,
+      "trending": 369,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "score": 65,
       "popularity": 31045,
-      "trending": 411,
+      "trending": 365,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
       "url": "https://anilist.co/anime/205896"
@@ -76,47 +96,27 @@
       "romaji": "Aoashi 2nd Season",
       "score": 82,
       "popularity": 31392,
-      "trending": 383,
+      "trending": 342,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "url": "https://anilist.co/anime/191788"
-    },
-    {
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-      "score": 68,
-      "popularity": 36846,
-      "trending": 351,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 58762,
-      "trending": 341,
+      "trending": 303,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
-    },
-    {
-      "title": "Dragon Ball Super: Beerus",
-      "romaji": "Dragon Ball Super: Beerus",
-      "score": 80,
-      "popularity": 35414,
-      "trending": 295,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "url": "https://anilist.co/anime/206814"
     },
     {
       "title": "The Apothecary Diaries Season 3",
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 126034,
-      "trending": 287,
+      "trending": 270,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
@@ -126,83 +126,156 @@
       "romaji": "SPY×FAMILY THE MOVIE 2",
       "score": 0,
       "popularity": 1665,
-      "trending": 280,
+      "trending": 251,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
       "url": "https://anilist.co/anime/221348"
+    },
+    {
+      "title": "I'm Dating a Dark Summoner",
+      "romaji": "Dark Summoner to Dekiteiru",
+      "score": 66,
+      "popularity": 36303,
+      "trending": 235,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
+      "url": "https://anilist.co/anime/208025"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 66729,
-      "trending": 227,
+      "trending": 217,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
-      "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-      "score": 66,
-      "popularity": 17027,
-      "trending": 219,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
-      "url": "https://anilist.co/anime/200455"
     },
     {
       "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
       "score": 62,
       "popularity": 33197,
-      "trending": 194,
+      "trending": 208,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
       "url": "https://anilist.co/anime/202250"
+    },
+    {
+      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+      "score": 66,
+      "popularity": 17027,
+      "trending": 198,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
+      "url": "https://anilist.co/anime/200455"
     },
     {
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 94490,
-      "trending": 189,
+      "trending": 182,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
-    },
-    {
-      "title": "ONE PIECE",
-      "romaji": "ONE PIECE",
-      "score": 87,
-      "popularity": 779001,
-      "trending": 175,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-      "url": "https://anilist.co/anime/21"
-    },
-    {
-      "title": "Aoashi 2nd Season Part 2",
-      "romaji": "Aoashi 2nd Season Part 2",
-      "score": 0,
-      "popularity": 0,
-      "trending": 161,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221350-hmQWMqWWKQdH.jpg",
-      "url": "https://anilist.co/anime/221350"
     },
     {
       "title": "Magical Explorer",
       "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
       "score": 70,
       "popularity": 32355,
-      "trending": 150,
+      "trending": 159,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "url": "https://anilist.co/anime/169581"
+    },
+    {
+      "title": "ONE PIECE",
+      "romaji": "ONE PIECE",
+      "score": 87,
+      "popularity": 779001,
+      "trending": 155,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://anilist.co/anime/21"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "MyAnimeList",
+      "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
+      "link": "https://myanimelist.net/news/75073547?_location=rss",
+      "age_minutes": 152,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Tank Chair' Gets Second Season in 2027",
+      "link": "https://myanimelist.net/news/75073450?_location=rss",
+      "age_minutes": 189,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
+      "link": "https://animeanime.jp/article/2026/12/20/105811.html",
+      "age_minutes": 510,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
+      "link": "https://animeanime.jp/article/2026/12/20/105808.html",
+      "age_minutes": 585,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
+      "link": "https://animeanime.jp/article/2026/12/20/105806.html",
+      "age_minutes": 615,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
+      "link": "https://animeanime.jp/article/2026/12/20/105795.html",
+      "age_minutes": 864,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
+      "link": "https://animeanime.jp/article/2026/12/20/105794.html",
+      "age_minutes": 870,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
+      "link": "https://animeanime.jp/article/2026/12/20/105792.html",
+      "age_minutes": 895,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Winter 2027 Preview",
+      "link": "https://myanimelist.net/news/75067521?_location=rss",
+      "age_minutes": 2976,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "type": "news",
@@ -216,6 +289,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لفيلم ون بيس الجديد One Piece Film: God Valley والمقرر عرضه في 6 أغسطس 2027! متحمسين له؟",
       "image_hash": "9e96c7e7b6507373",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T18:00:59Z"
+      },
       "sort_ts": "2026-12-20T17:31:23Z"
     },
     {

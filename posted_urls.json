@@ -1647,6 +1647,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لفيلم ون بيس الجديد One Piece Film: God Valley والمقرر عرضه في 6 أغسطس 2027! متحمسين له؟",
-    "image_hash": "9e96c7e7b6507373"
+    "image_hash": "9e96c7e7b6507373",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T18:00:59Z"
+    }
   }
 ]
