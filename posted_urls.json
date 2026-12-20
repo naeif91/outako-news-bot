@@ -1484,5 +1484,18 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-20T05:30:50Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134529471797399914",
+    "url": "https://animeanime.jp/article/2026/12/20/105802.html",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T06:00:58Z",
+    "title": "アニメ「ウィッチウォッチ」第2期は2027年10月放送開始！ ティザーPVはニコの元気いっぱいな挨拶からスタート",
+    "source": "Anime! Anime!",
+    "style": "clean_breaking",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الإعلان عن الموسم الثاني من أنمي الكوميديا والفانتازيا Witch Watch والمقرر عرضه في أكتوبر 2027 مع الكشف عن العرض التشويقي الأول!",
+    "image_hash": "c4d4dc6c474963d3"
   }
 ]
