@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-20T08:31:05Z",
+  "updated_at": "2026-12-20T09:00:59Z",
   "today_utc": "2026-12-20",
-  "today_tweets": 6,
+  "today_tweets": 7,
   "max_tweets_per_day": 30,
   "today_clips": 3,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 6,
+      "today": 7,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 11
+      "queue_count": 0
     },
     "amv": {
       "today": 3,
@@ -33,7 +33,7 @@
     "news_avg_eng": 3.33,
     "amv_avg_eng": 5.86
   },
-  "queue_count": 11,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -45,7 +45,7 @@
       "title": "Dandadan Movie",
       "romaji": "Dandadan Movie",
       "score": 0,
-      "popularity": 0,
+      "popularity": 2745,
       "trending": 506,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
@@ -65,7 +65,7 @@
       "title": "SPY×FAMILY THE MOVIE 2",
       "romaji": "SPY×FAMILY THE MOVIE 2",
       "score": 0,
-      "popularity": 0,
+      "popularity": 1665,
       "trending": 375,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
@@ -202,97 +202,22 @@
       "url": "https://anilist.co/anime/97940"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "MyAnimeList",
-      "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
-      "link": "https://myanimelist.net/news/75072631?_location=rss",
-      "age_minutes": 12,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
-      "link": "https://animeanime.jp/article/2026/12/20/105808.html",
-      "age_minutes": 16,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
-      "link": "https://animeanime.jp/article/2026/12/20/105806.html",
-      "age_minutes": 46,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
-      "link": "https://myanimelist.net/news/75072432?_location=rss",
-      "age_minutes": 99,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「チェンソーマン 刺客篇」TVアニメとして27年夏放送！新キャストに内田雄馬、置鮎龍太郎、能登麻美子ら【PV公開】",
-      "link": "https://animeanime.jp/article/2026/12/20/105798.html",
-      "age_minutes": 251,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
-      "link": "https://animeanime.jp/article/2026/12/20/105795.html",
-      "age_minutes": 294,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
-      "link": "https://animeanime.jp/article/2026/12/20/105794.html",
-      "age_minutes": 300,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
-      "link": "https://animeanime.jp/article/2026/12/20/105792.html",
-      "age_minutes": 326,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
-      "link": "https://animeanime.jp/article/2026/12/19/105782.html",
-      "age_minutes": 1321,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Winter 2027 Preview",
-      "link": "https://myanimelist.net/news/75067521?_location=rss",
-      "age_minutes": 2406,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
-      "link": "https://myanimelist.net/news/75063822?_location=rss",
-      "age_minutes": 4247,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2134574771736351127",
+      "url": "https://myanimelist.net/news/75072631?_location=rss",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T09:00:59Z",
+      "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
+      "source": "MyAnimeList",
+      "style": "viral_hook",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي للموسم الثاني من أنمي الرعب والخوارق Dark Gathering بقسمه الجديد المقرر عرضه في صيف 2027! متحمسين له؟",
+      "image_hash": "dbd89633e6e66ace",
+      "sort_ts": "2026-12-20T09:00:59Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134559679397101824",
@@ -1630,16 +1555,6 @@
       "type": "amv",
       "source": "Zyime",
       "sort_ts": "2026-12-16"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-walking-dead-franchise-orders-2-season-anime-series/.244790",
-      "date": "2026-12-15",
-      "title": "The Walking Dead Franchise Orders 2-Season Anime Series",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الإعلان عن إنتاج مسلسل أنمي جديد من عالم The Walking Dead لمدّة موسمين في اليابان وبأحداث تدور في طوكيو!\n\n#انمي #اخبار_الانمي #TheWalkingDead",
-      "image_hash": "8666b6a2c6461192",
-      "type": "news",
-      "sort_ts": "2026-12-15"
     }
   ],
   "config": {
