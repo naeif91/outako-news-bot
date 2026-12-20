@@ -1144,7 +1144,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T01:30:50Z"
+      "updated_at": "2026-12-20T07:31:07Z"
     }
   },
   {
@@ -1514,6 +1514,28 @@
     "title": "「BLEACH」25周年記念原画展開催！ 学園スピンオフ「DON'T BLEACH MY FIST」コミカライズが来春「ジャンプ＋」で連載開始",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "7b333b091919a96c"
+    "image_hash": "7b333b091919a96c",
+    "type": "news"
+  },
+  {
+    "url": "https://myanimelist.net/news/75072236?_location=rss",
+    "date": "",
+    "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
+    "source": "MyAnimeList",
+    "tweet": "",
+    "image_hash": "24e475b29a6879d0"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134552175376318929",
+    "url": "https://animeanime.jp/article/2026/12/19/105778.html",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T07:31:11Z",
+    "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
+    "source": "Anime! Anime!",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الإعلان عن بدء بث حلقات الموسم الثاني من أنمي الأكشن SAKAMOTO Days عبر منصة ABEMA مجاناً بالتزامن مع عرضه بدءاً من 18 يناير 2027، مع توفير الموسم الأول مجاناً بالكامل! متحمسون له؟",
+    "image_hash": "42cadadacbdbab6b"
   }
 ]

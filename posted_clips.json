@@ -621,7 +621,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T01:30:50Z"
+      "updated_at": "2026-12-20T07:31:07Z"
     }
   },
   {
@@ -660,6 +660,16 @@
     "date": "2026-12-20",
     "posted_at": "2026-12-20T07:02:30Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: Noctryxae"
+    "tweet": "المونتاج من قناة: Noctryxae",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T07:31:07Z"
+    }
   }
 ]

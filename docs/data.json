@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-20T07:01:13Z",
+  "updated_at": "2026-12-20T07:31:11Z",
   "today_utc": "2026-12-20",
-  "today_tweets": 4,
+  "today_tweets": 5,
   "max_tweets_per_day": 30,
-  "today_clips": 2,
+  "today_clips": 3,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 4,
+      "today": 5,
       "limit": 30,
       "last_post_at": "2026-12-12",
       "queue_count": 1
     },
     "amv": {
-      "today": 2,
+      "today": 3,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 29
+      "total_tracked": 30
     }
   },
   "analytics": {
@@ -204,15 +204,55 @@
   ],
   "queue_preview": [
     {
-      "source": "Anime! Anime!",
-      "title": "「BLEACH」25周年記念原画展開催！ 学園スピンオフ「DON'T BLEACH MY FIST」コミカライズが来春「ジャンプ＋」で連載開始",
-      "link": "https://animeanime.jp/article/2026/12/20/105803.html",
-      "age_minutes": 20,
-      "is_boosted": true,
+      "source": "MyAnimeList",
+      "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
+      "link": "https://myanimelist.net/news/75072236?_location=rss",
+      "age_minutes": 144,
+      "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2134552175376318929",
+      "url": "https://animeanime.jp/article/2026/12/19/105778.html",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T07:31:11Z",
+      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
+      "source": "Anime! Anime!",
+      "style": "viral_hook",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | الإعلان عن بدء بث حلقات الموسم الثاني من أنمي الأكشن SAKAMOTO Days عبر منصة ABEMA مجاناً بالتزامن مع عرضه بدءاً من 18 يناير 2027، مع توفير الموسم الأول مجاناً بالكامل! متحمسون له؟",
+      "image_hash": "42cadadacbdbab6b",
+      "sort_ts": "2026-12-20T07:31:11Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2134544957750845901",
+      "youtube_id": "lynJABr10N4",
+      "title": "Jujutsu Kaisen",
+      "video_title": "Toji - Fragment 「AMV/EDIT」4k!",
+      "channel": "Noctryxae",
+      "duration": 91.0,
+      "upload_date": "20260316",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T07:02:30Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Noctryxae",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T07:31:07Z"
+      },
+      "source": "Noctryxae",
+      "sort_ts": "2026-12-20T07:02:30Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134529471797399914",
@@ -356,7 +396,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T01:30:50Z"
+        "updated_at": "2026-12-20T07:31:07Z"
       },
       "source": "Sayonara",
       "sort_ts": "2026-12-20T01:01:06Z"
@@ -705,7 +745,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T01:30:50Z"
+        "updated_at": "2026-12-20T07:31:07Z"
       },
       "sort_ts": "2026-12-19T12:30:52Z"
     },
@@ -1494,26 +1534,6 @@
       "source": "Anime News Network",
       "tweet": "رسمياً | الكشف عن العرض التشويقي لأنمي الفانتازيا Necromancer Isekai المقرر عرضه في 2027 من إخراج Masahiko Komino وإنتاج l-a-unch BOX.\n\n#انمي #اخبار_الانمي #NecromancerIsekai\n\nالعرض الرسمي: https://youtu.be/9dLKNxWn7ro",
       "image_hash": "74f293838fc6ce4a",
-      "type": "news",
-      "sort_ts": "2026-12-15"
-    },
-    {
-      "url": "https://myanimelist.net/news/75058168?_location=rss",
-      "date": "2026-12-15",
-      "title": "New 'Digimon' TV Anime 'Digimon Ao no Akashi' Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم العمل لأنمي الديجيتال الجديد Digimon Ao no Akashi من إنتاج Toei Animation والمقرر عرضه في ربيع 2027.\n\n#انمي #اخبار_الانمي #DigimonAoNoAkashi",
-      "image_hash": "3b390d4b72ae8ed2",
-      "type": "news",
-      "sort_ts": "2026-12-15"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
-      "date": "2026-12-15",
-      "title": "Heavily Armed High School Girls TV Anime's New Video Unveils Cast, More Staff, Opening Song, April 2027 Debut",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | الكشف عن العرض الرئيسي وطاقم العمل لأنمي Heavily Armed High School Girls والمقرر عرضه في أبريل 2027.\n\n#انمي #اخبار_الانمي #HeavilyArmedHighSchoolGirls\n\nالعرض الرسمي: https://youtu.be/GrNN3uWLyKI",
-      "image_hash": "a4a49c8c8c981e26",
       "type": "news",
       "sort_ts": "2026-12-15"
     }
