@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T19:01:07Z",
+  "updated_at": "2026-12-20T19:30:53Z",
   "today_utc": "2026-12-20",
   "today_tweets": 9,
   "max_tweets_per_day": 30,
-  "today_clips": 8,
+  "today_clips": 9,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 8,
+      "today": 9,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 35
+      "total_tracked": 36
     }
   },
   "analytics": {
@@ -204,6 +204,32 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134725746450927806",
+      "youtube_id": "9dxm6Z6ziLw",
+      "title": "Hunter x Hunter",
+      "video_title": "Espresso - Hunter x Hunter [AMV/Edit]",
+      "channel": "Feyzer",
+      "duration": 19.0,
+      "upload_date": "20261218",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T19:00:54Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Feyzer",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T19:30:52Z"
+      },
+      "source": "Feyzer",
+      "sort_ts": "2026-12-20T19:00:54Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134703218374672745",
@@ -1645,32 +1671,6 @@
       },
       "source": "Molob",
       "sort_ts": "2026-12-16T19:40:34Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133283839862546507",
-      "youtube_id": "_WLNGWwizPM",
-      "title": "Mixed Anime",
-      "video_title": "SNOWMAN – ANIME MIX AMV EDIT | [AMV/EDIT]",
-      "channel": "ADH7",
-      "duration": 32.0,
-      "upload_date": "20261129",
-      "date": "2026-12-16",
-      "posted_at": "2026-12-16T19:31:16Z",
-      "caption_style": "short_question",
-      "tweet": "أفضل لقطة بالمقطع؟\n\nالمونتاج من قناة: ADH7",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T17:30:53Z"
-      },
-      "source": "ADH7",
-      "sort_ts": "2026-12-16T19:31:16Z"
     }
   ],
   "config": {
