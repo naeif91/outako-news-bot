@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:06:43Z",
+  "updated_at": "2026-12-20T08:31:05Z",
   "today_utc": "2026-12-20",
   "today_tweets": 6,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 6,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 10
+      "queue_count": 11
     },
     "amv": {
       "today": 3,
@@ -33,7 +33,7 @@
     "news_avg_eng": 3.33,
     "amv_avg_eng": 5.86
   },
-  "queue_count": 10,
+  "queue_count": 11,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -204,10 +204,26 @@
   ],
   "queue_preview": [
     {
+      "source": "MyAnimeList",
+      "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
+      "link": "https://myanimelist.net/news/75072631?_location=rss",
+      "age_minutes": 12,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
+      "link": "https://animeanime.jp/article/2026/12/20/105808.html",
+      "age_minutes": 16,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "Anime! Anime!",
       "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
       "link": "https://animeanime.jp/article/2026/12/20/105806.html",
-      "age_minutes": 21,
+      "age_minutes": 46,
       "is_boosted": false,
       "is_trending": false
     },
@@ -215,7 +231,7 @@
       "source": "MyAnimeList",
       "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
       "link": "https://myanimelist.net/news/75072432?_location=rss",
-      "age_minutes": 75,
+      "age_minutes": 99,
       "is_boosted": false,
       "is_trending": false
     },
@@ -223,7 +239,7 @@
       "source": "Anime! Anime!",
       "title": "「チェンソーマン 刺客篇」TVアニメとして27年夏放送！新キャストに内田雄馬、置鮎龍太郎、能登麻美子ら【PV公開】",
       "link": "https://animeanime.jp/article/2026/12/20/105798.html",
-      "age_minutes": 227,
+      "age_minutes": 251,
       "is_boosted": false,
       "is_trending": false
     },
@@ -231,7 +247,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
       "link": "https://animeanime.jp/article/2026/12/20/105795.html",
-      "age_minutes": 270,
+      "age_minutes": 294,
       "is_boosted": false,
       "is_trending": false
     },
@@ -239,7 +255,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
       "link": "https://animeanime.jp/article/2026/12/20/105794.html",
-      "age_minutes": 276,
+      "age_minutes": 300,
       "is_boosted": false,
       "is_trending": false
     },
@@ -247,7 +263,7 @@
       "source": "Anime! Anime!",
       "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
       "link": "https://animeanime.jp/article/2026/12/20/105792.html",
-      "age_minutes": 301,
+      "age_minutes": 326,
       "is_boosted": false,
       "is_trending": false
     },
@@ -255,15 +271,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ化してほしいマンガは？「さむわんへるつ」「2年B組 勇者デストロイヤーず」などジャンプの新作に期待の声！「百瀬アキラの初恋破綻中。」ほかラブストーリーも人気♪【未完結作品編】＜26年下半期版＞",
       "link": "https://animeanime.jp/article/2026/12/19/105782.html",
-      "age_minutes": 1296,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「銀河鉄道999」に日本中が沸いたあの時代　ゴダイゴの主題歌、メーテルとの別れを振り返る　劇場版第2作目が4Kでリバイバル上映中",
-      "link": "https://animeanime.jp/article/2026/12/19/105779.html",
-      "age_minutes": 1386,
+      "age_minutes": 1321,
       "is_boosted": false,
       "is_trending": false
     },
@@ -271,7 +279,7 @@
       "source": "MyAnimeList",
       "title": "Winter 2027 Preview",
       "link": "https://myanimelist.net/news/75067521?_location=rss",
-      "age_minutes": 2382,
+      "age_minutes": 2406,
       "is_boosted": false,
       "is_trending": false
     },
@@ -279,7 +287,7 @@
       "source": "MyAnimeList",
       "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
       "link": "https://myanimelist.net/news/75063822?_location=rss",
-      "age_minutes": 4223,
+      "age_minutes": 4247,
       "is_boosted": false,
       "is_trending": false
     }
@@ -579,7 +587,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T02:30:49Z"
+        "updated_at": "2026-12-20T08:31:05Z"
       },
       "sort_ts": "2026-12-19T19:49:31Z"
     },
@@ -801,7 +809,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T02:30:49Z"
+        "updated_at": "2026-12-20T08:31:05Z"
       },
       "sort_ts": "2026-12-19T13:30:52Z"
     },
