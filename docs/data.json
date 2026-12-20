@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:01:00Z",
+  "updated_at": "2026-12-20T02:30:50Z",
   "today_utc": "2026-12-20",
   "today_tweets": 0,
   "max_tweets_per_day": 30,
@@ -21,16 +21,16 @@
     }
   },
   "analytics": {
-    "measured_count": 27,
-    "total_views": 138,
+    "measured_count": 28,
+    "total_views": 140,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 6.2,
+    "avg_engagement_rate": 5.98,
     "news_avg_views": 3,
     "amv_avg_views": 7,
-    "news_avg_eng": 4.55,
+    "news_avg_eng": 4.17,
     "amv_avg_eng": 7.34
   },
   "queue_count": 0,
@@ -295,14 +295,14 @@
       "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني للموسم الثاني من أنمي الأكشن مع استعراض أغنية شارة النهاية بعنوان من أداء الفرقة، والمقرر من إنتاج الاستوديو. متحمسين له؟",
       "image_hash": "60c6c6c6cccc6e33",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T20:01:06Z"
+        "updated_at": "2026-12-20T02:30:49Z"
       },
       "sort_ts": "2026-12-19T19:49:31Z"
     },
@@ -517,14 +517,14 @@
       "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي لأنمي الخارق للطبيعة Nue no Onmyouji خلال فعاليات Jump Festa 2027.",
       "image_hash": "d1aa2bc794f3d5b4",
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T20:01:06Z"
+        "updated_at": "2026-12-20T02:30:49Z"
       },
       "sort_ts": "2026-12-19T13:30:52Z"
     },
