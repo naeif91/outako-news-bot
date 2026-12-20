@@ -453,7 +453,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 4.76,
-      "updated_at": "2026-12-20T06:31:07Z"
+      "updated_at": "2026-12-20T13:31:02Z"
     }
   },
   {
@@ -732,6 +732,16 @@
     "date": "2026-12-20",
     "posted_at": "2026-12-20T13:02:52Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: Babyartmusicpickle"
+    "tweet": "المونتاج من قناة: Babyartmusicpickle",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T13:31:02Z"
+    }
   }
 ]

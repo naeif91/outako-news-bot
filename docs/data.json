@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T13:00:55Z",
+  "updated_at": "2026-12-20T13:31:02Z",
   "today_utc": "2026-12-20",
   "today_tweets": 7,
   "max_tweets_per_day": 30,
-  "today_clips": 5,
+  "today_clips": 6,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 5,
+      "today": 6,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 32
+      "total_tracked": 33
     }
   },
   "analytics": {
@@ -204,6 +204,32 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134635647222636793",
+      "youtube_id": "QfLDY6E7_W4",
+      "title": "Mixed Anime",
+      "video_title": "Pump It | Multi Anime [AMV Contest Winner]",
+      "channel": "Babyartmusicpickle",
+      "duration": 114.0,
+      "upload_date": "20260221",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T13:02:52Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Babyartmusicpickle",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T13:31:02Z"
+      },
+      "source": "Babyartmusicpickle",
+      "sort_ts": "2026-12-20T13:02:52Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2134605364117008608",
@@ -895,7 +921,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 4.76,
-        "updated_at": "2026-12-20T13:00:54Z"
+        "updated_at": "2026-12-20T13:31:02Z"
       },
       "source": "Maniac",
       "sort_ts": "2026-12-19T11:01:00Z"
@@ -1583,16 +1609,6 @@
       "source": "Anime! Anime!",
       "tweet": "رسمياً | إعلان إنتاج أنمي جديد كلياً للاحتفال بالذكرى السنوية الثلاثين لعرض الأنمي الكلاسيكي Midori no Makibaou مع الكشف عن ملصق احتفالي! متحمسين له؟\n\n#انمي #اخبار_الانمي #MidorinoMakibaou\n\nالعرض الرسمي: https://youtu.be/Ko2yM6T3-WM",
       "image_hash": "644dc9ae8e9a1929",
-      "type": "news",
-      "sort_ts": "2026-12-16"
-    },
-    {
-      "url": "https://myanimelist.net/news/75061030?_location=rss",
-      "date": "2026-12-16",
-      "title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | إعلان إنتاج أنمي لمانغا الفانتازيا Ochikobore Eishi Minarai no Shounen مع الكشف عن رسمة احتفالية! متحمسين له؟\n\n#انمي #اخبار_الانمي",
-      "image_hash": "6ccceca6e7cd99d2",
       "type": "news",
       "sort_ts": "2026-12-16"
     }
