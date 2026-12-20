@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "version": 1,
+      "base": "3aefc49f99ae5aed6bd1c4e6072452e7cb82d8be1c9af3a3ee18bab848d1dde1",
+      "target": "259314cfef19ae60e50319d1f4d1687f88ac9cebf57dbb83267b96a75d10152d",
+      "edits": [
+        [
+          "    remote_cfg = fetch_remote_bot_config()",
+          "    print(\"OutakoClips release 1\")\n    remote_cfg = fetch_remote_bot_config()"
+        ]
+      ]
+    }
+  ]
+}
