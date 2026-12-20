@@ -1585,14 +1585,14 @@
     "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل الإضافي للموسم الثاني من أنمي الرعب والخوارق Dark Gathering بقسمه الجديد المقرر عرضه في صيف 2027! متحمسين له؟",
     "image_hash": "dbd89633e6e66ace",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T09:31:06Z"
+      "updated_at": "2026-12-20T16:01:03Z"
     }
   },
   {
@@ -1633,6 +1633,7 @@
     "title": "「チェンソーマン 刺客篇」TVアニメとして27年夏放送！新キャストに内田雄馬、置鮎龍太郎、能登麻美子ら【PV公開】",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "9e9a9ab6cec4848c"
+    "image_hash": "9e9a9ab6cec4848c",
+    "type": "news"
   }
 ]
