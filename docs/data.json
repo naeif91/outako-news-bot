@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:30:51Z",
+  "updated_at": "2026-12-20T01:55:02Z",
   "today_utc": "2026-12-20",
   "today_tweets": 0,
   "max_tweets_per_day": 30,
@@ -21,17 +21,17 @@
     }
   },
   "analytics": {
-    "measured_count": 25,
-    "total_views": 135,
+    "measured_count": 27,
+    "total_views": 138,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 6.7,
+    "avg_engagement_rate": 6.2,
     "news_avg_views": 3,
     "amv_avg_views": 7,
-    "news_avg_eng": 5.0,
-    "amv_avg_eng": 7.83
+    "news_avg_eng": 4.55,
+    "amv_avg_eng": 7.34
   },
   "queue_count": 0,
   "sources": [
@@ -319,14 +319,14 @@
       "tweet": "رسمياً | الكشف عن العرض التشويقي الثاني، الملصق الجديد، وطاقم المؤدين الإضافيين لأنمي الرومانسي والخارق للطبيعة Kekkaishi no Ichirinka.",
       "image_hash": "f12291cca0e5e663",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T19:30:51Z"
+        "updated_at": "2026-12-20T01:55:01Z"
       },
       "sort_ts": "2026-12-19T19:01:03Z"
     },
@@ -344,14 +344,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: HERO_Edits",
       "metrics": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T19:30:51Z"
+        "updated_at": "2026-12-20T01:55:01Z"
       },
       "source": "HERO_Edits",
       "sort_ts": "2026-12-19T19:00:52Z"
@@ -549,7 +549,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 100.0,
-        "updated_at": "2026-12-19T19:30:51Z"
+        "updated_at": "2026-12-20T01:55:01Z"
       },
       "source": "Chalupa",
       "sort_ts": "2026-12-19T13:02:10Z"
