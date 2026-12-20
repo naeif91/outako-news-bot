@@ -743,5 +743,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-20T13:31:02Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134665732025626808",
+    "youtube_id": "ddw0cFNYwwU",
+    "title": "Jujutsu Kaisen",
+    "video_title": "Yuta Okkotsu - Voca Na Mira [AMV/EDIT]!",
+    "channel": "SAYAN",
+    "duration": 60.0,
+    "upload_date": "20260405",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T15:02:25Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: SAYAN"
   }
 ]
