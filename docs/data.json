@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-20T15:00:51Z",
+  "updated_at": "2026-12-20T15:30:56Z",
   "today_utc": "2026-12-20",
   "today_tweets": 8,
   "max_tweets_per_day": 30,
-  "today_clips": 6,
+  "today_clips": 7,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
       "today": 8,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 9
+      "queue_count": 1
     },
     "amv": {
-      "today": 6,
+      "today": 7,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 33
+      "total_tracked": 34
     }
   },
   "analytics": {
@@ -33,7 +33,7 @@
     "news_avg_eng": 2.63,
     "amv_avg_eng": 5.33
   },
-  "queue_count": 9,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -204,79 +204,41 @@
   ],
   "queue_preview": [
     {
-      "source": "MyAnimeList",
-      "title": "'Tank Chair' Gets Second Season in 2027",
-      "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 9,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
-      "link": "https://animeanime.jp/article/2026/12/20/105811.html",
-      "age_minutes": 330,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
-      "link": "https://animeanime.jp/article/2026/12/20/105808.html",
-      "age_minutes": 405,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
-      "link": "https://animeanime.jp/article/2026/12/20/105806.html",
-      "age_minutes": 435,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
       "source": "Anime! Anime!",
       "title": "「チェンソーマン 刺客篇」TVアニメとして27年夏放送！新キャストに内田雄馬、置鮎龍太郎、能登麻美子ら【PV公開】",
       "link": "https://animeanime.jp/article/2026/12/20/105798.html",
-      "age_minutes": 641,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
-      "link": "https://animeanime.jp/article/2026/12/20/105795.html",
-      "age_minutes": 684,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
-      "link": "https://animeanime.jp/article/2026/12/20/105794.html",
-      "age_minutes": 690,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
-      "link": "https://animeanime.jp/article/2026/12/20/105792.html",
-      "age_minutes": 715,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Winter 2027 Preview",
-      "link": "https://myanimelist.net/news/75067521?_location=rss",
-      "age_minutes": 2796,
+      "age_minutes": 671,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134665732025626808",
+      "youtube_id": "ddw0cFNYwwU",
+      "title": "Jujutsu Kaisen",
+      "video_title": "Yuta Okkotsu - Voca Na Mira [AMV/EDIT]!",
+      "channel": "SAYAN",
+      "duration": 60.0,
+      "upload_date": "20260405",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T15:02:25Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: SAYAN",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T15:30:50Z"
+      },
+      "source": "SAYAN",
+      "sort_ts": "2026-12-20T15:02:25Z"
+    },
     {
       "type": "news",
       "tweet_id": "2134657800726819212",
@@ -1686,16 +1648,6 @@
       "source": "Anime News Network",
       "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم العمل لأنمي Code Geass Star Chaser Aspal المقسم لـ 4 أجزاء ابتداءً من 5 مارس! متحمسين له؟\n\n#انمي #اخبار_الانمي #CodeGeass\n\nالعرض الرسمي: https://youtu.be/G9pJfW749sQ",
       "image_hash": "38bf1e92dcecd8ec",
-      "type": "news",
-      "sort_ts": "2026-12-16"
-    },
-    {
-      "url": "https://animeanime.jp/article/2026/12/16/105687.html",
-      "date": "2026-12-16",
-      "title": "「劇場版ハイキュー!! VS小さな巨人」烏野と鴎台、激突の瞬間描く！ティザービジュアルお披露目",
-      "source": "Anime! Anime!",
-      "tweet": "رسمياً | الكشف عن الملصق التشويقي الأول لفيلم Haikyu!! VS Chiisana Kyojin المقرر عرضه في صاعات السينما عام 2027! متحمسين له؟\n#انمي #اخبار_الانمي #Haikyu",
-      "image_hash": "96651b133336e6d6",
       "type": "news",
       "sort_ts": "2026-12-16"
     }
