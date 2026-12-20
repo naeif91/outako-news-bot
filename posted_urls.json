@@ -1318,7 +1318,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T08:00:57Z"
+      "updated_at": "2026-12-20T14:30:49Z"
     }
   },
   {
@@ -1539,14 +1539,14 @@
     "tweet": "رسمياً | الإعلان عن بدء بث حلقات الموسم الثاني من أنمي الأكشن SAKAMOTO Days عبر منصة ABEMA مجاناً بالتزامن مع عرضه بدءاً من 18 يناير 2027، مع توفير الموسم الأول مجاناً بالكامل! متحمسون له؟",
     "image_hash": "42cadadacbdbab6b",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T08:00:57Z"
+      "updated_at": "2026-12-20T14:30:49Z"
     }
   },
   {
@@ -1562,14 +1562,14 @@
     "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم المؤدين لأنمي هايكيو الجديد Haikyuu!! Bakemono-tachi no Iku Tokoro المقرر عرضه في عام 2027! متحمسين له؟",
     "image_hash": "69616ccc8d2de5ca",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T08:06:43Z"
+      "updated_at": "2026-12-20T14:30:49Z"
     }
   },
   {
@@ -1603,5 +1603,18 @@
     "tweet": "",
     "image_hash": "966d1b133336d6ce",
     "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134657800726819212",
+    "url": "https://animeanime.jp/article/2026/12/20/105814.html",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T14:30:54Z",
+    "title": "アニメ「戦車椅子」衝撃と熱狂の物語は次なるステージへ―！Season 2が制作決定＆2027年放送予定",
+    "source": "Anime! Anime!",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | الإعلان عن إنتاج الموسم الثاني من أنمي الأكشن والتشويق Tank Chair والمقرر عرضه في عام 2027، مع كشف العرض التشويقي الأول والملصق الرسمي! متحمسين له؟",
+    "image_hash": "4b170f0b3333674f"
   }
 ]
