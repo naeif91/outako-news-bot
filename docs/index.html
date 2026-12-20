@@ -111,8 +111,8 @@
             </div>
           </div>
           <div class="text-left flex-shrink-0">
-            <div id="health-news-count" class="text-xl font-extrabold text-white">0 / 7</div>
-            <div class="text-[10px] text-slate-400">تغريدات اليوم</div>
+            <div dir="ltr" id="health-news-count" class="text-xl font-extrabold text-white">0 / 7</div>
+            <div class="text-[10px] text-slate-400">أخبار يوم المزامنة UTC</div>
           </div>
         </div>
 
@@ -132,8 +132,8 @@
             </div>
           </div>
           <div class="text-left flex-shrink-0">
-            <div id="health-amv-count" class="text-xl font-extrabold text-white">0 / 12</div>
-            <div class="text-[10px] text-slate-400">مقاطع اليوم</div>
+            <div dir="ltr" id="health-amv-count" class="text-xl font-extrabold text-white">0 / 12</div>
+            <div class="text-[10px] text-slate-400">مقاطع يوم المزامنة UTC</div>
           </div>
         </div>
       </div>
@@ -155,7 +155,7 @@
             <i data-lucide="activity" class="w-4 h-4 text-emerald-400"></i>
           </div>
           <div id="kpi-eng-rate" class="text-2xl font-extrabold text-emerald-300">0%</div>
-          <div class="text-[11px] text-slate-400 mt-1">حفظ + ردود + رتويت + إعجاب</div>
+          <div class="text-[11px] text-slate-400 mt-1">إعجابات وردود وحفظ وإعادة نشر واقتباس ÷ المشاهدات</div>
         </div>
 
         <div class="glass-card rounded-2xl p-4">
@@ -177,12 +177,41 @@
         </div>
       </div>
 
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
+        <section class="lg:col-span-3 glass-card rounded-2xl p-5 space-y-3">
+          <h2 class="font-extrabold text-white">تجربة صياغة الخبر</h2>
+          <p class="text-xs text-slate-400">أول قياس بين ٢٤ و٣٢ ساعة من النشر، بما فيه صفر مشاهدة. تشمل المقارنة أخبار التجربة الجديدة فقط.</p>
+          <table class="w-full text-right text-xs">
+            <thead class="text-slate-400"><tr><th>الصيغة</th><th>قِيس / نُشر</th><th>متوسط المشاهدات</th><th>التفاعل</th></tr></thead>
+            <tbody id="trial-results"></tbody>
+          </table>
+          <p class="text-xs text-cyan-300" id="trial-note"></p>
+        </section>
+        <section class="lg:col-span-2 glass-card rounded-2xl p-5 space-y-3">
+          <h2 class="font-extrabold text-white">نمو المتابعين</h2>
+          <p id="growth-summary" class="text-sm text-emerald-300" aria-live="polite"></p>
+          <form id="growth-form" class="flex gap-2">
+            <input id="followers" class="min-w-0 flex-1 bg-slate-900 rounded-lg px-3 py-2 text-sm text-white" type="number" required min="0" step="1" max="9999999999" placeholder="إجمالي المتابعين اليوم" aria-label="إجمالي المتابعين اليوم">
+            <button class="rounded-lg bg-cyan-400 text-slate-950 font-bold text-xs px-4" type="submit">حفظ اليوم</button>
+          </form>
+          <p class="text-xs text-slate-400">إدخال يدوي بتوقيت الرياض، محفوظ في هذا المتصفح فقط. الحفظ مجدداً يحدّث رقم اليوم.</p>
+          <details class="text-xs text-slate-300"><summary class="cursor-pointer">السجل اليومي</summary><pre dir="ltr" class="mt-2 max-h-32 overflow-auto" id="growth-history"></pre></details>
+        </section>
+      </div>
+      <section id="discussion" hidden class="glass-card rounded-2xl p-5 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="font-bold text-white">مسودة نقاش من ترندات AniList</h2>
+          <button id="next-topic" class="text-cyan-300 text-xs font-bold">فكرة أخرى</button>
+        </div>
+        <p id="topic" class="text-sm text-slate-200 leading-relaxed"></p>
+        <p class="text-xs text-slate-400">للمراجعة اليدوية فقط. أضف رأيك قبل النشر وتجنّب حرق الأحداث.</p>
+      </section>
       <!-- Chart + Top Performing -->
       <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
         <div class="lg:col-span-3 glass-card rounded-2xl p-4 sm:p-5">
           <div class="flex items-center justify-between gap-2 mb-3">
             <div>
-              <h2 class="text-sm sm:text-base font-extrabold text-white">أداء آخر المنشورات (المشاهدات والتفاعل)</h2>
+              <h2 class="text-sm sm:text-base font-extrabold text-white">مشاهدات آخر المنشورات</h2>
               <p class="text-[11px] text-slate-400">مقارنة مباشرة بين الأخبار ومقاطع AMV</p>
             </div>
           </div>
@@ -291,11 +320,11 @@
             <h2 class="text-sm sm:text-base font-extrabold text-white">أسلوب صياغة الأخبار</h2>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
               <button type="button" class="style-card text-right p-3 rounded-xl border border-white/10 bg-slate-900/60 transition" data-style="viral_hook" data-selected="true">
-                <div class="font-bold text-xs text-white mb-1">هوك تفاعلي</div>
-                <p class="text-[10px] text-slate-400">عاجل + سؤال قصير لرفع الردود</p>
+                <div class="font-bold text-xs text-white mb-1">ما يهم المشاهد</div>
+                <p class="text-[10px] text-slate-400">ما تغيّر للمشاهد وتفصيلة من المصدر</p>
               </button>
               <button type="button" class="style-card text-right p-3 rounded-xl border border-white/10 bg-slate-900/60 transition" data-style="clean_breaking" data-selected="false">
-                <div class="font-bold text-xs text-white mb-1">عاجل ورسمي</div>
+                <div class="font-bold text-xs text-white mb-1">خبر مباشر</div>
                 <p class="text-[10px] text-slate-400">صياغة حاسمة بدون أسئلة</p>
               </button>
               <button type="button" class="style-card text-right p-3 rounded-xl border border-white/10 bg-slate-900/60 transition" data-style="direct" data-selected="false">
@@ -304,7 +333,7 @@
               </button>
               <button type="button" class="style-card text-right p-3 rounded-xl border border-white/10 bg-slate-900/60 transition" data-style="auto_ab" data-selected="false">
                 <div class="font-bold text-xs text-cyan-300 mb-1">ذكي (A/B)</div>
-                <p class="text-[10px] text-slate-400">يختار الأعلى تفاعلاً تلقائياً</p>
+                <p class="text-[10px] text-slate-400">توزيع عشوائي بين صيغتين</p>
               </button>
             </div>
           </div>
@@ -354,7 +383,7 @@
                 <input id="cfg-quiet" type="checkbox" class="accent-rose-600 w-4 h-4" />
               </label>
               <label class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/60 border border-white/5 cursor-pointer">
-                <span class="text-xs font-bold text-slate-200">تحسين ذاتي أسبوعي</span>
+                <span class="text-xs font-bold text-slate-200">تحسين مدة المقاطع أسبوعياً</span>
                 <input id="cfg-auto-opt" type="checkbox" class="accent-emerald-500 w-4 h-4" />
               </label>
             </div>
@@ -521,10 +550,10 @@
     };
 
     const STYLE_SAMPLES = {
-      viral_hook: "عاجل | استوديو MAPPA يكشف عن العرض التشويقي الرسمي للموسم الجديد من Jujutsu Kaisen! متحمسين له؟",
-      clean_breaking: "رسمياً | استوديو MAPPA يعلن موعد عرض الموسم الجديد من أنمي Jujutsu Kaisen مع الكشف عن الملصق الرسمي.",
+      viral_hook: "مثال افتراضي • انتظار الموسم الجديد ينتهي في أبريل. العرض التشويقي يؤكد عودة فريق الإخراج نفسه.",
+      clean_breaking: "مثال افتراضي • الإعلان عن عرض الموسم الجديد في أبريل مع عودة فريق الإخراج نفسه.",
       direct: "رسمياً: الكشف عن العرض التشويقي الجديد لأنمي Jujutsu Kaisen من إنتاج استوديو MAPPA.",
-      auto_ab: "يبدّل البوت تلقائياً بين الهوك التفاعلي والعاجل الرسمي حسب أعلى معدل تفاعل في آخر 30 تغريدة."
+      auto_ab: "يقارن الخبر المباشر بصيغة تركّز على ما يهم المشاهد بعد مرور يوم."
     };
 
     let state = JSON.parse(JSON.stringify(FALLBACK_STATE));
@@ -596,8 +625,10 @@
               analytics: { ...FALLBACK_STATE.analytics, ...(live.analytics || {}) },
               config: { ...FALLBACK_STATE.config, ...(live.config || {}) }
             };
-            badge.textContent = "بيانات حية";
+            const stale = !(Date.parse(live.updated_at) > Date.now() - 3*3600000);
+            badge.textContent = stale ? "بيانات قديمة" : "بيانات حديثة";
             badge.className = "text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 whitespace-nowrap";
+            if (stale) badge.className = "text-xs font-bold text-amber-300";
             renderAll();
             if (!state.trending_anime || !state.trending_anime.length) await fetchLiveAniListTrends(true);
             if (ghConn.token) fetchLatestActionStatus();
@@ -656,7 +687,39 @@
       } catch (e) {}
     }
 
+    function actionCount(m) {
+      return ["likes","replies","retweets","quotes","bookmarks"].reduce((n,k) => n + Number(m[k] || 0), 0);
+    }
+
+    const growthKey = "outako_followers_v3";
+    function renderGrowth() {
+      const log = safeStorageGet(growthKey, {});
+      const dates = Object.keys(log).sort();
+      const latest = dates.at(-1);
+      const delta = log[latest] - log[dates[0]];
+      document.getElementById("growth-summary").textContent = !latest ? "سجّل عدد المتابعين لتحديد نقطة البداية"
+        : dates.length === 1 ? "عدد البداية " + log[latest] + " • " + latest
+        : "آخر عدد " + log[latest] + " • صافي التغيّر منذ " + dates[0] + " هو " + (delta > 0 ? "+" : "") + delta;
+      document.getElementById("growth-history").textContent = dates.reverse().map(d => d + "    " + log[d]).join("\n");
+      const report = state.experiment || {};
+      document.getElementById("trial-results").replaceChildren();
+      for (const [key, label] of [["clean_breaking","خبر مباشر"],["viral_hook","ما يهم المشاهد"]]) {
+        const r = report[key] || {};
+        const row = document.getElementById("trial-results").insertRow();
+        for (const value of [label, (r.measured || 0) + " / " + (r.published || 0), r.mean_views ?? "—", r.rate == null ? "—" : r.rate + "%"]) {
+          const cell = row.insertCell();
+          cell.className = "py-3 border-b border-white/10";
+          cell.textContent = value;
+          if (value !== label) cell.dir = "ltr";
+        }
+      }
+      document.getElementById("trial-note").textContent = state.config.tweet_style === "auto_ab"
+        ? "التوزيع عشوائي. قد تختلف النتائج باختلاف الأنمي ووقت النشر."
+        : "تفعيل A/B من لوحة التحكم يضيف أخباراً جديدة للتجربة.";
+    }
+
     function renderPulse() {
+      renderGrowth();
       document.getElementById("header-updated").textContent = `آخر مزامنة: ${formatTime(state.updated_at)}`;
 
       const news = state.bots.news || {};
@@ -672,7 +735,7 @@
       const an = state.analytics || {};
       document.getElementById("kpi-views").textContent = formatNum(an.total_views);
       document.getElementById("kpi-measured-count").textContent = String(an.measured_count || 0);
-      document.getElementById("kpi-eng-rate").textContent = `${an.avg_engagement_rate || 0}%`;
+      document.getElementById("kpi-eng-rate").textContent = an.total_views ? (100 * ["likes","replies","bookmarks","retweets","quotes"].reduce((n,k) => n + Number(an["total_"+k] || 0), 0) / an.total_views).toFixed(2) + "%" : "—";
       document.getElementById("kpi-bookmarks-rts").textContent = formatNum((an.total_bookmarks || 0) + (an.total_retweets || 0));
       document.getElementById("kpi-bookmarks").textContent = formatNum(an.total_bookmarks);
       document.getElementById("kpi-rts").textContent = formatNum(an.total_retweets);
@@ -680,14 +743,10 @@
       const nEng = Number(an.news_avg_eng || 0);
       const aEng = Number(an.amv_avg_eng || 0);
       const winnerEl = document.getElementById("kpi-winner");
-      if (!an.measured_count) {
-        winnerEl.textContent = "بانتظار القياس";
-      } else if (aEng >= nEng) {
-        winnerEl.textContent = "المقاطع متفوقة";
-      } else {
-        winnerEl.textContent = "الأخبار متفوقة";
-      }
-      document.getElementById("kpi-split-detail").textContent = `أخبار: ${nEng}% (${formatNum(an.news_avg_views)}) • مقاطع: ${aEng}% (${formatNum(an.amv_avg_views)})`;
+      const comparable = an.news_avg_eng != null && an.amv_avg_eng != null && an.measured_count && an.total_quotes != null;
+      winnerEl.textContent = !comparable ? "بانتظار تحديث المقارنة" : nEng === aEng ? "تفاعل متساوٍ" :
+        aEng > nEng ? "تفاعل المقاطع أعلى" : "تفاعل الأخبار أعلى";
+      document.getElementById("kpi-split-detail").textContent = comparable ? `أخبار ${nEng}% • مقاطع ${aEng}%` : "تحتاج المقارنة إلى قياس النوعين";
 
       renderEngagementChart();
       renderTopPosts();
@@ -729,7 +788,8 @@
       const container = document.getElementById("top-posts-list");
       const posts = (state.recent_posts || [])
         .filter(p => (topFilter === "all" || (p.type || "news") === topFilter) && p.metrics && p.metrics.views > 0)
-        .sort((a, b) => (b.metrics.views || 0) - (a.metrics.views || 0))
+        .filter(p => actionCount(p.metrics) > 0)
+        .sort((a, b) => actionCount(b.metrics) - actionCount(a.metrics) || b.metrics.views - a.metrics.views)
         .slice(0, 5);
 
       if (!posts.length) {
@@ -743,7 +803,7 @@
             <div class="flex items-center gap-1.5">
               <span class="font-extrabold text-rose-400">#${idx + 1}</span>
               <span class="px-1.5 py-0.5 rounded font-bold ${p.type === "amv" ? "bg-cyan-500/20 text-cyan-300" : "bg-rose-500/20 text-rose-300"}">${p.type === "amv" ? "AMV" : "خبر"}</span>
-              <span class="text-slate-400">${p.metrics.engagement_rate || 0}% تفاعل</span>
+              <span class="text-slate-400">${actionCount(p.metrics)} تفاعل • ${p.metrics.engagement_rate || 0}%</span>
             </div>
             ${p.tweet_id ? `<a href="https://x.com/OutakoNews/status/${p.tweet_id}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">فتح على X</a>` : ""}
           </div>
@@ -835,7 +895,24 @@
       `).join("");
     }
 
+    let topicIndex = 0;
+    function renderTopic() {
+      const titles = (state.trending_anime || []).filter(t => ["RELEASING", "FINISHED"].includes(t.status) && t.title).map(t => t.title);
+      document.getElementById("discussion").hidden = !titles.length;
+      if (!titles.length) return;
+      const day = Math.floor((Date.now() + 3 * 3600000) / 86400000);
+      const title = titles[(day + topicIndex) % titles.length];
+      const ideas = [
+        `وش اللحظة اللي أقنعتك تكمّل ${title}؟ اكتفِ برقم الحلقة عشان ما نحرق على اللي توه يبدأ.`,
+        `لو بتقنع أحد يتابع ${title} بلقطة وحدة بدون حرق، تختار لقطة هادئة ولا مشهد حماسي؟ وليه؟`,
+        `للي يتابعون ${title}، وش أنمي ثاني يعطيكم نفس الإحساس؟ نبي ترشيحات مع السبب بدون حرق.`,
+        `لو شلنا الموسيقى من ${title}، أي مشهد بيفقد أكثر من نصف تأثيره؟ عطنا رقم الحلقة بدون تفاصيل.`
+      ];
+      document.getElementById("topic").textContent = ideas[(day + topicIndex) % ideas.length];
+    }
+
     function renderTrendingGrid() {
+      renderTopic();
       const grid = document.getElementById("trending-grid");
       const q = (document.getElementById("trend-search").value || "").trim().toLowerCase();
       const boosts = (state.config.boost_keywords || []).map(k => k.toLowerCase());
@@ -1008,6 +1085,18 @@
     }
 
     function initEvents() {
+      document.getElementById("next-topic").onclick = () => { topicIndex++; renderTopic(); };
+      document.getElementById("growth-form").addEventListener("submit", e => {
+        e.preventDefault();
+        const day = new Date().toLocaleDateString("sv-SE", {timeZone:"Asia/Riyadh"});
+        const input = document.getElementById("followers");
+        const count = input.valueAsNumber;
+        if (!Number.isSafeInteger(count) || count < 0) return;
+        safeStorageSet(growthKey, {...safeStorageGet(growthKey, {}), [day]: count});
+        if (safeStorageGet(growthKey, {})[day] !== count) return showToast("تعذّر الحفظ في المتصفح", "error");
+        input.value = "";
+        renderGrowth();
+      });
       document.querySelectorAll(".nav-btn, .mobile-nav-btn").forEach(btn => {
         btn.addEventListener("click", () => switchTab(btn.dataset.tab));
       });
