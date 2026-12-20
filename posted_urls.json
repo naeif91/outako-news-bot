@@ -901,7 +901,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -924,7 +924,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -947,7 +947,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -979,7 +979,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -1002,7 +1002,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 50.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -1025,7 +1025,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -1057,7 +1057,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -1098,7 +1098,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -1245,7 +1245,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -1475,14 +1475,14 @@
     "tweet": "رسمياً | الإعلان عن الموسم الثالث من أنمي داندادان Dandadan والمقرر عرضه في يوليو 2027، مع كشف الملصق الرئيسي وانضمام Konomi Kohara و Yu Kobayashi لطاقم الصوت! متحمسين له؟",
     "image_hash": "24e475b29a6879d0",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T05:30:50Z"
+      "updated_at": "2026-12-20T11:30:50Z"
     }
   },
   {
@@ -1594,5 +1594,13 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-20T09:31:06Z"
     }
+  },
+  {
+    "url": "https://myanimelist.net/news/75072432?_location=rss",
+    "date": "",
+    "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
+    "source": "MyAnimeList",
+    "tweet": "",
+    "image_hash": "966d1b133336d6ce"
   }
 ]
