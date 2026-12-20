@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T01:00:58Z",
+  "updated_at": "2026-12-20T01:30:51Z",
   "today_utc": "2026-12-20",
   "today_tweets": 0,
   "max_tweets_per_day": 30,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 0
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 12,
       "last_post_at": "2026-12-16",
       "last_title": "My Dress-Up Darling",
-      "total_tracked": 27
+      "total_tracked": 28
     }
   },
   "analytics": {
@@ -204,6 +204,32 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134454006785143233",
+      "youtube_id": "v3S0fZFS3Pc",
+      "title": "Bleach",
+      "video_title": "Aizen Sosuke - FARBEN [Edit/AMV] 4K!",
+      "channel": "Sayonara",
+      "duration": 31.0,
+      "upload_date": "20261213",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T01:01:06Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Sayonara",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T01:30:50Z"
+      },
+      "source": "Sayonara",
+      "sort_ts": "2026-12-20T01:01:06Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2134424141990187470",
@@ -548,7 +574,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-19T19:00:58Z"
+        "updated_at": "2026-12-20T01:30:50Z"
       },
       "sort_ts": "2026-12-19T12:30:52Z"
     },
@@ -1407,16 +1433,6 @@
       "source": "MyAnimeList",
       "tweet": "رسمياً | الكشف عن طاقم العمل، العرض التشويقي وملصق أنمي Houkago Kitaku Biyori المقرر عرضه في أبريل 2027.\n\n#انمي #اخبار_الانمي #HoukagoKitakuBiyori",
       "image_hash": "21e0881985c10941",
-      "type": "news",
-      "sort_ts": "2026-12-14"
-    },
-    {
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/magical-buffs-anime-casts-ryota-takeuchi-niina-nakabayashi/.244772",
-      "date": "2026-12-14",
-      "title": "Magical Buffs Anime Casts Ryōta Takeuchi, Niina Nakabayashi",
-      "source": "Anime News Network",
-      "tweet": "رسمياً | انضمام Ryota Takeuchi و Niina Nakabayashi لطاقم عمل أنمي Magical Buffs والمقرر عرضه في 4 يناير 2027!\n\n#انمي #اخبار_الانمي #MagicalBuffs",
-      "image_hash": "b0b2f0b270e9e8f0",
       "type": "news",
       "sort_ts": "2026-12-14"
     }
