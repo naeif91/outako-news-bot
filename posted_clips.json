@@ -623,5 +623,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-20T01:30:50Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134514585616986314",
+    "youtube_id": "HnNbYbcHRbw",
+    "title": "Black Clover",
+    "video_title": "Black Clover \"MAGNA VS DANTE\" 👊🔥 - I'M LEFT I'M RIGHT [Edit/AMV] 4K!",
+    "channel": "Blubz",
+    "duration": 48.0,
+    "upload_date": "20261205",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T05:01:49Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Blubz"
   }
 ]
