@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:30:54Z",
+  "updated_at": "2026-12-20T15:00:51Z",
   "today_utc": "2026-12-20",
   "today_tweets": 8,
   "max_tweets_per_day": 30,
@@ -10,7 +10,7 @@
       "today": 8,
       "limit": 30,
       "last_post_at": "2026-12-12",
-      "queue_count": 0
+      "queue_count": 9
     },
     "amv": {
       "today": 6,
@@ -33,7 +33,7 @@
     "news_avg_eng": 2.63,
     "amv_avg_eng": 5.33
   },
-  "queue_count": 0,
+  "queue_count": 9,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -46,7 +46,7 @@
       "romaji": "Dandadan Movie",
       "score": 0,
       "popularity": 2745,
-      "trending": 476,
+      "trending": 518,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
       "url": "https://anilist.co/anime/221347"
@@ -56,7 +56,7 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 122092,
-      "trending": 397,
+      "trending": 408,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -66,7 +66,7 @@
       "romaji": "Aoashi 2nd Season",
       "score": 82,
       "popularity": 31392,
-      "trending": 335,
+      "trending": 386,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "url": "https://anilist.co/anime/191788"
@@ -76,7 +76,7 @@
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 58762,
-      "trending": 317,
+      "trending": 323,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
@@ -86,7 +86,7 @@
       "romaji": "SPY×FAMILY THE MOVIE 2",
       "score": 0,
       "popularity": 1665,
-      "trending": 313,
+      "trending": 317,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
       "url": "https://anilist.co/anime/221348"
@@ -96,37 +96,37 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 126034,
-      "trending": 273,
+      "trending": 267,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+      "score": 68,
+      "popularity": 36846,
+      "trending": 266,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 66729,
-      "trending": 196,
+      "trending": 197,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Aoashi 2nd Season Part 2",
-      "romaji": "Aoashi 2nd Season Part 2",
-      "score": 0,
-      "popularity": 0,
-      "trending": 174,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221350-hmQWMqWWKQdH.jpg",
-      "url": "https://anilist.co/anime/221350"
     },
     {
       "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
       "score": 62,
       "popularity": 33197,
-      "trending": 173,
+      "trending": 197,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
       "url": "https://anilist.co/anime/202250"
@@ -136,73 +136,146 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 94490,
-      "trending": 154,
+      "trending": 166,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
     },
     {
-      "title": "ONE PIECE",
-      "romaji": "ONE PIECE",
-      "score": 87,
-      "popularity": 779001,
-      "trending": 147,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-      "url": "https://anilist.co/anime/21"
+      "title": "Aoashi 2nd Season Part 2",
+      "romaji": "Aoashi 2nd Season Part 2",
+      "score": 0,
+      "popularity": 0,
+      "trending": 162,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221350-hmQWMqWWKQdH.jpg",
+      "url": "https://anilist.co/anime/221350"
     },
     {
       "title": "Magical Explorer",
       "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
       "score": 70,
       "popularity": 32355,
-      "trending": 125,
+      "trending": 151,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "url": "https://anilist.co/anime/169581"
     },
     {
-      "title": "Firefly Wedding",
-      "romaji": "Hotaru no Yomeiri",
-      "score": 77,
-      "popularity": 70638,
-      "trending": 118,
+      "title": "ONE PIECE",
+      "romaji": "ONE PIECE",
+      "score": 87,
+      "popularity": 779001,
+      "trending": 146,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
-      "url": "https://anilist.co/anime/205909"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://anilist.co/anime/21"
     },
     {
-      "title": "Romelia War Chronicle",
-      "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-      "score": 75,
-      "popularity": 25142,
-      "trending": 106,
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 68,
+      "popularity": 83406,
+      "trending": 104,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
+    },
+    {
+      "title": "A Tale of the Secret Saint",
+      "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
+      "score": 70,
+      "popularity": 23538,
+      "trending": 103,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
-      "url": "https://anilist.co/anime/180894"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
+      "url": "https://anilist.co/anime/187402"
     },
     {
-      "title": "Ranma1/2 (2024) Season 3",
-      "romaji": "Ranma 1/2 (2024) 3rd Season",
+      "title": "Black Clover",
+      "romaji": "Black Clover",
       "score": 79,
-      "popularity": 20594,
-      "trending": 102,
+      "popularity": 615015,
+      "trending": 101,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
-      "url": "https://anilist.co/anime/209872"
-    },
-    {
-      "title": "The Ramparts of Ice Season 2",
-      "romaji": "Koori no Jouheki 2nd Season",
-      "score": 84,
-      "popularity": 47666,
-      "trending": 94,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
-      "url": "https://anilist.co/anime/213805"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "MyAnimeList",
+      "title": "'Tank Chair' Gets Second Season in 2027",
+      "link": "https://myanimelist.net/news/75073450?_location=rss",
+      "age_minutes": 9,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
+      "link": "https://animeanime.jp/article/2026/12/20/105811.html",
+      "age_minutes": 330,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
+      "link": "https://animeanime.jp/article/2026/12/20/105808.html",
+      "age_minutes": 405,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
+      "link": "https://animeanime.jp/article/2026/12/20/105806.html",
+      "age_minutes": 435,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「チェンソーマン 刺客篇」TVアニメとして27年夏放送！新キャストに内田雄馬、置鮎龍太郎、能登麻美子ら【PV公開】",
+      "link": "https://animeanime.jp/article/2026/12/20/105798.html",
+      "age_minutes": 641,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
+      "link": "https://animeanime.jp/article/2026/12/20/105795.html",
+      "age_minutes": 684,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
+      "link": "https://animeanime.jp/article/2026/12/20/105794.html",
+      "age_minutes": 690,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
+      "link": "https://animeanime.jp/article/2026/12/20/105792.html",
+      "age_minutes": 715,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "Winter 2027 Preview",
+      "link": "https://myanimelist.net/news/75067521?_location=rss",
+      "age_minutes": 2796,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "type": "news",
@@ -216,6 +289,16 @@
       "has_trailer_reply": false,
       "tweet": "رسمياً | الإعلان عن إنتاج الموسم الثاني من أنمي الأكشن والتشويق Tank Chair والمقرر عرضه في عام 2027، مع كشف العرض التشويقي الأول والملصق الرسمي! متحمسين له؟",
       "image_hash": "4b170f0b3333674f",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-20T15:00:50Z"
+      },
       "sort_ts": "2026-12-20T14:30:54Z"
     },
     {
@@ -614,7 +697,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T08:31:05Z"
+        "updated_at": "2026-12-20T15:00:50Z"
       },
       "sort_ts": "2026-12-19T19:49:31Z"
     },
@@ -836,7 +919,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T08:31:05Z"
+        "updated_at": "2026-12-20T15:00:50Z"
       },
       "sort_ts": "2026-12-19T13:30:52Z"
     },

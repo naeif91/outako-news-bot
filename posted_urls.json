@@ -1167,7 +1167,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T08:31:05Z"
+      "updated_at": "2026-12-20T15:00:50Z"
     }
   },
   {
@@ -1341,7 +1341,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-20T08:31:05Z"
+      "updated_at": "2026-12-20T15:00:50Z"
     }
   },
   {
@@ -1615,6 +1615,16 @@
     "style": "viral_hook",
     "has_trailer_reply": false,
     "tweet": "رسمياً | الإعلان عن إنتاج الموسم الثاني من أنمي الأكشن والتشويق Tank Chair والمقرر عرضه في عام 2027، مع كشف العرض التشويقي الأول والملصق الرسمي! متحمسين له؟",
-    "image_hash": "4b170f0b3333674f"
+    "image_hash": "4b170f0b3333674f",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-20T15:00:50Z"
+    }
   }
 ]
