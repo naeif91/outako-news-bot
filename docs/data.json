@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T03:01:00Z",
+  "updated_at": "2026-12-20T03:30:48Z",
   "today_utc": "2026-12-20",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 30,
   "today_clips": 1,
   "max_clips_per_day": 12,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 30,
       "last_post_at": "2026-12-12",
       "queue_count": 0
@@ -204,6 +204,20 @@
   ],
   "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2134491679407157642",
+      "url": "https://myanimelist.net/news/75072027?_location=rss",
+      "date": "2026-12-20",
+      "posted_at": "2026-12-20T03:30:48Z",
+      "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
+      "source": "MyAnimeList",
+      "style": "viral_hook",
+      "has_trailer_reply": false,
+      "tweet": "رسمياً | إعلان إنتاج مشروع أنمي جديد كلياً لسلسلة الأسطورة Katekyou Hitman Reborn للاحتفال بالذكرى السنوية العشرين! متحمسين له؟",
+      "image_hash": "ac2e64e464e6c8c2",
+      "sort_ts": "2026-12-20T03:30:48Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2134454006785143233",
@@ -1423,16 +1437,6 @@
       "source": "MyAnimeList",
       "tweet": "رسمياً | الكشف عن انضمام شخصيات جديدة لطاقم عمل أنمي الفانتازيا Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made!\n\n#انمي #اخبار_الانمي #ZatsuyouFuyoJutsushi",
       "image_hash": "4652f363cb92730d",
-      "type": "news",
-      "sort_ts": "2026-12-14"
-    },
-    {
-      "url": "https://myanimelist.net/news/75055299?_location=rss",
-      "date": "2026-12-14",
-      "title": "'Houkago Kitaku Biyori' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Premiere",
-      "source": "MyAnimeList",
-      "tweet": "رسمياً | الكشف عن طاقم العمل، العرض التشويقي وملصق أنمي Houkago Kitaku Biyori المقرر عرضه في أبريل 2027.\n\n#انمي #اخبار_الانمي #HoukagoKitakuBiyori",
-      "image_hash": "21e0881985c10941",
       "type": "news",
       "sort_ts": "2026-12-14"
     }

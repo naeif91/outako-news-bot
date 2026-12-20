@@ -1415,5 +1415,18 @@
     "tweet": "",
     "image_hash": "162cd4e4a6e5786d",
     "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134491679407157642",
+    "url": "https://myanimelist.net/news/75072027?_location=rss",
+    "date": "2026-12-20",
+    "posted_at": "2026-12-20T03:30:48Z",
+    "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "has_trailer_reply": false,
+    "tweet": "رسمياً | إعلان إنتاج مشروع أنمي جديد كلياً لسلسلة الأسطورة Katekyou Hitman Reborn للاحتفال بالذكرى السنوية العشرين! متحمسين له؟",
+    "image_hash": "ac2e64e464e6c8c2"
   }
 ]
