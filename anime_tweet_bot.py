@@ -965,16 +965,24 @@ def export_portal_data(
     today_news = sum(1 for item in history if item.get("date") == today_utc)
     today_clips = sum(1 for item in clips if item.get("date") == today_utc)
 
-    news_posts = [
-        {**item, "type": "news", "sort_ts": item.get("posted_at") or item.get("date", "")}
-        for item in history
-        if item.get("date")
-    ]
-    amv_posts = [
-        {**item, "type": "amv", "source": item.get("channel") or "YouTube AMV", "sort_ts": item.get("posted_at") or item.get("date", "")}
-        for item in clips
-        if item.get("date")
-    ]
+  news_posts = sorted(
+        [
+            {**item, "type": "news", "sort_ts": item.get("posted_at") or item.get("date", "")}
+            for item in history
+            if item.get("date")
+        ],
+        key=lambda x: str(x.get("sort_ts", "")),
+        reverse=True,
+    )
+    amv_posts = sorted(
+        [
+            {**item, "type": "amv", "source": item.get("channel") or "YouTube AMV", "sort_ts": item.get("posted_at") or item.get("date", "")}
+            for item in clips
+            if item.get("date")
+        ],
+        key=lambda x: str(x.get("sort_ts", "")),
+        reverse=True,
+    )
     combined_posts = sorted(
         news_posts + amv_posts,
         key=lambda x: str(x.get("sort_ts", "")),
