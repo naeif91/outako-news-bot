@@ -37,6 +37,7 @@ from pathlib import Path
 from typing import Any
 
 import editorial
+import sa_trends
 import studio
 import feedparser
 import requests
@@ -995,6 +996,7 @@ def export_portal_data(
     queue_items: list[dict[str, Any]],
     today_utc: str,
     campaign_state=None,
+    *, refresh_sa=False,
 ) -> None:
     """Export unified News + AMV telemetry, analytics, trends, and queue to docs/data.json."""
     PORTAL_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -1113,6 +1115,13 @@ def export_portal_data(
         # Diagnostics must not prevent persistence after a successful publication.
         print(f"V5 diagnostics unavailable: {type(exc).__name__}")
         payload["editorial_v5"] = {"status": "unavailable"}
+    if refresh_sa and "shortlist_preview_indexes" in payload["editorial_v5"]:
+        try:
+            sa_trends.attach(payload["editorial_v5"], old, datetime.now(timezone.utc),
+                             trending_anime, queue_preview, config)
+        except Exception as exc:
+            print(f"Saudi Trends skipped: {type(exc).__name__}")
+            payload["editorial_v5"]["google_sa"] = {"status": "unavailable"}
     PORTAL_DATA_FILE.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
@@ -1268,7 +1277,7 @@ def main() -> int:
 
     if not args.dry_run and today_count >= int(config["max_tweets_per_day"]):
         print(f"Daily cap reached ({today_count}/{config['max_tweets_per_day']}). Skipping.")
-        export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state)
+        export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state, refresh_sa=True)
         return 0
 
     if not args.dry_run:
@@ -1276,7 +1285,7 @@ def main() -> int:
         kind, allow_news = studio.slot(now, history, int(config["max_tweets_per_day"]))
         if in_quiet or in_cooldown or check_min_news_gap(clips, int(config.get("min_gap_minutes_between_bots", 20))):
             print("Quiet period or publication gap. Analytics refreshed.")
-            export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state)
+            export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state, refresh_sa=True)
             return 0
         if kind:
             try:
@@ -1304,11 +1313,11 @@ def main() -> int:
                                 "date":published.date().isoformat(), "posted_at":published.isoformat(),
                                 "source":"AniList", "image_hash":""})
                 save_posted_history(history)
-                export_portal_data(history,clips,config,trending_anime,candidates,today_utc,campaign_state)
+                export_portal_data(history,clips,config,trending_anime,candidates,today_utc,campaign_state,refresh_sa=True)
                 print(f"Published {kind} {tid}")
                 return 0
         if not allow_news or not candidates:
-            export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state)
+            export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state, refresh_sa=True)
             return 0
     elif not candidates:
         print("No new anime news candidates found.")
@@ -1386,7 +1395,7 @@ def main() -> int:
         if not args.dry_run:
             if skipped_any:
                 save_posted_history(history)
-            export_portal_data(history, clips, config, trending_anime, ranked, today_utc, campaign_state)
+            export_portal_data(history, clips, config, trending_anime, ranked, today_utc, campaign_state, refresh_sa=True)
         print("No eligible safe anime news found.")
         return 0
 
@@ -1445,7 +1454,7 @@ def main() -> int:
     )
     save_posted_history(history)
     remaining_queue = [c for c in ranked if c["link"] != selected_item["link"]]
-    export_portal_data(history, clips, config, trending_anime, remaining_queue, today_utc, campaign_state)
+    export_portal_data(history, clips, config, trending_anime, remaining_queue, today_utc, campaign_state, refresh_sa=True)
     return 0
 
 
