@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20T23:30:54Z",
-  "today_utc": "2026-12-20",
-  "today_tweets": 9,
+  "updated_at": "2026-12-21T00:01:00Z",
+  "today_utc": "2026-12-21",
+  "today_tweets": 0,
   "max_tweets_per_day": 4,
-  "today_clips": 9,
+  "today_clips": 0,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 9,
+      "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-20T17:31:23Z",
-      "queue_count": 8
+      "queue_count": 9
     },
     "amv": {
-      "today": 9,
+      "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-20T19:00:54Z",
       "last_title": "Hunter x Hunter",
@@ -48,7 +48,7 @@
     "news_avg_eng": 2.38,
     "amv_avg_eng": 2.5
   },
-  "queue_count": 8,
+  "queue_count": 9,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -219,10 +219,18 @@
   ],
   "queue_preview": [
     {
+      "source": "Anime! Anime!",
+      "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
+      "link": "https://animeanime.jp/article/2026/12/21/105815.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "MyAnimeList",
       "title": "'Tank Chair' Gets Second Season in 2027",
       "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 519,
+      "age_minutes": 549,
       "is_boosted": false,
       "is_trending": false
     },
@@ -230,7 +238,7 @@
       "source": "Anime! Anime!",
       "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
       "link": "https://animeanime.jp/article/2026/12/20/105811.html",
-      "age_minutes": 840,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -238,7 +246,7 @@
       "source": "Anime! Anime!",
       "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/20/105808.html",
-      "age_minutes": 915,
+      "age_minutes": 945,
       "is_boosted": false,
       "is_trending": false
     },
@@ -246,7 +254,7 @@
       "source": "Anime! Anime!",
       "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
       "link": "https://animeanime.jp/article/2026/12/20/105806.html",
-      "age_minutes": 945,
+      "age_minutes": 975,
       "is_boosted": false,
       "is_trending": false
     },
@@ -254,7 +262,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
       "link": "https://animeanime.jp/article/2026/12/20/105795.html",
-      "age_minutes": 1194,
+      "age_minutes": 1224,
       "is_boosted": false,
       "is_trending": false
     },
@@ -262,7 +270,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
       "link": "https://animeanime.jp/article/2026/12/20/105794.html",
-      "age_minutes": 1200,
+      "age_minutes": 1230,
       "is_boosted": false,
       "is_trending": false
     },
@@ -270,7 +278,7 @@
       "source": "Anime! Anime!",
       "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
       "link": "https://animeanime.jp/article/2026/12/20/105792.html",
-      "age_minutes": 1225,
+      "age_minutes": 1255,
       "is_boosted": false,
       "is_trending": false
     },
@@ -278,7 +286,7 @@
       "source": "MyAnimeList",
       "title": "Winter 2027 Preview",
       "link": "https://myanimelist.net/news/75067521?_location=rss",
-      "age_minutes": 3306,
+      "age_minutes": 3336,
       "is_boosted": false,
       "is_trending": false
     }
@@ -330,7 +338,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T18:00:59Z"
+        "updated_at": "2026-12-21T00:00:59Z"
       },
       "sort_ts": "2026-12-20T17:31:23Z"
     },
