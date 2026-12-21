@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:30:58Z",
+  "updated_at": "2026-12-21T09:00:57Z",
   "today_utc": "2026-12-21",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -56,7 +56,16 @@
       },
       "2134929606721393069": {
         "group": "calendar",
-        "posted": "2026-12-21T08:30:58.251733+00:00"
+        "posted": "2026-12-21T08:30:58.251733+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-21T09:00:57Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -72,7 +81,7 @@
     "frozen": false,
     "total": {
       "published": 3,
-      "measured": 2,
+      "measured": 3,
       "views": 0,
       "mean": 0.0,
       "best": 0,
@@ -86,12 +95,12 @@
     "groups": {
       "calendar": {
         "published": 1,
-        "measured": 0,
-        "views": null,
-        "mean": null,
-        "best": null,
-        "reposts": null,
-        "saves": null,
+        "measured": 1,
+        "views": 0,
+        "mean": 0.0,
+        "best": 0,
+        "reposts": 0,
+        "saves": 0,
         "rate": null,
         "day_count": 0,
         "day_mean": null
@@ -336,7 +345,7 @@
       "title": "Dandadan Movie",
       "romaji": "Dandadan Movie",
       "score": 0,
-      "popularity": 2745,
+      "popularity": 10415,
       "trending": 64,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
@@ -348,7 +357,7 @@
       "source": "Anime! Anime!",
       "title": "「ONE PIECE FILM GOD VALLEY」27年8月6日公開！ ロジャー、ガープ、ロックス集結の特報＆ティザービジュアル公開☆",
       "link": "https://animeanime.jp/article/2026/12/21/105818.html",
-      "age_minutes": 405,
+      "age_minutes": 435,
       "is_boosted": false,
       "is_trending": true
     },
@@ -356,7 +365,7 @@
       "source": "Anime! Anime!",
       "title": "映画『タコピーの原罪』は153分の“完全版”― 飯野慎也監督×長原圭太が語る、劇場総集編に込めた覚悟【インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/21/105833.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -364,7 +373,7 @@
       "source": "Anime! Anime!",
       "title": "「笑ゥせぇるすまん」の配信はどこで見れる？アニメが見放題のサブスクと無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/21/105831.html",
-      "age_minutes": 208,
+      "age_minutes": 238,
       "is_boosted": false,
       "is_trending": false
     },
@@ -372,7 +381,7 @@
       "source": "Anime! Anime!",
       "title": "「PUI PUI モルカー」5周年目はケーキを探す！ 特別エピソード1月10日に放送へ キービジュ＆本PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105826.html",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -380,7 +389,7 @@
       "source": "Anime! Anime!",
       "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
       "link": "https://animeanime.jp/article/2026/12/21/105824.html",
-      "age_minutes": 345,
+      "age_minutes": 375,
       "is_boosted": false,
       "is_trending": false
     },
@@ -388,7 +397,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「SAKAMOTO DAYS 第2期」PV第2弾お披露目！WurtSのEDテーマ披露♪ JCC時代の坂本たち描いたビジュアルも",
       "link": "https://animeanime.jp/article/2026/12/21/105822.html",
-      "age_minutes": 360,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -396,7 +405,7 @@
       "source": "Anime! Anime!",
       "title": "「ファントムバスターズ」岡本信彦、花江夏樹、内山昂輝、鈴木崚汰らによるCV初お披露目！最新PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105821.html",
-      "age_minutes": 375,
+      "age_minutes": 405,
       "is_boosted": false,
       "is_trending": false
     },
@@ -404,7 +413,7 @@
       "source": "Anime! Anime!",
       "title": "「悪祓士のキヨシくん」主人公・キヨシ役は波多野翔！制作はマッドハウス！初のアニメ映像も公開【28年放送】",
       "link": "https://animeanime.jp/article/2026/12/21/105820.html",
-      "age_minutes": 390,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -412,7 +421,7 @@
       "source": "Anime! Anime!",
       "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
       "link": "https://animeanime.jp/article/2026/12/21/105815.html",
-      "age_minutes": 510,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -420,7 +429,7 @@
       "source": "MyAnimeList",
       "title": "'Tank Chair' Gets Second Season in 2027",
       "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 1058,
+      "age_minutes": 1089,
       "is_boosted": false,
       "is_trending": false
     },
@@ -428,7 +437,7 @@
       "source": "Anime! Anime!",
       "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
       "link": "https://animeanime.jp/article/2026/12/20/105811.html",
-      "age_minutes": 1380,
+      "age_minutes": 1410,
       "is_boosted": false,
       "is_trending": false
     }
@@ -488,6 +497,16 @@
       "posted_at": "2026-12-21T08:30:58.251733+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-21T09:00:57Z"
+      },
       "sort_ts": "2026-12-21T08:30:58.251733+00:00"
     },
     {
