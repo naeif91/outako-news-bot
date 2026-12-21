@@ -8,6 +8,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from textwrap import wrap
 
+import editorial
 import requests
 from PIL import Image, ImageDraw, ImageFont, features
 
@@ -340,6 +341,9 @@ def campaign(state, news, clips, now):
             continue
         group = post.get("category") or ("amv" if post.get("type") == "amv" else "news")
         row = ledger.setdefault(tid, {"group": group, "posted": published.isoformat()})
+        for field in ("style", "v5_arm"):
+            if post.get(field):
+                row.setdefault(field, post[field])
         m = post.get("metrics") or {}
         if type(m.get("views")) != int or m["views"] < 0:
             continue
@@ -348,6 +352,7 @@ def campaign(state, news, clips, now):
             if not published <= measured <= min(now, END):
                 continue
             if timedelta(hours=24) <= measured - published <= timedelta(hours=32):
+                editorial.capture(row, m)
                 row.setdefault("day_one", m["views"])
             if row.get("metrics") and measured <= datetime.fromisoformat(
                 row["metrics"]["updated_at"].replace("Z", "+00:00")

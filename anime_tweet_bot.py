@@ -36,6 +36,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+import editorial
 import studio
 import feedparser
 import requests
@@ -906,6 +907,13 @@ def refresh_metrics_batch(
                 "engagement_rate": eng_rate,
                 "updated_at": now_iso,
             }
+            unavailable = [key for key, source in (
+                ("likes", "like_count"), ("retweets", "retweet_count"),
+                ("quotes", "quote_count"), ("replies", "reply_count"),
+                ("bookmarks", "bookmark_count"),
+            ) if pm.get(source) is None]
+            if unavailable:
+                item["metrics"]["unavailable"] = unavailable
             if not item.get("posted_at") and t_obj.get("created_at"):
                 item["posted_at"] = str(t_obj["created_at"])
             record_day_one(item, now)
@@ -1095,6 +1103,16 @@ def export_portal_data(
         "recent_posts": combined_posts,
         "config": config,
     }
+    try:
+        old = (json.loads(PORTAL_DATA_FILE.read_text(encoding="utf-8")).get("editorial_v5", {})
+               if PORTAL_DATA_FILE.exists() else {})
+        payload["editorial_v5"] = editorial.report(
+            old, payload["campaign"], trending_anime, queue_preview, news_posts, config,
+            datetime.now(timezone.utc))
+    except Exception as exc:
+        # Diagnostics must not prevent persistence after a successful publication.
+        print(f"V5 diagnostics unavailable: {type(exc).__name__}")
+        payload["editorial_v5"] = {"status": "unavailable"}
     PORTAL_DATA_FILE.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
@@ -1264,6 +1282,12 @@ def main() -> int:
             try:
                 card = studio.make_card(kind, now, history, config)
                 if card:
+                    try:
+                        card = editorial.apply_trial(
+                            card, campaign_state, history, now,
+                            config.get("extra_exclude_keywords", []))
+                    except Exception as exc:
+                        print(f"V5 using original copy: {type(exc).__name__}")
                     image = studio.render(card)
                     if len(image) > MAX_IMAGE_BYTES:
                         raise ValueError("Card too large")
