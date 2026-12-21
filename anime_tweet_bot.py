@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Live Japanese & Global Anime News Bot for X (Twitter) — v2 Analytics & Self-Optimization Edition.
+Live Japanese & Global Anime News Bot for X (Twitter) — Outako Studio v4.
 
 Sources:
   1. Comic Natalie (Japanese)
@@ -9,14 +9,14 @@ Sources:
   4. Anime News Network (News)
   + Live AniList Trending Anime Radar (GraphQL API)
 
-v2 Upgrades:
+Studio features:
   - Saves tweet_id & posted_at into posted_urls.json.
-  - Batch-fetches X public_metrics (GET /2/tweets?ids=...) once every ~6h for recent News + AMV tweets (<8 days old)
+  - Batch-fetches X public_metrics (GET /2/tweets?ids=...) once every ~6h for recent News + AMV tweets (<7 days old)
     with minimal Pay-Per-Use cost.
-  - Respects Riyadh quiet hours & minimum gap between tweets (overridden for boosted/trending breaking news).
+  - Respects Riyadh quiet hours & minimum gap between tweets.
   - Supports smart trailer reply mode ('priority_only' / 'all' / 'off') to save link-reply credits.
-  - Runs a safe weekly self-optimization pass (every 7 days) updating style weights & AMV duration preference.
-  - Merges News + AMV clips + analytics into docs/data.json for the v2 GitHub Pages Portal.
+  - Runs a safe weekly self-optimization pass (every 7 days) updating AMV duration preference.
+  - Merges News + AMV clips + analytics into docs/data.json for the GitHub Pages portal.
 """
 
 from __future__ import annotations
@@ -36,6 +36,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+import studio
 import feedparser
 import requests
 from bs4 import BeautifulSoup
@@ -816,11 +817,11 @@ def refresh_metrics_batch(
     access_token: str | None = None,
 ) -> tuple[bool, str | None]:
     """
-    Fetch X public_metrics for recent News + AMV tweets (< 8 days old) in ONE batch call.
+    Fetch X public_metrics for recent News + AMV tweets (< 7 days old) in ONE batch call.
     Runs at most once every 6 hours to keep Pay-Per-Use costs negligible.
     """
     now = datetime.now(timezone.utc)
-    cutoff_age = now - timedelta(days=8)
+    cutoff_age = now - timedelta(days=7)
     stale_cutoff = now - timedelta(hours=6)
 
     candidates: list[tuple[str, dict[str, Any]]] = []
@@ -985,6 +986,7 @@ def export_portal_data(
     trending_anime: list[dict[str, Any]],
     queue_items: list[dict[str, Any]],
     today_utc: str,
+    campaign_state=None,
 ) -> None:
     """Export unified News + AMV telemetry, analytics, trends, and queue to docs/data.json."""
     PORTAL_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -1069,6 +1071,8 @@ def export_portal_data(
                 "total_tracked": len(amv_posts),
             },
         },
+        "campaign": studio.campaign(campaign_state if campaign_state is not None else studio.read_state(PORTAL_DATA_FILE),
+                                    news_posts, amv_posts, datetime.now(timezone.utc)),
         "experiment": experiment_report(history),
         "analytics": {
             "total_quotes": sum(int(p["metrics"].get("quotes") or 0) for p in all_measured),
@@ -1210,7 +1214,7 @@ def check_min_news_gap(history: list[dict[str, Any]], min_gap_minutes: int) -> b
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Live Anime News Bot — v2 Analytics & Portal Edition")
+    parser = argparse.ArgumentParser(description="Live Anime News Bot — Studio v4")
     parser.add_argument(
         "--dry-run",
         action="store_true",
@@ -1230,6 +1234,7 @@ def main() -> int:
     print(f"AniList trending loaded: {len(trending_anime)}")
     print(f"Queue candidates found across {len(RSS_FEEDS)} sources: {len(candidates)}")
 
+    campaign_state = studio.read_state(PORTAL_DATA_FILE)
     shared_access_token: str | None = None
     if not args.dry_run:
         metrics_updated, shared_access_token = refresh_metrics_batch(history, clips, shared_access_token)
@@ -1237,34 +1242,58 @@ def main() -> int:
             save_posted_history(history)
             save_posted_clips(clips)
         maybe_run_weekly_self_optimization(history, clips, config)
+        if not campaign_state.get("frozen"):
+            studio.followers(campaign_state, shared_access_token, datetime.now(timezone.utc))
 
     in_quiet = not args.dry_run and is_in_riyadh_quiet_hours(config)
     in_cooldown = not args.dry_run and check_min_news_gap(history, int(config.get("min_news_gap_minutes", 45)))
 
     if not args.dry_run and today_count >= int(config["max_tweets_per_day"]):
         print(f"Daily cap reached ({today_count}/{config['max_tweets_per_day']}). Skipping.")
-        export_portal_data(history, clips, config, trending_anime, candidates, today_utc)
+        export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state)
         return 0
 
-    if not candidates:
-        print("No new anime news candidates found.")
-        if not args.dry_run:
-            export_portal_data(history, clips, config, trending_anime, [], today_utc)
-        return 0
-
-    # If in quiet hours or cooldown, only allow breaking boosted/trending items
-    if in_quiet or in_cooldown:
-        urgent = [c for c in candidates if c.get("is_boosted") or c.get("is_trending")]
-        if not urgent:
-            print("Quiet hours or cooldown active and no urgent boosted/trending news. Skipping post.")
-            export_portal_data(history, clips, config, trending_anime, candidates, today_utc)
+    if not args.dry_run:
+        now = datetime.now(timezone.utc)
+        kind, allow_news = studio.slot(now, history, int(config["max_tweets_per_day"]))
+        if in_quiet or in_cooldown or check_min_news_gap(clips, int(config.get("min_gap_minutes_between_bots", 20))):
+            print("Quiet period or publication gap. Analytics refreshed.")
+            export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state)
             return 0
-        candidates = urgent
+        if kind:
+            try:
+                card = studio.make_card(kind, now, history, config)
+                if card:
+                    image = studio.render(card)
+                    if len(image) > MAX_IMAGE_BYTES:
+                        raise ValueError("Card too large")
+            except Exception as exc:
+                print(f"Card preparation skipped: {kind} {type(exc).__name__}")
+                card = None
+            if card:
+                # No second posting attempt after any write to X.
+                token = shared_access_token or refresh_x_oauth2_tokens()
+                media = upload_media_v2(image, "image/jpeg", token)
+                tid = post_tweet_v2(card["tweet"], media, token)
+                published = datetime.now(timezone.utc)
+                history.append({**card, "type":"news", "tweet_id":tid, "style":"studio",
+                                "date":published.date().isoformat(), "posted_at":published.isoformat(),
+                                "source":"AniList", "image_hash":""})
+                save_posted_history(history)
+                export_portal_data(history,clips,config,trending_anime,candidates,today_utc,campaign_state)
+                print(f"Published {kind} {tid}")
+                return 0
+        if not allow_news or not candidates:
+            export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state)
+            return 0
+    elif not candidates:
+        print("No new anime news candidates found.")
+        return 0
 
     recent_context = [
         f"{item.get('title', '')} | {item.get('tweet', '').splitlines()[0] if item.get('tweet') else ''}".strip(" |")
         for item in history
-        if item.get("date")
+        if item.get("date") and not item.get("category")
     ]
     recent_image_hashes = [item.get("image_hash", "") for item in history[-60:] if item.get("image_hash")]
     ranked = rank_candidates_by_priority(candidates, recent_context, config, trending_anime)
@@ -1333,7 +1362,7 @@ def main() -> int:
         if not args.dry_run:
             if skipped_any:
                 save_posted_history(history)
-            export_portal_data(history, clips, config, trending_anime, ranked, today_utc)
+            export_portal_data(history, clips, config, trending_anime, ranked, today_utc, campaign_state)
         print("No eligible safe anime news found.")
         return 0
 
@@ -1392,7 +1421,7 @@ def main() -> int:
     )
     save_posted_history(history)
     remaining_queue = [c for c in ranked if c["link"] != selected_item["link"]]
-    export_portal_data(history, clips, config, trending_anime, remaining_queue, today_utc)
+    export_portal_data(history, clips, config, trending_anime, remaining_queue, today_utc, campaign_state)
     return 0
 
 
