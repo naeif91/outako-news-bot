@@ -1780,14 +1780,14 @@
     "tweet": "الإعلان عن إنتاج أنمي الأكشن Exorcist no Kiyoshi-kun من استوديو Madhouse والمقرر عرضه في عام 2028، مع كشف العرض التشويقي الأول وانضمام Shou Hatano لأداء دور البطل Kiyoshi.",
     "image_hash": "b3339b9f8d8d8db4",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-21T10:30:48Z"
+      "updated_at": "2026-12-21T16:30:58Z"
     }
   },
   {
@@ -1829,6 +1829,16 @@
     "date": "2026-12-21",
     "posted_at": "2026-12-21T16:01:03.995382+00:00",
     "source": "AniList",
-    "image_hash": ""
+    "image_hash": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-21T16:30:58Z"
+    }
   }
 ]

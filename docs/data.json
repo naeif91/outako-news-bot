@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:01:03Z",
+  "updated_at": "2026-12-21T16:30:58Z",
   "today_utc": "2026-12-21",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-21T16:01:03.995382+00:00",
-      "queue_count": 20
+      "queue_count": 22
     },
     "amv": {
       "today": 4,
@@ -84,8 +84,8 @@
         "group": "news",
         "posted": "2026-12-21T10:01:10+00:00",
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-21T10:30:48Z",
+          "views": 1,
+          "updated_at": "2026-12-21T16:30:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -121,7 +121,16 @@
       },
       "2135042876585238637": {
         "group": "picks",
-        "posted": "2026-12-21T16:01:03.995382+00:00"
+        "posted": "2026-12-21T16:01:03.995382+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-21T16:30:58Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -137,9 +146,9 @@
     "frozen": false,
     "total": {
       "published": 8,
-      "measured": 7,
-      "views": 2,
-      "mean": 0.29,
+      "measured": 8,
+      "views": 3,
+      "mean": 0.38,
       "best": 2,
       "reposts": 0,
       "saves": 0,
@@ -163,12 +172,12 @@
       },
       "picks": {
         "published": 1,
-        "measured": 0,
-        "views": null,
-        "mean": null,
-        "best": null,
-        "reposts": null,
-        "saves": null,
+        "measured": 1,
+        "views": 0,
+        "mean": 0.0,
+        "best": 0,
+        "reposts": 0,
+        "saves": 0,
         "rate": null,
         "day_count": 0,
         "day_mean": null
@@ -188,12 +197,12 @@
       "news": {
         "published": 2,
         "measured": 2,
-        "views": 0,
-        "mean": 0.0,
-        "best": 0,
+        "views": 1,
+        "mean": 0.5,
+        "best": 1,
         "reposts": 0,
         "saves": 0,
-        "rate": null,
+        "rate": 0.0,
         "day_count": 0,
         "day_mean": null
       },
@@ -227,19 +236,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 49,
-    "total_views": 170,
+    "measured_count": 50,
+    "total_views": 171,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 2.35,
+    "avg_engagement_rate": 2.34,
     "news_avg_views": 2,
     "amv_avg_views": 5,
-    "news_avg_eng": 2.27,
+    "news_avg_eng": 2.22,
     "amv_avg_eng": 2.38
   },
-  "queue_count": 20,
+  "queue_count": 22,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -413,15 +422,31 @@
       "source": "Anime! Anime!",
       "title": "「ONE PIECE FILM GOD VALLEY」27年8月6日公開！ ロジャー、ガープ、ロックス集結の特報＆ティザービジュアル公開☆",
       "link": "https://animeanime.jp/article/2026/12/21/105818.html",
-      "age_minutes": 855,
+      "age_minutes": 885,
       "is_boosted": false,
       "is_trending": true
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Japanese Animation TV Ranking, December 7-13",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
+      "age_minutes": 32,
+      "is_boosted": false,
+      "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
       "link": "https://animeanime.jp/article/2026/12/22/105842.html",
-      "age_minutes": 18,
+      "age_minutes": 48,
       "is_boosted": false,
       "is_trending": false
     },
@@ -429,7 +454,7 @@
       "source": "MyAnimeList",
       "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
       "link": "https://myanimelist.net/news/75076797?_location=rss",
-      "age_minutes": 192,
+      "age_minutes": 222,
       "is_boosted": false,
       "is_trending": false
     },
@@ -437,7 +462,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
-      "age_minutes": 238,
+      "age_minutes": 268,
       "is_boosted": false,
       "is_trending": false
     },
@@ -445,7 +470,7 @@
       "source": "Anime! Anime!",
       "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
       "link": "https://animeanime.jp/article/2026/12/21/105841.html",
-      "age_minutes": 240,
+      "age_minutes": 270,
       "is_boosted": false,
       "is_trending": false
     },
@@ -453,7 +478,7 @@
       "source": "Anime News Network",
       "title": "Magical Buffs Anime Unveils 3 More Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
-      "age_minutes": 246,
+      "age_minutes": 276,
       "is_boosted": false,
       "is_trending": false
     },
@@ -461,7 +486,7 @@
       "source": "Anime News Network",
       "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-      "age_minutes": 264,
+      "age_minutes": 294,
       "is_boosted": false,
       "is_trending": false
     },
@@ -469,7 +494,7 @@
       "source": "MyAnimeList",
       "title": "'Sudachi no Maoujou' Reveals Additional Cast",
       "link": "https://myanimelist.net/news/75076478?_location=rss",
-      "age_minutes": 390,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -477,7 +502,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版 薬屋のひとりごと」原作・日向夏の描き下ろし小説も！ 第2弾入プレは3種類の小冊子",
       "link": "https://animeanime.jp/article/2026/12/21/105836.html",
-      "age_minutes": 405,
+      "age_minutes": 435,
       "is_boosted": false,
       "is_trending": false
     },
@@ -485,7 +510,7 @@
       "source": "Anime! Anime!",
       "title": "映画『タコピーの原罪』は153分の“完全版”― 飯野慎也監督×長原圭太が語る、劇場総集編に込めた覚悟【インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/21/105833.html",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -493,7 +518,7 @@
       "source": "Anime! Anime!",
       "title": "「笑ゥせぇるすまん」の配信はどこで見れる？アニメが見放題のサブスクと無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/21/105831.html",
-      "age_minutes": 658,
+      "age_minutes": 688,
       "is_boosted": false,
       "is_trending": false
     },
@@ -501,7 +526,7 @@
       "source": "Anime News Network",
       "title": "Madoka Magica The Movie Part 3: Rebellion Returns to U.S. Theaters on January 2, 3, 6",
       "link": "https://www.animenewsnetwork.com/news/2026-12-20/madoka-magica-the-movie-part-3-rebellion-returns-to-u.s-theaters-on-january-2-3-6/.245052",
-      "age_minutes": 705,
+      "age_minutes": 735,
       "is_boosted": false,
       "is_trending": false
     },
@@ -509,23 +534,7 @@
       "source": "Anime News Network",
       "title": "Pui Pui Molcar Anime Special's Video Reveals Title, January 10 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-20/pui-pui-molcar-anime-special-video-reveals-title-january-10-debut/.245073",
-      "age_minutes": 749,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「PUI PUI モルカー」5周年目はケーキを探す！ 特別エピソード1月10日に放送へ キービジュ＆本PV公開",
-      "link": "https://animeanime.jp/article/2026/12/21/105826.html",
-      "age_minutes": 780,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
-      "link": "https://animeanime.jp/article/2026/12/21/105824.html",
-      "age_minutes": 795,
+      "age_minutes": 779,
       "is_boosted": false,
       "is_trending": false
     }
@@ -571,6 +580,16 @@
       "posted_at": "2026-12-21T16:01:03.995382+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-21T16:30:58Z"
+      },
       "sort_ts": "2026-12-21T16:01:03.995382+00:00"
     },
     {
@@ -639,14 +658,14 @@
       "tweet": "الإعلان عن إنتاج أنمي الأكشن Exorcist no Kiyoshi-kun من استوديو Madhouse والمقرر عرضه في عام 2028، مع كشف العرض التشويقي الأول وانضمام Shou Hatano لأداء دور البطل Kiyoshi.",
       "image_hash": "b3339b9f8d8d8db4",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T10:30:48Z"
+        "updated_at": "2026-12-21T16:30:58Z"
       },
       "sort_ts": "2026-12-21T10:01:10Z"
     },
