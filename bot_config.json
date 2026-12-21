@@ -1,7 +1,7 @@
 {
   "max_tweets_per_day": 4,
   "max_clips_per_day": 4,
-  "queue_window_hours": 72,
+  "queue_window_hours": 24,
   "tweet_style": "auto_ab",
   "enable_anilist_trends": true,
   "quiet_hours_enabled": true,
