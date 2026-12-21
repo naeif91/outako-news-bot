@@ -1,0 +1,194 @@
+"""V5. Pure local editorial analysis. No clients, tokens or publication calls."""
+import re
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+
+KSA = timezone(timedelta(hours=3))
+START = datetime(2027, 1, 6, 12, tzinfo=KSA)
+STOP = datetime(2027, 1, 18, tzinfo=KSA)
+TRIAL = True  # Roll back to the original copy without losing observations.
+ACTIONS = ("likes", "replies", "retweets", "quotes", "bookmarks")
+
+
+def capture(row, metrics):
+    """Called only on a validated 24–32 h reading. Never mix ages."""
+    if "first_window" in row or "day_one" in row:
+        return
+    missing = metrics.get("unavailable") or []
+    row["first_window"] = {
+        k: metrics[k] for k in ("views", "updated_at", *ACTIONS)
+        if k not in missing and metrics.get(k) is not None
+    }
+
+
+def score(rows):
+    samples = [r["first_window"] for r in rows if "first_window" in r]
+    views = sum(s["views"] for s in samples)
+    complete = [s for s in samples if all(k in s for k in ACTIONS)]
+    denominator = sum(s["views"] for s in complete)
+
+    def total(key):
+        return sum(s[key] for s in samples) if samples and all(key in s for s in samples) else None
+
+    return dict(published=len(rows), day_count=len(samples),
+                day_mean=round(views / len(samples), 2) if samples else None,
+                saves=total("bookmarks"), reposts=total("retweets"),
+                rate_count=len(complete),
+                rate=round(100 * sum(s[k] for s in complete for k in ACTIONS) / denominator, 2)
+                if denominator else None)
+
+
+def eligible(state, now):
+    if not TRIAL or not START <= now < STOP or state.get("frozen"):
+        return False
+    # Fixed pre-test cohort, excluding posts too young at the start.
+    baseline = [r for r in state.get("ledger", {}).values()
+                if r["group"] == "picks" and
+                datetime.fromisoformat(r["posted"]) <= START - timedelta(hours=32)]
+    measured = sum("first_window" in r for r in baseline)
+    return measured >= 8 and measured >= .8 * len(baseline)
+
+
+def opening(rows, weekend):
+    shortest = min(int(row[3]) for row in rows)
+    longest = max(int(row[3]) for row in rows)
+    extent = f"{shortest} إلى {longest} حلقة" if shortest != longest else f"{shortest} حلقة لكل موسم"
+    hook = "وش بتتابع هالويكند؟" if weekend else "ودّك بموسم قصير بعد الدوام؟"
+    return f"{hook} اخترنا لك مواسم من أجواء مختلفة، {extent}."
+
+
+def apply_trial(card, state, history, now, blocked=()):
+    """Change only the first line of an otherwise eligible picks card."""
+    if card.get("category") != "picks" or not eligible(state, now):
+        return card
+    _, sep, rest = card["tweet"].partition("\n")
+    if not sep:
+        return card
+    local = now.astimezone(KSA)
+    variant = opening(card["rows"], local.weekday() in (3, 4, 5)) + sep + rest
+    if len(variant) > 250 or any(k.strip() and k.casefold() in variant.casefold() for k in blocked):
+        return card
+    # Alternate across eligible posts, based only on committed posts.
+    previous = {p["tweet_id"] for p in history if p.get("v5_arm") and p.get("tweet_id")}
+    arm = "saudi" if len(previous) % 2 == 0 else "original"
+    return dict(card, tweet=variant if arm == "saudi" else card["tweet"], v5_arm=arm)
+
+
+def radar(old, trends, now):
+    """Keep at most one observation per UTC hour, using only existing AniList results."""
+    recent = [s for s in old if 0 <= (now - datetime.fromisoformat(s["at"])).total_seconds() <= 28800]
+    current = {t["url"]: (rank, t["trending"]) for rank, t in enumerate(trends, 1)
+               if t.get("url") and isinstance(t.get("trending"), int)}
+    if not current:
+        return dict(status="unavailable", samples=recent, rising=[])
+    baseline = min(recent, key=lambda s: abs((now - datetime.fromisoformat(s["at"])).total_seconds()
+                                             - 21600), default=None)
+    rising = []
+    comparable = 0
+    if baseline and now - datetime.fromisoformat(baseline["at"]) >= timedelta(hours=5):
+        for url, (rank, value) in current.items():
+            if url not in baseline["values"]:
+                continue
+            comparable += 1
+            old_rank, before = baseline["values"][url]
+            if value > before and old_rank > rank:
+                rising.append(dict(url=url, gain=old_rank-rank, delta=value-before, rank=rank))
+    stamp = now.isoformat()
+    recent = [s for s in recent if s["at"][:13] != stamp[:13]]
+    recent.append(dict(at=stamp, values=current))
+    return dict(status="ready" if comparable else "collecting", samples=recent[-9:],
+                baseline=baseline["at"] if comparable else None, compared=comparable,
+                rising=sorted(rising, key=lambda r: -r["gain"])[:5])
+
+
+# Topic counts only. Never download, store or publish Reddit text or usernames.
+TOPICS = {
+    "short": r"قصير|short|1[023] (?:حلقة|ep)",
+    "light": r"خفيف|تغير جو|comfort|wholesome",
+    "mystery": r"غموض|ذكاء|mystery|mind game",
+    "memory": r"سبيستون|طفول|nostalgia|childhood",
+}
+
+
+def topics(approved_titles):
+    return dict(Counter(k for title in approved_titles for k, pattern in TOPICS.items()
+                        if re.search(pattern, title, re.I)))
+
+
+MEMORY = (
+    "لو رجعت من المدرسة ولقيت سبيستون شغّالة، وش الكوكب اللي تنتظره؟",
+    "وش شارة الأنمي اللي للحين تحفظها من أول نغمة؟",
+    "لو تقدر ترجع تشوف أنمي من طفولتك لأول مرة، وش تختار؟",
+    "أي شخصية كنت تقلّدها وأنت صغير؟",
+    "وش الأنمي اللي كنت تلحق عليه قبل لا تبدأ تحل واجباتك؟",
+    "وش أول أنمي تابعته من البداية للنهاية؟",
+)
+
+
+def memory(now, config):
+    text = MEMORY[(now.astimezone(KSA).date().toordinal() // 7) % len(MEMORY)]
+    if not any(k.strip() and k.casefold() in text.casefold()
+               for k in config.get("extra_exclude_keywords", [])):
+        return text
+
+
+def event(title):
+    # Conservative shadow detector. Keep all numbers, especially season/episode.
+    if not title.isascii():
+        return None  # Don't collapse distinct titles by stripping non-Latin characters.
+    words = re.findall(r"[a-z]+|\d+", title.casefold())
+    aliases = {"teaser": "trailer", "pv": "trailer", "promo": "trailer",
+               "premieres": "premiere", "debut": "premiere", "premier": "premiere",
+               "cour": "part", "second": "2", "third": "3", "first": "1"}
+    ignored = {"the", "a", "an", "of", "for", "new", "anime", "s", "reveals",
+               "unveils", "gets", "releases", "announces", "official", "video", "tv", "nd", "rd", "th", "st"}
+    keys = frozenset(aliases.get(w, w) for w in words if w not in ignored)
+    signals = keys & {"trailer", "premiere", "visual", "cast", "delay", "theme", "date"}
+    numbers = frozenset(w for w in keys if w.isdigit())
+    identity = keys - signals - numbers - {"season", "part", "songs", "song", "main", "supporting"}
+    if len(keys) >= 4 and signals and identity:
+        return numbers, signals, identity, keys & {"season", "part"}
+
+
+def same_event(a, b):
+    if not a or not b or a[:2] != b[:2] or a[3] != b[3]:
+        return False
+    if a == b:
+        return True
+    # A headline can add further details like artists' names.
+    common = a[2] & b[2]
+    return len(a[1]) >= 2 and len(common) >= 3 and common in (a[2], b[2])
+
+
+def duplicates(queue, news):
+    seen = {event(p["title"]) for p in news[:40] if p.get("title") and not p.get("category")}
+    flagged = []
+    for i, item in enumerate(queue):
+        key = event(item.get("title", ""))
+        if key and any(same_event(key, old) for old in seen):
+            flagged.append(i)
+        seen.add(key)
+    return flagged
+
+
+def report(old, state, trends, queue, news, config, now):
+    rows = list(state.get("ledger", {}).values())
+    cohorts = {key: [r for r in rows if r["group"] == key]
+               for key in ("calendar", "ranking", "picks", "news", "amv")}
+    for field, labels in (("v5_arm", ("saudi", "original")), ("style", ("viral_hook", "clean_breaking"))):
+        for label in labels:
+            cohorts[label] = [r for r in rows if r.get(field) == label]
+    flagged = duplicates(queue, news)
+    signals = radar(old.get("radar", {}).get("samples", []), trends, now)
+    gains = {r["url"]: r["gain"] for r in signals["rising"]}
+    names = {t["title"].casefold(): gains[t["url"]] for t in trends
+             if t.get("url") in gains and len(t.get("title", "")) >= 5}
+    def gain(i):
+        headline = queue[i]["title"].casefold()
+        return max((v for name, v in names.items() if name in headline), default=0)
+    shortlist = sorted((i for i in range(len(queue)) if i not in flagged), key=gain, reverse=True)
+    return dict(as_of=now.isoformat(), radar=signals,
+                reddit={"status": "approval_required"}, memory_preview=memory(now, config),
+                duplicate_preview_indexes=flagged, shortlist_preview_indexes=shortlist,
+                rss_topics=topics(item["title"] for item in queue),
+                picks_trial=eligible(state, now), windows={k: score(v) for k, v in cohorts.items()})
