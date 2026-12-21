@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-21T07:01:12Z",
+  "updated_at": "2026-12-21T07:30:58Z",
   "today_utc": "2026-12-21",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 4,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-20T17:31:23Z",
+      "last_post_at": "2026-12-21T07:30:58Z",
       "queue_count": 1
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-20T19:00:54Z",
-      "last_title": "Hunter x Hunter",
-      "total_tracked": 36
+      "last_post_at": "2026-12-21T07:01:30Z",
+      "last_title": "One-Punch Man",
+      "total_tracked": 37
     }
   },
   "campaign": {
@@ -27,7 +27,25 @@
     },
     "audience_status": "ok",
     "audience_at": "2026-12-21T00:30:51.115783+00:00",
-    "ledger": {},
+    "ledger": {
+      "2134914507583467924": {
+        "group": "news",
+        "posted": "2026-12-21T07:30:58+00:00"
+      },
+      "2134907091663900848": {
+        "group": "amv",
+        "posted": "2026-12-21T07:01:30+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-21T07:30:55Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
+      }
+    },
     "start": "2026-12-21T00:00:00+03:00",
     "end": "2027-01-20T00:00:00+03:00",
     "goals": {
@@ -40,13 +58,13 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 0,
-      "measured": 0,
-      "views": null,
-      "mean": null,
-      "best": null,
-      "reposts": null,
-      "saves": null,
+      "published": 2,
+      "measured": 1,
+      "views": 0,
+      "mean": 0.0,
+      "best": 0,
+      "reposts": 0,
+      "saves": 0,
       "rate": null,
       "day_count": 0,
       "day_mean": null,
@@ -90,7 +108,7 @@
         "day_mean": null
       },
       "news": {
-        "published": 0,
+        "published": 1,
         "measured": 0,
         "views": null,
         "mean": null,
@@ -102,13 +120,13 @@
         "day_mean": null
       },
       "amv": {
-        "published": 0,
-        "measured": 0,
-        "views": null,
-        "mean": null,
-        "best": null,
-        "reposts": null,
-        "saves": null,
+        "published": 1,
+        "measured": 1,
+        "views": 0,
+        "mean": 0.0,
+        "best": 0,
+        "reposts": 0,
+        "saves": 0,
         "rate": null,
         "day_count": 0,
         "day_mean": null
@@ -123,7 +141,7 @@
       "rate": null
     },
     "clean_breaking": {
-      "published": 0,
+      "published": 1,
       "measured": 0,
       "mean_views": null,
       "rate": null
@@ -315,14 +333,55 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "声優・野田圭一が83歳で逝去―「ワンピース」「グレートマジンガー」など出演",
-      "link": "https://animeanime.jp/article/2026/12/21/105832.html",
-      "age_minutes": 117,
+      "title": "「悪祓士のキヨシくん」主人公・キヨシ役は波多野翔！制作はマッドハウス！初のアニメ映像も公開【28年放送】",
+      "link": "https://animeanime.jp/article/2026/12/21/105820.html",
+      "age_minutes": 330,
       "is_boosted": false,
-      "is_trending": true
+      "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2134914507583467924",
+      "url": "https://animeanime.jp/article/2026/12/21/105823.html",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T07:30:58Z",
+      "title": "「SPY×FAMILY」劇場版第2弾は27年冬公開！原作者完全監修のオリジナルストーリー描く TVアニメ第4期は10月スタート",
+      "source": "Anime! Anime!",
+      "style": "clean_breaking",
+      "experiment": "viewer-context-v3",
+      "has_trailer_reply": false,
+      "tweet": "الإعلان عن إنتاج فيلم سينمائي ثانٍ لأنمي سباي أإكس فاميلي SPY x FAMILY بقصة أصلية بإشراف المؤلف، وعرض الموسم الرابع في أكتوبر 2027",
+      "image_hash": "65171745cdcf53b2",
+      "sort_ts": "2026-12-21T07:30:58Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2134907091663900848",
+      "youtube_id": "BvL5jkXVdV0",
+      "title": "One-Punch Man",
+      "video_title": "Saitama vs Cosmic Garou – New Animation💀 | One-Punch Man Season 3 Part 2 「AMV」4K 60FPS",
+      "channel": "LUMINA ☯︎",
+      "duration": 120.0,
+      "upload_date": "20261215",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T07:01:30Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: LUMINA ☯︎",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-21T07:30:55Z"
+      },
+      "source": "LUMINA ☯︎",
+      "sort_ts": "2026-12-21T07:01:30Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2134725746450927806",
@@ -1748,48 +1807,6 @@
       },
       "source": "Mizu 波",
       "sort_ts": "2026-12-16T20:07:40Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133289640635269592",
-      "youtube_id": "N9w0s0tcW7E",
-      "title": "An Archdemon's Dilemma: How to Love Your Elf Bride",
-      "video_title": "He Bought a Beautiful Elf Slave... to Be His Bride [AMV] How to Love Your Elf Bride",
-      "channel": "Neko Ai-SH",
-      "duration": 101.0,
-      "upload_date": "20261210",
-      "date": "2026-12-16",
-      "posted_at": "2026-12-16T19:54:19Z",
-      "caption_style": "short_question",
-      "tweet": "يستاهل المتابعة ولا لا؟\n\nالمونتاج من قناة: Neko Ai-SH",
-      "source": "Neko Ai-SH",
-      "sort_ts": "2026-12-16T19:54:19Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133286180145844504",
-      "youtube_id": "RYrc0OwNi7A",
-      "title": "Jujutsu Kaisen",
-      "video_title": "Gojo VS Toji AMV But It Took Me 10+ Hours",
-      "channel": "Molob",
-      "duration": 24.0,
-      "upload_date": "20261209",
-      "date": "2026-12-16",
-      "posted_at": "2026-12-16T19:40:34Z",
-      "caption_style": "najdi_reaction",
-      "tweet": "جوجوتسو ما يرحم\n\nالمونتاج من قناة: Molob",
-      "metrics": {
-        "views": 7,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T06:01:08Z"
-      },
-      "source": "Molob",
-      "sort_ts": "2026-12-16T19:40:34Z"
     }
   ],
   "config": {
