@@ -218,7 +218,21 @@ YOUTUBE_ID_RE = re.compile(
     r"(?:youtube\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([A-Za-z0-9_-]{11})"
 )
 JAPANESE_CHAR_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
-MIXED_WORD_RE = re.compile(r"[\u0600-\u06FF][A-Za-z]|[A-Za-z][\u0600-\u06FF]")
+MIXED_WORD_RE = re.compile(r"(?=([\u0600-\u06ff][A-Za-z]|[A-Za-z][\u0600-\u06ff]))")
+
+
+class InvalidCopy(ValueError):
+    """Do not publish a rejected rewrite or spend another generation this run."""
+
+
+def needs_cleanup(text):
+    return bool(JAPANESE_CHAR_RE.search(text)) or any(
+        m.group(1).isalpha() for m in MIXED_WORD_RE.finditer(text)
+    )
+
+
+def model_busy(exc):
+    return any(code in str(exc) for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED"))
 
 
 def load_bot_config() -> dict[str, Any]:
@@ -516,8 +530,7 @@ def call_gemini_with_retry(client: genai.Client, model_name: str, prompt: str, a
                 return (response.text or "").strip()
             except Exception as exc:
                 last_exc = exc
-                msg = str(exc)
-                if any(code_str in msg for code_str in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
+                if model_busy(exc):
                     if idx < attempts - 1:
                         wait_s = delays[min(idx, len(delays) - 1)]
                         print(f"Gemini temporary overload ({active_model}). Retrying in {wait_s}s...")
@@ -606,6 +619,8 @@ def rank_candidates_by_priority(
             if isinstance(ranked_ids, list) and len(ranked_ids) == 0:
                 return []
     except Exception as exc:
+        if model_busy(exc):
+            raise
         print(f"Priority ranking fallback (using recency order): {exc}")
 
     return pool
@@ -733,16 +748,19 @@ def generate_brief_arabic_tweet(
 
     tweet = re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", tweet).strip()
 
-    if JAPANESE_CHAR_RE.search(tweet) or MIXED_WORD_RE.search(tweet):
+    if needs_cleanup(tweet):
         clean_prompt = (
             "أعد كتابة التغريدة التالية بتصحيح أي خطأ إملائي وإزالة أي أحرف يابانية أو تداخل حروف إنجليزية داخل كلمات عربية، "
             "وبدون أي هاشتاقات أو روابط. أخرج التغريدة النهائية فقط:\n\n"
             f"{tweet}"
         )
         cleaned = call_gemini_with_retry(client, model_name, clean_prompt).strip().strip('"').strip("'")
-        if cleaned and not cleaned.upper().startswith("SKIP"):
-            tweet = re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", cleaned).strip()
+        tweet = re.sub(r"(?:^|\s)#[\w\u0600-\u06FF]+", "", cleaned).strip()
 
+    tweet = tweet.replace("سباي أإكس فاميلي", "سباي إكس فاميلي")
+    if (not tweet or tweet.upper().startswith("SKIP") or needs_cleanup(tweet)
+            or re.search(r"https?://|www\.|#", tweet, re.I)):
+        raise InvalidCopy("Rejected news copy")
     if len(tweet) > 275:
         tweet = tweet[:272].rstrip() + "..."
     return tweet
@@ -938,6 +956,9 @@ def maybe_run_weekly_self_optimization(
         return False
 
     now = datetime.now(timezone.utc)
+    # Keep duration fixed during the fourth-slot crossover and its last 32 h reading.
+    if studio.START <= now < editorial.START:
+        return False
     last_opt = str(config.get("last_auto_optimize_at") or "")
     if last_opt:
         try:
@@ -1240,6 +1261,31 @@ def check_min_news_gap(history: list[dict[str, Any]], min_gap_minutes: int) -> b
     return False
 
 
+def validate_run_files():
+    """Do not treat corrupt persisted state as a first run."""
+    for path, kind in ((CONFIG_FILE, dict), (POSTED_FILE, list),
+                       (POSTED_CLIPS_FILE, list), (PORTAL_DATA_FILE, dict)):
+        if not path.exists():
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            raise ValueError(f"Cannot read {path.name}") from exc
+        valid = isinstance(data, kind)
+        if valid and path == CONFIG_FILE:
+            cap = data.get("max_tweets_per_day")
+            valid = type(cap) is int and 1 <= cap <= 50
+        elif valid and path == POSTED_FILE:
+            valid = all(isinstance(x, str) or (isinstance(x, dict) and x.get("url")) for x in data)
+        elif valid and path == POSTED_CLIPS_FILE:
+            valid = all(isinstance(x, dict) for x in data)
+        elif valid and path == PORTAL_DATA_FILE:
+            campaign = data.get("campaign", {})
+            valid = isinstance(campaign, dict) and isinstance(campaign.get("ledger", {}), dict)
+        if not valid:
+            raise ValueError(f"Invalid structure in {path.name}")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Live Anime News Bot — Studio v4")
     parser.add_argument(
@@ -1248,6 +1294,12 @@ def main() -> int:
         help="Fetch, rank, and generate tweet without posting to X.",
     )
     args = parser.parse_args()
+    if not args.dry_run:
+        try:
+            validate_run_files()
+        except ValueError as exc:
+            print(f"Run stopped before publication: {exc}")
+            return 1
 
     config = load_bot_config()
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -1329,7 +1381,16 @@ def main() -> int:
         if item.get("date") and not item.get("category")
     ]
     recent_image_hashes = [item.get("image_hash", "") for item in history[-60:] if item.get("image_hash")]
-    ranked = rank_candidates_by_priority(candidates, recent_context, config, trending_anime)
+    try:
+        ranked = rank_candidates_by_priority(candidates, recent_context, config, trending_anime)
+    except Exception as exc:
+        if not model_busy(exc):
+            raise
+        print("Ranking unavailable. Deferring news, preserving analytics.")
+        if not args.dry_run:
+            export_portal_data(history, clips, config, trending_anime, candidates, today_utc,
+                               campaign_state, refresh_sa=True)
+        return 0
     print(f"Ranked eligible candidates: {len(ranked)}")
 
     chosen_style = pick_tweet_style(config)
@@ -1372,11 +1433,16 @@ def main() -> int:
 
         try:
             candidate_tweet = generate_brief_arabic_tweet(item, config, recent_context, chosen_style=chosen_style)
+        except InvalidCopy:
+            print("Rejected news copy. Ending this selection cycle.")
+            history.append({"url": item["link"], "date": "", "title": item["title"],
+                            "source": item["source"], "tweet": "", "image_hash": img_hash})
+            skipped_any = True
+            break
         except Exception as exc:
-            msg = str(exc)
-            if any(code_str in msg for code_str in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
-                print(f"Gemini temporarily overloaded after retries. Exiting cleanly for next run: {exc}")
-                return 0
+            if model_busy(exc):
+                print("Generation unavailable. Deferring news, preserving analytics.")
+                break
             raise
         if candidate_tweet is None:
             print(f"Skipped (filtered by safety/relevance/duplicate gate): {item['link']}")
