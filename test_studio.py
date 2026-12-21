@@ -130,6 +130,7 @@ class StudioTests(unittest.TestCase):
                 json.dumps(dict(max_tweets_per_day=4, enable_anilist_trends=False))
             )
             stack.enter_context(patch("sys.argv", ["bot"]))
+            attach = stack.enter_context(patch.object(bot.sa_trends, "attach"))
             stack.enter_context(patch.object(bot, "collect_candidate_queue", return_value=[]))
             stack.enter_context(patch.object(bot, "refresh_metrics_batch", return_value=(False, None)))
             stack.enter_context(patch.object(bot, "refresh_x_oauth2_tokens", return_value="mock"))
@@ -143,6 +144,7 @@ class StudioTests(unittest.TestCase):
             bot.main()
             bot.main()
             send.assert_called_once()
+            self.assertEqual(attach.call_count, 3)
             self.assertEqual(
                 json.loads(bot.PORTAL_DATA_FILE.read_text())["campaign"]["groups"]["calendar"][
                     "published"
