@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:02:13Z",
+  "updated_at": "2026-12-21T00:30:51Z",
   "today_utc": "2026-12-21",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -18,6 +18,101 @@
       "last_post_at": "2026-12-20T19:00:54Z",
       "last_title": "Hunter x Hunter",
       "total_tracked": 36
+    }
+  },
+  "campaign": {
+    "attempt": "2026-12-21",
+    "audience": {
+      "2026-12-21": 0
+    },
+    "audience_status": "ok",
+    "audience_at": "2026-12-21T00:30:51.115783+00:00",
+    "ledger": {},
+    "start": "2026-12-21T00:00:00+03:00",
+    "end": "2027-01-20T00:00:00+03:00",
+    "goals": {
+      "followers": 100,
+      "views": 15000,
+      "mean": 100,
+      "best": 1000,
+      "reposts": 30
+    },
+    "baseline_followers": 0,
+    "frozen": false,
+    "total": {
+      "published": 0,
+      "measured": 0,
+      "views": null,
+      "mean": null,
+      "best": null,
+      "reposts": null,
+      "saves": null,
+      "rate": null,
+      "day_count": 0,
+      "day_mean": null,
+      "followers": 0
+    },
+    "groups": {
+      "calendar": {
+        "published": 0,
+        "measured": 0,
+        "views": null,
+        "mean": null,
+        "best": null,
+        "reposts": null,
+        "saves": null,
+        "rate": null,
+        "day_count": 0,
+        "day_mean": null
+      },
+      "picks": {
+        "published": 0,
+        "measured": 0,
+        "views": null,
+        "mean": null,
+        "best": null,
+        "reposts": null,
+        "saves": null,
+        "rate": null,
+        "day_count": 0,
+        "day_mean": null
+      },
+      "ranking": {
+        "published": 0,
+        "measured": 0,
+        "views": null,
+        "mean": null,
+        "best": null,
+        "reposts": null,
+        "saves": null,
+        "rate": null,
+        "day_count": 0,
+        "day_mean": null
+      },
+      "news": {
+        "published": 0,
+        "measured": 0,
+        "views": null,
+        "mean": null,
+        "best": null,
+        "reposts": null,
+        "saves": null,
+        "rate": null,
+        "day_count": 0,
+        "day_mean": null
+      },
+      "amv": {
+        "published": 0,
+        "measured": 0,
+        "views": null,
+        "mean": null,
+        "best": null,
+        "reposts": null,
+        "saves": null,
+        "rate": null,
+        "day_count": 0,
+        "day_mean": null
+      }
     }
   },
   "experiment": {
@@ -61,7 +156,7 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 122092,
-      "trending": 364,
+      "trending": 317,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -71,17 +166,27 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 126034,
-      "trending": 337,
+      "trending": 288,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+      "score": 68,
+      "popularity": 36846,
+      "trending": 269,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 58762,
-      "trending": 289,
+      "trending": 265,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
@@ -91,7 +196,7 @@
       "romaji": "Aoashi 2nd Season",
       "score": 82,
       "popularity": 31392,
-      "trending": 281,
+      "trending": 258,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "url": "https://anilist.co/anime/191788"
@@ -101,60 +206,40 @@
       "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "score": 65,
       "popularity": 31045,
-      "trending": 281,
+      "trending": 237,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
       "url": "https://anilist.co/anime/205896"
-    },
-    {
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-      "score": 68,
-      "popularity": 36846,
-      "trending": 255,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Dandadan Movie",
       "romaji": "Dandadan Movie",
       "score": 0,
       "popularity": 2745,
-      "trending": 248,
+      "trending": 221,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
       "url": "https://anilist.co/anime/221347"
-    },
-    {
-      "title": "Dragon Ball Super: Beerus",
-      "romaji": "Dragon Ball Super: Beerus",
-      "score": 80,
-      "popularity": 35414,
-      "trending": 247,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "url": "https://anilist.co/anime/206814"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 66729,
-      "trending": 203,
+      "trending": 208,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
     },
     {
-      "title": "Overgeared",
-      "romaji": "Tempal: Item no Chikara",
+      "title": "Dragon Ball Super: Beerus",
+      "romaji": "Dragon Ball Super: Beerus",
       "score": 80,
-      "popularity": 94490,
-      "trending": 174,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
-      "url": "https://anilist.co/anime/212888"
+      "popularity": 35414,
+      "trending": 196,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
+      "url": "https://anilist.co/anime/206814"
     },
     {
       "title": "ONE PIECE",
@@ -167,21 +252,21 @@
       "url": "https://anilist.co/anime/21"
     },
     {
-      "title": "SPY×FAMILY THE MOVIE 2",
-      "romaji": "SPY×FAMILY THE MOVIE 2",
-      "score": 0,
-      "popularity": 1665,
-      "trending": 162,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
-      "url": "https://anilist.co/anime/221348"
+      "title": "Overgeared",
+      "romaji": "Tempal: Item no Chikara",
+      "score": 80,
+      "popularity": 94490,
+      "trending": 160,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
+      "url": "https://anilist.co/anime/212888"
     },
     {
       "title": "I'm Dating a Dark Summoner",
       "romaji": "Dark Summoner to Dekiteiru",
       "score": 66,
       "popularity": 36303,
-      "trending": 161,
+      "trending": 140,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
       "url": "https://anilist.co/anime/208025"
@@ -191,30 +276,40 @@
       "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
       "score": 62,
       "popularity": 33197,
-      "trending": 152,
+      "trending": 134,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
       "url": "https://anilist.co/anime/202250"
+    },
+    {
+      "title": "SPY×FAMILY THE MOVIE 2",
+      "romaji": "SPY×FAMILY THE MOVIE 2",
+      "score": 0,
+      "popularity": 1665,
+      "trending": 132,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221348-YRNXw64pcL4o.jpg",
+      "url": "https://anilist.co/anime/221348"
     },
     {
       "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
       "score": 66,
       "popularity": 17027,
-      "trending": 140,
+      "trending": 116,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
       "url": "https://anilist.co/anime/200455"
     },
     {
-      "title": "Firefly Wedding",
-      "romaji": "Hotaru no Yomeiri",
-      "score": 77,
-      "popularity": 70638,
-      "trending": 124,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
-      "url": "https://anilist.co/anime/205909"
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 61900,
+      "trending": 116,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
     }
   ],
   "queue_preview": [
@@ -222,7 +317,7 @@
       "source": "Anime! Anime!",
       "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
       "link": "https://animeanime.jp/article/2026/12/21/105815.html",
-      "age_minutes": 2,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -230,7 +325,7 @@
       "source": "MyAnimeList",
       "title": "'Tank Chair' Gets Second Season in 2027",
       "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 550,
+      "age_minutes": 579,
       "is_boosted": false,
       "is_trending": false
     },
@@ -238,7 +333,7 @@
       "source": "Anime! Anime!",
       "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
       "link": "https://animeanime.jp/article/2026/12/20/105811.html",
-      "age_minutes": 872,
+      "age_minutes": 900,
       "is_boosted": false,
       "is_trending": false
     },
@@ -246,7 +341,7 @@
       "source": "Anime! Anime!",
       "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/20/105808.html",
-      "age_minutes": 947,
+      "age_minutes": 975,
       "is_boosted": false,
       "is_trending": false
     },
@@ -254,7 +349,7 @@
       "source": "Anime! Anime!",
       "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
       "link": "https://animeanime.jp/article/2026/12/20/105806.html",
-      "age_minutes": 977,
+      "age_minutes": 1005,
       "is_boosted": false,
       "is_trending": false
     },
@@ -262,7 +357,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
       "link": "https://animeanime.jp/article/2026/12/20/105795.html",
-      "age_minutes": 1226,
+      "age_minutes": 1254,
       "is_boosted": false,
       "is_trending": false
     },
@@ -270,7 +365,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
       "link": "https://animeanime.jp/article/2026/12/20/105794.html",
-      "age_minutes": 1232,
+      "age_minutes": 1260,
       "is_boosted": false,
       "is_trending": false
     },
@@ -278,7 +373,7 @@
       "source": "Anime! Anime!",
       "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
       "link": "https://animeanime.jp/article/2026/12/20/105792.html",
-      "age_minutes": 1257,
+      "age_minutes": 1285,
       "is_boosted": false,
       "is_trending": false
     }
