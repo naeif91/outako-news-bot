@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:30:58Z",
+  "updated_at": "2026-12-21T07:54:46Z",
   "today_utc": "2026-12-21",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 1,
       "limit": 4,
       "last_post_at": "2026-12-21T07:30:58Z",
-      "queue_count": 1
+      "queue_count": 11
     },
     "amv": {
       "today": 1,
@@ -30,7 +30,16 @@
     "ledger": {
       "2134914507583467924": {
         "group": "news",
-        "posted": "2026-12-21T07:30:58+00:00"
+        "posted": "2026-12-21T07:30:58+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-21T07:54:46Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       },
       "2134907091663900848": {
         "group": "amv",
@@ -59,7 +68,7 @@
     "frozen": false,
     "total": {
       "published": 2,
-      "measured": 1,
+      "measured": 2,
       "views": 0,
       "mean": 0.0,
       "best": 0,
@@ -109,12 +118,12 @@
       },
       "news": {
         "published": 1,
-        "measured": 0,
-        "views": null,
-        "mean": null,
-        "best": null,
-        "reposts": null,
-        "saves": null,
+        "measured": 1,
+        "views": 0,
+        "mean": 0.0,
+        "best": 0,
+        "reposts": 0,
+        "saves": 0,
         "rate": null,
         "day_count": 0,
         "day_mean": null
@@ -150,18 +159,18 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 47,
-    "total_views": 165,
+    "total_views": 166,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 2.42,
+    "avg_engagement_rate": 2.41,
     "news_avg_views": 2,
     "amv_avg_views": 5,
     "news_avg_eng": 2.33,
-    "amv_avg_eng": 2.46
+    "amv_avg_eng": 2.44
   },
-  "queue_count": 1,
+  "queue_count": 11,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -333,9 +342,89 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "「ONE PIECE FILM GOD VALLEY」27年8月6日公開！ ロジャー、ガープ、ロックス集結の特報＆ティザービジュアル公開☆",
+      "link": "https://animeanime.jp/article/2026/12/21/105818.html",
+      "age_minutes": 369,
+      "is_boosted": false,
+      "is_trending": true
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「笑ゥせぇるすまん」の配信はどこで見れる？アニメが見放題のサブスクと無料で見る方法を調査",
+      "link": "https://animeanime.jp/article/2026/12/21/105831.html",
+      "age_minutes": 172,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「PUI PUI モルカー」5周年目はケーキを探す！ 特別エピソード1月10日に放送へ キービジュ＆本PV公開",
+      "link": "https://animeanime.jp/article/2026/12/21/105826.html",
+      "age_minutes": 294,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
+      "link": "https://animeanime.jp/article/2026/12/21/105824.html",
+      "age_minutes": 309,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "冬アニメ「SAKAMOTO DAYS 第2期」PV第2弾お披露目！WurtSのEDテーマ披露♪ JCC時代の坂本たち描いたビジュアルも",
+      "link": "https://animeanime.jp/article/2026/12/21/105822.html",
+      "age_minutes": 324,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ファントムバスターズ」岡本信彦、花江夏樹、内山昂輝、鈴木崚汰らによるCV初お披露目！最新PV公開",
+      "link": "https://animeanime.jp/article/2026/12/21/105821.html",
+      "age_minutes": 339,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "「悪祓士のキヨシくん」主人公・キヨシ役は波多野翔！制作はマッドハウス！初のアニメ映像も公開【28年放送】",
       "link": "https://animeanime.jp/article/2026/12/21/105820.html",
-      "age_minutes": 330,
+      "age_minutes": 354,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
+      "link": "https://animeanime.jp/article/2026/12/21/105815.html",
+      "age_minutes": 474,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Tank Chair' Gets Second Season in 2027",
+      "link": "https://myanimelist.net/news/75073450?_location=rss",
+      "age_minutes": 1022,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
+      "link": "https://animeanime.jp/article/2026/12/20/105811.html",
+      "age_minutes": 1344,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
+      "link": "https://animeanime.jp/article/2026/12/20/105808.html",
+      "age_minutes": 1419,
       "is_boosted": false,
       "is_trending": false
     }
@@ -354,6 +443,16 @@
       "has_trailer_reply": false,
       "tweet": "الإعلان عن إنتاج فيلم سينمائي ثانٍ لأنمي سباي أإكس فاميلي SPY x FAMILY بقصة أصلية بإشراف المؤلف، وعرض الموسم الرابع في أكتوبر 2027",
       "image_hash": "65171745cdcf53b2",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-21T07:54:46Z"
+      },
       "sort_ts": "2026-12-21T07:30:58Z"
     },
     {
@@ -396,14 +495,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: Feyzer",
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T01:30:59Z"
+        "updated_at": "2026-12-21T07:54:46Z"
       },
       "source": "Feyzer",
       "sort_ts": "2026-12-20T19:00:54Z"
@@ -704,7 +803,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T01:30:59Z"
+        "updated_at": "2026-12-21T07:54:46Z"
       },
       "sort_ts": "2026-12-20T06:00:58Z"
     },
@@ -978,7 +1077,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T01:30:59Z"
+        "updated_at": "2026-12-21T07:54:46Z"
       },
       "sort_ts": "2026-12-19T18:00:59Z"
     },
@@ -1200,7 +1299,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T01:30:59Z"
+        "updated_at": "2026-12-21T07:54:46Z"
       },
       "sort_ts": "2026-12-19T11:30:53Z"
     },
