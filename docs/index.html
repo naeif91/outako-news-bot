@@ -6,6 +6,22 @@
   <title>OutakoNews — نبض الحساب</title>
   <link rel="stylesheet" href="studio.css">
   <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    #targets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin:20px 0 8px}
+    #targets>div{font-size:13px;color:#cbc8dc}
+    #targets b{font-size:24px;color:white}
+    #targets [dir=ltr]{text-align:right;margin-top:4px}
+    #targets progress{width:100%;height:6px;border:none;appearance:none;background:#30303e;border-radius:8px;overflow:hidden}
+    progress::-webkit-progress-bar{background:#30303e}
+    progress::-webkit-progress-value{background:#b19cff}
+    progress::-moz-progress-bar{background:#b19cff}
+    .campaign p{font-size:12px;color:#b3b2c5;line-height:1.8;margin-top:10px}
+    .campaign summary{font-size:14px;color:#ff8992;cursor:pointer;margin-top:12px}
+    .report-table{overflow:auto}.campaign table{width:100%;white-space:nowrap;text-align:right;font-size:13px}
+    .campaign :is(th,td){padding:12px 10px;border-bottom:1px solid #ffffff12}
+    .campaign th{color:#bfb8d9}
+    @media(max-width:760px){#targets{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.campaign .row{align-items:start;flex-direction:column}}
+  </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-rose-600 selection:text-white">
   <!-- Toast Container -->
@@ -38,16 +54,28 @@
     <article><i data-lucide="heart"></i>الإعجابات<strong id="likes">—</strong><small><b id="replies">—</b> ردود واقتباسات</small></article>
     <article><i data-lucide="repeat-2"></i>الحفظ وإعادة النشر<strong id="kpi-bookmarks-rts">—</strong><small>حفظ <b id="kpi-bookmarks"></b>　 إعادة نشر <b id="kpi-rts"></b></small></article>
   </div>
+  <section class="plate campaign" id="campaign">
+    <div class="row"><h2>تحدّي 30 يومًا</h2><small>21 ديسمبر 2026 – 19 يناير 2027 · الرياض</small></div>
+    <div id="targets"></div>
+    <p id="coverage"></p>
+    <details><summary>مقارنة أنواع المحتوى</summary>
+      <div class="report-table"><table>
+       <thead><tr><th>المحتوى</th><th>نُشر</th><th>قِيس</th><th>المشاهدات</th><th>متوسط اليوم الأول</th><th>عيّنة اليوم الأول</th><th>التفاعل</th><th>الحفظ</th><th>إعادة النشر</th></tr></thead>
+       <tbody id="by-format"></tbody>
+      </table></div>
+      <p>متوسط اليوم الأول من أول قراءة بين 24 و32 ساعة. التفاعل مجموع التفاعلات مقسومًا على المشاهدات. الصفر قراءة فعلية والشرطة تعني عدم توفر القياس.</p>
+    </details>
+  </section>
   <div class="analysis-grid">
    <section class="plate plot">
     <div class="row"><h2>أداء المنشورات</h2><select id="range" aria-label="عدد المنشورات"><option value="12">آخر 12 منشورًا</option><option value="24">آخر 24 منشورًا</option><option value="36" selected>آخر 36 منشورًا</option></select></div>
-    <div class="key"><span>الأخبار</span><span>مقاطع AMV</span><small>المشاهدات من الأقدم إلى الأحدث</small></div>
+    <div class="key"><span>أخبار وبطاقات</span><span>مقاطع AMV</span><small>المشاهدات من الأقدم إلى الأحدث</small></div>
     <div id="graph" dir="ltr"></div>
     <div class="compare"><i data-lucide="chart-no-axes-combined"></i><b id="kpi-winner"></b><span id="kpi-split-detail"></span></div>
    </section>
    <section class="plate ranking">
     <div class="row"><h2>الأعلى تفاعلًا</h2><div class="segments">
-     <button data-top-filter="all" data-active="true">الكل</button><button data-top-filter="news">أخبار</button><button data-top-filter="amv">AMV</button>
+     <button data-top-filter="all" data-active="true">الكل</button><button data-top-filter="news">أخبار وبطاقات</button><button data-top-filter="amv">AMV</button>
     </div></div>
     <div id="top-posts-list"></div>
     <button class="allPosts" id="more">كل المنشورات <i data-lucide="arrow-left"></i></button>
@@ -55,7 +83,7 @@
   </div>
   <div class="row sectionTitle"><h2>حالة البوتات</h2><small>المنشور والحد اليومي عند المزامنة · UTC</small></div>
   <div class="bots">
-   <article class="plate"><i data-lucide="newspaper"></i><div><h3>بوت الأخبار <small id="gh-run-pill">كل 30 دقيقة</small></h3><p>آخر نشر <b id="health-news-last"></b> · <button id="queueJump">الطابور (<b id="health-news-queue"></b>)</button></p></div><strong id="health-news-count" dir="ltr"></strong></article>
+   <article class="plate"><i data-lucide="newspaper"></i><div><h3>الأخبار والبطاقات <small id="gh-run-pill">كل 30 دقيقة</small></h3><p>آخر نشر <b id="health-news-last"></b> · <button id="queueJump">الطابور (<b id="health-news-queue"></b>)</button></p></div><strong id="health-news-count" dir="ltr"></strong></article>
    <article class="plate"><i data-lucide="clapperboard"></i><div><h3>بوت المقاطع <small>كل ساعتين</small></h3><p><b id="health-amv-last" dir="auto"></b> · <span id="health-amv-sync"></span></p></div><strong id="health-amv-count" dir="ltr"></strong></article>
   </div>
       <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
@@ -71,11 +99,7 @@
         <section class="lg:col-span-2 glass-card rounded-2xl p-5 space-y-3">
           <h2 class="font-extrabold text-white">نمو المتابعين</h2>
           <p id="growth-summary" class="text-sm text-emerald-300" aria-live="polite"></p>
-          <form id="growth-form" class="flex gap-2">
-            <input id="followers" class="min-w-0 flex-1 bg-slate-900 rounded-lg px-3 py-2 text-sm text-white" type="number" required min="0" step="1" max="9999999999" placeholder="إجمالي المتابعين اليوم" aria-label="إجمالي المتابعين اليوم">
-            <button class="rounded-lg bg-cyan-400 text-slate-950 font-bold text-xs px-4" type="submit">حفظ اليوم</button>
-          </form>
-          <p class="text-xs text-slate-400">إدخال يدوي بتوقيت الرياض، محفوظ في هذا المتصفح فقط. الحفظ مجدداً يحدّث رقم اليوم.</p>
+          <p id="audience-note" class="text-xs text-slate-400"></p>
           <details class="text-xs text-slate-300"><summary class="cursor-pointer">السجل اليومي</summary><pre dir="ltr" class="mt-2 max-h-32 overflow-auto" id="growth-history"></pre></details>
         </section>
       </div>
@@ -99,7 +123,7 @@
           <div class="flex flex-wrap items-center gap-2">
             <div class="flex items-center gap-1">
               <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-feed-filter="all" data-active="true">الكل</button>
-              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-feed-filter="news" data-active="false">أخبار</button>
+              <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-feed-filter="news" data-active="false">أخبار وبطاقات</button>
               <button type="button" class="filter-pill px-2.5 py-1 rounded-lg text-[11px] font-bold border border-white/10 text-slate-300" data-feed-filter="amv" data-active="false">AMV</button>
             </div>
             <input id="feed-search" type="text" placeholder="بحث في التغريدات..." class="bg-slate-900 border border-white/10 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 w-44" />
@@ -195,7 +219,7 @@
           <div class="glass-card rounded-2xl p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <div class="flex justify-between text-xs mb-1.5">
-                <label for="cfg-max-tweets" class="font-bold text-slate-200">حد الأخبار اليومي</label>
+                <label for="cfg-max-tweets" class="font-bold text-slate-200">حد الأخبار والبطاقات اليومي</label>
                 <span id="cfg-max-tweets-val" class="text-cyan-400 font-extrabold">7</span>
               </div>
               <input id="cfg-max-tweets" type="range" min="2" max="20" value="7" class="w-full accent-rose-600" />
@@ -545,16 +569,39 @@
       return ["likes","replies","retweets","quotes","bookmarks"].reduce((n,k) => n + Number(m[k] || 0), 0);
     }
 
-    const growthKey = "outako_followers_v3";
+    const formatNames={calendar:'التقويم',picks:'الترشيحات',ranking:'الرائج',news:'الأخبار',amv:'المقاطع'};
     function renderGrowth() {
-      const log = safeStorageGet(growthKey, {});
-      const dates = Object.keys(log).sort();
-      const latest = dates.at(-1);
-      const delta = log[latest] - log[dates[0]];
-      document.getElementById("growth-summary").textContent = !latest ? "سجّل عدد المتابعين لتحديد نقطة البداية"
-        : dates.length === 1 ? "عدد البداية " + log[latest] + " • " + latest
-        : "آخر عدد " + log[latest] + " • صافي التغيّر منذ " + dates[0] + " هو " + (delta > 0 ? "+" : "") + delta;
-      document.getElementById("growth-history").textContent = dates.reverse().map(d => d + "    " + log[d]).join("\n");
+      const c=state.campaign||{}, t=c.total||{};
+      const goals=c.goals||{followers:100,views:15000,mean:100,best:1000,reposts:30};
+      const box=el("targets");
+      box.replaceChildren();
+      for(const [id,name] of Object.entries({followers:"المتابعون",views:"مشاهدات الفترة",mean:"متوسط المنشور",best:"أفضل منشور",reposts:"إعادات النشر"})){
+        const tile=document.createElement('div');
+        const value=t[id],goal=goals[id];
+        tile.innerHTML='<span></span><div dir="ltr"><b></b> / <small></small></div><progress></progress>';
+        tile.querySelector('span').textContent=name;
+        tile.querySelector('b').textContent=value==null?'—':value.toLocaleString('en-US');
+        tile.querySelector('small').textContent=goal.toLocaleString('en-US');
+        const bar=tile.querySelector('progress');
+        bar.max=goal;bar.value=value??0;bar.setAttribute('aria-label',name);
+        if(value==null)bar.hidden=true;
+        box.append(tile);
+      }
+      el("coverage").textContent=(c.frozen?"انتهت الفترة. ":"")+(c.total?
+        "قِيس "+t.measured+" من "+t.published+" منشورًا خلال التحدي، بما فيها المنشورات بلا مشاهدات. يُحدَّث كل منشور خلال أول 7 أيام.":"بانتظار أول مزامنة لبيانات التحدي.")+
+        (c.audience_at?" آخر قياس للمتابعين "+formatTime(c.audience_at):" لم يصل قياس المتابعين من X بعد.");
+      el("by-format").replaceChildren();
+      for (const [key,name] of Object.entries(formatNames)){
+        const m=c.groups?.[key]||{};
+        const row=el("by-format").insertRow();
+        for(const cell of [name,m.published,m.measured,m.views,m.day_mean,m.day_count,m.rate==null?null:m.rate+"%",m.saves,m.reposts]){
+          row.insertCell().textContent=cell??"—";
+        }
+      }
+      const log=c.audience||{},dates=Object.keys(log).sort().reverse();
+      el("growth-summary").textContent=dates.length?"آخر عدد مسجّل "+log[dates[0]]+" • البداية 0":"خط البداية 0 • بانتظار قراءة X";
+      el("audience-note").textContent=c.audience_status==="unavailable"?"تعذرت آخر قراءة. سيعيد البوت المحاولة في اليوم التالي.":"تحديث تلقائي مع أول دفعة إحصاءات متاحة يوميًا. العدد يشمل الحساب كاملًا.";
+      el("growth-history").textContent=dates.map(d=>d+"    "+log[d]).join("\n");
       const report = state.experiment || {};
       document.getElementById("trial-results").replaceChildren();
       for (const [key, label] of [["clean_breaking","خبر مباشر"],["viral_hook","ما يهم المشاهد"]]) {
@@ -599,8 +646,8 @@
       const winnerEl = document.getElementById("kpi-winner");
       const comparable = an.news_avg_eng != null && an.amv_avg_eng != null && an.measured_count && an.total_quotes != null;
       winnerEl.textContent = !comparable ? "بانتظار تحديث المقارنة" : nEng === aEng ? "تفاعل متساوٍ" :
-        aEng > nEng ? "تفاعل المقاطع أعلى" : "تفاعل الأخبار أعلى";
-      document.getElementById("kpi-split-detail").textContent = comparable ? `أخبار ${nEng}% • مقاطع ${aEng}%` : "تحتاج المقارنة إلى قياس النوعين";
+        aEng > nEng ? "تفاعل المقاطع أعلى" : "تفاعل الأخبار والبطاقات أعلى";
+      document.getElementById("kpi-split-detail").textContent = comparable ? `أخبار وبطاقات ${nEng}% • مقاطع ${aEng}%` : "تحتاج المقارنة إلى قياس النوعين";
 
       el('likes').textContent=formatNum(an.total_likes);
       el('replies').textContent=formatNum((an.total_replies||0)+(an.total_quotes||0));
@@ -660,7 +707,7 @@
         a.innerHTML='<strong></strong><div><b dir="auto"></b><small><em></em><span></span></small></div><i data-lucide="arrow-up-left"></i>';
         a.querySelector("strong").textContent=String(i+1).padStart(2,"0");
         a.querySelector("b").textContent=p.type==='amv'?(p.title||p.tweet):(p.tweet||p.title);
-        a.querySelector("em").textContent=p.type==='amv'?'AMV':'خبر';
+        a.querySelector("em").textContent=p.type==='amv'?'AMV':(formatNames[p.category]||'خبر');
         a.querySelector("span").textContent=p.metrics.views+" مشاهدة  ·  "+actionCount(p.metrics)+" تفاعل";
         a.title=p.tweet||p.title;
         list.append(a);
@@ -698,13 +745,13 @@
           <div class="p-4 rounded-xl bg-slate-900/75 border border-white/10 space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
               <div class="flex items-center gap-2">
-                <span class="px-2 py-0.5 rounded font-bold ${isAmv ? "bg-cyan-500/20 text-cyan-300" : "bg-rose-500/20 text-rose-300"}">${isAmv ? "AMV" : "خبر"}</span>
+                <span class="px-2 py-0.5 rounded font-bold ${isAmv ? "bg-cyan-500/20 text-cyan-300" : "bg-rose-500/20 text-rose-300"}">${isAmv ? "AMV" : (formatNames[p.category] || "خبر")}</span>
                 <span class="font-semibold text-slate-300">${html(p.source || p.channel || "")}</span>
                 <span class="text-slate-500">${formatTime(p.posted_at || p.date)}</span>
               </div>
               <div class="flex items-center gap-2.5">
                 ${xUrl ? `<a href="${xUrl}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline font-bold">التغريدة على X</a>` : ""}
-                ${p.url ? `<a href="${external(p.url)}" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">المصدر</a>` : ""}
+                ${p.category ? `<a href="https://anilist.co" target="_blank" rel="noopener noreferrer">AniList</a>` : p.url ? `<a href="${external(p.url)}" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">المصدر</a>` : ""}
               </div>
             </div>
             <div class="text-xs sm:text-sm text-slate-100 whitespace-pre-line leading-relaxed">${html(p.tweet || p.title)}</div>
@@ -964,17 +1011,6 @@
       window.addEventListener('keydown',e=>{if(e.key==='Escape')closeGhModal()});
 
       document.getElementById("next-topic").onclick = () => { topicIndex++; renderTopic(); };
-      document.getElementById("growth-form").addEventListener("submit", e => {
-        e.preventDefault();
-        const day = new Date().toLocaleDateString("sv-SE", {timeZone:"Asia/Riyadh"});
-        const input = document.getElementById("followers");
-        const count = input.valueAsNumber;
-        if (!Number.isSafeInteger(count) || count < 0) return;
-        safeStorageSet(growthKey, {...safeStorageGet(growthKey, {}), [day]: count});
-        if (safeStorageGet(growthKey, {})[day] !== count) return showToast("تعذّر الحفظ في المتصفح", "error");
-        input.value = "";
-        renderGrowth();
-      });
       document.querySelectorAll(".nav-btn, .mobile-nav-btn").forEach(btn => {
         btn.addEventListener("click", () => switchTab(btn.dataset.tab));
       });
