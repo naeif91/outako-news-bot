@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:01:10Z",
+  "updated_at": "2026-12-21T10:30:49Z",
   "today_utc": "2026-12-21",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-21T10:01:10Z",
-      "queue_count": 3
+      "queue_count": 11
     },
     "amv": {
       "today": 2,
@@ -82,7 +82,16 @@
       },
       "2134952307116667324": {
         "group": "news",
-        "posted": "2026-12-21T10:01:10+00:00"
+        "posted": "2026-12-21T10:01:10+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-21T10:30:48Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -98,7 +107,7 @@
     "frozen": false,
     "total": {
       "published": 5,
-      "measured": 4,
+      "measured": 5,
       "views": 0,
       "mean": 0.0,
       "best": 0,
@@ -148,7 +157,7 @@
       },
       "news": {
         "published": 2,
-        "measured": 1,
+        "measured": 2,
         "views": 0,
         "mean": 0.0,
         "best": 0,
@@ -200,7 +209,7 @@
     "news_avg_eng": 2.33,
     "amv_avg_eng": 2.44
   },
-  "queue_count": 3,
+  "queue_count": 11,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -322,7 +331,7 @@
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 615015,
+      "popularity": 615286,
       "trending": 73,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
@@ -372,17 +381,41 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "「ファントムバスターズ」岡本信彦、花江夏樹、内山昂輝、鈴木崚汰らによるCV初お披露目！最新PV公開",
-      "link": "https://animeanime.jp/article/2026/12/21/105821.html",
-      "age_minutes": 465,
+      "title": "「ONE PIECE FILM GOD VALLEY」27年8月6日公開！ ロジャー、ガープ、ロックス集結の特報＆ティザービジュアル公開☆",
+      "link": "https://animeanime.jp/article/2026/12/21/105818.html",
+      "age_minutes": 525,
       "is_boosted": false,
-      "is_trending": false
+      "is_trending": true
     },
     {
       "source": "MyAnimeList",
       "title": "'Sudachi no Maoujou' Reveals Additional Cast",
       "link": "https://myanimelist.net/news/75076478?_location=rss",
-      "age_minutes": 30,
+      "age_minutes": 59,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「劇場版 薬屋のひとりごと」原作・日向夏の描き下ろし小説も！ 第2弾入プレは3種類の小冊子",
+      "link": "https://animeanime.jp/article/2026/12/21/105836.html",
+      "age_minutes": 75,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "映画『タコピーの原罪』は153分の“完全版”― 飯野慎也監督×長原圭太が語る、劇場総集編に込めた覚悟【インタビュー】",
+      "link": "https://animeanime.jp/article/2026/12/21/105833.html",
+      "age_minutes": 150,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「笑ゥせぇるすまん」の配信はどこで見れる？アニメが見放題のサブスクと無料で見る方法を調査",
+      "link": "https://animeanime.jp/article/2026/12/21/105831.html",
+      "age_minutes": 328,
       "is_boosted": false,
       "is_trending": false
     },
@@ -390,7 +423,47 @@
       "source": "Anime! Anime!",
       "title": "「PUI PUI モルカー」5周年目はケーキを探す！ 特別エピソード1月10日に放送へ キービジュ＆本PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105826.html",
-      "age_minutes": 420,
+      "age_minutes": 450,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
+      "link": "https://animeanime.jp/article/2026/12/21/105824.html",
+      "age_minutes": 465,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "冬アニメ「SAKAMOTO DAYS 第2期」PV第2弾お披露目！WurtSのEDテーマ披露♪ JCC時代の坂本たち描いたビジュアルも",
+      "link": "https://animeanime.jp/article/2026/12/21/105822.html",
+      "age_minutes": 480,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ファントムバスターズ」岡本信彦、花江夏樹、内山昂輝、鈴木崚汰らによるCV初お披露目！最新PV公開",
+      "link": "https://animeanime.jp/article/2026/12/21/105821.html",
+      "age_minutes": 495,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
+      "link": "https://animeanime.jp/article/2026/12/21/105815.html",
+      "age_minutes": 630,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Tank Chair' Gets Second Season in 2027",
+      "link": "https://myanimelist.net/news/75073450?_location=rss",
+      "age_minutes": 1178,
       "is_boosted": false,
       "is_trending": false
     }
@@ -409,6 +482,16 @@
       "has_trailer_reply": false,
       "tweet": "الإعلان عن إنتاج أنمي الأكشن Exorcist no Kiyoshi-kun من استوديو Madhouse والمقرر عرضه في عام 2028، مع كشف العرض التشويقي الأول وانضمام Shou Hatano لأداء دور البطل Kiyoshi.",
       "image_hash": "b3339b9f8d8d8db4",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-21T10:30:48Z"
+      },
       "sort_ts": "2026-12-21T10:01:10Z"
     },
     {
