@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T13:01:02Z",
+  "updated_at": "2026-12-21T13:31:11Z",
   "today_utc": "2026-12-21",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
-  "today_clips": 3,
+  "today_clips": 4,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 13
     },
     "amv": {
-      "today": 3,
+      "today": 4,
       "limit": 4,
-      "last_post_at": "2026-12-21T11:01:33Z",
-      "last_title": "Chainsaw Man",
-      "total_tracked": 39
+      "last_post_at": "2026-12-21T13:04:20Z",
+      "last_title": "Jujutsu Kaisen",
+      "total_tracked": 40
     }
   },
   "campaign": {
@@ -46,7 +46,7 @@
         "posted": "2026-12-21T07:01:30+00:00",
         "metrics": {
           "views": 0,
-          "updated_at": "2026-12-21T07:30:55Z",
+          "updated_at": "2026-12-21T13:31:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -105,6 +105,19 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2134998403738222675": {
+        "group": "amv",
+        "posted": "2026-12-21T13:04:20+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-21T13:31:11Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -119,8 +132,8 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 6,
-      "measured": 6,
+      "published": 7,
+      "measured": 7,
       "views": 0,
       "mean": 0.0,
       "best": 0,
@@ -181,8 +194,8 @@
         "day_mean": null
       },
       "amv": {
-        "published": 3,
-        "measured": 3,
+        "published": 4,
+        "measured": 4,
         "views": 0,
         "mean": 0.0,
         "best": 0,
@@ -396,7 +409,7 @@
       "source": "Anime! Anime!",
       "title": "「ONE PIECE FILM GOD VALLEY」27年8月6日公開！ ロジャー、ガープ、ロックス集結の特報＆ティザービジュアル公開☆",
       "link": "https://animeanime.jp/article/2026/12/21/105818.html",
-      "age_minutes": 675,
+      "age_minutes": 706,
       "is_boosted": false,
       "is_trending": true
     },
@@ -404,7 +417,7 @@
       "source": "MyAnimeList",
       "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
       "link": "https://myanimelist.net/news/75076797?_location=rss",
-      "age_minutes": 13,
+      "age_minutes": 43,
       "is_boosted": false,
       "is_trending": false
     },
@@ -412,7 +425,7 @@
       "source": "Anime! Anime!",
       "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
       "link": "https://animeanime.jp/article/2026/12/21/105841.html",
-      "age_minutes": 60,
+      "age_minutes": 91,
       "is_boosted": false,
       "is_trending": false
     },
@@ -420,7 +433,7 @@
       "source": "MyAnimeList",
       "title": "'Sudachi no Maoujou' Reveals Additional Cast",
       "link": "https://myanimelist.net/news/75076478?_location=rss",
-      "age_minutes": 210,
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     },
@@ -428,7 +441,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版 薬屋のひとりごと」原作・日向夏の描き下ろし小説も！ 第2弾入プレは3種類の小冊子",
       "link": "https://animeanime.jp/article/2026/12/21/105836.html",
-      "age_minutes": 225,
+      "age_minutes": 256,
       "is_boosted": false,
       "is_trending": false
     },
@@ -436,7 +449,7 @@
       "source": "Anime! Anime!",
       "title": "映画『タコピーの原罪』は153分の“完全版”― 飯野慎也監督×長原圭太が語る、劇場総集編に込めた覚悟【インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/21/105833.html",
-      "age_minutes": 300,
+      "age_minutes": 331,
       "is_boosted": false,
       "is_trending": false
     },
@@ -444,7 +457,7 @@
       "source": "Anime! Anime!",
       "title": "「笑ゥせぇるすまん」の配信はどこで見れる？アニメが見放題のサブスクと無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/21/105831.html",
-      "age_minutes": 478,
+      "age_minutes": 509,
       "is_boosted": false,
       "is_trending": false
     },
@@ -452,7 +465,7 @@
       "source": "Anime! Anime!",
       "title": "「PUI PUI モルカー」5周年目はケーキを探す！ 特別エピソード1月10日に放送へ キービジュ＆本PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105826.html",
-      "age_minutes": 600,
+      "age_minutes": 631,
       "is_boosted": false,
       "is_trending": false
     },
@@ -460,7 +473,7 @@
       "source": "Anime! Anime!",
       "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
       "link": "https://animeanime.jp/article/2026/12/21/105824.html",
-      "age_minutes": 615,
+      "age_minutes": 646,
       "is_boosted": false,
       "is_trending": false
     },
@@ -468,7 +481,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「SAKAMOTO DAYS 第2期」PV第2弾お披露目！WurtSのEDテーマ披露♪ JCC時代の坂本たち描いたビジュアルも",
       "link": "https://animeanime.jp/article/2026/12/21/105822.html",
-      "age_minutes": 630,
+      "age_minutes": 661,
       "is_boosted": false,
       "is_trending": false
     },
@@ -476,7 +489,7 @@
       "source": "Anime! Anime!",
       "title": "「ファントムバスターズ」岡本信彦、花江夏樹、内山昂輝、鈴木崚汰らによるCV初お披露目！最新PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105821.html",
-      "age_minutes": 645,
+      "age_minutes": 676,
       "is_boosted": false,
       "is_trending": false
     },
@@ -484,7 +497,7 @@
       "source": "Anime! Anime!",
       "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
       "link": "https://animeanime.jp/article/2026/12/21/105815.html",
-      "age_minutes": 780,
+      "age_minutes": 811,
       "is_boosted": false,
       "is_trending": false
     },
@@ -492,12 +505,38 @@
       "source": "MyAnimeList",
       "title": "'Tank Chair' Gets Second Season in 2027",
       "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 1329,
+      "age_minutes": 1359,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134998403738222675",
+      "youtube_id": "294UfldU-qU",
+      "title": "Jujutsu Kaisen",
+      "video_title": "[AMV] WE ON GO - Jujutsu Kaisen",
+      "channel": "velozera",
+      "duration": 79.0,
+      "upload_date": "20251230",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T13:04:20Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: velozera",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-21T13:31:11Z"
+      },
+      "source": "velozera",
+      "sort_ts": "2026-12-21T13:04:20Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2134967502178238627",
@@ -687,7 +726,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T07:30:55Z"
+        "updated_at": "2026-12-21T13:31:11Z"
       },
       "source": "LUMINA ☯︎",
       "sort_ts": "2026-12-21T07:01:30Z"
@@ -1991,32 +2030,6 @@
       },
       "source": "OrewaChan",
       "sort_ts": "2026-12-17T05:01:06Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133423730474807299",
-      "youtube_id": "GAmYJyOcgoo",
-      "title": "Naruto",
-      "video_title": "Obito Uchiha「AMV」- All The Things She Said 💔 | Naruto 4K Edit",
-      "channel": "MuyoXplosion",
-      "duration": 79.0,
-      "upload_date": "20261212",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-17T04:47:09Z",
-      "caption_style": "najdi_reaction",
-      "tweet": "قصة أوبيتو توجع القلب\n\nالمونتاج من قناة: MuyoXplosion",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T12:30:49Z"
-      },
-      "source": "MuyoXplosion",
-      "sort_ts": "2026-12-17T04:47:09Z"
     }
   ],
   "config": {
