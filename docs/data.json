@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-21T08:01:02Z",
+  "updated_at": "2026-12-21T08:30:58Z",
   "today_utc": "2026-12-21",
-  "today_tweets": 1,
+  "today_tweets": 2,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-21T07:30:58Z",
-      "queue_count": 12
+      "last_post_at": "2026-12-21T08:30:58.251733+00:00",
+      "queue_count": 11
     },
     "amv": {
       "today": 1,
@@ -53,6 +53,10 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2134929606721393069": {
+        "group": "calendar",
+        "posted": "2026-12-21T08:30:58.251733+00:00"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -67,7 +71,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 2,
+      "published": 3,
       "measured": 2,
       "views": 0,
       "mean": 0.0,
@@ -81,7 +85,7 @@
     },
     "groups": {
       "calendar": {
-        "published": 0,
+        "published": 1,
         "measured": 0,
         "views": null,
         "mean": null,
@@ -170,7 +174,7 @@
     "news_avg_eng": 2.33,
     "amv_avg_eng": 2.44
   },
-  "queue_count": 12,
+  "queue_count": 11,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -344,7 +348,7 @@
       "source": "Anime! Anime!",
       "title": "「ONE PIECE FILM GOD VALLEY」27年8月6日公開！ ロジャー、ガープ、ロックス集結の特報＆ティザービジュアル公開☆",
       "link": "https://animeanime.jp/article/2026/12/21/105818.html",
-      "age_minutes": 375,
+      "age_minutes": 405,
       "is_boosted": false,
       "is_trending": true
     },
@@ -352,7 +356,7 @@
       "source": "Anime! Anime!",
       "title": "映画『タコピーの原罪』は153分の“完全版”― 飯野慎也監督×長原圭太が語る、劇場総集編に込めた覚悟【インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/21/105833.html",
-      "age_minutes": 0,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -360,7 +364,7 @@
       "source": "Anime! Anime!",
       "title": "「笑ゥせぇるすまん」の配信はどこで見れる？アニメが見放題のサブスクと無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/21/105831.html",
-      "age_minutes": 178,
+      "age_minutes": 208,
       "is_boosted": false,
       "is_trending": false
     },
@@ -368,7 +372,7 @@
       "source": "Anime! Anime!",
       "title": "「PUI PUI モルカー」5周年目はケーキを探す！ 特別エピソード1月10日に放送へ キービジュ＆本PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105826.html",
-      "age_minutes": 300,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -376,7 +380,7 @@
       "source": "Anime! Anime!",
       "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
       "link": "https://animeanime.jp/article/2026/12/21/105824.html",
-      "age_minutes": 315,
+      "age_minutes": 345,
       "is_boosted": false,
       "is_trending": false
     },
@@ -384,7 +388,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「SAKAMOTO DAYS 第2期」PV第2弾お披露目！WurtSのEDテーマ披露♪ JCC時代の坂本たち描いたビジュアルも",
       "link": "https://animeanime.jp/article/2026/12/21/105822.html",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -392,7 +396,7 @@
       "source": "Anime! Anime!",
       "title": "「ファントムバスターズ」岡本信彦、花江夏樹、内山昂輝、鈴木崚汰らによるCV初お披露目！最新PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105821.html",
-      "age_minutes": 345,
+      "age_minutes": 375,
       "is_boosted": false,
       "is_trending": false
     },
@@ -400,7 +404,7 @@
       "source": "Anime! Anime!",
       "title": "「悪祓士のキヨシくん」主人公・キヨシ役は波多野翔！制作はマッドハウス！初のアニメ映像も公開【28年放送】",
       "link": "https://animeanime.jp/article/2026/12/21/105820.html",
-      "age_minutes": 360,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -408,7 +412,7 @@
       "source": "Anime! Anime!",
       "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
       "link": "https://animeanime.jp/article/2026/12/21/105815.html",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -416,7 +420,7 @@
       "source": "MyAnimeList",
       "title": "'Tank Chair' Gets Second Season in 2027",
       "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 1029,
+      "age_minutes": 1058,
       "is_boosted": false,
       "is_trending": false
     },
@@ -424,20 +428,68 @@
       "source": "Anime! Anime!",
       "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
       "link": "https://animeanime.jp/article/2026/12/20/105811.html",
-      "age_minutes": 1350,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
-      "link": "https://animeanime.jp/article/2026/12/20/105808.html",
-      "age_minutes": 1425,
+      "age_minutes": 1380,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "21/12/2026",
+      "rows": [
+        [
+          "218938:11",
+          "Hotaru no Yomeiri: Choitashi",
+          "اليوم  •  الحلقة 11",
+          "12:00"
+        ],
+        [
+          "207191:12",
+          "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+          "اليوم  •  الحلقة 12",
+          "15:30"
+        ],
+        [
+          "209219:12",
+          "So What's Wrong with Getting Reborn as a Goblin?",
+          "اليوم  •  الحلقة 12",
+          "16:00"
+        ],
+        [
+          "204011:9",
+          "PSYREN",
+          "اليوم  •  الحلقة 9",
+          "17:00"
+        ],
+        [
+          "160803:12",
+          "MAGICAL GIRL RAISING PROJECT restart",
+          "اليوم  •  الحلقة 12",
+          "20:00"
+        ]
+      ],
+      "items": [
+        "218938:11",
+        "207191:12",
+        "209219:12",
+        "204011:9",
+        "160803:12"
+      ],
+      "card_key": "746663ba840883147e0f3ee7",
+      "tweet": "وش بتتابع الليلة؟\nمواعيد البث بتوقيت الرياض ليوم 21/12/2026 وما يليه.\nقد يختلف وقت الترجمة وتوفّر الحلقات على المنصات.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-746663ba840883147e0f3ee7",
+      "type": "news",
+      "tweet_id": "2134929606721393069",
+      "style": "studio",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T08:30:58.251733+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-21T08:30:58.251733+00:00"
+    },
     {
       "type": "news",
       "tweet_id": "2134914507583467924",
@@ -1888,32 +1940,6 @@
       },
       "source": "Minxd湊",
       "sort_ts": "2026-12-16T20:18:44Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133293000222470526",
-      "youtube_id": "PinargAK_rc",
-      "title": "The Shiunji Family Children",
-      "video_title": "Let Go, Baby....Then Bite Me!!「AMV」",
-      "channel": "Mizu 波",
-      "duration": 134.0,
-      "upload_date": "20261209",
-      "date": "2026-12-16",
-      "posted_at": "2026-12-16T20:07:40Z",
-      "caption_style": "najdi_reaction",
-      "tweet": "مونتاج عائله شيونجي حوسه",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-16T20:11:20Z"
-      },
-      "source": "Mizu 波",
-      "sort_ts": "2026-12-16T20:07:40Z"
     }
   ],
   "config": {
