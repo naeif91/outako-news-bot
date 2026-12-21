@@ -1789,5 +1789,46 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-21T10:30:48Z"
     }
+  },
+  {
+    "category": "picks",
+    "title": "ترشيحات قصيرة",
+    "subtitle": "مواسم اكتمل عرضها  •  عدد الحلقات",
+    "stamp": "21/12/2026",
+    "rows": [
+      [
+        "21459",
+        "My Hero Academia",
+        "أكشن • مغامرة  |  24 دقيقة للحلقة",
+        "13"
+      ],
+      [
+        "101759",
+        "The Promised Neverland",
+        "دراما • فانتازيا  |  23 دقيقة للحلقة",
+        "12"
+      ],
+      [
+        "101291",
+        "Rascal Does Not Dream of Bunny Girl Senpai",
+        "كوميديا • دراما  |  25 دقيقة للحلقة",
+        "13"
+      ]
+    ],
+    "items": [
+      "21459",
+      "101759",
+      "101291"
+    ],
+    "card_key": "589d23cd50f3f8b7bb947bdf",
+    "tweet": "عندك وقت لموسم قصير؟ اخترنا لك أعمال بأجواء مختلفة، كل موسم منها 14 حلقة أو أقل.\nلو تبدأ بـ The Promised Neverland عندك 12 حلقة. وش اختيارك؟\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-589d23cd50f3f8b7bb947bdf",
+    "type": "news",
+    "tweet_id": "2135042876585238637",
+    "style": "studio",
+    "date": "2026-12-21",
+    "posted_at": "2026-12-21T16:01:03.995382+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
