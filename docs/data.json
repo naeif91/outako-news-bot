@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:01:00Z",
+  "updated_at": "2026-12-21T01:30:59Z",
   "today_utc": "2026-12-21",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -131,17 +131,17 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 45,
-    "total_views": 162,
+    "measured_count": 46,
+    "total_views": 164,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 2.47,
+    "avg_engagement_rate": 2.44,
     "news_avg_views": 2,
     "amv_avg_views": 5,
     "news_avg_eng": 2.38,
-    "amv_avg_eng": 2.5
+    "amv_avg_eng": 2.46
   },
   "queue_count": 8,
   "sources": [
@@ -317,7 +317,7 @@
       "source": "Anime! Anime!",
       "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
       "link": "https://animeanime.jp/article/2026/12/21/105815.html",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -325,7 +325,7 @@
       "source": "MyAnimeList",
       "title": "'Tank Chair' Gets Second Season in 2027",
       "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 609,
+      "age_minutes": 639,
       "is_boosted": false,
       "is_trending": false
     },
@@ -333,7 +333,7 @@
       "source": "Anime! Anime!",
       "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
       "link": "https://animeanime.jp/article/2026/12/20/105811.html",
-      "age_minutes": 930,
+      "age_minutes": 960,
       "is_boosted": false,
       "is_trending": false
     },
@@ -341,7 +341,7 @@
       "source": "Anime! Anime!",
       "title": "「惚れ直したよ」「この場面は痺れました」善逸が成長した！「鬼滅の刃」無惨様にメロメロ堕姫の二面性「お美しいけど本当怖い」…遊郭編 再放送第三話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/20/105808.html",
-      "age_minutes": 1005,
+      "age_minutes": 1035,
       "is_boosted": false,
       "is_trending": false
     },
@@ -349,7 +349,7 @@
       "source": "Anime! Anime!",
       "title": "「ヒロアカ」完全新作アニメ映画が制作決定！原作者・堀越耕平が初の製作総指揮に　 “その後”の雄英高校生活描く",
       "link": "https://animeanime.jp/article/2026/12/20/105806.html",
-      "age_minutes": 1035,
+      "age_minutes": 1065,
       "is_boosted": false,
       "is_trending": false
     },
@@ -357,7 +357,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日公開！鴎台高校・新キャラ5人の声優発表！SPアニメには落合福嗣＆内田雄馬の出演も決定",
       "link": "https://animeanime.jp/article/2026/12/20/105795.html",
-      "age_minutes": 1284,
+      "age_minutes": 1314,
       "is_boosted": false,
       "is_trending": false
     },
@@ -365,7 +365,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー!!」日向や影山、研磨たち12人がジュエリーに！ユニセックスなデザインも嬉しい♪ シルバーリング＆ネックレスが登場",
       "link": "https://animeanime.jp/article/2026/12/20/105794.html",
-      "age_minutes": 1290,
+      "age_minutes": 1320,
       "is_boosted": false,
       "is_trending": false
     },
@@ -373,7 +373,7 @@
       "source": "Anime! Anime!",
       "title": "「鉄火ノ超理人 メシアガレイド」ヒーローはマグロ!? 2027年2月21日放送！ 脚本は大河内一楼【PROJECT R.E.D.】",
       "link": "https://animeanime.jp/article/2026/12/20/105792.html",
-      "age_minutes": 1315,
+      "age_minutes": 1345,
       "is_boosted": false,
       "is_trending": false
     }
@@ -393,14 +393,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: Feyzer",
       "metrics": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T19:30:52Z"
+        "updated_at": "2026-12-21T01:30:59Z"
       },
       "source": "Feyzer",
       "sort_ts": "2026-12-20T19:00:54Z"
@@ -701,7 +701,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T19:01:05Z"
+        "updated_at": "2026-12-21T01:30:59Z"
       },
       "sort_ts": "2026-12-20T06:00:58Z"
     },
@@ -975,7 +975,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T19:01:05Z"
+        "updated_at": "2026-12-21T01:30:59Z"
       },
       "sort_ts": "2026-12-19T18:00:59Z"
     },
@@ -1197,7 +1197,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-20T19:01:05Z"
+        "updated_at": "2026-12-21T01:30:59Z"
       },
       "sort_ts": "2026-12-19T11:30:53Z"
     },
