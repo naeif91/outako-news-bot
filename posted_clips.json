@@ -887,5 +887,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-21T11:30:53Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134998403738222675",
+    "youtube_id": "294UfldU-qU",
+    "title": "Jujutsu Kaisen",
+    "video_title": "[AMV] WE ON GO - Jujutsu Kaisen",
+    "channel": "velozera",
+    "duration": 79.0,
+    "upload_date": "20251230",
+    "date": "2026-12-21",
+    "posted_at": "2026-12-21T13:04:20Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: velozera"
   }
 ]
