@@ -11,6 +11,21 @@
           "    print(\"OutakoClips release 1\")\n    remote_cfg = fetch_remote_bot_config()"
         ]
       ]
+    },
+    {
+      "version": 2,
+      "base": "259314cfef19ae60e50319d1f4d1687f88ac9cebf57dbb83267b96a75d10152d",
+      "target": "4fbcb7d1e3da9684c94b888f6578c490896ca85b84276f0f617adb44d6cfeb8d",
+      "edits": [
+        [
+          "    print(\"OutakoClips release 1\")",
+          "    print(\"OutakoClips release 2\")"
+        ],
+        [
+          "    if not args.dry_run and today_count >= effective_daily_cap:",
+          "    # 14-day Riyadh crossover, fourth slot only. Keep the original UTC cap.\n    local_now = datetime.now(RIYADH_TZ)\n    slot_day = (local_now - timedelta(hours=3)).date()\n    trial_day = (slot_day - datetime(2026, 12, 22).date()).days\n    if (not args.dry_run and effective_daily_cap == 4 and today_count == 3\n            and 0 <= trial_day < 14 and trial_day % 2 == 0\n            and 3 <= local_now.hour < 20):\n        print(\"OutakoClips: fourth slot reserved until 20:00 Riyadh.\")\n        return 0\n\n    if not args.dry_run and today_count >= effective_daily_cap:"
+        ]
+      ]
     }
   ]
 }
