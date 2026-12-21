@@ -1765,5 +1765,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-21T09:00:57Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2134952307116667324",
+    "url": "https://animeanime.jp/article/2026/12/21/105820.html",
+    "date": "2026-12-21",
+    "posted_at": "2026-12-21T10:01:10Z",
+    "title": "「悪祓士のキヨシくん」主人公・キヨシ役は波多野翔！制作はマッドハウス！初のアニメ映像も公開【28年放送】",
+    "source": "Anime! Anime!",
+    "style": "clean_breaking",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "الإعلان عن إنتاج أنمي الأكشن Exorcist no Kiyoshi-kun من استوديو Madhouse والمقرر عرضه في عام 2028، مع كشف العرض التشويقي الأول وانضمام Shou Hatano لأداء دور البطل Kiyoshi.",
+    "image_hash": "b3339b9f8d8d8db4"
   }
 ]
