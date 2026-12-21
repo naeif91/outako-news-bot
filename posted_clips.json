@@ -863,5 +863,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-21T09:30:45Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2134967502178238627",
+    "youtube_id": "6Y7r-0Zlz54",
+    "title": "Chainsaw Man",
+    "video_title": "THE DIARY OF JANE - CHAINSAW MAN AMV",
+    "channel": "Pushplar",
+    "duration": 119.0,
+    "upload_date": "20261216",
+    "date": "2026-12-21",
+    "posted_at": "2026-12-21T11:01:33Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Pushplar"
   }
 ]
