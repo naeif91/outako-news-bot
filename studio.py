@@ -310,7 +310,6 @@ def followers(state, token, now):
 def summarize(entries):
     rows = [e["metrics"] for e in entries if e.get("metrics", {}).get("views") is not None]
     views = sum(m["views"] for m in rows)
-    actions = sum(int(m.get(k) or 0) for k in ACTIONS for m in rows)
     day = [e["day_one"] for e in entries if e.get("day_one") is not None]
     return {
         "published": len(entries),
@@ -318,9 +317,7 @@ def summarize(entries):
         "views": views if rows else None,
         "mean": round(views / len(rows), 2) if rows else None,
         "best": max((m["views"] for m in rows), default=None),
-        "reposts": sum(m.get("retweets", 0) for m in rows) if rows else None,
-        "saves": sum(m.get("bookmarks", 0) for m in rows) if rows else None,
-        "rate": round(100 * actions / views, 2) if views else None,
+        **editorial.actions(rows),
         "day_count": len(day),
         "day_mean": round(sum(day) / len(day), 2) if day else None,
     }
@@ -360,7 +357,7 @@ def campaign(state, news, clips, now):
                 continue
         except (ValueError, KeyError, TypeError, AttributeError):
             continue
-        row["metrics"] = {k: m[k] for k in ("views", "updated_at", *ACTIONS) if k in m}
+        row["metrics"] = {k: m[k] for k in ("views", "updated_at", "unavailable", *ACTIONS) if k in m}
     state.update(
         start=START.isoformat(),
         end=END.isoformat(),

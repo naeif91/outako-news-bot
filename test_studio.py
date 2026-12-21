@@ -79,6 +79,9 @@ class StudioTests(unittest.TestCase):
                 "views": 10,
                 "likes": 1,
                 "retweets": 1,
+                "bookmarks": 0,
+                "replies": 0,
+                "quotes": 0,
                 "updated_at": (when + timedelta(hours=6)).isoformat(),
             },
         )

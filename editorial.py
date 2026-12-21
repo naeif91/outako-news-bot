@@ -21,21 +21,30 @@ def capture(row, metrics):
     }
 
 
+def actions(samples):
+    """Use a common denominator for complete records, never impute missing actions."""
+    def known(sample, key):
+        return sample.get(key) is not None and key not in (sample.get("unavailable") or ())
+
+    def total(key):
+        if samples and all(known(s, key) for s in samples):
+            return sum(s[key] for s in samples)
+        return None
+
+    complete = [s for s in samples if all(known(s, k) for k in ACTIONS)]
+    denominator = sum(s["views"] for s in complete)
+    events = sum(s[k] for s in complete for k in ACTIONS)
+    return dict(saves=total("bookmarks"), reposts=total("retweets"),
+                rate_count=len(complete),
+                rate=round(100 * events / denominator, 2) if denominator else None)
+
+
 def score(rows):
     samples = [r["first_window"] for r in rows if "first_window" in r]
     views = sum(s["views"] for s in samples)
-    complete = [s for s in samples if all(k in s for k in ACTIONS)]
-    denominator = sum(s["views"] for s in complete)
-
-    def total(key):
-        return sum(s[key] for s in samples) if samples and all(key in s for s in samples) else None
-
     return dict(published=len(rows), day_count=len(samples),
                 day_mean=round(views / len(samples), 2) if samples else None,
-                saves=total("bookmarks"), reposts=total("retweets"),
-                rate_count=len(complete),
-                rate=round(100 * sum(s[k] for s in complete for k in ACTIONS) / denominator, 2)
-                if denominator else None)
+                **actions(samples))
 
 
 def eligible(state, now):
