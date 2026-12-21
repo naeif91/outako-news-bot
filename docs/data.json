@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:30:53Z",
+  "updated_at": "2026-12-21T12:01:02Z",
   "today_utc": "2026-12-21",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-21T10:01:10Z",
-      "queue_count": 11
+      "queue_count": 12
     },
     "amv": {
       "today": 3,
@@ -222,7 +222,7 @@
     "news_avg_eng": 2.33,
     "amv_avg_eng": 2.44
   },
-  "queue_count": 11,
+  "queue_count": 12,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -235,160 +235,160 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 122560,
-      "trending": 154,
+      "trending": 182,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 84,
-      "popularity": 126575,
-      "trending": 135,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
     },
     {
       "title": "ONE PIECE",
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 779215,
-      "trending": 132,
+      "trending": 163,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
+    },
+    {
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "score": 84,
+      "popularity": 126575,
+      "trending": 155,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
     },
     {
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
       "score": 68,
       "popularity": 37184,
-      "trending": 116,
+      "trending": 117,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
       "url": "https://anilist.co/anime/186541"
-    },
-    {
-      "title": "Overgeared",
-      "romaji": "Tempal: Item no Chikara",
-      "score": 80,
-      "popularity": 95231,
-      "trending": 102,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
-      "url": "https://anilist.co/anime/212888"
-    },
-    {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "score": 65,
-      "popularity": 31429,
-      "trending": 99,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-      "url": "https://anilist.co/anime/205896"
     },
     {
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 59025,
-      "trending": 98,
+      "trending": 116,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
+    },
+    {
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "score": 65,
+      "popularity": 31429,
+      "trending": 102,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+      "url": "https://anilist.co/anime/205896"
     },
     {
       "title": "Aoashi Season 2",
       "romaji": "Aoashi 2nd Season",
       "score": 84,
       "popularity": 31701,
-      "trending": 92,
+      "trending": 99,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "url": "https://anilist.co/anime/191788"
+    },
+    {
+      "title": "Overgeared",
+      "romaji": "Tempal: Item no Chikara",
+      "score": 80,
+      "popularity": 95231,
+      "trending": 99,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
+      "url": "https://anilist.co/anime/212888"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 67149,
-      "trending": 85,
+      "trending": 93,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Black Clover",
-      "romaji": "Black Clover",
-      "score": 79,
-      "popularity": 615286,
-      "trending": 80,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-      "url": "https://anilist.co/anime/97940"
     },
     {
       "title": "Dragon Ball Super: Beerus",
       "romaji": "Dragon Ball Super: Beerus",
       "score": 80,
       "popularity": 35563,
-      "trending": 76,
+      "trending": 80,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
       "url": "https://anilist.co/anime/206814"
-    },
-    {
-      "title": "Dandadan Movie",
-      "romaji": "Dandadan Movie",
-      "score": 0,
-      "popularity": 10415,
-      "trending": 70,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
-      "url": "https://anilist.co/anime/221347"
-    },
-    {
-      "title": "I'm Dating a Dark Summoner",
-      "romaji": "Dark Summoner to Dekiteiru",
-      "score": 66,
-      "popularity": 36658,
-      "trending": 69,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
-      "url": "https://anilist.co/anime/208025"
-    },
-    {
-      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-      "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-      "score": 62,
-      "popularity": 33606,
-      "trending": 64,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
-      "url": "https://anilist.co/anime/202250"
-    },
-    {
-      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
-      "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-      "score": 67,
-      "popularity": 17243,
-      "trending": 63,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
-      "url": "https://anilist.co/anime/200455"
     },
     {
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 77,
       "popularity": 71074,
-      "trending": 63,
+      "trending": 77,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
+    },
+    {
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+      "score": 62,
+      "popularity": 33606,
+      "trending": 75,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
+      "url": "https://anilist.co/anime/202250"
+    },
+    {
+      "title": "I'm Dating a Dark Summoner",
+      "romaji": "Dark Summoner to Dekiteiru",
+      "score": 66,
+      "popularity": 36658,
+      "trending": 70,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
+      "url": "https://anilist.co/anime/208025"
+    },
+    {
+      "title": "Dandadan Movie",
+      "romaji": "Dandadan Movie",
+      "score": 0,
+      "popularity": 10415,
+      "trending": 69,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221347-wNJe2uFxCCoq.jpg",
+      "url": "https://anilist.co/anime/221347"
+    },
+    {
+      "title": "Magical Explorer",
+      "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
+      "score": 70,
+      "popularity": 32652,
+      "trending": 64,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
+      "url": "https://anilist.co/anime/169581"
+    },
+    {
+      "title": "The Ramparts of Ice Season 2",
+      "romaji": "Koori no Jouheki 2nd Season",
+      "score": 84,
+      "popularity": 47892,
+      "trending": 61,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
+      "url": "https://anilist.co/anime/213805"
     }
   ],
   "queue_preview": [
@@ -396,15 +396,23 @@
       "source": "Anime! Anime!",
       "title": "「ONE PIECE FILM GOD VALLEY」27年8月6日公開！ ロジャー、ガープ、ロックス集結の特報＆ティザービジュアル公開☆",
       "link": "https://animeanime.jp/article/2026/12/21/105818.html",
-      "age_minutes": 585,
+      "age_minutes": 615,
       "is_boosted": false,
       "is_trending": true
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
+      "link": "https://animeanime.jp/article/2026/12/21/105841.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
     },
     {
       "source": "MyAnimeList",
       "title": "'Sudachi no Maoujou' Reveals Additional Cast",
       "link": "https://myanimelist.net/news/75076478?_location=rss",
-      "age_minutes": 120,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -412,7 +420,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版 薬屋のひとりごと」原作・日向夏の描き下ろし小説も！ 第2弾入プレは3種類の小冊子",
       "link": "https://animeanime.jp/article/2026/12/21/105836.html",
-      "age_minutes": 135,
+      "age_minutes": 165,
       "is_boosted": false,
       "is_trending": false
     },
@@ -420,7 +428,7 @@
       "source": "Anime! Anime!",
       "title": "映画『タコピーの原罪』は153分の“完全版”― 飯野慎也監督×長原圭太が語る、劇場総集編に込めた覚悟【インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/21/105833.html",
-      "age_minutes": 210,
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     },
@@ -428,7 +436,7 @@
       "source": "Anime! Anime!",
       "title": "「笑ゥせぇるすまん」の配信はどこで見れる？アニメが見放題のサブスクと無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/21/105831.html",
-      "age_minutes": 388,
+      "age_minutes": 418,
       "is_boosted": false,
       "is_trending": false
     },
@@ -436,7 +444,7 @@
       "source": "Anime! Anime!",
       "title": "「PUI PUI モルカー」5周年目はケーキを探す！ 特別エピソード1月10日に放送へ キービジュ＆本PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105826.html",
-      "age_minutes": 510,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -444,7 +452,7 @@
       "source": "Anime! Anime!",
       "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
       "link": "https://animeanime.jp/article/2026/12/21/105824.html",
-      "age_minutes": 525,
+      "age_minutes": 555,
       "is_boosted": false,
       "is_trending": false
     },
@@ -452,7 +460,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「SAKAMOTO DAYS 第2期」PV第2弾お披露目！WurtSのEDテーマ披露♪ JCC時代の坂本たち描いたビジュアルも",
       "link": "https://animeanime.jp/article/2026/12/21/105822.html",
-      "age_minutes": 540,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -460,7 +468,7 @@
       "source": "Anime! Anime!",
       "title": "「ファントムバスターズ」岡本信彦、花江夏樹、内山昂輝、鈴木崚汰らによるCV初お披露目！最新PV公開",
       "link": "https://animeanime.jp/article/2026/12/21/105821.html",
-      "age_minutes": 555,
+      "age_minutes": 585,
       "is_boosted": false,
       "is_trending": false
     },
@@ -468,7 +476,7 @@
       "source": "Anime! Anime!",
       "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
       "link": "https://animeanime.jp/article/2026/12/21/105815.html",
-      "age_minutes": 690,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": false
     },
@@ -476,7 +484,7 @@
       "source": "MyAnimeList",
       "title": "'Tank Chair' Gets Second Season in 2027",
       "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 1239,
+      "age_minutes": 1269,
       "is_boosted": false,
       "is_trending": false
     }
