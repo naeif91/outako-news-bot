@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-21T09:00:57Z",
+  "updated_at": "2026-12-21T09:30:57Z",
   "today_utc": "2026-12-21",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
-  "today_clips": 1,
+  "today_clips": 2,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-21T08:30:58.251733+00:00",
-      "queue_count": 11
+      "queue_count": 1
     },
     "amv": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-21T07:01:30Z",
-      "last_title": "One-Punch Man",
-      "total_tracked": 37
+      "last_post_at": "2026-12-21T09:02:20Z",
+      "last_title": "Bleach",
+      "total_tracked": 38
     }
   },
   "campaign": {
@@ -66,6 +66,19 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2134937502691532846": {
+        "group": "amv",
+        "posted": "2026-12-21T09:02:20+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-21T09:30:45Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -80,8 +93,8 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 3,
-      "measured": 3,
+      "published": 4,
+      "measured": 4,
       "views": 0,
       "mean": 0.0,
       "best": 0,
@@ -142,8 +155,8 @@
         "day_mean": null
       },
       "amv": {
-        "published": 1,
-        "measured": 1,
+        "published": 2,
+        "measured": 2,
         "views": 0,
         "mean": 0.0,
         "best": 0,
@@ -183,7 +196,7 @@
     "news_avg_eng": 2.33,
     "amv_avg_eng": 2.44
   },
-  "queue_count": 11,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -195,7 +208,7 @@
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
-      "popularity": 122092,
+      "popularity": 122560,
       "trending": 184,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
@@ -205,7 +218,7 @@
       "title": "The Apothecary Diaries Season 3",
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
-      "popularity": 126034,
+      "popularity": 126575,
       "trending": 152,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
@@ -215,7 +228,7 @@
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "score": 65,
-      "popularity": 31045,
+      "popularity": 31429,
       "trending": 135,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
@@ -235,7 +248,7 @@
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
-      "popularity": 58762,
+      "popularity": 59025,
       "trending": 122,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
@@ -245,7 +258,7 @@
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
       "score": 68,
-      "popularity": 36846,
+      "popularity": 37184,
       "trending": 117,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
@@ -255,7 +268,7 @@
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
-      "popularity": 94490,
+      "popularity": 95231,
       "trending": 117,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
@@ -265,7 +278,7 @@
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
-      "popularity": 66729,
+      "popularity": 67149,
       "trending": 109,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
@@ -274,8 +287,8 @@
     {
       "title": "Aoashi Season 2",
       "romaji": "Aoashi 2nd Season",
-      "score": 82,
-      "popularity": 31392,
+      "score": 84,
+      "popularity": 31701,
       "trending": 92,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
@@ -285,7 +298,7 @@
       "title": "Dragon Ball Super: Beerus",
       "romaji": "Dragon Ball Super: Beerus",
       "score": 80,
-      "popularity": 35414,
+      "popularity": 35563,
       "trending": 81,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
@@ -295,7 +308,7 @@
       "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
       "score": 62,
-      "popularity": 33197,
+      "popularity": 33606,
       "trending": 80,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
@@ -305,7 +318,7 @@
       "title": "Magical Explorer",
       "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
       "score": 70,
-      "popularity": 32355,
+      "popularity": 32652,
       "trending": 74,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
@@ -315,7 +328,7 @@
       "title": "I'm Dating a Dark Summoner",
       "romaji": "Dark Summoner to Dekiteiru",
       "score": 66,
-      "popularity": 36303,
+      "popularity": 36658,
       "trending": 73,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
@@ -335,7 +348,7 @@
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 77,
-      "popularity": 70638,
+      "popularity": 71074,
       "trending": 64,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
@@ -355,94 +368,40 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "「ONE PIECE FILM GOD VALLEY」27年8月6日公開！ ロジャー、ガープ、ロックス集結の特報＆ティザービジュアル公開☆",
-      "link": "https://animeanime.jp/article/2026/12/21/105818.html",
-      "age_minutes": 435,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "映画『タコピーの原罪』は153分の“完全版”― 飯野慎也監督×長原圭太が語る、劇場総集編に込めた覚悟【インタビュー】",
-      "link": "https://animeanime.jp/article/2026/12/21/105833.html",
-      "age_minutes": 60,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「笑ゥせぇるすまん」の配信はどこで見れる？アニメが見放題のサブスクと無料で見る方法を調査",
-      "link": "https://animeanime.jp/article/2026/12/21/105831.html",
-      "age_minutes": 238,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「PUI PUI モルカー」5周年目はケーキを探す！ 特別エピソード1月10日に放送へ キービジュ＆本PV公開",
-      "link": "https://animeanime.jp/article/2026/12/21/105826.html",
-      "age_minutes": 360,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「家庭教師ヒットマンREBORN!」新アニメが制作決定！原作者・天野明の描き下ろしイラストも公開",
-      "link": "https://animeanime.jp/article/2026/12/21/105824.html",
-      "age_minutes": 375,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "冬アニメ「SAKAMOTO DAYS 第2期」PV第2弾お披露目！WurtSのEDテーマ披露♪ JCC時代の坂本たち描いたビジュアルも",
-      "link": "https://animeanime.jp/article/2026/12/21/105822.html",
-      "age_minutes": 390,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ファントムバスターズ」岡本信彦、花江夏樹、内山昂輝、鈴木崚汰らによるCV初お披露目！最新PV公開",
-      "link": "https://animeanime.jp/article/2026/12/21/105821.html",
-      "age_minutes": 405,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
       "title": "「悪祓士のキヨシくん」主人公・キヨシ役は波多野翔！制作はマッドハウス！初のアニメ映像も公開【28年放送】",
       "link": "https://animeanime.jp/article/2026/12/21/105820.html",
-      "age_minutes": 420,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "宮野真守「ネプリーグSP」でディズニークイズに挑戦！ ファインプレーに「任せて下さい！これが声優界のスターです」",
-      "link": "https://animeanime.jp/article/2026/12/21/105815.html",
-      "age_minutes": 540,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Tank Chair' Gets Second Season in 2027",
-      "link": "https://myanimelist.net/news/75073450?_location=rss",
-      "age_minutes": 1089,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「コードギアス」ルルーシュ＆スザクの魅力が輝きを放つ…！「MAYLA」イヤオブジェ登場",
-      "link": "https://animeanime.jp/article/2026/12/20/105811.html",
-      "age_minutes": 1410,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2134937502691532846",
+      "youtube_id": "XgANf-H0LGI",
+      "title": "Bleach",
+      "video_title": "HEXXED EDIT (SLOWED + REVERB) X \"Gin Ichimaru\" Bleach Edit",
+      "channel": "TricxxyEdits",
+      "duration": 103.0,
+      "upload_date": "20261207",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T09:02:20Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: TricxxyEdits",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-21T09:30:45Z"
+      },
+      "source": "TricxxyEdits",
+      "sort_ts": "2026-12-21T09:02:20Z"
+    },
     {
       "category": "calendar",
       "title": "مواعيد الحلقات",
@@ -1933,32 +1892,6 @@
         "updated_at": "2026-12-21T06:01:08Z"
       },
       "sort_ts": "2026-12-17T03:00:59Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133295782077886534",
-      "youtube_id": "BLEP-5FOPFI",
-      "title": "Mixed Anime",
-      "video_title": "This Christmas Edit took me 20+ Hours | Snowman ❄️⛄",
-      "channel": "Minxd湊",
-      "duration": 32.0,
-      "upload_date": "20261128",
-      "date": "2026-12-16",
-      "posted_at": "2026-12-16T20:18:44Z",
-      "caption_style": "short_question",
-      "tweet": "كم تعطون المونتاج؟",
-      "metrics": {
-        "views": 7,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-21T06:01:08Z"
-      },
-      "source": "Minxd湊",
-      "sort_ts": "2026-12-16T20:18:44Z"
     }
   ],
   "config": {
