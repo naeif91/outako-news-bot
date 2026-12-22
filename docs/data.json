@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:00:59Z",
+  "updated_at": "2026-12-22T15:30:53Z",
   "today_utc": "2026-12-22",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-22T09:31:03Z",
-      "queue_count": 14
+      "queue_count": 15
     },
     "amv": {
       "today": 3,
@@ -409,7 +409,7 @@
     "news_avg_eng": 2.04,
     "amv_avg_eng": 2.21
   },
-  "queue_count": 14,
+  "queue_count": 15,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -580,10 +580,18 @@
   ],
   "queue_preview": [
     {
+      "source": "Anime News Network",
+      "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "MyAnimeList",
       "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
       "link": "https://myanimelist.net/news/75080522?_location=rss",
-      "age_minutes": 271,
+      "age_minutes": 301,
       "is_boosted": false,
       "is_trending": false
     },
@@ -591,7 +599,7 @@
       "source": "Anime News Network",
       "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
-      "age_minutes": 306,
+      "age_minutes": 336,
       "is_boosted": false,
       "is_trending": false
     },
@@ -599,7 +607,7 @@
       "source": "Anime! Anime!",
       "title": "「下がスケベ過ぎる」「雄の子」 【推しの子】と「ゴールデンカムイ」の温度差よ…!! プライムビデオ公式の“クリスマス、誰と過ごしますか？”投稿が話題",
       "link": "https://animeanime.jp/article/2026/12/22/105862.html",
-      "age_minutes": 345,
+      "age_minutes": 375,
       "is_boosted": false,
       "is_trending": false
     },
@@ -607,7 +615,7 @@
       "source": "Anime! Anime!",
       "title": "「これでやっと一人前の声優に！」デビュー41年目の声優・山寺宏一、「サザエさん」に初出演！「意外！」「家族全員やるのかと思った（笑）」 松江・出雲を巡る新春1時間スペシャルが1月3日放送",
       "link": "https://animeanime.jp/article/2026/12/22/105859.html",
-      "age_minutes": 390,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -615,7 +623,7 @@
       "source": "Anime! Anime!",
       "title": "AnimeJapan「アニメ化してほしいマンガランキング 2027」本投票がスタート！ ノミネートは全48作品",
       "link": "https://animeanime.jp/article/2026/12/22/105857.html",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -623,7 +631,7 @@
       "source": "Anime! Anime!",
       "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
       "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -631,7 +639,7 @@
       "source": "Anime! Anime!",
       "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
       "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 646,
+      "age_minutes": 675,
       "is_boosted": false,
       "is_trending": false
     },
@@ -639,7 +647,7 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 690,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": false
     },
@@ -647,7 +655,7 @@
       "source": "Anime News Network",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 960,
+      "age_minutes": 990,
       "is_boosted": false,
       "is_trending": false
     },
@@ -655,7 +663,7 @@
       "source": "Anime News Network",
       "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 1080,
+      "age_minutes": 1110,
       "is_boosted": false,
       "is_trending": false
     },
@@ -663,7 +671,7 @@
       "source": "Anime News Network",
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "age_minutes": 1140,
+      "age_minutes": 1170,
       "is_boosted": false,
       "is_trending": false
     },
@@ -671,7 +679,7 @@
       "source": "Anime News Network",
       "title": "Ryōichi Ikegami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "age_minutes": 1245,
+      "age_minutes": 1275,
       "is_boosted": false,
       "is_trending": false
     },
@@ -679,7 +687,7 @@
       "source": "Anime News Network",
       "title": "Japan's Video Game Rankings, December 7-13",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "age_minutes": 1305,
+      "age_minutes": 1335,
       "is_boosted": false,
       "is_trending": false
     },
@@ -687,7 +695,7 @@
       "source": "Anime! Anime!",
       "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
       "link": "https://animeanime.jp/article/2026/12/22/105842.html",
-      "age_minutes": 1398,
+      "age_minutes": 1428,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2342,7 +2350,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T15:00:59.865142+00:00",
+    "as_of": "2026-12-22T15:30:53.226889+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -2899,7 +2907,7 @@
           }
         },
         {
-          "at": "2026-12-22T15:00:59.865142+00:00",
+          "at": "2026-12-22T15:30:53.226889+00:00",
           "values": {
             "https://anilist.co/anime/206949": [
               1,
@@ -2968,7 +2976,7 @@
           }
         }
       ],
-      "baseline": "2026-12-22T08:30:56.602365+00:00",
+      "baseline": "2026-12-22T09:31:03.762524+00:00",
       "compared": 13,
       "rising": [
         {
@@ -2998,7 +3006,8 @@
       10,
       11,
       12,
-      13
+      13,
+      14
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -3088,11 +3097,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-22T14:01:15.777703+00:00",
+      "attempt_at": "2026-12-22T15:30:53.227624+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-22T14:01:15.777703+00:00",
+      "success_at": "2026-12-22T15:30:53.227624+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     }
