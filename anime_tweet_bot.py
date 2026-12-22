@@ -835,19 +835,33 @@ def refresh_metrics_batch(
     history: list[dict[str, Any]],
     clips: list[dict[str, Any]],
     access_token: str | None = None,
+    *,
+    missing_at: dict[str, str] | None = None,
 ) -> tuple[bool, str | None]:
     """
     Fetch X public_metrics for recent News + AMV tweets (< 7 days old) in ONE batch call.
-    Runs at most once every 6 hours to keep Pay-Per-Use costs negligible.
+    Space successful readings and missing results by six hours per post.
+    Missing attempts are not measurements and must never advance metrics.updated_at.
     """
     now = datetime.now(timezone.utc)
     cutoff_age = now - timedelta(days=7)
     stale_cutoff = now - timedelta(hours=6)
 
+    if missing_at is None:
+        missing_at = {}
+    for tid, stamp in list(missing_at.items()):
+        try:
+            attempted = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            if stale_cutoff < attempted <= now:
+                continue
+        except (TypeError, ValueError, AttributeError):
+            pass
+        del missing_at[tid]
+
     candidates: list[tuple[str, dict[str, Any]]] = []
     for item in history + clips:
         tid = str(item.get("tweet_id") or "").strip()
-        if not tid or not item.get("date"):
+        if not tid or tid in missing_at or not item.get("date"):
             continue
         posted_str = str(item.get("posted_at") or "")
         if posted_str:
@@ -888,7 +902,8 @@ def refresh_metrics_batch(
             return False, None
 
     batch = candidates[-90:]
-    ids_param = ",".join(tid for tid, _ in batch)
+    requested = dict.fromkeys(tid for tid, _ in batch)
+    ids_param = ",".join(requested)
     try:
         resp = requests.get(
             "https://api.x.com/2/tweets",
@@ -900,12 +915,13 @@ def refresh_metrics_batch(
             print(f"X metrics batch returned HTTP {resp.status_code}: {resp.text[:200]}")
             return False, access_token
 
-        data_map = {str(t["id"]): t for t in resp.json().get("data", []) if t.get("id")}
+        data_map = {str(t["id"]): t for t in (resp.json().get("data") or []) if t.get("id")}
         now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         updated_any = False
         for tid, item in batch:
             t_obj = data_map.get(tid)
             if not t_obj or (t_obj.get("public_metrics") or {}).get("impression_count") is None:
+                missing_at[tid] = now_iso
                 continue
             pm = t_obj.get("public_metrics") or {}
             views = int(pm.get("impression_count") or 0)
@@ -938,8 +954,11 @@ def refresh_metrics_batch(
             record_day_one(item, now)
             updated_any = True
 
+        missing = len(requested.keys() & missing_at.keys())
+        if missing:
+            print(f"X omitted views for {missing} post(s). Retaining previous readings.")
         if updated_any:
-            print(f"Updated X engagement metrics for {len(data_map)} tweets in 1 batch call.")
+            print(f"Updated X engagement metrics for {len(requested) - missing} tweets in 1 batch call.")
         return updated_any, access_token
     except Exception as exc:
         print(f"X metrics batch error: {exc}")
@@ -1316,7 +1335,12 @@ def main() -> int:
     campaign_state = studio.read_state(PORTAL_DATA_FILE)
     shared_access_token: str | None = None
     if not args.dry_run:
-        metrics_updated, shared_access_token = refresh_metrics_batch(history, clips, shared_access_token)
+        # Keep retry state in the existing dashboard export, not the Windows history.
+        missing_at = campaign_state.setdefault("missing_metrics_at", {})
+        if not isinstance(missing_at, dict):
+            missing_at = campaign_state["missing_metrics_at"] = {}
+        metrics_updated, shared_access_token = refresh_metrics_batch(
+            history, clips, shared_access_token, missing_at=missing_at)
         if metrics_updated:
             save_posted_history(history)
             save_posted_clips(clips)
