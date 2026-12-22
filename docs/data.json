@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:01:01Z",
+  "updated_at": "2026-12-22T16:31:06Z",
   "today_utc": "2026-12-22",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -95,7 +95,7 @@
         "posted": "2026-12-21T09:02:20+00:00",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-22T10:30:49Z",
+          "updated_at": "2026-12-22T16:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -281,7 +281,16 @@
       "2135405256250892687": {
         "group": "picks",
         "posted": "2026-12-22T16:01:01.917442+00:00",
-        "style": "studio"
+        "style": "studio",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-22T16:31:06Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -297,13 +306,13 @@
     "frozen": false,
     "total": {
       "published": 15,
-      "measured": 14,
+      "measured": 15,
       "views": 14,
-      "mean": 1.0,
+      "mean": 0.93,
       "best": 4,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 14,
+      "rate_count": 15,
       "rate": 0.0,
       "day_count": 6,
       "day_mean": 2.0,
@@ -325,13 +334,13 @@
       },
       "picks": {
         "published": 2,
-        "measured": 1,
+        "measured": 2,
         "views": 2,
-        "mean": 2.0,
+        "mean": 1.0,
         "best": 2,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 1,
+        "rate_count": 2,
         "rate": 0.0,
         "day_count": 0,
         "day_mean": null
@@ -588,7 +597,7 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 4,
+      "age_minutes": 34,
       "is_boosted": false,
       "is_trending": true
     },
@@ -596,7 +605,7 @@
       "source": "Anime News Network",
       "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
-      "age_minutes": 45,
+      "age_minutes": 76,
       "is_boosted": false,
       "is_trending": false
     },
@@ -604,7 +613,7 @@
       "source": "MyAnimeList",
       "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
       "link": "https://myanimelist.net/news/75080522?_location=rss",
-      "age_minutes": 331,
+      "age_minutes": 361,
       "is_boosted": false,
       "is_trending": false
     },
@@ -612,7 +621,7 @@
       "source": "Anime News Network",
       "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
-      "age_minutes": 366,
+      "age_minutes": 396,
       "is_boosted": false,
       "is_trending": false
     },
@@ -620,7 +629,7 @@
       "source": "Anime! Anime!",
       "title": "「下がスケベ過ぎる」「雄の子」 【推しの子】と「ゴールデンカムイ」の温度差よ…!! プライムビデオ公式の“クリスマス、誰と過ごしますか？”投稿が話題",
       "link": "https://animeanime.jp/article/2026/12/22/105862.html",
-      "age_minutes": 405,
+      "age_minutes": 436,
       "is_boosted": false,
       "is_trending": false
     },
@@ -628,7 +637,7 @@
       "source": "Anime! Anime!",
       "title": "「これでやっと一人前の声優に！」デビュー41年目の声優・山寺宏一、「サザエさん」に初出演！「意外！」「家族全員やるのかと思った（笑）」 松江・出雲を巡る新春1時間スペシャルが1月3日放送",
       "link": "https://animeanime.jp/article/2026/12/22/105859.html",
-      "age_minutes": 450,
+      "age_minutes": 481,
       "is_boosted": false,
       "is_trending": false
     },
@@ -636,7 +645,7 @@
       "source": "Anime! Anime!",
       "title": "AnimeJapan「アニメ化してほしいマンガランキング 2027」本投票がスタート！ ノミネートは全48作品",
       "link": "https://animeanime.jp/article/2026/12/22/105857.html",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -644,7 +653,7 @@
       "source": "Anime! Anime!",
       "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
       "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 540,
+      "age_minutes": 571,
       "is_boosted": false,
       "is_trending": false
     },
@@ -652,7 +661,7 @@
       "source": "Anime! Anime!",
       "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
       "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 706,
+      "age_minutes": 736,
       "is_boosted": false,
       "is_trending": false
     },
@@ -660,7 +669,7 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 750,
+      "age_minutes": 781,
       "is_boosted": false,
       "is_trending": false
     },
@@ -668,7 +677,7 @@
       "source": "Anime News Network",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 1020,
+      "age_minutes": 1051,
       "is_boosted": false,
       "is_trending": false
     },
@@ -676,7 +685,7 @@
       "source": "Anime News Network",
       "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 1140,
+      "age_minutes": 1171,
       "is_boosted": false,
       "is_trending": false
     },
@@ -684,7 +693,7 @@
       "source": "Anime News Network",
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "age_minutes": 1200,
+      "age_minutes": 1231,
       "is_boosted": false,
       "is_trending": false
     },
@@ -692,7 +701,7 @@
       "source": "Anime News Network",
       "title": "Ryōichi Ikegami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "age_minutes": 1305,
+      "age_minutes": 1336,
       "is_boosted": false,
       "is_trending": false
     },
@@ -700,7 +709,7 @@
       "source": "Anime News Network",
       "title": "Japan's Video Game Rankings, December 7-13",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "age_minutes": 1365,
+      "age_minutes": 1396,
       "is_boosted": false,
       "is_trending": false
     }
@@ -746,6 +755,16 @@
       "posted_at": "2026-12-22T16:01:01.917442+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-22T16:31:06Z"
+      },
       "sort_ts": "2026-12-22T16:01:01.917442+00:00"
     },
     {
@@ -1102,7 +1121,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T10:30:49Z"
+        "updated_at": "2026-12-22T16:31:06Z"
       },
       "source": "TricxxyEdits",
       "sort_ts": "2026-12-21T09:02:20Z"
@@ -2371,79 +2390,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T16:01:01.921626+00:00",
+    "as_of": "2026-12-22T16:31:06.831171+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-22T08:30:56.602365+00:00",
-          "values": {
-            "https://anilist.co/anime/207191": [
-              1,
-              159
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              156
-            ],
-            "https://anilist.co/anime/209219": [
-              3,
-              136
-            ],
-            "https://anilist.co/anime/195604": [
-              4,
-              126
-            ],
-            "https://anilist.co/anime/195516": [
-              5,
-              123
-            ],
-            "https://anilist.co/anime/212888": [
-              6,
-              89
-            ],
-            "https://anilist.co/anime/205896": [
-              7,
-              87
-            ],
-            "https://anilist.co/anime/191656": [
-              8,
-              82
-            ],
-            "https://anilist.co/anime/186541": [
-              9,
-              72
-            ],
-            "https://anilist.co/anime/189123": [
-              10,
-              72
-            ],
-            "https://anilist.co/anime/202250": [
-              11,
-              72
-            ],
-            "https://anilist.co/anime/97940": [
-              12,
-              58
-            ],
-            "https://anilist.co/anime/213457": [
-              13,
-              56
-            ],
-            "https://anilist.co/anime/204011": [
-              14,
-              54
-            ],
-            "https://anilist.co/anime/191788": [
-              15,
-              52
-            ],
-            "https://anilist.co/anime/205909": [
-              16,
-              51
-            ]
-          }
-        },
         {
           "at": "2026-12-22T09:31:03.762524+00:00",
           "values": {
@@ -2928,7 +2878,7 @@
           }
         },
         {
-          "at": "2026-12-22T16:01:01.921626+00:00",
+          "at": "2026-12-22T16:31:06.831171+00:00",
           "values": {
             "https://anilist.co/anime/206949": [
               1,
@@ -3124,11 +3074,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-22T15:30:53.227624+00:00",
+      "attempt_at": "2026-12-22T16:31:06.832109+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-22T15:30:53.227624+00:00",
+      "success_at": "2026-12-22T16:31:06.832109+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     }
