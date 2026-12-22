@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T08:01:00Z",
+  "updated_at": "2026-12-22T08:30:56Z",
   "today_utc": "2026-12-22",
-  "today_tweets": 1,
+  "today_tweets": 2,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-22T07:31:02Z",
-      "queue_count": 14
+      "last_post_at": "2026-12-22T08:30:56.599852+00:00",
+      "queue_count": 16
     },
     "amv": {
       "today": 1,
@@ -173,6 +173,11 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2135291987699871949": {
+        "group": "calendar",
+        "posted": "2026-12-22T08:30:56.599852+00:00",
+        "style": "studio"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -187,7 +192,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 10,
+      "published": 11,
       "measured": 10,
       "views": 12,
       "mean": 1.2,
@@ -202,7 +207,7 @@
     },
     "groups": {
       "calendar": {
-        "published": 1,
+        "published": 2,
         "measured": 1,
         "views": 0,
         "mean": 0.0,
@@ -305,7 +310,7 @@
     "news_avg_eng": 2.08,
     "amv_avg_eng": 2.22
   },
-  "queue_count": 14,
+  "queue_count": 16,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -477,9 +482,25 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "「これでやっと一人前の声優に！」デビュー41年目の声優・山寺宏一、「サザエさん」に初出演！「意外！」「家族全員やるのかと思った（笑）」 松江・出雲を巡る新春1時間スペシャルが1月3日放送",
+      "link": "https://animeanime.jp/article/2026/12/22/105859.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "AnimeJapan「アニメ化してほしいマンガランキング 2027」本投票がスタート！ ノミネートは全48作品",
+      "link": "https://animeanime.jp/article/2026/12/22/105857.html",
+      "age_minutes": 30,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
       "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -487,7 +508,7 @@
       "source": "Anime! Anime!",
       "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
       "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 226,
+      "age_minutes": 255,
       "is_boosted": false,
       "is_trending": false
     },
@@ -495,7 +516,7 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 270,
+      "age_minutes": 300,
       "is_boosted": false,
       "is_trending": false
     },
@@ -503,7 +524,7 @@
       "source": "Anime News Network",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 540,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -511,7 +532,7 @@
       "source": "Anime News Network",
       "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 660,
+      "age_minutes": 690,
       "is_boosted": false,
       "is_trending": false
     },
@@ -519,7 +540,7 @@
       "source": "Anime News Network",
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "age_minutes": 720,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": false
     },
@@ -527,7 +548,7 @@
       "source": "Anime News Network",
       "title": "Ryōichi Ikegami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "age_minutes": 825,
+      "age_minutes": 855,
       "is_boosted": false,
       "is_trending": false
     },
@@ -535,7 +556,7 @@
       "source": "Anime News Network",
       "title": "Japan's Video Game Rankings, December 7-13",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "age_minutes": 885,
+      "age_minutes": 915,
       "is_boosted": false,
       "is_trending": false
     },
@@ -543,7 +564,7 @@
       "source": "Anime! Anime!",
       "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
       "link": "https://animeanime.jp/article/2026/12/22/105842.html",
-      "age_minutes": 978,
+      "age_minutes": 1008,
       "is_boosted": false,
       "is_trending": false
     },
@@ -551,7 +572,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
-      "age_minutes": 1198,
+      "age_minutes": 1228,
       "is_boosted": false,
       "is_trending": false
     },
@@ -559,7 +580,7 @@
       "source": "Anime! Anime!",
       "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
       "link": "https://animeanime.jp/article/2026/12/21/105841.html",
-      "age_minutes": 1200,
+      "age_minutes": 1230,
       "is_boosted": false,
       "is_trending": false
     },
@@ -567,7 +588,7 @@
       "source": "Anime News Network",
       "title": "Magical Buffs Anime Unveils 3 More Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
-      "age_minutes": 1206,
+      "age_minutes": 1236,
       "is_boosted": false,
       "is_trending": false
     },
@@ -575,20 +596,68 @@
       "source": "Anime News Network",
       "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-      "age_minutes": 1224,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Sudachi no Maoujou' Reveals Additional Cast",
-      "link": "https://myanimelist.net/news/75076478?_location=rss",
-      "age_minutes": 1350,
+      "age_minutes": 1254,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "22/12/2026",
+      "rows": [
+        [
+          "206949:12",
+          "Nia Liston: The Merciless Maiden",
+          "اليوم  •  الحلقة 12",
+          "15:25"
+        ],
+        [
+          "209502:12",
+          "The Cold Sato-san is Only Sweet to Me",
+          "اليوم  •  الحلقة 12",
+          "16:00"
+        ],
+        [
+          "198727:11",
+          "Chitose Is in the Ramune Bottle 2nd Cour",
+          "اليوم  •  الحلقة 11",
+          "17:00"
+        ],
+        [
+          "187316:12",
+          "Suikoden",
+          "اليوم  •  الحلقة 12",
+          "17:30"
+        ],
+        [
+          "207329:12",
+          "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "اليوم  •  الحلقة 12",
+          "18:00"
+        ]
+      ],
+      "items": [
+        "206949:12",
+        "209502:12",
+        "198727:11",
+        "187316:12",
+        "207329:12"
+      ],
+      "card_key": "cdc1924022d4878bf4306f6f",
+      "tweet": "وش بتتابع الليلة؟\nمواعيد البث بتوقيت الرياض ليوم 22/12/2026 وما يليه.\nقد يختلف وقت الترجمة وتوفّر الحلقات على المنصات.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-cdc1924022d4878bf4306f6f",
+      "type": "news",
+      "tweet_id": "2135291987699871949",
+      "style": "studio",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-22T08:30:56.599852+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-22T08:30:56.599852+00:00"
+    },
     {
       "type": "news",
       "tweet_id": "2135276911668682952",
@@ -2111,30 +2180,6 @@
       },
       "source": "Ryukk",
       "sort_ts": "2026-12-17T09:01:01Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2133487578158449100",
-      "url": "https://animeanime.jp/article/2026/12/17/105706.html",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-17T09:00:51Z",
-      "title": "SFファンタジー「星旅少年」TVアニメ化&27年放送！主人公303役は潘めぐみ　PV公開",
-      "source": "Anime! Anime!",
-      "style": "viral_hook",
-      "has_trailer_reply": false,
-      "tweet": "رسمياً | إعلان إنتاج أنمي الخيال العلمي Hoshitabi Shounen المقرر عرضه في 2027 من إنتاج استوديو Ajia-do مع الكشف عن العرض التشويقي وطاقم العمل! متحمسين له؟",
-      "image_hash": "4f878f8f47466747",
-      "metrics": {
-        "views": 2,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
-      },
-      "sort_ts": "2026-12-17T09:00:51Z"
     }
   ],
   "config": {
@@ -2173,7 +2218,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T08:01:00.890665+00:00",
+    "as_of": "2026-12-22T08:30:56.602365+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -2730,7 +2775,7 @@
           }
         },
         {
-          "at": "2026-12-22T08:01:00.890665+00:00",
+          "at": "2026-12-22T08:30:56.602365+00:00",
           "values": {
             "https://anilist.co/anime/207191": [
               1,
@@ -2799,14 +2844,14 @@
           }
         }
       ],
-      "baseline": "2026-12-22T01:30:55.845034+00:00",
+      "baseline": "2026-12-22T02:31:06.211538+00:00",
       "compared": 15,
       "rising": [
         {
-          "url": "https://anilist.co/anime/21",
-          "gain": 3,
+          "url": "https://anilist.co/anime/205896",
+          "gain": 7,
           "delta": 11,
-          "rank": 2
+          "rank": 7
         }
       ]
     },
@@ -2829,13 +2874,14 @@
       10,
       11,
       12,
-      13
+      13,
+      14
     ],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
       "calendar": {
-        "published": 1,
+        "published": 2,
         "day_count": 0,
         "day_mean": null,
         "saves": null,

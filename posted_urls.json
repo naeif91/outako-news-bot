@@ -1891,5 +1891,60 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-22T08:01:00Z"
     }
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "22/12/2026",
+    "rows": [
+      [
+        "206949:12",
+        "Nia Liston: The Merciless Maiden",
+        "اليوم  •  الحلقة 12",
+        "15:25"
+      ],
+      [
+        "209502:12",
+        "The Cold Sato-san is Only Sweet to Me",
+        "اليوم  •  الحلقة 12",
+        "16:00"
+      ],
+      [
+        "198727:11",
+        "Chitose Is in the Ramune Bottle 2nd Cour",
+        "اليوم  •  الحلقة 11",
+        "17:00"
+      ],
+      [
+        "187316:12",
+        "Suikoden",
+        "اليوم  •  الحلقة 12",
+        "17:30"
+      ],
+      [
+        "207329:12",
+        "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "اليوم  •  الحلقة 12",
+        "18:00"
+      ]
+    ],
+    "items": [
+      "206949:12",
+      "209502:12",
+      "198727:11",
+      "187316:12",
+      "207329:12"
+    ],
+    "card_key": "cdc1924022d4878bf4306f6f",
+    "tweet": "وش بتتابع الليلة؟\nمواعيد البث بتوقيت الرياض ليوم 22/12/2026 وما يليه.\nقد يختلف وقت الترجمة وتوفّر الحلقات على المنصات.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-cdc1924022d4878bf4306f6f",
+    "type": "news",
+    "tweet_id": "2135291987699871949",
+    "style": "studio",
+    "date": "2026-12-22",
+    "posted_at": "2026-12-22T08:30:56.599852+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
