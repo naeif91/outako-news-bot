@@ -1966,5 +1966,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-22T09:00:59Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2135307117309362187",
+    "url": "https://animeanime.jp/article/2026/12/22/105861.html",
+    "date": "2026-12-22",
+    "posted_at": "2026-12-22T09:31:03Z",
+    "title": "韓国発ロマンスファンタジー「よくある令嬢転生だと思ったのに」TVアニメ化！ お祝いイラストも公開",
+    "source": "Anime! Anime!",
+    "style": "viral_hook",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "إعلان رسمي عن تحويل مانهوا الرومانسي والفانتازيا الشهيرة I Thought It's a Common Isekai Tale إلى مسلسل أنمي قادم.\nالكشف عن الملصق الرسمي الأول للعمل المقرر عرضه عبر شبكة TV Asahi اليابانية.",
+    "image_hash": "31072b492a3e1341"
   }
 ]
