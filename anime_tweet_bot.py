@@ -38,6 +38,7 @@ from typing import Any
 
 import editorial
 import sa_trends
+import visibility
 import studio
 import feedparser
 import requests
@@ -837,6 +838,7 @@ def refresh_metrics_batch(
     access_token: str | None = None,
     *,
     missing_at: dict[str, str] | None = None,
+    audit: dict | None = None,
 ) -> tuple[bool, str | None]:
     """
     Fetch X public_metrics for recent News + AMV tweets (< 7 days old) in ONE batch call.
@@ -908,14 +910,20 @@ def refresh_metrics_batch(
         resp = requests.get(
             "https://api.x.com/2/tweets",
             headers={"Authorization": f"Bearer {access_token}"},
-            params={"ids": ids_param, "tweet.fields": "public_metrics,created_at"},
+            params={"ids": ids_param, "tweet.fields": "public_metrics,created_at,possibly_sensitive,withheld"},
             timeout=25,
         )
         if not resp.ok:
             print(f"X metrics batch returned HTTP {resp.status_code}: {resp.text[:200]}")
             return False, access_token
 
-        data_map = {str(t["id"]): t for t in (resp.json().get("data") or []) if t.get("id")}
+        payload = resp.json()
+        data_map = {str(t["id"]): t for t in (payload.get("data") or []) if t.get("id")}
+        if audit is not None:
+            try:
+                visibility.observe_posts(audit, requested, data_map, payload.get("errors"), now)
+            except (TypeError, ValueError, AttributeError):
+                print("Post visibility indicators unavailable.")
         now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         updated_any = False
         for tid, item in batch:
@@ -1162,6 +1170,11 @@ def export_portal_data(
         except Exception as exc:
             print(f"Saudi Trends skipped: {type(exc).__name__}")
             payload["editorial_v5"]["google_sa"] = {"status": "unavailable"}
+    try:
+        payload["editorial_v5"]["calendar_preview"] = visibility.calendar_preview(
+            news_posts, config.get("extra_exclude_keywords", []))
+    except (ValueError, TypeError, AttributeError):
+        payload["editorial_v5"]["calendar_preview"] = None
     PORTAL_DATA_FILE.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
@@ -1340,7 +1353,8 @@ def main() -> int:
         if not isinstance(missing_at, dict):
             missing_at = campaign_state["missing_metrics_at"] = {}
         metrics_updated, shared_access_token = refresh_metrics_batch(
-            history, clips, shared_access_token, missing_at=missing_at)
+            history, clips, shared_access_token, missing_at=missing_at,
+            audit=campaign_state.setdefault("visibility", {}))
         if metrics_updated:
             save_posted_history(history)
             save_posted_clips(clips)
