@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:01:02Z",
+  "updated_at": "2026-12-22T05:30:53Z",
   "today_utc": "2026-12-22",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-21T16:01:03.995382+00:00",
-      "queue_count": 19
+      "queue_count": 18
     },
     "amv": {
       "today": 0,
@@ -259,7 +259,7 @@
     "news_avg_eng": 2.08,
     "amv_avg_eng": 2.24
   },
-  "queue_count": 19,
+  "queue_count": 18,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -433,7 +433,7 @@
       "source": "Anime! Anime!",
       "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
       "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 46,
+      "age_minutes": 75,
       "is_boosted": false,
       "is_trending": false
     },
@@ -441,7 +441,7 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -449,7 +449,7 @@
       "source": "Anime News Network",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 361,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -457,7 +457,7 @@
       "source": "Anime News Network",
       "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 481,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -465,7 +465,7 @@
       "source": "Anime News Network",
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "age_minutes": 541,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -473,7 +473,7 @@
       "source": "Anime News Network",
       "title": "Ryōichi Ikegami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "age_minutes": 646,
+      "age_minutes": 675,
       "is_boosted": false,
       "is_trending": false
     },
@@ -481,7 +481,7 @@
       "source": "Anime News Network",
       "title": "Japan's Video Game Rankings, December 7-13",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "age_minutes": 706,
+      "age_minutes": 735,
       "is_boosted": false,
       "is_trending": false
     },
@@ -489,7 +489,7 @@
       "source": "Anime News Network",
       "title": "Japanese Animation TV Ranking, December 7-13",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
-      "age_minutes": 766,
+      "age_minutes": 795,
       "is_boosted": false,
       "is_trending": false
     },
@@ -497,7 +497,7 @@
       "source": "Anime News Network",
       "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
-      "age_minutes": 782,
+      "age_minutes": 811,
       "is_boosted": false,
       "is_trending": false
     },
@@ -505,7 +505,7 @@
       "source": "Anime! Anime!",
       "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
       "link": "https://animeanime.jp/article/2026/12/22/105842.html",
-      "age_minutes": 798,
+      "age_minutes": 828,
       "is_boosted": false,
       "is_trending": false
     },
@@ -513,7 +513,7 @@
       "source": "MyAnimeList",
       "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
       "link": "https://myanimelist.net/news/75076797?_location=rss",
-      "age_minutes": 973,
+      "age_minutes": 1002,
       "is_boosted": false,
       "is_trending": false
     },
@@ -521,7 +521,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
-      "age_minutes": 1018,
+      "age_minutes": 1048,
       "is_boosted": false,
       "is_trending": false
     },
@@ -529,7 +529,7 @@
       "source": "Anime! Anime!",
       "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
       "link": "https://animeanime.jp/article/2026/12/21/105841.html",
-      "age_minutes": 1020,
+      "age_minutes": 1050,
       "is_boosted": false,
       "is_trending": false
     },
@@ -537,7 +537,7 @@
       "source": "Anime News Network",
       "title": "Magical Buffs Anime Unveils 3 More Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
-      "age_minutes": 1026,
+      "age_minutes": 1056,
       "is_boosted": false,
       "is_trending": false
     },
@@ -545,7 +545,7 @@
       "source": "Anime News Network",
       "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-      "age_minutes": 1044,
+      "age_minutes": 1074,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2134,7 +2134,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T05:01:02.916646+00:00",
+    "as_of": "2026-12-22T05:30:53.010901+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -2691,7 +2691,7 @@
           }
         },
         {
-          "at": "2026-12-22T05:01:02.916646+00:00",
+          "at": "2026-12-22T05:30:53.010901+00:00",
           "values": {
             "https://anilist.co/anime/207191": [
               1,
