@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:00:59Z",
+  "updated_at": "2026-12-22T10:30:49Z",
   "today_utc": "2026-12-22",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-22T09:31:03Z",
-      "queue_count": 16
+      "queue_count": 18
     },
     "amv": {
       "today": 2,
@@ -95,13 +95,23 @@
         "posted": "2026-12-21T09:02:20+00:00",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-22T04:01:02Z",
+          "updated_at": "2026-12-22T10:30:49Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 2,
+          "updated_at": "2026-12-22T10:30:49Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 2
       },
       "2134952307116667324": {
         "group": "news",
@@ -247,8 +257,8 @@
       "reposts": 0,
       "rate_count": 13,
       "rate": 0.0,
-      "day_count": 2,
-      "day_mean": 1.0,
+      "day_count": 3,
+      "day_mean": 1.33,
       "followers": 0
     },
     "groups": {
@@ -314,8 +324,8 @@
         "reposts": 0,
         "rate_count": 6,
         "rate": 0.0,
-        "day_count": 1,
-        "day_mean": 1.0
+        "day_count": 2,
+        "day_mean": 1.5
       }
     },
     "missing_metrics_at": {
@@ -356,7 +366,7 @@
     "news_avg_eng": 2.08,
     "amv_avg_eng": 2.22
   },
-  "queue_count": 16,
+  "queue_count": 18,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -438,7 +448,7 @@
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 615286,
+      "popularity": 615563,
       "trending": 67,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
@@ -527,10 +537,26 @@
   ],
   "queue_preview": [
     {
+      "source": "MyAnimeList",
+      "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
+      "link": "https://myanimelist.net/news/75080522?_location=rss",
+      "age_minutes": 1,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
+      "age_minutes": 36,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "Anime! Anime!",
       "title": "「下がスケベ過ぎる」「雄の子」 【推しの子】と「ゴールデンカムイ」の温度差よ…!! プライムビデオ公式の“クリスマス、誰と過ごしますか？”投稿が話題",
       "link": "https://animeanime.jp/article/2026/12/22/105862.html",
-      "age_minutes": 45,
+      "age_minutes": 75,
       "is_boosted": false,
       "is_trending": false
     },
@@ -538,7 +564,7 @@
       "source": "Anime! Anime!",
       "title": "「これでやっと一人前の声優に！」デビュー41年目の声優・山寺宏一、「サザエさん」に初出演！「意外！」「家族全員やるのかと思った（笑）」 松江・出雲を巡る新春1時間スペシャルが1月3日放送",
       "link": "https://animeanime.jp/article/2026/12/22/105859.html",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -546,7 +572,7 @@
       "source": "Anime! Anime!",
       "title": "AnimeJapan「アニメ化してほしいマンガランキング 2027」本投票がスタート！ ノミネートは全48作品",
       "link": "https://animeanime.jp/article/2026/12/22/105857.html",
-      "age_minutes": 120,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -554,7 +580,7 @@
       "source": "Anime! Anime!",
       "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
       "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 180,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -562,7 +588,7 @@
       "source": "Anime! Anime!",
       "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
       "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 346,
+      "age_minutes": 375,
       "is_boosted": false,
       "is_trending": false
     },
@@ -570,7 +596,7 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 390,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -578,7 +604,7 @@
       "source": "Anime News Network",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 660,
+      "age_minutes": 690,
       "is_boosted": false,
       "is_trending": false
     },
@@ -586,7 +612,7 @@
       "source": "Anime News Network",
       "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 780,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     },
@@ -594,7 +620,7 @@
       "source": "Anime News Network",
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "age_minutes": 840,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -602,7 +628,7 @@
       "source": "Anime News Network",
       "title": "Ryōichi Ikegami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "age_minutes": 945,
+      "age_minutes": 975,
       "is_boosted": false,
       "is_trending": false
     },
@@ -610,7 +636,7 @@
       "source": "Anime News Network",
       "title": "Japan's Video Game Rankings, December 7-13",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "age_minutes": 1005,
+      "age_minutes": 1035,
       "is_boosted": false,
       "is_trending": false
     },
@@ -618,7 +644,7 @@
       "source": "Anime! Anime!",
       "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
       "link": "https://animeanime.jp/article/2026/12/22/105842.html",
-      "age_minutes": 1098,
+      "age_minutes": 1128,
       "is_boosted": false,
       "is_trending": false
     },
@@ -626,23 +652,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
-      "age_minutes": 1318,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
-      "link": "https://animeanime.jp/article/2026/12/21/105841.html",
-      "age_minutes": 1320,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Magical Buffs Anime Unveils 3 More Cast Members",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
-      "age_minutes": 1326,
+      "age_minutes": 1348,
       "is_boosted": false,
       "is_trending": false
     }
@@ -966,7 +976,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T04:01:02Z"
+        "updated_at": "2026-12-22T10:30:49Z"
       },
       "source": "TricxxyEdits",
       "sort_ts": "2026-12-21T09:02:20Z"
@@ -2285,7 +2295,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T10:00:59.412472+00:00",
+    "as_of": "2026-12-22T10:30:49.669764+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -2842,7 +2852,7 @@
           }
         },
         {
-          "at": "2026-12-22T10:00:59.412472+00:00",
+          "at": "2026-12-22T10:30:49.669764+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -2991,11 +3001,11 @@
       },
       "amv": {
         "published": 6,
-        "day_count": 1,
-        "day_mean": 1.0,
+        "day_count": 2,
+        "day_mean": 1.5,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 1,
+        "rate_count": 2,
         "rate": 0.0
       },
       "saudi": {
