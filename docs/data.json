@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:30:56Z",
+  "updated_at": "2026-12-22T09:00:59Z",
   "today_utc": "2026-12-22",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-22T08:30:56.599852+00:00",
-      "queue_count": 16
+      "queue_count": 17
     },
     "amv": {
       "today": 1,
@@ -34,14 +34,24 @@
         "posted": "2026-12-21T07:30:58+00:00",
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-22T02:31:06Z",
+          "updated_at": "2026-12-22T09:00:59Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
         },
-        "style": "clean_breaking"
+        "style": "clean_breaking",
+        "first_window": {
+          "views": 1,
+          "updated_at": "2026-12-22T09:00:59Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 1
       },
       "2134907091663900848": {
         "group": "amv",
@@ -177,7 +187,16 @@
       "2135291987699871949": {
         "group": "calendar",
         "posted": "2026-12-22T08:30:56.599852+00:00",
-        "style": "studio"
+        "style": "studio",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-22T09:00:59Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -193,28 +212,28 @@
     "frozen": false,
     "total": {
       "published": 11,
-      "measured": 10,
+      "measured": 11,
       "views": 12,
-      "mean": 1.2,
+      "mean": 1.09,
       "best": 4,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 10,
+      "rate_count": 11,
       "rate": 0.0,
-      "day_count": 1,
+      "day_count": 2,
       "day_mean": 1.0,
       "followers": 0
     },
     "groups": {
       "calendar": {
         "published": 2,
-        "measured": 1,
+        "measured": 2,
         "views": 0,
         "mean": 0.0,
         "best": 0,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 1,
+        "rate_count": 2,
         "rate": null,
         "day_count": 0,
         "day_mean": null
@@ -255,8 +274,8 @@
         "reposts": 0,
         "rate_count": 3,
         "rate": 0.0,
-        "day_count": 0,
-        "day_mean": null
+        "day_count": 1,
+        "day_mean": 1.0
       },
       "amv": {
         "published": 5,
@@ -291,9 +310,9 @@
     },
     "clean_breaking": {
       "published": 2,
-      "measured": 0,
-      "mean_views": null,
-      "rate": null
+      "measured": 1,
+      "mean_views": 1.0,
+      "rate": 0.0
     }
   },
   "analytics": {
@@ -310,7 +329,7 @@
     "news_avg_eng": 2.08,
     "amv_avg_eng": 2.22
   },
-  "queue_count": 16,
+  "queue_count": 17,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -482,9 +501,17 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "韓国発ロマンスファンタジー「よくある令嬢転生だと思ったのに」TVアニメ化！ お祝いイラストも公開",
+      "link": "https://animeanime.jp/article/2026/12/22/105861.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "「これでやっと一人前の声優に！」デビュー41年目の声優・山寺宏一、「サザエさん」に初出演！「意外！」「家族全員やるのかと思った（笑）」 松江・出雲を巡る新春1時間スペシャルが1月3日放送",
       "link": "https://animeanime.jp/article/2026/12/22/105859.html",
-      "age_minutes": 0,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -492,7 +519,7 @@
       "source": "Anime! Anime!",
       "title": "AnimeJapan「アニメ化してほしいマンガランキング 2027」本投票がスタート！ ノミネートは全48作品",
       "link": "https://animeanime.jp/article/2026/12/22/105857.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -500,7 +527,7 @@
       "source": "Anime! Anime!",
       "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
       "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -508,7 +535,7 @@
       "source": "Anime! Anime!",
       "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
       "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 255,
+      "age_minutes": 286,
       "is_boosted": false,
       "is_trending": false
     },
@@ -516,7 +543,7 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 300,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -524,7 +551,7 @@
       "source": "Anime News Network",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 570,
+      "age_minutes": 600,
       "is_boosted": false,
       "is_trending": false
     },
@@ -532,7 +559,7 @@
       "source": "Anime News Network",
       "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 690,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": false
     },
@@ -540,7 +567,7 @@
       "source": "Anime News Network",
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "age_minutes": 750,
+      "age_minutes": 780,
       "is_boosted": false,
       "is_trending": false
     },
@@ -548,7 +575,7 @@
       "source": "Anime News Network",
       "title": "Ryōichi Ikegami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "age_minutes": 855,
+      "age_minutes": 885,
       "is_boosted": false,
       "is_trending": false
     },
@@ -556,7 +583,7 @@
       "source": "Anime News Network",
       "title": "Japan's Video Game Rankings, December 7-13",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "age_minutes": 915,
+      "age_minutes": 945,
       "is_boosted": false,
       "is_trending": false
     },
@@ -564,7 +591,7 @@
       "source": "Anime! Anime!",
       "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
       "link": "https://animeanime.jp/article/2026/12/22/105842.html",
-      "age_minutes": 1008,
+      "age_minutes": 1038,
       "is_boosted": false,
       "is_trending": false
     },
@@ -572,7 +599,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
-      "age_minutes": 1228,
+      "age_minutes": 1258,
       "is_boosted": false,
       "is_trending": false
     },
@@ -580,7 +607,7 @@
       "source": "Anime! Anime!",
       "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
       "link": "https://animeanime.jp/article/2026/12/21/105841.html",
-      "age_minutes": 1230,
+      "age_minutes": 1260,
       "is_boosted": false,
       "is_trending": false
     },
@@ -588,15 +615,7 @@
       "source": "Anime News Network",
       "title": "Magical Buffs Anime Unveils 3 More Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
-      "age_minutes": 1236,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-      "age_minutes": 1254,
+      "age_minutes": 1266,
       "is_boosted": false,
       "is_trending": false
     }
@@ -656,6 +675,16 @@
       "posted_at": "2026-12-22T08:30:56.599852+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-22T09:00:59Z"
+      },
       "sort_ts": "2026-12-22T08:30:56.599852+00:00"
     },
     {
@@ -951,7 +980,17 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T02:31:06Z"
+        "updated_at": "2026-12-22T09:00:59Z"
+      },
+      "day_one": {
+        "views": 1,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-22T09:00:59Z"
       },
       "sort_ts": "2026-12-21T07:30:58Z"
     },
@@ -1002,7 +1041,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T02:31:06Z"
+        "updated_at": "2026-12-22T09:00:59Z"
       },
       "source": "Feyzer",
       "sort_ts": "2026-12-20T19:00:54Z"
@@ -1303,7 +1342,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T02:31:06Z"
+        "updated_at": "2026-12-22T09:00:59Z"
       },
       "sort_ts": "2026-12-20T06:00:58Z"
     },
@@ -1577,7 +1616,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T02:31:06Z"
+        "updated_at": "2026-12-22T09:00:59Z"
       },
       "sort_ts": "2026-12-19T18:00:59Z"
     },
@@ -1799,7 +1838,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T02:31:06Z"
+        "updated_at": "2026-12-22T09:00:59Z"
       },
       "sort_ts": "2026-12-19T11:30:53Z"
     },
@@ -2218,79 +2257,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T08:30:56.602365+00:00",
+    "as_of": "2026-12-22T09:00:59.295453+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-22T00:31:50.933169+00:00",
-          "values": {
-            "https://anilist.co/anime/207191": [
-              1,
-              352
-            ],
-            "https://anilist.co/anime/195516": [
-              2,
-              211
-            ],
-            "https://anilist.co/anime/209219": [
-              3,
-              210
-            ],
-            "https://anilist.co/anime/195604": [
-              4,
-              187
-            ],
-            "https://anilist.co/anime/21": [
-              5,
-              177
-            ],
-            "https://anilist.co/anime/191656": [
-              6,
-              142
-            ],
-            "https://anilist.co/anime/212888": [
-              7,
-              139
-            ],
-            "https://anilist.co/anime/204011": [
-              8,
-              123
-            ],
-            "https://anilist.co/anime/189123": [
-              9,
-              117
-            ],
-            "https://anilist.co/anime/186541": [
-              10,
-              112
-            ],
-            "https://anilist.co/anime/205896": [
-              11,
-              111
-            ],
-            "https://anilist.co/anime/213457": [
-              12,
-              107
-            ],
-            "https://anilist.co/anime/97940": [
-              13,
-              99
-            ],
-            "https://anilist.co/anime/221347": [
-              14,
-              87
-            ],
-            "https://anilist.co/anime/206814": [
-              15,
-              86
-            ],
-            "https://anilist.co/anime/205909": [
-              16,
-              85
-            ]
-          }
-        },
         {
           "at": "2026-12-22T01:30:55.845034+00:00",
           "values": {
@@ -2842,6 +2812,75 @@
               51
             ]
           }
+        },
+        {
+          "at": "2026-12-22T09:00:59.295453+00:00",
+          "values": {
+            "https://anilist.co/anime/207191": [
+              1,
+              159
+            ],
+            "https://anilist.co/anime/21": [
+              2,
+              156
+            ],
+            "https://anilist.co/anime/209219": [
+              3,
+              136
+            ],
+            "https://anilist.co/anime/195604": [
+              4,
+              126
+            ],
+            "https://anilist.co/anime/195516": [
+              5,
+              123
+            ],
+            "https://anilist.co/anime/212888": [
+              6,
+              89
+            ],
+            "https://anilist.co/anime/205896": [
+              7,
+              87
+            ],
+            "https://anilist.co/anime/191656": [
+              8,
+              82
+            ],
+            "https://anilist.co/anime/186541": [
+              9,
+              72
+            ],
+            "https://anilist.co/anime/189123": [
+              10,
+              72
+            ],
+            "https://anilist.co/anime/202250": [
+              11,
+              72
+            ],
+            "https://anilist.co/anime/97940": [
+              12,
+              58
+            ],
+            "https://anilist.co/anime/213457": [
+              13,
+              56
+            ],
+            "https://anilist.co/anime/204011": [
+              14,
+              54
+            ],
+            "https://anilist.co/anime/191788": [
+              15,
+              52
+            ],
+            "https://anilist.co/anime/205909": [
+              16,
+              51
+            ]
+          }
         }
       ],
       "baseline": "2026-12-22T02:31:06.211538+00:00",
@@ -2909,12 +2948,12 @@
       },
       "news": {
         "published": 3,
-        "day_count": 0,
-        "day_mean": null,
-        "saves": null,
-        "reposts": null,
-        "rate_count": 0,
-        "rate": null
+        "day_count": 1,
+        "day_mean": 1.0,
+        "saves": 0,
+        "reposts": 0,
+        "rate_count": 1,
+        "rate": 0.0
       },
       "amv": {
         "published": 5,
@@ -2954,22 +2993,22 @@
       },
       "clean_breaking": {
         "published": 2,
-        "day_count": 0,
-        "day_mean": null,
-        "saves": null,
-        "reposts": null,
-        "rate_count": 0,
-        "rate": null
+        "day_count": 1,
+        "day_mean": 1.0,
+        "saves": 0,
+        "reposts": 0,
+        "rate_count": 1,
+        "rate": 0.0
       }
     },
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-22T07:31:02.296513+00:00",
+      "attempt_at": "2026-12-22T09:00:59.296592+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-22T07:31:02.296513+00:00",
+      "success_at": "2026-12-22T09:00:59.296592+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     }
