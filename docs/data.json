@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:01:24Z",
+  "updated_at": "2026-12-22T20:30:48Z",
   "today_utc": "2026-12-22",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-22T16:01:01.917442+00:00",
-      "queue_count": 18
+      "queue_count": 19
     },
     "amv": {
       "today": 4,
@@ -828,7 +828,7 @@
     "news_avg_eng": 2.0,
     "amv_avg_eng": 2.04
   },
-  "queue_count": 18,
+  "queue_count": 19,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1002,7 +1002,7 @@
       "source": "Anime News Network",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
-      "age_minutes": 176,
+      "age_minutes": 206,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1010,7 +1010,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 203,
+      "age_minutes": 232,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1018,15 +1018,23 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 244,
+      "age_minutes": 273,
       "is_boosted": false,
       "is_trending": true
     },
     {
       "source": "Anime News Network",
+      "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
+      "age_minutes": 30,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
       "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "age_minutes": 31,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1034,7 +1042,7 @@
       "source": "Anime News Network",
       "title": "Aikatsu Stars 10th Anniversary Film Casts Anna Nagase",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
-      "age_minutes": 61,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1042,7 +1050,7 @@
       "source": "Anime News Network",
       "title": "Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
-      "age_minutes": 121,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1050,7 +1058,7 @@
       "source": "MyAnimeList",
       "title": "Webtoon 'My Bias is Obsessed with Me' Gets TV Anime in Spring 2027",
       "link": "https://myanimelist.net/news/75081559?_location=rss",
-      "age_minutes": 194,
+      "age_minutes": 224,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1058,7 +1066,7 @@
       "source": "Anime News Network",
       "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
-      "age_minutes": 286,
+      "age_minutes": 315,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1066,7 +1074,7 @@
       "source": "MyAnimeList",
       "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
       "link": "https://myanimelist.net/news/75080522?_location=rss",
-      "age_minutes": 572,
+      "age_minutes": 601,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1074,7 +1082,7 @@
       "source": "Anime News Network",
       "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
-      "age_minutes": 607,
+      "age_minutes": 636,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1082,7 +1090,7 @@
       "source": "Anime! Anime!",
       "title": "「下がスケベ過ぎる」「雄の子」 【推しの子】と「ゴールデンカムイ」の温度差よ…!! プライムビデオ公式の“クリスマス、誰と過ごしますか？”投稿が話題",
       "link": "https://animeanime.jp/article/2026/12/22/105862.html",
-      "age_minutes": 646,
+      "age_minutes": 675,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1090,7 +1098,7 @@
       "source": "Anime! Anime!",
       "title": "「これでやっと一人前の声優に！」デビュー41年目の声優・山寺宏一、「サザエさん」に初出演！「意外！」「家族全員やるのかと思った（笑）」 松江・出雲を巡る新春1時間スペシャルが1月3日放送",
       "link": "https://animeanime.jp/article/2026/12/22/105859.html",
-      "age_minutes": 691,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1098,7 +1106,7 @@
       "source": "Anime! Anime!",
       "title": "AnimeJapan「アニメ化してほしいマンガランキング 2027」本投票がスタート！ ノミネートは全48作品",
       "link": "https://animeanime.jp/article/2026/12/22/105857.html",
-      "age_minutes": 721,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1106,15 +1114,7 @@
       "source": "Anime! Anime!",
       "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
       "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 781,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
-      "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 946,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2797,7 +2797,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T20:01:24.044407+00:00",
+    "as_of": "2026-12-22T20:30:48.529549+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3354,7 +3354,7 @@
           }
         },
         {
-          "at": "2026-12-22T20:01:24.044407+00:00",
+          "at": "2026-12-22T20:30:48.529549+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -3423,19 +3423,25 @@
           }
         }
       ],
-      "baseline": "2026-12-22T13:30:55.536728+00:00",
-      "compared": 10,
+      "baseline": "2026-12-22T14:58:49.609005+00:00",
+      "compared": 12,
       "rising": [
         {
-          "url": "https://anilist.co/anime/207329",
-          "gain": 12,
-          "delta": 523,
-          "rank": 1
+          "url": "https://anilist.co/anime/209502",
+          "gain": 7,
+          "delta": 110,
+          "rank": 5
+        },
+        {
+          "url": "https://anilist.co/anime/213457",
+          "gain": 1,
+          "delta": 36,
+          "rank": 12
         },
         {
           "url": "https://anilist.co/anime/189123",
           "gain": 1,
-          "delta": 25,
+          "delta": 24,
           "rank": 13
         }
       ]
