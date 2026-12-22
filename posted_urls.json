@@ -1858,5 +1858,27 @@
     "tweet": "",
     "image_hash": "4636642dc3624ac6",
     "type": "news"
+  },
+  {
+    "url": "https://animeanime.jp/article/2026/12/21/105836.html",
+    "date": "",
+    "title": "「劇場版 薬屋のひとりごと」原作・日向夏の描き下ろし小説も！ 第2弾入プレは3種類の小冊子",
+    "source": "Anime! Anime!",
+    "tweet": "",
+    "image_hash": "3382e484a4a48888"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2135276911668682952",
+    "url": "https://myanimelist.net/news/75076797?_location=rss",
+    "date": "2026-12-22",
+    "posted_at": "2026-12-22T07:31:02Z",
+    "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "الكشف عن العرض الرئيسي والملصق الجديد والجزء الثاني لأنمي Magic Knight Rayearth\nالمقرر انطلاق النصف الثاني في 6 يناير 2027 مع تفاصيل طاقم المؤدين وأغاني الشارة",
+    "image_hash": "8b296d2d195213ad"
   }
 ]

@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T07:03:18Z",
+  "updated_at": "2026-12-22T07:31:02Z",
   "today_utc": "2026-12-22",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-21T16:01:03.995382+00:00",
-      "queue_count": 17
+      "last_post_at": "2026-12-22T07:31:02Z",
+      "queue_count": 2
     },
     "amv": {
       "today": 1,
@@ -149,6 +149,11 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2135276911668682952": {
+        "group": "news",
+        "posted": "2026-12-22T07:31:02+00:00",
+        "style": "viral_hook"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -163,7 +168,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 9,
+      "published": 10,
       "measured": 9,
       "views": 11,
       "mean": 1.22,
@@ -217,7 +222,7 @@
         "day_mean": null
       },
       "news": {
-        "published": 2,
+        "published": 3,
         "measured": 2,
         "views": 2,
         "mean": 1.0,
@@ -255,7 +260,7 @@
   },
   "experiment": {
     "viral_hook": {
-      "published": 0,
+      "published": 1,
       "measured": 0,
       "mean_views": null,
       "rate": null
@@ -281,7 +286,7 @@
     "news_avg_eng": 2.08,
     "amv_avg_eng": 2.24
   },
-  "queue_count": 17,
+  "queue_count": 2,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -453,17 +458,9 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
-      "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 3,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
-      "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 168,
+      "title": "「劇場版 薬屋のひとりごと」原作・日向夏の描き下ろし小説も！ 第2弾入プレは3種類の小冊子",
+      "link": "https://animeanime.jp/article/2026/12/21/105836.html",
+      "age_minutes": 1335,
       "is_boosted": false,
       "is_trending": false
     },
@@ -471,108 +468,27 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 213,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 483,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 603,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "age_minutes": 663,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Ryōichi Ikegami Launches New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "age_minutes": 768,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Japan's Video Game Rankings, December 7-13",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "age_minutes": 828,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
-      "link": "https://animeanime.jp/article/2026/12/22/105842.html",
-      "age_minutes": 920,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
-      "link": "https://myanimelist.net/news/75076797?_location=rss",
-      "age_minutes": 1095,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
-      "age_minutes": 1141,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
-      "link": "https://animeanime.jp/article/2026/12/21/105841.html",
-      "age_minutes": 1143,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Magical Buffs Anime Unveils 3 More Cast Members",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
-      "age_minutes": 1148,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
-      "age_minutes": 1167,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Sudachi no Maoujou' Reveals Additional Cast",
-      "link": "https://myanimelist.net/news/75076478?_location=rss",
-      "age_minutes": 1292,
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2135276911668682952",
+      "url": "https://myanimelist.net/news/75076797?_location=rss",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-22T07:31:02Z",
+      "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
+      "source": "MyAnimeList",
+      "style": "viral_hook",
+      "experiment": "viewer-context-v3",
+      "has_trailer_reply": false,
+      "tweet": "الكشف عن العرض الرئيسي والملصق الجديد والجزء الثاني لأنمي Magic Knight Rayearth\nالمقرر انطلاق النصف الثاني في 6 يناير 2027 مع تفاصيل طاقم المؤدين وأغاني الشارة",
+      "image_hash": "8b296d2d195213ad",
+      "sort_ts": "2026-12-22T07:31:02Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2135269757448233261",
@@ -2094,32 +2010,6 @@
         "updated_at": "2026-12-22T07:00:54Z"
       },
       "sort_ts": "2026-12-17T09:00:51Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133457600721166557",
-      "youtube_id": "Hfow9eNH8jE",
-      "title": "Jujutsu Kaisen",
-      "video_title": "Satoru Gojo Manga Animation | Twixtor Clips | Jujutsu Kaisen",
-      "channel": "Musstq Twixtor",
-      "duration": 68.0,
-      "upload_date": "20261130",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-17T07:01:44Z",
-      "caption_style": "najdi_reaction",
-      "tweet": "هالقتال ما ينمل منه\n\nالمونتاج من قناة: Musstq Twixtor",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:03:18Z"
-      },
-      "source": "Musstq Twixtor",
-      "sort_ts": "2026-12-17T07:01:44Z"
     }
   ],
   "config": {
@@ -2158,79 +2048,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T07:03:18.949794+00:00",
+    "as_of": "2026-12-22T07:31:02.295725+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-21T23:30:51.548134+00:00",
-          "values": {
-            "https://anilist.co/anime/207191": [
-              1,
-              402
-            ],
-            "https://anilist.co/anime/209219": [
-              2,
-              249
-            ],
-            "https://anilist.co/anime/195516": [
-              3,
-              231
-            ],
-            "https://anilist.co/anime/195604": [
-              4,
-              219
-            ],
-            "https://anilist.co/anime/21": [
-              5,
-              177
-            ],
-            "https://anilist.co/anime/212888": [
-              6,
-              151
-            ],
-            "https://anilist.co/anime/191656": [
-              7,
-              147
-            ],
-            "https://anilist.co/anime/204011": [
-              8,
-              145
-            ],
-            "https://anilist.co/anime/189123": [
-              9,
-              131
-            ],
-            "https://anilist.co/anime/213457": [
-              10,
-              122
-            ],
-            "https://anilist.co/anime/186541": [
-              11,
-              119
-            ],
-            "https://anilist.co/anime/221347": [
-              12,
-              106
-            ],
-            "https://anilist.co/anime/191788": [
-              13,
-              100
-            ],
-            "https://anilist.co/anime/202250": [
-              14,
-              98
-            ],
-            "https://anilist.co/anime/205909": [
-              15,
-              97
-            ],
-            "https://anilist.co/anime/97940": [
-              16,
-              95
-            ]
-          }
-        },
         {
           "at": "2026-12-22T00:31:50.933169+00:00",
           "values": {
@@ -2715,7 +2536,7 @@
           }
         },
         {
-          "at": "2026-12-22T07:03:18.949794+00:00",
+          "at": "2026-12-22T07:31:02.295725+00:00",
           "values": {
             "https://anilist.co/anime/207191": [
               1,
@@ -2795,20 +2616,7 @@
     "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
       0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
+      1
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -2841,7 +2649,7 @@
         "rate": null
       },
       "news": {
-        "published": 2,
+        "published": 3,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
@@ -2877,7 +2685,7 @@
         "rate": null
       },
       "viral_hook": {
-        "published": 0,
+        "published": 1,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
@@ -2898,11 +2706,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-22T06:30:57.004803+00:00",
+      "attempt_at": "2026-12-22T07:31:02.296513+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-22T06:30:57.004803+00:00",
+      "success_at": "2026-12-22T07:31:02.296513+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     }
