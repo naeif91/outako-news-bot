@@ -9,6 +9,7 @@ from pathlib import Path
 from textwrap import wrap
 
 import editorial
+import visibility
 import requests
 from PIL import Image, ImageDraw, ImageFont, features
 
@@ -289,7 +290,7 @@ def followers(state, token, now):
     try:
         r = requests.get(
             "https://api.x.com/2/users/me",
-            params={"user.fields": "public_metrics"},
+            params={"user.fields": "public_metrics,protected,withheld"},
             headers={"Authorization": "Bearer " + token},
             timeout=10,
         )
@@ -302,6 +303,9 @@ def followers(state, token, now):
         state["audience"] = dict(sorted(state["audience"].items())[-90:])
         state["audience_status"] = "ok"
         state["audience_at"] = now.isoformat()
+        state.setdefault("visibility", {})["account"] = {
+            "checked_at": now.isoformat(), **visibility.indicators(user, "protected"),
+        }
     except (requests.RequestException, KeyError, ValueError, TypeError, AttributeError) as exc:
         state["audience_status"] = "unavailable"
         print("Follower lookup unavailable:", type(exc).__name__)
