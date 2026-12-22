@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:01:03Z",
+  "updated_at": "2026-12-22T12:31:02Z",
   "today_utc": "2026-12-22",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-22T09:31:03Z",
-      "queue_count": 15
+      "queue_count": 14
     },
     "amv": {
       "today": 3,
@@ -141,14 +141,24 @@
         "group": "amv",
         "posted": "2026-12-21T11:01:33+00:00",
         "metrics": {
-          "views": 2,
-          "updated_at": "2026-12-22T06:30:56Z",
+          "views": 3,
+          "updated_at": "2026-12-22T12:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 3,
+          "updated_at": "2026-12-22T12:31:01Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 3
       },
       "2134998403738222675": {
         "group": "amv",
@@ -273,15 +283,15 @@
     "total": {
       "published": 14,
       "measured": 14,
-      "views": 13,
-      "mean": 0.93,
+      "views": 14,
+      "mean": 1.0,
       "best": 4,
       "saves": 0,
       "reposts": 0,
       "rate_count": 14,
       "rate": 0.0,
-      "day_count": 4,
-      "day_mean": 1.25,
+      "day_count": 5,
+      "day_mean": 1.6,
       "followers": 0
     },
     "groups": {
@@ -340,25 +350,25 @@
       "amv": {
         "published": 7,
         "measured": 7,
-        "views": 9,
-        "mean": 1.29,
+        "views": 10,
+        "mean": 1.43,
         "best": 4,
         "saves": 0,
         "reposts": 0,
         "rate_count": 7,
         "rate": 0.0,
-        "day_count": 2,
-        "day_mean": 1.5
+        "day_count": 3,
+        "day_mean": 2.0
       }
     },
     "missing_metrics_at": {
-      "2134929606721393069": "2026-12-22T06:30:56Z",
-      "2133289640635269592": "2026-12-22T06:30:56Z",
-      "2133293000222470526": "2026-12-22T06:30:56Z",
-      "2133548866410594540": "2026-12-22T06:30:56Z",
-      "2133638839394594891": "2026-12-22T06:30:56Z",
-      "2133669249705005477": "2026-12-22T06:30:56Z",
-      "2133880382781043146": "2026-12-22T06:30:56Z"
+      "2134929606721393069": "2026-12-22T12:31:01Z",
+      "2133289640635269592": "2026-12-22T12:31:01Z",
+      "2133293000222470526": "2026-12-22T12:31:01Z",
+      "2133548866410594540": "2026-12-22T12:31:01Z",
+      "2133638839394594891": "2026-12-22T12:31:01Z",
+      "2133669249705005477": "2026-12-22T12:31:01Z",
+      "2133880382781043146": "2026-12-22T12:31:01Z"
     }
   },
   "experiment": {
@@ -378,18 +388,18 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 55,
-    "total_views": 184,
+    "total_views": 185,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 2.17,
+    "avg_engagement_rate": 2.16,
     "news_avg_views": 2,
-    "amv_avg_views": 4,
+    "amv_avg_views": 5,
     "news_avg_eng": 2.04,
-    "amv_avg_eng": 2.22
+    "amv_avg_eng": 2.21
   },
-  "queue_count": 15,
+  "queue_count": 14,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -563,7 +573,7 @@
       "source": "MyAnimeList",
       "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
       "link": "https://myanimelist.net/news/75080522?_location=rss",
-      "age_minutes": 91,
+      "age_minutes": 121,
       "is_boosted": false,
       "is_trending": false
     },
@@ -571,7 +581,7 @@
       "source": "Anime News Network",
       "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
-      "age_minutes": 126,
+      "age_minutes": 156,
       "is_boosted": false,
       "is_trending": false
     },
@@ -579,7 +589,7 @@
       "source": "Anime! Anime!",
       "title": "「下がスケベ過ぎる」「雄の子」 【推しの子】と「ゴールデンカムイ」の温度差よ…!! プライムビデオ公式の“クリスマス、誰と過ごしますか？”投稿が話題",
       "link": "https://animeanime.jp/article/2026/12/22/105862.html",
-      "age_minutes": 165,
+      "age_minutes": 195,
       "is_boosted": false,
       "is_trending": false
     },
@@ -587,7 +597,7 @@
       "source": "Anime! Anime!",
       "title": "「これでやっと一人前の声優に！」デビュー41年目の声優・山寺宏一、「サザエさん」に初出演！「意外！」「家族全員やるのかと思った（笑）」 松江・出雲を巡る新春1時間スペシャルが1月3日放送",
       "link": "https://animeanime.jp/article/2026/12/22/105859.html",
-      "age_minutes": 210,
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     },
@@ -595,7 +605,7 @@
       "source": "Anime! Anime!",
       "title": "AnimeJapan「アニメ化してほしいマンガランキング 2027」本投票がスタート！ ノミネートは全48作品",
       "link": "https://animeanime.jp/article/2026/12/22/105857.html",
-      "age_minutes": 240,
+      "age_minutes": 270,
       "is_boosted": false,
       "is_trending": false
     },
@@ -603,7 +613,7 @@
       "source": "Anime! Anime!",
       "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
       "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 300,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -611,7 +621,7 @@
       "source": "Anime! Anime!",
       "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
       "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 466,
+      "age_minutes": 496,
       "is_boosted": false,
       "is_trending": false
     },
@@ -619,7 +629,7 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 510,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -627,7 +637,7 @@
       "source": "Anime News Network",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 781,
+      "age_minutes": 811,
       "is_boosted": false,
       "is_trending": false
     },
@@ -635,7 +645,7 @@
       "source": "Anime News Network",
       "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 901,
+      "age_minutes": 931,
       "is_boosted": false,
       "is_trending": false
     },
@@ -643,7 +653,7 @@
       "source": "Anime News Network",
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "age_minutes": 961,
+      "age_minutes": 991,
       "is_boosted": false,
       "is_trending": false
     },
@@ -651,7 +661,7 @@
       "source": "Anime News Network",
       "title": "Ryōichi Ikegami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "age_minutes": 1066,
+      "age_minutes": 1096,
       "is_boosted": false,
       "is_trending": false
     },
@@ -659,7 +669,7 @@
       "source": "Anime News Network",
       "title": "Japan's Video Game Rankings, December 7-13",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "age_minutes": 1126,
+      "age_minutes": 1156,
       "is_boosted": false,
       "is_trending": false
     },
@@ -667,15 +677,7 @@
       "source": "Anime! Anime!",
       "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
       "link": "https://animeanime.jp/article/2026/12/22/105842.html",
-      "age_minutes": 1218,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
-      "age_minutes": 1438,
+      "age_minutes": 1248,
       "is_boosted": false,
       "is_trending": false
     }
@@ -967,14 +969,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: Pushplar",
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T06:30:56Z"
+        "updated_at": "2026-12-22T12:31:01Z"
       },
       "source": "Pushplar",
       "sort_ts": "2026-12-21T11:01:33Z"
@@ -2330,79 +2332,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T12:01:03.224836+00:00",
+    "as_of": "2026-12-22T12:31:02.096944+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-22T04:30:53.194268+00:00",
-          "values": {
-            "https://anilist.co/anime/207191": [
-              1,
-              248
-            ],
-            "https://anilist.co/anime/209219": [
-              2,
-              198
-            ],
-            "https://anilist.co/anime/195604": [
-              3,
-              148
-            ],
-            "https://anilist.co/anime/21": [
-              4,
-              145
-            ],
-            "https://anilist.co/anime/212888": [
-              5,
-              138
-            ],
-            "https://anilist.co/anime/195516": [
-              6,
-              133
-            ],
-            "https://anilist.co/anime/204011": [
-              7,
-              99
-            ],
-            "https://anilist.co/anime/191656": [
-              8,
-              95
-            ],
-            "https://anilist.co/anime/186541": [
-              9,
-              83
-            ],
-            "https://anilist.co/anime/189123": [
-              10,
-              83
-            ],
-            "https://anilist.co/anime/205896": [
-              11,
-              83
-            ],
-            "https://anilist.co/anime/202250": [
-              12,
-              79
-            ],
-            "https://anilist.co/anime/169581": [
-              13,
-              66
-            ],
-            "https://anilist.co/anime/205909": [
-              14,
-              66
-            ],
-            "https://anilist.co/anime/97940": [
-              15,
-              65
-            ],
-            "https://anilist.co/anime/213457": [
-              16,
-              65
-            ]
-          }
-        },
         {
           "at": "2026-12-22T05:30:53.010901+00:00",
           "values": {
@@ -2887,7 +2820,7 @@
           }
         },
         {
-          "at": "2026-12-22T12:01:03.224836+00:00",
+          "at": "2026-12-22T12:31:02.096944+00:00",
           "values": {
             "https://anilist.co/anime/207191": [
               1,
@@ -2992,8 +2925,7 @@
       10,
       11,
       12,
-      13,
-      14
+      13
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -3036,11 +2968,11 @@
       },
       "amv": {
         "published": 7,
-        "day_count": 2,
-        "day_mean": 1.5,
+        "day_count": 3,
+        "day_mean": 2.0,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 2,
+        "rate_count": 3,
         "rate": 0.0
       },
       "saudi": {
@@ -3083,11 +3015,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-22T11:01:03.310873+00:00",
+      "attempt_at": "2026-12-22T12:31:02.097790+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-22T11:01:03.310873+00:00",
+      "success_at": "2026-12-22T12:31:02.097790+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     }
