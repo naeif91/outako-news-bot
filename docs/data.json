@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:01:00Z",
+  "updated_at": "2026-12-22T18:31:00Z",
   "today_utc": "2026-12-22",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -620,7 +620,7 @@
       "source": "Anime News Network",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
-      "age_minutes": 56,
+      "age_minutes": 86,
       "is_boosted": false,
       "is_trending": true
     },
@@ -628,7 +628,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 82,
+      "age_minutes": 112,
       "is_boosted": false,
       "is_trending": true
     },
@@ -636,15 +636,23 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 124,
+      "age_minutes": 154,
       "is_boosted": false,
       "is_trending": true
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
+      "age_minutes": 30,
+      "is_boosted": false,
+      "is_trending": false
     },
     {
       "source": "MyAnimeList",
       "title": "Webtoon 'My Bias is Obsessed with Me' Gets TV Anime in Spring 2027",
       "link": "https://myanimelist.net/news/75081559?_location=rss",
-      "age_minutes": 74,
+      "age_minutes": 104,
       "is_boosted": false,
       "is_trending": false
     },
@@ -652,7 +660,7 @@
       "source": "Anime News Network",
       "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
-      "age_minutes": 165,
+      "age_minutes": 195,
       "is_boosted": false,
       "is_trending": false
     },
@@ -660,7 +668,7 @@
       "source": "MyAnimeList",
       "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
       "link": "https://myanimelist.net/news/75080522?_location=rss",
-      "age_minutes": 451,
+      "age_minutes": 481,
       "is_boosted": false,
       "is_trending": false
     },
@@ -668,7 +676,7 @@
       "source": "Anime News Network",
       "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
-      "age_minutes": 486,
+      "age_minutes": 516,
       "is_boosted": false,
       "is_trending": false
     },
@@ -676,7 +684,7 @@
       "source": "Anime! Anime!",
       "title": "「下がスケベ過ぎる」「雄の子」 【推しの子】と「ゴールデンカムイ」の温度差よ…!! プライムビデオ公式の“クリスマス、誰と過ごしますか？”投稿が話題",
       "link": "https://animeanime.jp/article/2026/12/22/105862.html",
-      "age_minutes": 525,
+      "age_minutes": 555,
       "is_boosted": false,
       "is_trending": false
     },
@@ -684,7 +692,7 @@
       "source": "Anime! Anime!",
       "title": "「これでやっと一人前の声優に！」デビュー41年目の声優・山寺宏一、「サザエさん」に初出演！「意外！」「家族全員やるのかと思った（笑）」 松江・出雲を巡る新春1時間スペシャルが1月3日放送",
       "link": "https://animeanime.jp/article/2026/12/22/105859.html",
-      "age_minutes": 570,
+      "age_minutes": 600,
       "is_boosted": false,
       "is_trending": false
     },
@@ -692,7 +700,7 @@
       "source": "Anime! Anime!",
       "title": "AnimeJapan「アニメ化してほしいマンガランキング 2027」本投票がスタート！ ノミネートは全48作品",
       "link": "https://animeanime.jp/article/2026/12/22/105857.html",
-      "age_minutes": 600,
+      "age_minutes": 630,
       "is_boosted": false,
       "is_trending": false
     },
@@ -700,7 +708,7 @@
       "source": "Anime! Anime!",
       "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
       "link": "https://animeanime.jp/article/2026/12/22/105854.html",
-      "age_minutes": 660,
+      "age_minutes": 690,
       "is_boosted": false,
       "is_trending": false
     },
@@ -708,7 +716,7 @@
       "source": "Anime! Anime!",
       "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
       "link": "https://animeanime.jp/article/2026/12/22/105853.html",
-      "age_minutes": 826,
+      "age_minutes": 856,
       "is_boosted": false,
       "is_trending": false
     },
@@ -716,7 +724,7 @@
       "source": "Anime! Anime!",
       "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
       "link": "https://animeanime.jp/article/2026/12/22/105851.html",
-      "age_minutes": 870,
+      "age_minutes": 900,
       "is_boosted": false,
       "is_trending": false
     },
@@ -724,15 +732,7 @@
       "source": "Anime News Network",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "age_minutes": 1140,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "age_minutes": 1260,
+      "age_minutes": 1170,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2415,79 +2415,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T18:01:00.572181+00:00",
+    "as_of": "2026-12-22T18:31:00.718487+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-22T10:30:49.669764+00:00",
-          "values": {
-            "https://anilist.co/anime/21": [
-              1,
-              158
-            ],
-            "https://anilist.co/anime/207191": [
-              2,
-              143
-            ],
-            "https://anilist.co/anime/195604": [
-              3,
-              109
-            ],
-            "https://anilist.co/anime/209219": [
-              4,
-              104
-            ],
-            "https://anilist.co/anime/195516": [
-              5,
-              94
-            ],
-            "https://anilist.co/anime/212888": [
-              6,
-              92
-            ],
-            "https://anilist.co/anime/202250": [
-              7,
-              70
-            ],
-            "https://anilist.co/anime/97940": [
-              8,
-              67
-            ],
-            "https://anilist.co/anime/205896": [
-              9,
-              62
-            ],
-            "https://anilist.co/anime/189123": [
-              10,
-              61
-            ],
-            "https://anilist.co/anime/186541": [
-              11,
-              56
-            ],
-            "https://anilist.co/anime/191656": [
-              12,
-              54
-            ],
-            "https://anilist.co/anime/213805": [
-              13,
-              51
-            ],
-            "https://anilist.co/anime/269": [
-              14,
-              49
-            ],
-            "https://anilist.co/anime/207329": [
-              15,
-              46
-            ],
-            "https://anilist.co/anime/213457": [
-              16,
-              46
-            ]
-          }
-        },
         {
           "at": "2026-12-22T11:30:52.547807+00:00",
           "values": {
@@ -2972,7 +2903,7 @@
           }
         },
         {
-          "at": "2026-12-22T18:01:00.572181+00:00",
+          "at": "2026-12-22T18:31:00.718487+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
