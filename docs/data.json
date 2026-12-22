@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-22T07:01:34Z",
+  "updated_at": "2026-12-22T07:03:18Z",
   "today_utc": "2026-12-22",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-21T16:01:03.995382+00:00",
-      "queue_count": 2
+      "queue_count": 17
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-21T13:04:20Z",
+      "last_post_at": "2026-12-22T07:02:36Z",
       "last_title": "Jujutsu Kaisen",
-      "total_tracked": 40
+      "total_tracked": 41
     }
   },
   "campaign": {
@@ -136,6 +136,19 @@
           "replies": 0
         },
         "style": "studio"
+      },
+      "2135269757448233261": {
+        "group": "amv",
+        "posted": "2026-12-22T07:02:36+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-22T07:03:18Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -150,14 +163,14 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 8,
-      "measured": 8,
+      "published": 9,
+      "measured": 9,
       "views": 11,
-      "mean": 1.38,
+      "mean": 1.22,
       "best": 3,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 8,
+      "rate_count": 9,
       "rate": 0.0,
       "day_count": 0,
       "day_mean": null,
@@ -217,14 +230,14 @@
         "day_mean": null
       },
       "amv": {
-        "published": 4,
-        "measured": 4,
+        "published": 5,
+        "measured": 5,
         "views": 8,
-        "mean": 2.0,
+        "mean": 1.6,
         "best": 3,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 4,
+        "rate_count": 5,
         "rate": 0.0,
         "day_count": 0,
         "day_mean": null
@@ -268,7 +281,7 @@
     "news_avg_eng": 2.08,
     "amv_avg_eng": 2.24
   },
-  "queue_count": 2,
+  "queue_count": 17,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -439,23 +452,153 @@
   ],
   "queue_preview": [
     {
-      "source": "Anime News Network",
-      "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
-      "age_minutes": 901,
+      "source": "Anime! Anime!",
+      "title": "「NHK紅白歌合戦」2026年の出演者順番は？ タイムテーブル、司会者、曲目、特別企画などをまとめて紹介【12月31日19時20分より】",
+      "link": "https://animeanime.jp/article/2026/12/22/105854.html",
+      "age_minutes": 3,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「B型H系」の配信はどこで見れる？アニメ全12話が見放題のサブスクを調査",
+      "link": "https://animeanime.jp/article/2026/12/22/105853.html",
+      "age_minutes": 168,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "思う存分呪い合おうじゃないか―「呪術廻戦」12月24日は“百鬼夜行”決行日！ ABEMAで全シリーズ＆劇場版を無料一挙放送",
+      "link": "https://animeanime.jp/article/2026/12/22/105851.html",
+      "age_minutes": 213,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime News Network",
-      "title": "Japanese Animation TV Ranking, December 7-13",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
-      "age_minutes": 885,
+      "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
+      "age_minutes": 483,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
+      "age_minutes": 603,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
+      "age_minutes": 663,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Ryōichi Ikegami Launches New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
+      "age_minutes": 768,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Japan's Video Game Rankings, December 7-13",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
+      "age_minutes": 828,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～」の配信はどこで見れる？DMM TVなど4社で見放題",
+      "link": "https://animeanime.jp/article/2026/12/22/105842.html",
+      "age_minutes": 920,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
+      "link": "https://myanimelist.net/news/75076797?_location=rss",
+      "age_minutes": 1095,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
+      "age_minutes": 1141,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「レイアース」第2クール新キャラに土屋神葉、小野友樹、芹澤優！ 主題歌は梶浦由記のFictionJunction YUUKA",
+      "link": "https://animeanime.jp/article/2026/12/21/105841.html",
+      "age_minutes": 1143,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Magical Buffs Anime Unveils 3 More Cast Members",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
+      "age_minutes": 1148,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
+      "age_minutes": 1167,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Sudachi no Maoujou' Reveals Additional Cast",
+      "link": "https://myanimelist.net/news/75076478?_location=rss",
+      "age_minutes": 1292,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2135269757448233261",
+      "youtube_id": "8Fyb0LXw1BU",
+      "title": "Jujutsu Kaisen",
+      "video_title": "The King of Curses Ryomen Sukuna 「AMV/EDIT」4k!",
+      "channel": "Noctryxae",
+      "duration": 90.0,
+      "upload_date": "20260616",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-22T07:02:36Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Noctryxae",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-22T07:03:18Z"
+      },
+      "source": "Noctryxae",
+      "sort_ts": "2026-12-22T07:02:36Z"
+    },
     {
       "category": "picks",
       "title": "ترشيحات قصيرة",
@@ -799,7 +942,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "odxm",
       "sort_ts": "2026-12-20T17:01:49Z"
@@ -825,7 +968,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "SAYAN",
       "sort_ts": "2026-12-20T15:02:25Z"
@@ -875,7 +1018,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Babyartmusicpickle",
       "sort_ts": "2026-12-20T13:02:52Z"
@@ -901,7 +1044,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Zan_edits",
       "sort_ts": "2026-12-20T11:02:32Z"
@@ -927,7 +1070,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Levan Smirin",
       "sort_ts": "2026-12-20T09:02:29Z"
@@ -1025,7 +1168,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Noctryxae",
       "sort_ts": "2026-12-20T07:02:30Z"
@@ -1075,7 +1218,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Blubz",
       "sort_ts": "2026-12-20T05:01:49Z"
@@ -1173,7 +1316,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Sayonara",
       "sort_ts": "2026-12-20T01:01:06Z"
@@ -1199,7 +1342,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Flimzy :)",
       "sort_ts": "2026-12-19T23:02:26Z"
@@ -1225,7 +1368,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Someone Fishy",
       "sort_ts": "2026-12-19T21:02:49Z"
@@ -1299,7 +1442,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "HERO_Edits",
       "sort_ts": "2026-12-19T19:00:52Z"
@@ -1349,7 +1492,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Unique.",
       "sort_ts": "2026-12-19T17:01:45Z"
@@ -1423,7 +1566,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Yoriichi",
       "sort_ts": "2026-12-19T15:02:13Z"
@@ -1497,7 +1640,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 100.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Chalupa",
       "sort_ts": "2026-12-19T13:02:10Z"
@@ -1571,7 +1714,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 4.76,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Maniac",
       "sort_ts": "2026-12-19T11:01:00Z"
@@ -1621,7 +1764,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Yash",
       "sort_ts": "2026-12-19T03:01:06Z"
@@ -1647,7 +1790,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Fuwa",
       "sort_ts": "2026-12-18T15:01:29Z"
@@ -1689,7 +1832,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "K4bir",
       "sort_ts": "2026-12-18T05:01:24Z"
@@ -1715,7 +1858,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T23:01:32Z"
@@ -1773,7 +1916,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "neptun.",
       "sort_ts": "2026-12-17T15:02:27Z"
@@ -1849,7 +1992,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 12.5,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-17T11:01:59Z"
@@ -1923,7 +2066,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Ryukk",
       "sort_ts": "2026-12-17T09:01:01Z"
@@ -1973,34 +2116,10 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
+        "updated_at": "2026-12-22T07:03:18Z"
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T07:01:44Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2133442311304421574",
-      "url": "https://myanimelist.net/news/75063464?_location=rss",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-17T06:00:59Z",
-      "title": "Makoto Shinkai Announces 'Mado' Anime Movie for 2027",
-      "source": "MyAnimeList",
-      "style": "viral_hook",
-      "has_trailer_reply": false,
-      "tweet": "رسمياً | المخرج الإبداعي ماكوتو شينكاي يعلن عن فيلم الأنمي الجديد Mado والمقرر عرضه في صالات السينما خلال عام 2027 مع نشر العرض التشويقي الأول! متحمسين له؟",
-      "image_hash": "4b17170f868f4e83",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T07:00:54Z"
-      },
-      "sort_ts": "2026-12-17T06:00:59Z"
     }
   ],
   "config": {
@@ -2039,7 +2158,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-22T07:01:34.736776+00:00",
+    "as_of": "2026-12-22T07:03:18.949794+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -2596,7 +2715,7 @@
           }
         },
         {
-          "at": "2026-12-22T07:01:34.736776+00:00",
+          "at": "2026-12-22T07:03:18.949794+00:00",
           "values": {
             "https://anilist.co/anime/207191": [
               1,
@@ -2676,7 +2795,20 @@
     "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
       0,
-      1
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -2718,7 +2850,7 @@
         "rate": null
       },
       "amv": {
-        "published": 4,
+        "published": 5,
         "day_count": 0,
         "day_mean": null,
         "saves": null,

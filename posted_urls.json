@@ -1847,7 +1847,8 @@
     "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": "0f232b2b0f8e0d08"
+    "image_hash": "0f232b2b0f8e0d08",
+    "type": "news"
   },
   {
     "url": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
@@ -1855,6 +1856,7 @@
     "title": "Japanese Animation TV Ranking, December 7-13",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": "4636642dc3624ac6"
+    "image_hash": "4636642dc3624ac6",
+    "type": "news"
   }
 ]
