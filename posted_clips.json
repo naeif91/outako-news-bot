@@ -813,7 +813,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-22T09:00:59Z"
+      "updated_at": "2026-12-22T02:31:06Z"
     }
   },
   {
@@ -935,5 +935,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-22T07:03:18Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2135299987114266979",
+    "youtube_id": "0OfbCyI3Qg8",
+    "title": "My Hero Academia",
+    "video_title": "Bakugo's Awakening - Let Down [4K AMV]",
+    "channel": "blurr",
+    "duration": 104.0,
+    "upload_date": "20260808",
+    "date": "2026-12-22",
+    "posted_at": "2026-12-22T09:02:43Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: blurr"
   }
 ]
