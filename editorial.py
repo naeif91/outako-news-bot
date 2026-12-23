@@ -155,6 +155,19 @@ def event(title):
     signals = keys & {"trailer", "premiere", "visual", "cast", "delay", "theme", "date"}
     numbers = frozenset(w for w in keys if w.isdigit())
     identity = keys - signals - numbers - {"season", "part", "songs", "song", "main", "supporting"}
+    # Preview only. Compare the announced title, not the source manga's name.
+    # Keep word order and all numbers, allowing compound names to vary in spacing.
+    if not signals and "anime" in words:
+        match = re.fullmatch(
+            r"(?:.+ manga gets |new )?(.+?) (?:announced for|in) (20[0-9]{2})",
+            " ".join(words),
+        )
+        if match:
+            name, year = match.groups()
+            name = " ".join(w for w in name.split() if w != "anime")
+            compact = name.replace(" ", "")
+            if len(compact) >= 10 and len(name.split()) >= 2:
+                return (year,), frozenset({"announcement"}), frozenset({compact}), frozenset()
     if len(keys) >= 4 and signals and identity:
         return numbers, signals, identity, keys & {"season", "part"}
 
