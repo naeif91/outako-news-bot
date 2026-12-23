@@ -2184,5 +2184,60 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-23T15:30:58Z"
     }
+  },
+  {
+    "category": "ranking",
+    "title": "رادار الأنمي",
+    "subtitle": "الرائج بين مسلسلات الأنمي المعروضة حاليًا",
+    "stamp": "23/12/2026",
+    "rows": [
+      [
+        "21",
+        "ONE PIECE",
+        "أكشن • مغامرة • كوميديا",
+        "01"
+      ],
+      [
+        "195604",
+        "Black Clover Season 2",
+        "أكشن • فانتازيا",
+        "02"
+      ],
+      [
+        "206949",
+        "Nia Liston: The Merciless Maiden",
+        "أكشن • فانتازيا",
+        "03"
+      ],
+      [
+        "152677",
+        "The Detective Is Already Dead Season 2",
+        "كوميديا • دراما • غموض",
+        "04"
+      ],
+      [
+        "189123",
+        "Blue Box Season 2",
+        "رومانسي • حياة يومية • رياضي",
+        "05"
+      ]
+    ],
+    "items": [
+      "21",
+      "195604",
+      "206949",
+      "152677",
+      "189123"
+    ],
+    "card_key": "b7280699609c0fd718ad1e7e",
+    "tweet": "متصدر قائمتنا اليوم ONE PIECE\nترتيب مختاراتنا حسب الرواج على AniList في 23/12/2026، وليس حسب التقييم. أي عمل يستحق مركزًا أعلى؟",
+    "url": "https://anilist.co/search/anime#outako-b7280699609c0fd718ad1e7e",
+    "type": "news",
+    "tweet_id": "2135767631856623989",
+    "style": "studio",
+    "date": "2026-12-23",
+    "posted_at": "2026-12-23T16:00:59.021943+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
