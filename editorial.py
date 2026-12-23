@@ -145,6 +145,17 @@ def event(title):
     # Conservative shadow detector. Keep all numbers, especially season/episode.
     if not title.isascii():
         return None  # Don't collapse distinct titles by stripping non-Latin characters.
+    # Preview only: normalize the two observed RSS season-announcement formats.
+    production = re.fullmatch(
+        r"'(.+)' (first|second|third|fourth) season in production"
+        r"|(.+) anime gets ([1-9][0-9]*)(?:st|nd|rd|th) season", title.casefold())
+    if production:
+        japanese, ordinal, english, number = production.groups()
+        name = japanese or english
+        canonical = {"kikansha no mahou wa tokubetsu desu": "a returner's magic should be special",
+                     "tensei shitara ken deshita": "reincarnated as a sword"}.get(name, name)
+        season = number or str(("first", "second", "third", "fourth").index(ordinal) + 1)
+        return (season,), frozenset({"production"}), frozenset({canonical}), frozenset({"season"})
     words = re.findall(r"[a-z]+|\d+", title.casefold())
     aliases = {"teaser": "trailer", "pv": "trailer", "promo": "trailer",
                "premieres": "premiere", "debut": "premiere", "premier": "premiere",
@@ -211,6 +222,34 @@ def report(old, state, trends, queue, news, config, now):
     shortlist = sorted((i for i in range(len(queue)) if i not in flagged), key=gain, reverse=True)
     return dict(as_of=now.isoformat(), radar=signals,
                 reddit={"status": "approval_required"}, memory_preview=memory(now, config),
+                watchtime_preview=watchtime_preview(news, config.get("extra_exclude_keywords", [])),
                 duplicate_preview_indexes=flagged, shortlist_preview_indexes=shortlist,
                 rss_topics=topics(item["title"] for item in queue),
                 picks_trial=eligible(state, now), windows={k: score(v) for k, v in cohorts.items()})
+
+
+def watchtime_preview(news, blocked):
+    """Draft from one existing picks card. Never feed the copy into the live trial."""
+    card = next((item for item in news if item.get("category") == "picks"), None)
+    if not card:
+        return None
+    suggestions = []
+    for row in card.get("rows", []):
+        if not isinstance(row, (list, tuple)) or len(row) != 4:
+            continue
+        _, name, detail, episodes = row
+        duration = re.search(r"\|\s*([1-9][0-9]{0,2}) دقيقة للحلقة$", str(detail))
+        if (not duration or not re.fullmatch(r"[1-9]|1[0-4]", str(episodes))
+                or not isinstance(name, str) or not name.strip()
+                or re.search(r"[@#]|https?:|[\x00-\x1f]", name, re.I)):
+            continue
+        minutes = int(duration[1]) * int(episodes)
+        h, m = divmod(minutes, 60)
+        suggestions.append((minutes, f"{name} — {h}:{m:02d}"))
+    if len(suggestions) < 2:
+        return None
+    draft = ("كم تحتاج عشان تخلّص موسم؟ 🍿\n" +
+             "\n".join(line for _, line in sorted(suggestions)) +
+             "\nالمدة التقريبية بالساعات والدقائق حسب AniList")
+    if len(draft) <= 250 and not any(k.strip() and k.casefold() in draft.casefold() for k in blocked):
+        return {"for_id": card.get("tweet_id"), "draft": draft}

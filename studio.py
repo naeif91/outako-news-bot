@@ -327,6 +327,35 @@ def summarize(entries):
     }
 
 
+WEEK_START = datetime(2026, 12, 24, tzinfo=KSA)
+WEEK_END = WEEK_START + timedelta(days=7)
+WEEK_GOALS = dict(followers=10, views=1500, mean=30, best=250, reposts=5, saves=5)
+
+
+def growth_week(state, now):
+    """Last in-week export for the post cohort, and separate daily audience endpoints."""
+    if now < WEEK_START:
+        return None
+    last = state.get("week") or {}
+    report = dict(start=WEEK_START.isoformat(), end=WEEK_END.isoformat(),
+                  goals=WEEK_GOALS, closed=now >= WEEK_END)
+    if now < WEEK_END:
+        # The campaign ledger is keyed by ID; never sum cumulative daily snapshots.
+        rows = [row for row in state["ledger"].values()
+                if WEEK_START <= datetime.fromisoformat(row["posted"]) <= now]
+        report.update(as_of=now.isoformat(), total=summarize(rows), window=editorial.score(rows))
+    elif last.get("start") == report["start"] and last.get("as_of"):
+        # Never attribute later views to the week, including during the first run after midnight.
+        report.update(as_of=last["as_of"], total=last["total"], window=last["window"])
+    audience = state.get("audience") or {}
+    first = WEEK_START.date().isoformat()
+    day = min(now.astimezone(KSA).date(), WEEK_END.date()).isoformat()
+    base, current = audience.get(first), audience.get(day)
+    delta = current - base if type(current) is int and type(base) is int else None
+    report.update(baseline=base, audience_day=day, followers=current, net_followers=delta)
+    return report
+
+
 def campaign(state, news, clips, now):
     """Persist one latest snapshot per post, including clips overwritten by Windows."""
     if state.get("frozen"):
@@ -377,4 +406,9 @@ def campaign(state, news, clips, now):
     state["total"]["followers"] = next(
         iter(dict(sorted(state.get("audience", {}).items(), reverse=True)).values()), None
     )
+    try:
+        state["week"] = growth_week(state, now)
+    except (KeyError, TypeError, ValueError, AttributeError) as exc:
+        # Keep the previous dated snapshot on failure, never block the campaign write.
+        print("Weekly summary unavailable:", type(exc).__name__)
     return state

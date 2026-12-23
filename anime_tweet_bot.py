@@ -1293,6 +1293,37 @@ def check_min_news_gap(history: list[dict[str, Any]], min_gap_minutes: int) -> b
     return False
 
 
+def clip_gap(clips, config, now):
+    """Protect even-hour Windows starts that have not reached this checkout yet."""
+    gap = timedelta(minutes=int(config.get("min_gap_minutes_between_bots", 20)))
+    if gap <= timedelta(0):
+        return False
+    today = now.astimezone(timezone.utc).date()
+    aligned = set()
+    count = 0
+    for clip in clips:
+        try:
+            at = datetime.fromisoformat(clip["posted_at"])
+            age = now - at
+        except (KeyError, ValueError, TypeError):
+            continue
+        if abs(age) < gap:
+            return True
+        if age < timedelta(0):
+            continue
+        count += at.astimezone(timezone.utc).date() == today
+        local = at.astimezone(studio.KSA)
+        if age <= timedelta(days=2) and local.hour % 2 == 0 and local.minute < 5:
+            aligned.add(local.replace(minute=0, second=0, microsecond=0))
+    # Don't reserve an inactive schedule or an already exhausted UTC quota.
+    if len(aligned) < 2 or count >= int(config["max_clips_per_day"]):
+        return False
+    local = now.astimezone(studio.KSA)
+    start = local.replace(hour=local.hour - local.hour % 2, minute=0, second=0, microsecond=0)
+    # Observed starts in the first five minutes. Allow for preparation and sync.
+    return local - start < gap + timedelta(minutes=5) or start + timedelta(hours=2) - local <= gap
+
+
 def validate_run_files():
     """Do not treat corrupt persisted state as a first run."""
     for path, kind in ((CONFIG_FILE, dict), (POSTED_FILE, list),
@@ -1373,7 +1404,7 @@ def main() -> int:
     if not args.dry_run:
         now = datetime.now(timezone.utc)
         kind, allow_news = studio.slot(now, history, int(config["max_tweets_per_day"]))
-        if in_quiet or in_cooldown or check_min_news_gap(clips, int(config.get("min_gap_minutes_between_bots", 20))):
+        if in_quiet or in_cooldown or clip_gap(clips, config, now):
             print("Quiet period or publication gap. Analytics refreshed.")
             export_portal_data(history, clips, config, trending_anime, candidates, today_utc, campaign_state, refresh_sa=True)
             return 0
@@ -1393,6 +1424,11 @@ def main() -> int:
             except Exception as exc:
                 print(f"Card preparation skipped: {kind} {type(exc).__name__}")
                 card = None
+            if card and clip_gap(clips, config, datetime.now(timezone.utc)):
+                print("Card deferred after preparation: clip window.")
+                export_portal_data(history, clips, config, trending_anime, candidates, today_utc,
+                                   campaign_state, refresh_sa=True)
+                return 0
             if card:
                 # No second posting attempt after any write to X.
                 token = shared_access_token or refresh_x_oauth2_tokens()
@@ -1514,6 +1550,14 @@ def main() -> int:
 
     if args.dry_run:
         print("\n[Dry Run] Skipping X upload and publish.")
+        return 0
+
+    if clip_gap(clips, config, datetime.now(timezone.utc)):
+        print("News deferred after preparation: clip window.")
+        if skipped_any:
+            save_posted_history(history)
+        export_portal_data(history, clips, config, trending_anime, ranked, today_utc,
+                           campaign_state, refresh_sa=True)
         return 0
 
     access_token = shared_access_token or refresh_x_oauth2_tokens()
