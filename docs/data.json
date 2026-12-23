@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:01:06Z",
+  "updated_at": "2026-12-23T23:30:54Z",
   "today_utc": "2026-12-23",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -285,8 +285,8 @@
         "posted": "2026-12-22T09:31:03+00:00",
         "style": "viral_hook",
         "metrics": {
-          "views": 1,
-          "updated_at": "2026-12-23T17:30:53Z",
+          "views": 2,
+          "updated_at": "2026-12-23T23:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -520,8 +520,8 @@
     "total": {
       "published": 24,
       "measured": 24,
-      "views": 59,
-      "mean": 2.46,
+      "views": 60,
+      "mean": 2.5,
       "best": 6,
       "saves": 0,
       "reposts": 0,
@@ -574,8 +574,8 @@
       "news": {
         "published": 6,
         "measured": 6,
-        "views": 11,
-        "mean": 1.83,
+        "views": 12,
+        "mean": 2.0,
         "best": 3,
         "saves": 0,
         "reposts": 0,
@@ -1017,7 +1017,7 @@
           "withheld_sa": null
         },
         "2135307117309362187": {
-          "checked_at": "2026-12-23T17:30:53.688492+00:00",
+          "checked_at": "2026-12-23T23:30:53.792141+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1137,7 +1137,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-23T23:01:06.066260+00:00",
+      "as_of": "2026-12-23T23:30:54.088189+00:00",
       "total": {
         "published": 0,
         "measured": 0,
@@ -1183,7 +1183,7 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 73,
-    "total_views": 236,
+    "total_views": 237,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
@@ -1191,7 +1191,7 @@
     "avg_engagement_rate": 1.69,
     "news_avg_views": 2,
     "amv_avg_views": 4,
-    "news_avg_eng": 1.47,
+    "news_avg_eng": 1.45,
     "amv_avg_eng": 1.79
   },
   "queue_count": 30,
@@ -1368,7 +1368,7 @@
       "source": "Anime News Network",
       "title": "The Darwin Incident Manga Ends With 13th Volume",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
-      "age_minutes": 1,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1376,7 +1376,7 @@
       "source": "MyAnimeList",
       "title": "'Gattai-shin Series' Announces Second Installment for 2027",
       "link": "https://myanimelist.net/news/75087665?_location=rss",
-      "age_minutes": 48,
+      "age_minutes": 78,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1384,7 +1384,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 20-26",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
-      "age_minutes": 61,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1392,7 +1392,7 @@
       "source": "Anime News Network",
       "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
-      "age_minutes": 91,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1400,7 +1400,7 @@
       "source": "Anime News Network",
       "title": "Bocchi the Rock! Gets New Spinoff Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181",
-      "age_minutes": 121,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1408,7 +1408,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Historie Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-      "age_minutes": 241,
+      "age_minutes": 270,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1416,7 +1416,7 @@
       "source": "Anime News Network",
       "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-      "age_minutes": 271,
+      "age_minutes": 301,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1424,7 +1424,7 @@
       "source": "MyAnimeList",
       "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
       "link": "https://myanimelist.net/news/75086311?_location=rss",
-      "age_minutes": 298,
+      "age_minutes": 327,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1432,7 +1432,7 @@
       "source": "Anime News Network",
       "title": "Reincarnated as a Sword Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "age_minutes": 309,
+      "age_minutes": 339,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1440,7 +1440,7 @@
       "source": "Anime News Network",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "age_minutes": 342,
+      "age_minutes": 372,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1448,7 +1448,7 @@
       "source": "Anime News Network",
       "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "age_minutes": 390,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1456,7 +1456,7 @@
       "source": "Anime News Network",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "age_minutes": 416,
+      "age_minutes": 445,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1464,7 +1464,7 @@
       "source": "Anime News Network",
       "title": "Latair the Earth Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "age_minutes": 442,
+      "age_minutes": 472,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1472,7 +1472,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "age_minutes": 451,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1480,7 +1480,7 @@
       "source": "Anime! Anime!",
       "title": "「ひらやすみ」アニメの配信はどこで見れる？配信開始日と放送日・声優を調査",
       "link": "https://animeanime.jp/article/2026/12/24/105908.html",
-      "age_minutes": 480,
+      "age_minutes": 509,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1890,14 +1890,14 @@
       "tweet": "إعلان رسمي عن تحويل مانهوا الرومانسي والفانتازيا الشهيرة I Thought It's a Common Isekai Tale إلى مسلسل أنمي قادم.\nالكشف عن الملصق الرسمي الأول للعمل المقرر عرضه عبر شبكة TV Asahi اليابانية.",
       "image_hash": "31072b492a3e1341",
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T17:30:53Z"
+        "updated_at": "2026-12-23T23:30:53Z"
       },
       "day_one": {
         "views": 1,
@@ -3291,7 +3291,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T23:01:06.068124+00:00",
+    "as_of": "2026-12-23T23:30:54.089909+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3848,7 +3848,7 @@
           }
         },
         {
-          "at": "2026-12-23T23:01:06.068124+00:00",
+          "at": "2026-12-23T23:30:54.089909+00:00",
           "values": {
             "https://anilist.co/anime/172192": [
               1,
