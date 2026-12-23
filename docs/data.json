@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:30:58Z",
+  "updated_at": "2026-12-23T15:47:20Z",
   "today_utc": "2026-12-23",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-23T09:01:00.399459+00:00",
-      "queue_count": 25
+      "queue_count": 26
     },
     "amv": {
       "today": 4,
@@ -1114,7 +1114,7 @@
     "news_avg_eng": 1.67,
     "amv_avg_eng": 1.85
   },
-  "queue_count": 25,
+  "queue_count": 26,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1288,7 +1288,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 1372,
+      "age_minutes": 1389,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1296,15 +1296,23 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 1414,
+      "age_minutes": 1430,
       "is_boosted": false,
       "is_trending": true
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Latair the Earth Anime Gets 2nd Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
+      "age_minutes": 8,
+      "is_boosted": false,
+      "is_trending": false
     },
     {
       "source": "MyAnimeList",
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "age_minutes": 0,
+      "age_minutes": 17,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1312,7 +1320,7 @@
       "source": "Anime! Anime!",
       "title": "「ひらやすみ」アニメの配信はどこで見れる？配信開始日と放送日・声優を調査",
       "link": "https://animeanime.jp/article/2026/12/24/105908.html",
-      "age_minutes": 30,
+      "age_minutes": 46,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1320,7 +1328,7 @@
       "source": "Anime! Anime!",
       "title": "米津玄師「春が灯り」がオリコン史上初の10年連続1位　『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌が初週4冠",
       "link": "https://animeanime.jp/article/2026/12/23/105907.html",
-      "age_minutes": 209,
+      "age_minutes": 225,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1328,7 +1336,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
       "link": "https://animeanime.jp/article/2026/12/23/105902.html",
-      "age_minutes": 300,
+      "age_minutes": 317,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1336,7 +1344,7 @@
       "source": "Anime! Anime!",
       "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
       "link": "https://animeanime.jp/article/2026/12/23/105900.html",
-      "age_minutes": 320,
+      "age_minutes": 336,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1344,7 +1352,7 @@
       "source": "Anime News Network",
       "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-      "age_minutes": 325,
+      "age_minutes": 342,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1352,7 +1360,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-      "age_minutes": 354,
+      "age_minutes": 370,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1360,7 +1368,7 @@
       "source": "Anime News Network",
       "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
-      "age_minutes": 367,
+      "age_minutes": 383,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1368,7 +1376,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「メダリスト」主題歌はキタニタツヤの新曲「夜間飛行」　「超プレッシャー」　本予告で楽曲公開＆特典は描き下ろし漫画",
       "link": "https://animeanime.jp/article/2026/12/23/105894.html",
-      "age_minutes": 390,
+      "age_minutes": 407,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1376,7 +1384,7 @@
       "source": "Anime! Anime!",
       "title": "「ツイステ エピソード オブ サバナクロー」いよいよ配信！ 物語の幕開け飾るOPお披露目",
       "link": "https://animeanime.jp/article/2026/12/23/105893.html",
-      "age_minutes": 390,
+      "age_minutes": 407,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1384,7 +1392,7 @@
       "source": "Anime! Anime!",
       "title": "「ひろしファンをかき集めれば100万人はいる」森川智之も期待！「クレヨンしんちゃん」35周年は“ひろしSP”で幕開け",
       "link": "https://animeanime.jp/article/2026/12/23/105891.html",
-      "age_minutes": 405,
+      "age_minutes": 422,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1392,15 +1400,7 @@
       "source": "Anime! Anime!",
       "title": "「あかね噺」第2期の配信はどこで見れる？放送日と1期の見放題サブスク",
       "link": "https://animeanime.jp/article/2026/12/23/105882.html",
-      "age_minutes": 535,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
-      "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 689,
+      "age_minutes": 552,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3171,7 +3171,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T15:30:58.595257+00:00",
+    "as_of": "2026-12-23T15:47:20.430432+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3728,7 +3728,7 @@
           }
         },
         {
-          "at": "2026-12-23T15:30:58.595257+00:00",
+          "at": "2026-12-23T15:47:20.430432+00:00",
           "values": {
             "https://anilist.co/anime/211778": [
               1,
