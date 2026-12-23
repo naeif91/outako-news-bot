@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:00:58Z",
+  "updated_at": "2026-12-23T15:30:58Z",
   "today_utc": "2026-12-23",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -35,7 +35,7 @@
         "posted": "2026-12-21T07:30:58+00:00",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-23T09:30:51Z",
+          "updated_at": "2026-12-23T15:30:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -59,7 +59,7 @@
         "posted": "2026-12-21T07:01:30+00:00",
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-23T09:30:51Z",
+          "updated_at": "2026-12-23T15:30:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -166,7 +166,7 @@
         "posted": "2026-12-21T13:04:20+00:00",
         "metrics": {
           "views": 5,
-          "updated_at": "2026-12-23T09:30:51Z",
+          "updated_at": "2026-12-23T15:30:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -261,7 +261,7 @@
         "style": "studio",
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-23T09:30:51Z",
+          "updated_at": "2026-12-23T15:30:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -422,8 +422,8 @@
         "posted": "2026-12-23T09:01:00.399459+00:00",
         "style": "studio",
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-23T09:30:51Z",
+          "views": 1,
+          "updated_at": "2026-12-23T15:30:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -435,8 +435,8 @@
         "group": "amv",
         "posted": "2026-12-23T09:01:52+00:00",
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-23T09:30:51Z",
+          "views": 3,
+          "updated_at": "2026-12-23T15:30:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -485,8 +485,8 @@
     "total": {
       "published": 23,
       "measured": 23,
-      "views": 41,
-      "mean": 1.78,
+      "views": 45,
+      "mean": 1.96,
       "best": 5,
       "saves": 0,
       "reposts": 0,
@@ -500,8 +500,8 @@
       "calendar": {
         "published": 3,
         "measured": 3,
-        "views": 1,
-        "mean": 0.33,
+        "views": 2,
+        "mean": 0.67,
         "best": 1,
         "saves": 0,
         "reposts": 0,
@@ -552,8 +552,8 @@
       "amv": {
         "published": 12,
         "measured": 12,
-        "views": 27,
-        "mean": 2.25,
+        "views": 30,
+        "mean": 2.5,
         "best": 5,
         "saves": 0,
         "reposts": 0,
@@ -941,43 +941,43 @@
           "withheld_sa": null
         },
         "2134907091663900848": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134998403738222675": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134250109286183356": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134348282730356971": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134529471797399914": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134914507583467924": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135291987699871949": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1055,13 +1055,13 @@
           "withheld_sa": null
         },
         "2135661940894572587": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135662159925305536": {
-          "checked_at": "2026-12-23T09:30:51.256860+00:00",
+          "checked_at": "2026-12-23T15:30:58.347204+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1102,17 +1102,17 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 68,
-    "total_views": 218,
+    "measured_count": 70,
+    "total_views": 222,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.83,
+    "avg_engagement_rate": 1.8,
     "news_avg_views": 2,
     "amv_avg_views": 4,
-    "news_avg_eng": 1.69,
-    "amv_avg_eng": 1.89
+    "news_avg_eng": 1.67,
+    "amv_avg_eng": 1.85
   },
   "queue_count": 25,
   "sources": [
@@ -1288,7 +1288,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 1342,
+      "age_minutes": 1372,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1296,15 +1296,23 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 1384,
+      "age_minutes": 1414,
       "is_boosted": false,
       "is_trending": true
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Tensei shitara Ken deshita' Third Season in Production",
+      "link": "https://myanimelist.net/news/75084686?_location=rss",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "「ひらやすみ」アニメの配信はどこで見れる？配信開始日と放送日・声優を調査",
       "link": "https://animeanime.jp/article/2026/12/24/105908.html",
-      "age_minutes": 0,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1312,7 +1320,7 @@
       "source": "Anime! Anime!",
       "title": "米津玄師「春が灯り」がオリコン史上初の10年連続1位　『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌が初週4冠",
       "link": "https://animeanime.jp/article/2026/12/23/105907.html",
-      "age_minutes": 179,
+      "age_minutes": 209,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1320,7 +1328,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
       "link": "https://animeanime.jp/article/2026/12/23/105902.html",
-      "age_minutes": 270,
+      "age_minutes": 300,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1328,7 +1336,7 @@
       "source": "Anime! Anime!",
       "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
       "link": "https://animeanime.jp/article/2026/12/23/105900.html",
-      "age_minutes": 290,
+      "age_minutes": 320,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1336,7 +1344,7 @@
       "source": "Anime News Network",
       "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-      "age_minutes": 295,
+      "age_minutes": 325,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1344,7 +1352,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-      "age_minutes": 324,
+      "age_minutes": 354,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1352,7 +1360,7 @@
       "source": "Anime News Network",
       "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
-      "age_minutes": 337,
+      "age_minutes": 367,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1360,7 +1368,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「メダリスト」主題歌はキタニタツヤの新曲「夜間飛行」　「超プレッシャー」　本予告で楽曲公開＆特典は描き下ろし漫画",
       "link": "https://animeanime.jp/article/2026/12/23/105894.html",
-      "age_minutes": 360,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1368,7 +1376,7 @@
       "source": "Anime! Anime!",
       "title": "「ツイステ エピソード オブ サバナクロー」いよいよ配信！ 物語の幕開け飾るOPお披露目",
       "link": "https://animeanime.jp/article/2026/12/23/105893.html",
-      "age_minutes": 360,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1376,7 +1384,7 @@
       "source": "Anime! Anime!",
       "title": "「ひろしファンをかき集めれば100万人はいる」森川智之も期待！「クレヨンしんちゃん」35周年は“ひろしSP”で幕開け",
       "link": "https://animeanime.jp/article/2026/12/23/105891.html",
-      "age_minutes": 375,
+      "age_minutes": 405,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1384,7 +1392,7 @@
       "source": "Anime! Anime!",
       "title": "「あかね噺」第2期の配信はどこで見れる？放送日と1期の見放題サブスク",
       "link": "https://animeanime.jp/article/2026/12/23/105882.html",
-      "age_minutes": 505,
+      "age_minutes": 535,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1392,15 +1400,7 @@
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 659,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "age_minutes": 663,
+      "age_minutes": 689,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1472,14 +1472,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: Sir Phobos (The Zoids Guy)",
       "metrics": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "source": "Sir Phobos (The Zoids Guy)",
       "sort_ts": "2026-12-23T09:01:52Z"
@@ -1539,14 +1539,14 @@
       "source": "AniList",
       "image_hash": "",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "sort_ts": "2026-12-23T09:01:00.399459+00:00"
     },
@@ -1853,7 +1853,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "sort_ts": "2026-12-22T08:30:56.599852+00:00"
     },
@@ -1991,7 +1991,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "source": "velozera",
       "sort_ts": "2026-12-21T13:04:20Z"
@@ -2170,7 +2170,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "day_one": {
         "views": 1,
@@ -2205,7 +2205,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "source": "LUMINA ☯︎",
       "sort_ts": "2026-12-21T07:01:30Z"
@@ -2532,7 +2532,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "sort_ts": "2026-12-20T06:00:58Z"
     },
@@ -2806,7 +2806,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "sort_ts": "2026-12-19T18:00:59Z"
     },
@@ -3028,7 +3028,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T09:30:51Z"
+        "updated_at": "2026-12-23T15:30:58Z"
       },
       "sort_ts": "2026-12-19T11:30:53Z"
     },
@@ -3171,7 +3171,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T15:00:58.607157+00:00",
+    "as_of": "2026-12-23T15:30:58.595257+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3728,7 +3728,7 @@
           }
         },
         {
-          "at": "2026-12-23T15:00:58.607157+00:00",
+          "at": "2026-12-23T15:30:58.595257+00:00",
           "values": {
             "https://anilist.co/anime/211778": [
               1,

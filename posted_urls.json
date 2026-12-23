@@ -1121,7 +1121,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T09:30:51Z"
+      "updated_at": "2026-12-23T15:30:58Z"
     }
   },
   {
@@ -1286,7 +1286,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T09:30:51Z"
+      "updated_at": "2026-12-23T15:30:58Z"
     }
   },
   {
@@ -1505,7 +1505,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T09:30:51Z"
+      "updated_at": "2026-12-23T15:30:58Z"
     }
   },
   {
@@ -1698,7 +1698,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T09:30:51Z"
+      "updated_at": "2026-12-23T15:30:58Z"
     },
     "day_one": {
       "views": 1,
@@ -1984,7 +1984,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T09:30:51Z"
+      "updated_at": "2026-12-23T15:30:58Z"
     }
   },
   {
@@ -2175,14 +2175,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T09:30:51Z"
+      "updated_at": "2026-12-23T15:30:58Z"
     }
   }
 ]
