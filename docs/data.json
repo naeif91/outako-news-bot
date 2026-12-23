@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T08:30:51Z",
+  "updated_at": "2026-12-23T09:01:00Z",
   "today_utc": "2026-12-23",
-  "today_tweets": 2,
+  "today_tweets": 3,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 2,
+      "today": 3,
       "limit": 4,
-      "last_post_at": "2026-12-23T07:51:33Z",
-      "queue_count": 21
+      "last_post_at": "2026-12-23T09:01:00.399459+00:00",
+      "queue_count": 23
     },
     "amv": {
       "today": 1,
@@ -59,7 +59,7 @@
         "posted": "2026-12-21T07:01:30+00:00",
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-23T02:30:54Z",
+          "updated_at": "2026-12-23T09:00:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -166,7 +166,7 @@
         "posted": "2026-12-21T13:04:20+00:00",
         "metrics": {
           "views": 5,
-          "updated_at": "2026-12-23T02:30:54Z",
+          "updated_at": "2026-12-23T09:00:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -237,13 +237,23 @@
         "style": "viral_hook",
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-23T02:30:54Z",
+          "updated_at": "2026-12-23T09:00:58Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 1,
+          "updated_at": "2026-12-23T09:00:58Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 1
       },
       "2135291987699871949": {
         "group": "calendar",
@@ -366,6 +376,11 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2135661940894572587": {
+        "group": "calendar",
+        "posted": "2026-12-23T09:01:00.399459+00:00",
+        "style": "studio"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -380,7 +395,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 19,
+      "published": 20,
       "measured": 19,
       "views": 38,
       "mean": 2.0,
@@ -389,13 +404,13 @@
       "reposts": 0,
       "rate_count": 19,
       "rate": 0.0,
-      "day_count": 8,
-      "day_mean": 2.0,
+      "day_count": 9,
+      "day_mean": 1.89,
       "followers": 0
     },
     "groups": {
       "calendar": {
-        "published": 2,
+        "published": 3,
         "measured": 2,
         "views": 1,
         "mean": 0.5,
@@ -443,7 +458,7 @@
         "reposts": 0,
         "rate_count": 6,
         "rate": 0.0,
-        "day_count": 2,
+        "day_count": 3,
         "day_mean": 1.0
       },
       "amv": {
@@ -832,19 +847,19 @@
           "withheld_sa": null
         },
         "2135276911668682952": {
-          "checked_at": "2026-12-23T02:30:54.168360+00:00",
+          "checked_at": "2026-12-23T09:00:58.833765+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134907091663900848": {
-          "checked_at": "2026-12-23T02:30:54.168360+00:00",
+          "checked_at": "2026-12-23T09:00:58.833765+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134998403738222675": {
-          "checked_at": "2026-12-23T02:30:54.168360+00:00",
+          "checked_at": "2026-12-23T09:00:58.833765+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -962,9 +977,9 @@
   "experiment": {
     "viral_hook": {
       "published": 4,
-      "measured": 0,
-      "mean_views": null,
-      "rate": null
+      "measured": 1,
+      "mean_views": 1.0,
+      "rate": 0.0
     },
     "clean_breaking": {
       "published": 2,
@@ -987,7 +1002,7 @@
     "news_avg_eng": 1.75,
     "amv_avg_eng": 1.9
   },
-  "queue_count": 21,
+  "queue_count": 23,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1079,7 +1094,7 @@
       "title": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
       "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
       "score": 0,
-      "popularity": 0,
+      "popularity": 448,
       "trending": 65,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221468-qluT8riRpiJL.png",
@@ -1161,7 +1176,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 952,
+      "age_minutes": 982,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1169,15 +1184,39 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 994,
+      "age_minutes": 1024,
       "is_boosted": false,
       "is_trending": true
     },
     {
       "source": "Anime! Anime!",
+      "title": "劇場版「メダリスト」主題歌はキタニタツヤの新曲「夜間飛行」　「超プレッシャー」　本予告で楽曲公開＆特典は描き下ろし漫画",
+      "link": "https://animeanime.jp/article/2026/12/23/105894.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ツイステ エピソード オブ サバナクロー」いよいよ配信！ 物語の幕開け飾るOPお披露目",
+      "link": "https://animeanime.jp/article/2026/12/23/105893.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ひろしファンをかき集めれば100万人はいる」森川智之も期待！「クレヨンしんちゃん」35周年は“ひろしSP”で幕開け",
+      "link": "https://animeanime.jp/article/2026/12/23/105891.html",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "「あかね噺」第2期の配信はどこで見れる？放送日と1期の見放題サブスク",
       "link": "https://animeanime.jp/article/2026/12/23/105882.html",
-      "age_minutes": 115,
+      "age_minutes": 145,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1185,7 +1224,7 @@
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 269,
+      "age_minutes": 299,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1193,7 +1232,7 @@
       "source": "Anime News Network",
       "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "age_minutes": 273,
+      "age_minutes": 303,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1201,7 +1240,7 @@
       "source": "MyAnimeList",
       "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
       "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "age_minutes": 329,
+      "age_minutes": 359,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1209,7 +1248,7 @@
       "source": "Anime News Network",
       "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1217,7 +1256,7 @@
       "source": "Anime! Anime!",
       "title": "このロゴはもしや…!? ローソン公式の意味深な投稿に「ヒロアカ」ファンがざわつく！「嬉しすぎて逆立ちして待ってるわ」「うぉぉおおおおおおおおお!!!!」",
       "link": "https://animeanime.jp/article/2026/12/23/105875.html",
-      "age_minutes": 345,
+      "age_minutes": 375,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1225,7 +1264,7 @@
       "source": "Anime News Network",
       "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
-      "age_minutes": 450,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1233,7 +1272,7 @@
       "source": "Anime News Network",
       "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
-      "age_minutes": 464,
+      "age_minutes": 494,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1241,7 +1280,7 @@
       "source": "Anime! Anime!",
       "title": "「orange－未来－」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法",
       "link": "https://animeanime.jp/article/2026/12/23/105874.html",
-      "age_minutes": 492,
+      "age_minutes": 522,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1249,36 +1288,68 @@
       "source": "Anime! Anime!",
       "title": "映画「ペンギン・ハイウェイ」の配信はどこで見れる？見放題のサブスクとアマプラで見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/23/105873.html",
-      "age_minutes": 496,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-      "age_minutes": 750,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "age_minutes": 780,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Aikatsu Stars 10th Anniversary Film Casts Anna Nagase",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
-      "age_minutes": 810,
+      "age_minutes": 526,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "23/12/2026",
+      "rows": [
+        [
+          "152677:12",
+          "The Detective Is Already Dead Season 2",
+          "اليوم  •  الحلقة 12",
+          "15:30"
+        ],
+        [
+          "211778:12",
+          "The World's Strongest Witch",
+          "اليوم  •  الحلقة 12",
+          "16:00"
+        ],
+        [
+          "176314:12",
+          "Sasaki and Peeps Season 2",
+          "اليوم  •  الحلقة 12",
+          "16:00"
+        ],
+        [
+          "213068:12",
+          "Dandivine",
+          "اليوم  •  الحلقة 12",
+          "18:30"
+        ],
+        [
+          "172192:12",
+          "A Returner's Magic Should be Special Season 2",
+          "اليوم  •  الحلقة 12",
+          "18:45"
+        ]
+      ],
+      "items": [
+        "152677:12",
+        "211778:12",
+        "176314:12",
+        "213068:12",
+        "172192:12"
+      ],
+      "card_key": "e10debef80bb2b22aabe76ae",
+      "tweet": "وش بتتابع الليلة؟\nمواعيد البث بتوقيت الرياض ليوم 23/12/2026 وما يليه.\nقد يختلف وقت الترجمة وتوفّر الحلقات على المنصات.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-e10debef80bb2b22aabe76ae",
+      "type": "news",
+      "tweet_id": "2135661940894572587",
+      "style": "studio",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-23T09:01:00.399459+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-23T09:01:00.399459+00:00"
+    },
     {
       "type": "news",
       "tweet_id": "2135644464953847899",
@@ -1597,7 +1668,17 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T02:30:54Z"
+        "updated_at": "2026-12-23T09:00:58Z"
+      },
+      "day_one": {
+        "views": 1,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-23T09:00:58Z"
       },
       "sort_ts": "2026-12-22T07:31:02Z"
     },
@@ -1700,7 +1781,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T02:30:54Z"
+        "updated_at": "2026-12-23T09:00:58Z"
       },
       "source": "velozera",
       "sort_ts": "2026-12-21T13:04:20Z"
@@ -1914,7 +1995,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T02:30:54Z"
+        "updated_at": "2026-12-23T09:00:58Z"
       },
       "source": "LUMINA ☯︎",
       "sort_ts": "2026-12-21T07:01:30Z"
@@ -2910,22 +2991,6 @@
       },
       "source": "Musstq Twixtor",
       "sort_ts": "2026-12-17T23:01:32Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133669249705005477",
-      "youtube_id": "iR9ciDAwFjg",
-      "title": "Mixed Anime",
-      "video_title": "40K + Birthday Special 🔥--- Mera Wala Dance 🕺\" Anime Mix' {AMV/EDIT} [ Hindi AMV ] 💫",
-      "channel": "Night Assassin",
-      "duration": 105.0,
-      "upload_date": "20261128",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-17T21:02:45Z",
-      "caption_style": "najdi_reaction",
-      "tweet": "مونتاج منوّع ولا غلطة\n\nالمونتاج من قناة: Night Assassin",
-      "source": "Night Assassin",
-      "sort_ts": "2026-12-17T21:02:45Z"
     }
   ],
   "config": {
@@ -2964,79 +3029,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T08:30:51.631617+00:00",
+    "as_of": "2026-12-23T09:01:00.404391+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-23T00:30:55.333985+00:00",
-          "values": {
-            "https://anilist.co/anime/207329": [
-              1,
-              462
-            ],
-            "https://anilist.co/anime/206949": [
-              2,
-              173
-            ],
-            "https://anilist.co/anime/21": [
-              3,
-              171
-            ],
-            "https://anilist.co/anime/221443": [
-              4,
-              144
-            ],
-            "https://anilist.co/anime/195516": [
-              5,
-              139
-            ],
-            "https://anilist.co/anime/209502": [
-              6,
-              138
-            ],
-            "https://anilist.co/anime/198727": [
-              7,
-              126
-            ],
-            "https://anilist.co/anime/195604": [
-              8,
-              124
-            ],
-            "https://anilist.co/anime/212888": [
-              9,
-              117
-            ],
-            "https://anilist.co/anime/207191": [
-              10,
-              116
-            ],
-            "https://anilist.co/anime/191656": [
-              11,
-              102
-            ],
-            "https://anilist.co/anime/209219": [
-              12,
-              94
-            ],
-            "https://anilist.co/anime/213457": [
-              13,
-              92
-            ],
-            "https://anilist.co/anime/97940": [
-              14,
-              89
-            ],
-            "https://anilist.co/anime/189123": [
-              15,
-              77
-            ],
-            "https://anilist.co/anime/202250": [
-              16,
-              76
-            ]
-          }
-        },
         {
           "at": "2026-12-23T01:30:53.024746+00:00",
           "values": {
@@ -3588,18 +3584,94 @@
               52
             ]
           }
+        },
+        {
+          "at": "2026-12-23T09:01:00.404391+00:00",
+          "values": {
+            "https://anilist.co/anime/207329": [
+              1,
+              285
+            ],
+            "https://anilist.co/anime/21": [
+              2,
+              133
+            ],
+            "https://anilist.co/anime/212888": [
+              3,
+              93
+            ],
+            "https://anilist.co/anime/206949": [
+              4,
+              88
+            ],
+            "https://anilist.co/anime/195604": [
+              5,
+              88
+            ],
+            "https://anilist.co/anime/207191": [
+              6,
+              86
+            ],
+            "https://anilist.co/anime/195516": [
+              7,
+              83
+            ],
+            "https://anilist.co/anime/209502": [
+              8,
+              79
+            ],
+            "https://anilist.co/anime/221468": [
+              9,
+              65
+            ],
+            "https://anilist.co/anime/97940": [
+              10,
+              64
+            ],
+            "https://anilist.co/anime/213457": [
+              11,
+              59
+            ],
+            "https://anilist.co/anime/191656": [
+              12,
+              58
+            ],
+            "https://anilist.co/anime/189123": [
+              13,
+              58
+            ],
+            "https://anilist.co/anime/180136": [
+              14,
+              58
+            ],
+            "https://anilist.co/anime/198727": [
+              15,
+              54
+            ],
+            "https://anilist.co/anime/205896": [
+              16,
+              52
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-23T02:30:54.441017+00:00",
-      "compared": 11,
-      "rising": []
+      "baseline": "2026-12-23T03:30:50.334555+00:00",
+      "compared": 12,
+      "rising": [
+        {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 4,
+          "delta": 1,
+          "rank": 10
+        }
+      ]
     },
     "reddit": {
       "status": "approval_required"
     },
     "memory_preview": "لو تقدر ترجع تشوف أنمي من طفولتك لأول مرة، وش تختار؟",
     "duplicate_preview_indexes": [
-      5
+      8
     ],
     "shortlist_preview_indexes": [
       0,
@@ -3607,9 +3679,9 @@
       2,
       3,
       4,
+      5,
       6,
       7,
-      8,
       9,
       10,
       11,
@@ -3621,7 +3693,7 @@
     "picks_trial": false,
     "windows": {
       "calendar": {
-        "published": 2,
+        "published": 3,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
@@ -3649,11 +3721,11 @@
       },
       "news": {
         "published": 6,
-        "day_count": 2,
+        "day_count": 3,
         "day_mean": 1.0,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 2,
+        "rate_count": 3,
         "rate": 0.0
       },
       "amv": {
@@ -3685,12 +3757,12 @@
       },
       "viral_hook": {
         "published": 4,
-        "day_count": 0,
-        "day_mean": null,
-        "saves": null,
-        "reposts": null,
-        "rate_count": 0,
-        "rate": null
+        "day_count": 1,
+        "day_mean": 1.0,
+        "saves": 0,
+        "reposts": 0,
+        "rate_count": 1,
+        "rate": 0.0
       },
       "clean_breaking": {
         "published": 2,
@@ -3714,9 +3786,9 @@
       "seen_24h": {}
     },
     "calendar_preview": {
-      "for_id": "2135291987699871949",
-      "date": "22/12/2026",
-      "draft": "Nia Liston: The Merciless Maiden | الحلقة 12\nاليوم الساعة 15:25 بتوقيت الرياض.\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
+      "for_id": "2135661940894572587",
+      "date": "23/12/2026",
+      "draft": "The Detective Is Already Dead Season 2 | الحلقة 12\nاليوم الساعة 15:30 بتوقيت الرياض.\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     }
   }
 }

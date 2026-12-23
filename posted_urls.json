@@ -1909,7 +1909,17 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T02:30:54Z"
+      "updated_at": "2026-12-23T09:00:58Z"
+    },
+    "day_one": {
+      "views": 1,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-23T09:00:58Z"
     }
   },
   {
@@ -2099,5 +2109,60 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-23T08:00:59Z"
     }
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "23/12/2026",
+    "rows": [
+      [
+        "152677:12",
+        "The Detective Is Already Dead Season 2",
+        "اليوم  •  الحلقة 12",
+        "15:30"
+      ],
+      [
+        "211778:12",
+        "The World's Strongest Witch",
+        "اليوم  •  الحلقة 12",
+        "16:00"
+      ],
+      [
+        "176314:12",
+        "Sasaki and Peeps Season 2",
+        "اليوم  •  الحلقة 12",
+        "16:00"
+      ],
+      [
+        "213068:12",
+        "Dandivine",
+        "اليوم  •  الحلقة 12",
+        "18:30"
+      ],
+      [
+        "172192:12",
+        "A Returner's Magic Should be Special Season 2",
+        "اليوم  •  الحلقة 12",
+        "18:45"
+      ]
+    ],
+    "items": [
+      "152677:12",
+      "211778:12",
+      "176314:12",
+      "213068:12",
+      "172192:12"
+    ],
+    "card_key": "e10debef80bb2b22aabe76ae",
+    "tweet": "وش بتتابع الليلة؟\nمواعيد البث بتوقيت الرياض ليوم 23/12/2026 وما يليه.\nقد يختلف وقت الترجمة وتوفّر الحلقات على المنصات.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-e10debef80bb2b22aabe76ae",
+    "type": "news",
+    "tweet_id": "2135661940894572587",
+    "style": "studio",
+    "date": "2026-12-23",
+    "posted_at": "2026-12-23T09:01:00.399459+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
