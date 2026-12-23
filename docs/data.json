@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T07:30:53Z",
+  "updated_at": "2026-12-23T07:51:33Z",
   "today_utc": "2026-12-23",
-  "today_tweets": 1,
+  "today_tweets": 2,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-23T07:01:02Z",
-      "queue_count": 24
+      "last_post_at": "2026-12-23T07:51:33Z",
+      "queue_count": 4
     },
     "amv": {
       "today": 1,
@@ -342,6 +342,11 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2135644464953847899": {
+        "group": "news",
+        "posted": "2026-12-23T07:51:33+00:00",
+        "style": "viral_hook"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -356,7 +361,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 18,
+      "published": 19,
       "measured": 18,
       "views": 38,
       "mean": 2.11,
@@ -410,7 +415,7 @@
         "day_mean": null
       },
       "news": {
-        "published": 5,
+        "published": 6,
         "measured": 5,
         "views": 6,
         "mean": 1.2,
@@ -931,7 +936,7 @@
   },
   "experiment": {
     "viral_hook": {
-      "published": 3,
+      "published": 4,
       "measured": 0,
       "mean_views": null,
       "rate": null
@@ -957,7 +962,7 @@
     "news_avg_eng": 1.75,
     "amv_avg_eng": 1.9
   },
-  "queue_count": 24,
+  "queue_count": 4,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1128,82 +1133,10 @@
   ],
   "queue_preview": [
     {
-      "source": "Anime News Network",
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
-      "age_minutes": 866,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
-      "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 892,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Cheat Fuyo' Sequel Anime in Production",
-      "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 934,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「あかね噺」第2期の配信はどこで見れる？放送日と1期の見放題サブスク",
-      "link": "https://animeanime.jp/article/2026/12/23/105882.html",
-      "age_minutes": 55,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 209,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "age_minutes": 213,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
-      "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "age_minutes": 269,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-      "age_minutes": 270,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "このロゴはもしや…!? ローソン公式の意味深な投稿に「ヒロアカ」ファンがざわつく！「嬉しすぎて逆立ちして待ってるわ」「うぉぉおおおおおおおおお!!!!」",
-      "link": "https://animeanime.jp/article/2026/12/23/105875.html",
-      "age_minutes": 285,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
-      "age_minutes": 390,
+      "age_minutes": 230,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1211,44 +1144,43 @@
       "source": "Anime News Network",
       "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
-      "age_minutes": 404,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「orange－未来－」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法",
-      "link": "https://animeanime.jp/article/2026/12/23/105874.html",
-      "age_minutes": 432,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "映画「ペンギン・ハイウェイ」の配信はどこで見れる？見放題のサブスクとアマプラで見る方法を調査",
-      "link": "https://animeanime.jp/article/2026/12/23/105873.html",
-      "age_minutes": 436,
+      "age_minutes": 424,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime News Network",
-      "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-      "age_minutes": 690,
+      "title": "Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
+      "age_minutes": 831,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime News Network",
-      "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "age_minutes": 720,
+      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
+      "age_minutes": 234,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2135644464953847899",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-23T07:51:33Z",
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
+      "source": "Anime News Network",
+      "style": "viral_hook",
+      "experiment": "viewer-context-v3",
+      "has_trailer_reply": false,
+      "tweet": "استمرار أنمي المغامرات The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life مع آرك THUG Arc الجديد، مع الكشف عن ملصق تشويقي رسمي.",
+      "image_hash": "6d6d6f5f7ff3dbfb",
+      "sort_ts": "2026-12-23T07:51:33Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2135631802064662886",
@@ -2871,22 +2803,6 @@
       "tweet": "مونتاج منوّع ولا غلطة\n\nالمونتاج من قناة: Night Assassin",
       "source": "Night Assassin",
       "sort_ts": "2026-12-17T21:02:45Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133638839394594891",
-      "youtube_id": "WvOH9TEh_Yw",
-      "title": "Jujutsu Kaisen",
-      "video_title": "Jujutsu Kaisen | Lithonia - S3「AMV」",
-      "channel": "Babyartmusicpickle",
-      "duration": 117.0,
-      "upload_date": "20261205",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-17T19:01:55Z",
-      "caption_style": "short_question",
-      "tweet": "كم تعطون المونتاج؟\n\nالمونتاج من قناة: Babyartmusicpickle",
-      "source": "Babyartmusicpickle",
-      "sort_ts": "2026-12-17T19:01:55Z"
     }
   ],
   "config": {
@@ -2925,79 +2841,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T07:30:53.139216+00:00",
+    "as_of": "2026-12-23T07:51:33.643487+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-22T23:31:04.828777+00:00",
-          "values": {
-            "https://anilist.co/anime/207329": [
-              1,
-              464
-            ],
-            "https://anilist.co/anime/206949": [
-              2,
-              202
-            ],
-            "https://anilist.co/anime/21": [
-              3,
-              176
-            ],
-            "https://anilist.co/anime/209502": [
-              4,
-              162
-            ],
-            "https://anilist.co/anime/221443": [
-              5,
-              159
-            ],
-            "https://anilist.co/anime/195516": [
-              6,
-              152
-            ],
-            "https://anilist.co/anime/198727": [
-              7,
-              138
-            ],
-            "https://anilist.co/anime/207191": [
-              8,
-              136
-            ],
-            "https://anilist.co/anime/195604": [
-              9,
-              132
-            ],
-            "https://anilist.co/anime/212888": [
-              10,
-              126
-            ],
-            "https://anilist.co/anime/209219": [
-              11,
-              113
-            ],
-            "https://anilist.co/anime/205909": [
-              12,
-              99
-            ],
-            "https://anilist.co/anime/191656": [
-              13,
-              98
-            ],
-            "https://anilist.co/anime/97940": [
-              14,
-              97
-            ],
-            "https://anilist.co/anime/213457": [
-              15,
-              92
-            ],
-            "https://anilist.co/anime/189123": [
-              16,
-              79
-            ]
-          }
-        },
         {
           "at": "2026-12-23T00:30:55.333985+00:00",
           "values": {
@@ -3482,7 +3329,7 @@
           }
         },
         {
-          "at": "2026-12-23T07:30:53.139216+00:00",
+          "at": "2026-12-23T07:51:33.643487+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -3559,24 +3406,12 @@
       "status": "approval_required"
     },
     "memory_preview": "لو تقدر ترجع تشوف أنمي من طفولتك لأول مرة، وش تختار؟",
-    "duplicate_preview_indexes": [
-      6
-    ],
+    "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
       0,
       1,
       2,
-      3,
-      4,
-      5,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
+      3
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -3609,7 +3444,7 @@
         "rate": 0.0
       },
       "news": {
-        "published": 5,
+        "published": 6,
         "day_count": 2,
         "day_mean": 1.0,
         "saves": 0,
@@ -3645,7 +3480,7 @@
         "rate": null
       },
       "viral_hook": {
-        "published": 3,
+        "published": 4,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
