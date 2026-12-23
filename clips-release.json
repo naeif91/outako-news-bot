@@ -26,6 +26,25 @@
           "    # 14-day Riyadh crossover, fourth slot only. Keep the original UTC cap.\n    local_now = datetime.now(RIYADH_TZ)\n    slot_day = (local_now - timedelta(hours=3)).date()\n    trial_day = (slot_day - datetime(2026, 12, 22).date()).days\n    if (not args.dry_run and effective_daily_cap == 4 and today_count == 3\n            and 0 <= trial_day < 14 and trial_day % 2 == 0\n            and 3 <= local_now.hour < 20):\n        print(\"OutakoClips: fourth slot reserved until 20:00 Riyadh.\")\n        return 0\n\n    if not args.dry_run and today_count >= effective_daily_cap:"
         ]
       ]
+    },
+    {
+      "version": 3,
+      "base": "4fbcb7d1e3da9684c94b888f6578c490896ca85b84276f0f617adb44d6cfeb8d",
+      "target": "d9163cdddf2fbb5f469214bd80ef8c55adf143727428533cdf640ca56dde8b1b",
+      "edits": [
+        [
+          "    print(\"OutakoClips release 2\")",
+          "    print(\"OutakoClips release 3\")"
+        ],
+        [
+          "def generate_amv_tweet(",
+          "def clip_caption_v3(credit, anime_en, video_title, description, cfg, slot, trial_day):\n    \"\"\"Only add an English name corroborated by existing metadata, after visual approval.\"\"\"\n    original = credit, \"credit_only\"\n    if slot == 4 and 0 <= trial_day < 14:\n        return original\n\n    # Emit only known titles, never copy arbitrary model or uploader text.\n    titles = POPULAR_FRANCHISES + [\n        \"One-Punch Man\", \"Zoids\", \"Black Clover\", \"Naruto Shippuden\", \"My Dress-Up Darling\",\n        \"The Fragrant Flower Blooms with Dignity\", \"The Shiunji Family Children\",\n        \"An Archdemon's Dilemma: How to Love Your Elf Bride\", \"I Want to Eat Your Pancreas\",\n        \"The Apothecary Diaries\", \"Blue Box\", \"SPY x FAMILY\", \"Dragon Ball Z\",\n        \"Dragon Ball Super\", \"Death Note\", \"Fullmetal Alchemist: Brotherhood\",\n    ]\n\n    def words(text):\n        return \" \".join(re.findall(r\"[a-z0-9]+\", text.casefold().replace(\"×\", \" x \")))\n\n    known = {words(t): t for t in titles}\n    key = words(anime_en)\n    if key not in known or not anime_en.replace(\"×\", \"x\").isascii() or re.search(r\"[@#\\r\\n]\", anime_en):\n        return original\n    name = known[key]\n    if any(str(k).strip() and str(k).strip().casefold() in name.casefold()\n           for k in (cfg.get(\"extra_exclude_keywords\") or [])):\n        return original\n\n    found = set()\n    for source in (video_title, description[:350]):\n        clean = \" \" + words(URL_RE.sub(\" \", source)) + \" \"\n        if re.search(r\"\\b(?:mixed|multi|multiple|various|crossover|multianime|mashup)\\b|\\banime mix\\b\", clean):\n            return original\n        found.update(title for title in known if \" \" + title + \" \" in clean\n                     or \" \" + title.replace(\" \", \"\") + \" \" in clean)\n    if key not in found or any(\" \" + title + \" \" not in \" \" + key + \" \" for title in found):\n        return original\n    text = name + \"\\n\" + credit\n    if sum(1 if ord(c) <= 0x10ff else 2 for c in text) <= 250:\n        return text, \"anime_en_credit_v3\"\n    return original\n\n\ndef generate_amv_tweet("
+        ],
+        [
+          "                    print(f\"Full AMV ready ({clip_path.stat().st_size:,} bytes)\")",
+          "                    tweet_text, caption_style = clip_caption_v3(\n                        tweet_text, anime_en, cand[\"video_title\"], meta[\"description\"],\n                        remote_cfg, today_count + 1, trial_day\n                    )\n                    print(f\"Full AMV ready ({clip_path.stat().st_size:,} bytes)\")"
+        ]
+      ]
     }
   ]
 }
