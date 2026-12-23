@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:00:59Z",
+  "updated_at": "2026-12-23T16:30:53Z",
   "today_utc": "2026-12-23",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -473,7 +473,16 @@
       "2135767631856623989": {
         "group": "ranking",
         "posted": "2026-12-23T16:00:59.021943+00:00",
-        "style": "studio"
+        "style": "studio",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-23T16:30:53Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -489,13 +498,13 @@
     "frozen": false,
     "total": {
       "published": 24,
-      "measured": 23,
+      "measured": 24,
       "views": 45,
-      "mean": 1.96,
+      "mean": 1.88,
       "best": 5,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 23,
+      "rate_count": 24,
       "rate": 0.0,
       "day_count": 13,
       "day_mean": 1.85,
@@ -530,13 +539,13 @@
       },
       "ranking": {
         "published": 1,
-        "measured": 0,
-        "views": null,
-        "mean": null,
-        "best": null,
-        "saves": null,
-        "reposts": null,
-        "rate_count": 0,
+        "measured": 1,
+        "views": 0,
+        "mean": 0.0,
+        "best": 0,
+        "saves": 0,
+        "reposts": 0,
+        "rate_count": 1,
         "rate": null,
         "day_count": 0,
         "day_mean": null
@@ -1082,6 +1091,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2135767631856623989": {
+          "checked_at": "2026-12-23T16:30:53.379652+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1293,7 +1308,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 1402,
+      "age_minutes": 1432,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1301,7 +1316,7 @@
       "source": "Anime News Network",
       "title": "Latair the Earth Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "age_minutes": 22,
+      "age_minutes": 52,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1309,7 +1324,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1317,7 +1332,7 @@
       "source": "Anime! Anime!",
       "title": "「ひらやすみ」アニメの配信はどこで見れる？配信開始日と放送日・声優を調査",
       "link": "https://animeanime.jp/article/2026/12/24/105908.html",
-      "age_minutes": 59,
+      "age_minutes": 89,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1325,7 +1340,7 @@
       "source": "Anime! Anime!",
       "title": "米津玄師「春が灯り」がオリコン史上初の10年連続1位　『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌が初週4冠",
       "link": "https://animeanime.jp/article/2026/12/23/105907.html",
-      "age_minutes": 239,
+      "age_minutes": 269,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1333,7 +1348,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
       "link": "https://animeanime.jp/article/2026/12/23/105902.html",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1341,7 +1356,7 @@
       "source": "Anime! Anime!",
       "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
       "link": "https://animeanime.jp/article/2026/12/23/105900.html",
-      "age_minutes": 350,
+      "age_minutes": 380,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1349,7 +1364,7 @@
       "source": "Anime News Network",
       "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-      "age_minutes": 355,
+      "age_minutes": 385,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1357,7 +1372,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-      "age_minutes": 384,
+      "age_minutes": 414,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1365,7 +1380,7 @@
       "source": "Anime News Network",
       "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
-      "age_minutes": 397,
+      "age_minutes": 427,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1373,7 +1388,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「メダリスト」主題歌はキタニタツヤの新曲「夜間飛行」　「超プレッシャー」　本予告で楽曲公開＆特典は描き下ろし漫画",
       "link": "https://animeanime.jp/article/2026/12/23/105894.html",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1381,7 +1396,7 @@
       "source": "Anime! Anime!",
       "title": "「ツイステ エピソード オブ サバナクロー」いよいよ配信！ 物語の幕開け飾るOPお披露目",
       "link": "https://animeanime.jp/article/2026/12/23/105893.html",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1389,7 +1404,7 @@
       "source": "Anime! Anime!",
       "title": "「ひろしファンをかき集めれば100万人はいる」森川智之も期待！「クレヨンしんちゃん」35周年は“ひろしSP”で幕開け",
       "link": "https://animeanime.jp/article/2026/12/23/105891.html",
-      "age_minutes": 435,
+      "age_minutes": 465,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1397,7 +1412,7 @@
       "source": "Anime! Anime!",
       "title": "「あかね噺」第2期の配信はどこで見れる？放送日と1期の見放題サブスク",
       "link": "https://animeanime.jp/article/2026/12/23/105882.html",
-      "age_minutes": 565,
+      "age_minutes": 595,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1405,7 +1420,7 @@
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 719,
+      "age_minutes": 749,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1465,6 +1480,16 @@
       "posted_at": "2026-12-23T16:00:59.021943+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-23T16:30:53Z"
+      },
       "sort_ts": "2026-12-23T16:00:59.021943+00:00"
     },
     {
@@ -3206,79 +3231,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T16:00:59.025152+00:00",
+    "as_of": "2026-12-23T16:30:53.624372+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-23T08:30:51.631617+00:00",
-          "values": {
-            "https://anilist.co/anime/207329": [
-              1,
-              285
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              133
-            ],
-            "https://anilist.co/anime/212888": [
-              3,
-              93
-            ],
-            "https://anilist.co/anime/206949": [
-              4,
-              88
-            ],
-            "https://anilist.co/anime/195604": [
-              5,
-              88
-            ],
-            "https://anilist.co/anime/207191": [
-              6,
-              86
-            ],
-            "https://anilist.co/anime/195516": [
-              7,
-              83
-            ],
-            "https://anilist.co/anime/209502": [
-              8,
-              79
-            ],
-            "https://anilist.co/anime/221468": [
-              9,
-              65
-            ],
-            "https://anilist.co/anime/97940": [
-              10,
-              64
-            ],
-            "https://anilist.co/anime/213457": [
-              11,
-              59
-            ],
-            "https://anilist.co/anime/191656": [
-              12,
-              58
-            ],
-            "https://anilist.co/anime/189123": [
-              13,
-              58
-            ],
-            "https://anilist.co/anime/180136": [
-              14,
-              58
-            ],
-            "https://anilist.co/anime/198727": [
-              15,
-              54
-            ],
-            "https://anilist.co/anime/205896": [
-              16,
-              52
-            ]
-          }
-        },
         {
           "at": "2026-12-23T09:30:51.516143+00:00",
           "values": {
@@ -3763,7 +3719,7 @@
           }
         },
         {
-          "at": "2026-12-23T16:00:59.025152+00:00",
+          "at": "2026-12-23T16:30:53.624372+00:00",
           "values": {
             "https://anilist.co/anime/211778": [
               1,
