@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:01:12Z",
+  "updated_at": "2026-12-23T22:30:55Z",
   "today_utc": "2026-12-23",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-23T16:00:59.021943+00:00",
-      "queue_count": 28
+      "queue_count": 30
     },
     "amv": {
       "today": 4,
@@ -496,8 +496,8 @@
         "posted": "2026-12-23T16:00:59.021943+00:00",
         "style": "studio",
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-23T16:30:53Z",
+          "views": 3,
+          "updated_at": "2026-12-23T22:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -520,8 +520,8 @@
     "total": {
       "published": 24,
       "measured": 24,
-      "views": 56,
-      "mean": 2.33,
+      "views": 59,
+      "mean": 2.46,
       "best": 6,
       "saves": 0,
       "reposts": 0,
@@ -561,13 +561,13 @@
       "ranking": {
         "published": 1,
         "measured": 1,
-        "views": 0,
-        "mean": 0.0,
-        "best": 0,
+        "views": 3,
+        "mean": 3.0,
+        "best": 3,
         "saves": 0,
         "reposts": 0,
         "rate_count": 1,
-        "rate": null,
+        "rate": 0.0,
         "day_count": 0,
         "day_mean": null
       },
@@ -1113,7 +1113,7 @@
           "withheld_sa": null
         },
         "2135767631856623989": {
-          "checked_at": "2026-12-23T16:30:53.379652+00:00",
+          "checked_at": "2026-12-23T22:30:55.327757+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1137,7 +1137,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-23T22:01:12.759767+00:00",
+      "as_of": "2026-12-23T22:30:55.589051+00:00",
       "total": {
         "published": 0,
         "measured": 0,
@@ -1182,19 +1182,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 72,
-    "total_views": 233,
+    "measured_count": 73,
+    "total_views": 236,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.72,
+    "avg_engagement_rate": 1.69,
     "news_avg_views": 2,
     "amv_avg_views": 4,
-    "news_avg_eng": 1.54,
+    "news_avg_eng": 1.47,
     "amv_avg_eng": 1.79
   },
-  "queue_count": 28,
+  "queue_count": 30,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1365,10 +1365,26 @@
   ],
   "queue_preview": [
     {
+      "source": "MyAnimeList",
+      "title": "'Gattai-shin Series' Announces Second Installment for 2027",
+      "link": "https://myanimelist.net/news/75087665?_location=rss",
+      "age_minutes": 18,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "North American Anime, Manga Releases, December 20-26",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
+      "age_minutes": 30,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "Anime News Network",
       "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
-      "age_minutes": 31,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1376,7 +1392,7 @@
       "source": "Anime News Network",
       "title": "Bocchi the Rock! Gets New Spinoff Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181",
-      "age_minutes": 61,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1384,7 +1400,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Historie Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-      "age_minutes": 181,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1392,7 +1408,7 @@
       "source": "Anime News Network",
       "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-      "age_minutes": 211,
+      "age_minutes": 241,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1400,7 +1416,7 @@
       "source": "MyAnimeList",
       "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
       "link": "https://myanimelist.net/news/75086311?_location=rss",
-      "age_minutes": 238,
+      "age_minutes": 267,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1408,7 +1424,7 @@
       "source": "Anime News Network",
       "title": "Reincarnated as a Sword Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "age_minutes": 249,
+      "age_minutes": 279,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1416,7 +1432,7 @@
       "source": "Anime News Network",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "age_minutes": 282,
+      "age_minutes": 312,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1424,7 +1440,7 @@
       "source": "Anime News Network",
       "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "age_minutes": 331,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1432,7 +1448,7 @@
       "source": "Anime News Network",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "age_minutes": 356,
+      "age_minutes": 385,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1440,7 +1456,7 @@
       "source": "Anime News Network",
       "title": "Latair the Earth Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "age_minutes": 382,
+      "age_minutes": 412,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1448,7 +1464,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "age_minutes": 391,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1456,7 +1472,7 @@
       "source": "Anime! Anime!",
       "title": "「ひらやすみ」アニメの配信はどこで見れる？配信開始日と放送日・声優を調査",
       "link": "https://animeanime.jp/article/2026/12/24/105908.html",
-      "age_minutes": 420,
+      "age_minutes": 449,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1464,23 +1480,7 @@
       "source": "Anime! Anime!",
       "title": "米津玄師「春が灯り」がオリコン史上初の10年連続1位　『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌が初週4冠",
       "link": "https://animeanime.jp/article/2026/12/23/105907.html",
-      "age_minutes": 599,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
-      "link": "https://animeanime.jp/article/2026/12/23/105902.html",
-      "age_minutes": 691,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
-      "link": "https://animeanime.jp/article/2026/12/23/105900.html",
-      "age_minutes": 710,
+      "age_minutes": 629,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1541,14 +1541,14 @@
       "source": "AniList",
       "image_hash": "",
       "metrics": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T16:30:53Z"
+        "updated_at": "2026-12-23T22:30:55Z"
       },
       "sort_ts": "2026-12-23T16:00:59.021943+00:00"
     },
@@ -3291,79 +3291,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T22:01:12.761468+00:00",
+    "as_of": "2026-12-23T22:30:55.591289+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-23T14:30:53.267714+00:00",
-          "values": {
-            "https://anilist.co/anime/207329": [
-              1,
-              247
-            ],
-            "https://anilist.co/anime/211778": [
-              2,
-              179
-            ],
-            "https://anilist.co/anime/21": [
-              3,
-              144
-            ],
-            "https://anilist.co/anime/176314": [
-              4,
-              93
-            ],
-            "https://anilist.co/anime/221468": [
-              5,
-              91
-            ],
-            "https://anilist.co/anime/195516": [
-              6,
-              91
-            ],
-            "https://anilist.co/anime/212888": [
-              7,
-              86
-            ],
-            "https://anilist.co/anime/195604": [
-              8,
-              80
-            ],
-            "https://anilist.co/anime/206949": [
-              9,
-              75
-            ],
-            "https://anilist.co/anime/97940": [
-              10,
-              71
-            ],
-            "https://anilist.co/anime/198727": [
-              11,
-              68
-            ],
-            "https://anilist.co/anime/207191": [
-              12,
-              64
-            ],
-            "https://anilist.co/anime/209502": [
-              13,
-              63
-            ],
-            "https://anilist.co/anime/209219": [
-              14,
-              61
-            ],
-            "https://anilist.co/anime/189123": [
-              15,
-              60
-            ],
-            "https://anilist.co/anime/191656": [
-              16,
-              59
-            ]
-          }
-        },
         {
           "at": "2026-12-23T15:47:20.430432+00:00",
           "values": {
@@ -3848,7 +3779,7 @@
           }
         },
         {
-          "at": "2026-12-23T22:01:12.761468+00:00",
+          "at": "2026-12-23T22:30:55.591289+00:00",
           "values": {
             "https://anilist.co/anime/172192": [
               1,
@@ -3917,20 +3848,14 @@
           }
         }
       ],
-      "baseline": "2026-12-23T15:47:20.430432+00:00",
+      "baseline": "2026-12-23T16:30:53.624372+00:00",
       "compared": 13,
       "rising": [
         {
-          "url": "https://anilist.co/anime/213457",
+          "url": "https://anilist.co/anime/206949",
           "gain": 1,
           "delta": 24,
-          "rank": 12
-        },
-        {
-          "url": "https://anilist.co/anime/269",
-          "gain": 1,
-          "delta": 3,
-          "rank": 15
+          "rank": 9
         }
       ]
     },
@@ -3943,12 +3868,12 @@
       "draft": "كم تحتاج عشان تخلّص موسم؟ 🍿\nERASED — 4:36\nKaguya-sama: Love is War — 4:48\nChainsaw Man — 5:00\nالمدة التقريبية بالساعات والدقائق حسب AniList"
     },
     "strict_duplicate_indexes": [
-      6,
-      10
+      8,
+      12
     ],
     "duplicate_preview_indexes": [
-      6,
-      10
+      8,
+      12
     ],
     "shortlist_preview_indexes": [
       0,
@@ -3957,11 +3882,11 @@
       3,
       4,
       5,
+      6,
       7,
-      8,
       9,
+      10,
       11,
-      12,
       13,
       14
     ],
