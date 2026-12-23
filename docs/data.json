@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:00:54Z",
+  "updated_at": "2026-12-23T12:30:53Z",
   "today_utc": "2026-12-23",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-23T09:01:00.399459+00:00",
-      "queue_count": 23
+      "queue_count": 24
     },
     "amv": {
       "today": 3,
@@ -1095,7 +1095,7 @@
     "news_avg_eng": 1.75,
     "amv_avg_eng": 1.9
   },
-  "queue_count": 23,
+  "queue_count": 24,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1269,7 +1269,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 1162,
+      "age_minutes": 1192,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1277,15 +1277,23 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 1204,
+      "age_minutes": 1234,
       "is_boosted": false,
       "is_trending": true
     },
     {
       "source": "Anime! Anime!",
+      "title": "米津玄師「春が灯り」がオリコン史上初の10年連続1位　『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌が初週4冠",
+      "link": "https://animeanime.jp/article/2026/12/23/105907.html",
+      "age_minutes": 29,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
       "link": "https://animeanime.jp/article/2026/12/23/105902.html",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1293,7 +1301,7 @@
       "source": "Anime! Anime!",
       "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
       "link": "https://animeanime.jp/article/2026/12/23/105900.html",
-      "age_minutes": 110,
+      "age_minutes": 140,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1301,7 +1309,7 @@
       "source": "Anime News Network",
       "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-      "age_minutes": 115,
+      "age_minutes": 145,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1309,7 +1317,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-      "age_minutes": 144,
+      "age_minutes": 174,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1317,7 +1325,7 @@
       "source": "Anime News Network",
       "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
-      "age_minutes": 157,
+      "age_minutes": 187,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1325,7 +1333,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「メダリスト」主題歌はキタニタツヤの新曲「夜間飛行」　「超プレッシャー」　本予告で楽曲公開＆特典は描き下ろし漫画",
       "link": "https://animeanime.jp/article/2026/12/23/105894.html",
-      "age_minutes": 180,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1333,7 +1341,7 @@
       "source": "Anime! Anime!",
       "title": "「ツイステ エピソード オブ サバナクロー」いよいよ配信！ 物語の幕開け飾るOPお披露目",
       "link": "https://animeanime.jp/article/2026/12/23/105893.html",
-      "age_minutes": 180,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1341,7 +1349,7 @@
       "source": "Anime! Anime!",
       "title": "「ひろしファンをかき集めれば100万人はいる」森川智之も期待！「クレヨンしんちゃん」35周年は“ひろしSP”で幕開け",
       "link": "https://animeanime.jp/article/2026/12/23/105891.html",
-      "age_minutes": 195,
+      "age_minutes": 225,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1349,7 +1357,7 @@
       "source": "Anime! Anime!",
       "title": "「あかね噺」第2期の配信はどこで見れる？放送日と1期の見放題サブスク",
       "link": "https://animeanime.jp/article/2026/12/23/105882.html",
-      "age_minutes": 325,
+      "age_minutes": 355,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1357,7 +1365,7 @@
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 479,
+      "age_minutes": 509,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1365,7 +1373,7 @@
       "source": "Anime News Network",
       "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "age_minutes": 483,
+      "age_minutes": 513,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1373,15 +1381,7 @@
       "source": "MyAnimeList",
       "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
       "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "age_minutes": 539,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-      "age_minutes": 540,
+      "age_minutes": 569,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3142,7 +3142,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T12:00:54.627221+00:00",
+    "as_of": "2026-12-23T12:30:53.779843+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3699,7 +3699,7 @@
           }
         },
         {
-          "at": "2026-12-23T12:00:54.627221+00:00",
+          "at": "2026-12-23T12:30:53.779843+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -3768,20 +3768,32 @@
           }
         }
       ],
-      "baseline": "2026-12-23T05:31:06.667930+00:00",
+      "baseline": "2026-12-23T06:31:04.533191+00:00",
       "compared": 13,
       "rising": [
         {
-          "url": "https://anilist.co/anime/97940",
-          "gain": 5,
+          "url": "https://anilist.co/anime/221468",
+          "gain": 6,
+          "delta": 25,
+          "rank": 3
+        },
+        {
+          "url": "https://anilist.co/anime/191656",
+          "gain": 4,
           "delta": 2,
-          "rank": 8
+          "rank": 11
         },
         {
           "url": "https://anilist.co/anime/195604",
-          "gain": 4,
-          "delta": 8,
+          "gain": 3,
+          "delta": 10,
           "rank": 5
+        },
+        {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 2,
+          "delta": 2,
+          "rank": 8
         }
       ]
     },
@@ -3790,7 +3802,7 @@
     },
     "memory_preview": "لو تقدر ترجع تشوف أنمي من طفولتك لأول مرة، وش تختار؟",
     "duplicate_preview_indexes": [
-      13
+      14
     ],
     "shortlist_preview_indexes": [
       0,
@@ -3806,7 +3818,7 @@
       10,
       11,
       12,
-      14
+      13
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -3896,11 +3908,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-23T11:01:10.476594+00:00",
+      "attempt_at": "2026-12-23T12:30:53.781212+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-23T11:01:10.476594+00:00",
+      "success_at": "2026-12-23T12:30:53.781212+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
