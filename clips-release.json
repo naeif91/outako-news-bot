@@ -45,6 +45,37 @@
           "                    tweet_text, caption_style = clip_caption_v3(\n                        tweet_text, anime_en, cand[\"video_title\"], meta[\"description\"],\n                        remote_cfg, today_count + 1, trial_day\n                    )\n                    print(f\"Full AMV ready ({clip_path.stat().st_size:,} bytes)\")"
         ]
       ]
+    },
+    {
+      "version": 4,
+      "base": "d9163cdddf2fbb5f469214bd80ef8c55adf143727428533cdf640ca56dde8b1b",
+      "target": "6a00b3ed50e0cf6f4053521d599405fa384f04ed95cbdbb714ff77d549975620",
+      "edits": [
+        [
+          "    print(\"OutakoClips release 3\")",
+          "    print(\"OutakoClips release 4\")"
+        ],
+        [
+          "def clip_caption_v3(credit, anime_en, video_title, description, cfg, slot, trial_day):",
+          "def clip_caption_v4(credit, anime_en, video_title, description, cfg):"
+        ],
+        [
+          "    original = credit, \"credit_only\"\n    if slot == 4 and 0 <= trial_day < 14:\n        return original",
+          "    original = credit, \"credit_only\""
+        ],
+        [
+          "    return text, \"anime_en_credit_v3\"",
+          "    return text, \"anime_en_credit_v4\""
+        ],
+        [
+          "                    tweet_text, caption_style = clip_caption_v3(",
+          "                    tweet_text, caption_style = clip_caption_v4("
+        ],
+        [
+          "                        remote_cfg, today_count + 1, trial_day",
+          "                        remote_cfg"
+        ]
+      ]
     }
   ]
 }
