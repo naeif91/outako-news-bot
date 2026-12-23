@@ -813,7 +813,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T11:01:10Z"
+      "updated_at": "2026-12-23T04:30:54Z"
     }
   },
   {
@@ -957,7 +957,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-23T11:01:10Z"
+      "updated_at": "2026-12-23T04:30:54Z"
     }
   },
   {
@@ -1055,5 +1055,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-23T09:30:51Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2135692445652226160",
+    "youtube_id": "Fz3-WG4YB6Q",
+    "title": "One Piece",
+    "video_title": "Joy Boy & Imu Were Once Friends ❤️‍🩹 | Luffy vs. His Devil Fruit 「One Piece 1200 AMV」4K",
+    "channel": "LUMINA ☯︎",
+    "duration": 122.0,
+    "upload_date": "20261124",
+    "date": "2026-12-23",
+    "posted_at": "2026-12-23T11:02:13Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: LUMINA ☯︎"
   }
 ]
