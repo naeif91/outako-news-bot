@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:00:59Z",
+  "updated_at": "2026-12-23T08:30:51Z",
   "today_utc": "2026-12-23",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-23T07:51:33Z",
-      "queue_count": 22
+      "queue_count": 21
     },
     "amv": {
       "today": 1,
@@ -987,7 +987,7 @@
     "news_avg_eng": 1.75,
     "amv_avg_eng": 1.9
   },
-  "queue_count": 22,
+  "queue_count": 21,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1161,7 +1161,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 922,
+      "age_minutes": 952,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1169,7 +1169,7 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 964,
+      "age_minutes": 994,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1177,7 +1177,7 @@
       "source": "Anime! Anime!",
       "title": "「あかね噺」第2期の配信はどこで見れる？放送日と1期の見放題サブスク",
       "link": "https://animeanime.jp/article/2026/12/23/105882.html",
-      "age_minutes": 85,
+      "age_minutes": 115,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1185,7 +1185,7 @@
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 239,
+      "age_minutes": 269,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1193,7 +1193,7 @@
       "source": "Anime News Network",
       "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "age_minutes": 243,
+      "age_minutes": 273,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1201,7 +1201,7 @@
       "source": "MyAnimeList",
       "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
       "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "age_minutes": 299,
+      "age_minutes": 329,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1209,7 +1209,7 @@
       "source": "Anime News Network",
       "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-      "age_minutes": 300,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1217,7 +1217,7 @@
       "source": "Anime! Anime!",
       "title": "このロゴはもしや…!? ローソン公式の意味深な投稿に「ヒロアカ」ファンがざわつく！「嬉しすぎて逆立ちして待ってるわ」「うぉぉおおおおおおおおお!!!!」",
       "link": "https://animeanime.jp/article/2026/12/23/105875.html",
-      "age_minutes": 315,
+      "age_minutes": 345,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1225,7 +1225,7 @@
       "source": "Anime News Network",
       "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1233,7 +1233,7 @@
       "source": "Anime News Network",
       "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
-      "age_minutes": 434,
+      "age_minutes": 464,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1241,7 +1241,7 @@
       "source": "Anime! Anime!",
       "title": "「orange－未来－」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法",
       "link": "https://animeanime.jp/article/2026/12/23/105874.html",
-      "age_minutes": 462,
+      "age_minutes": 492,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1249,7 +1249,7 @@
       "source": "Anime! Anime!",
       "title": "映画「ペンギン・ハイウェイ」の配信はどこで見れる？見放題のサブスクとアマプラで見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/23/105873.html",
-      "age_minutes": 466,
+      "age_minutes": 496,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1257,7 +1257,7 @@
       "source": "Anime News Network",
       "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-      "age_minutes": 720,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1265,7 +1265,7 @@
       "source": "Anime News Network",
       "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "age_minutes": 750,
+      "age_minutes": 780,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1273,7 +1273,7 @@
       "source": "Anime News Network",
       "title": "Aikatsu Stars 10th Anniversary Film Casts Anna Nagase",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
-      "age_minutes": 780,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2964,7 +2964,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T08:00:59.256018+00:00",
+    "as_of": "2026-12-23T08:30:51.631617+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3521,7 +3521,7 @@
           }
         },
         {
-          "at": "2026-12-23T08:00:59.256018+00:00",
+          "at": "2026-12-23T08:30:51.631617+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -3705,11 +3705,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-23T07:01:02.453593+00:00",
+      "attempt_at": "2026-12-23T08:30:51.633009+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-23T07:01:02.453593+00:00",
+      "success_at": "2026-12-23T08:30:51.633009+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
