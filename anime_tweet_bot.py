@@ -1413,6 +1413,7 @@ def main() -> int:
                 card = studio.make_card(kind, now, history, config)
                 if card:
                     try:
+                        card = editorial.live_card(card, config.get("extra_exclude_keywords", []))
                         card = editorial.apply_trial(
                             card, campaign_state, history, now,
                             config.get("extra_exclude_keywords", []))
@@ -1456,7 +1457,8 @@ def main() -> int:
     ]
     recent_image_hashes = [item.get("image_hash", "") for item in history[-60:] if item.get("image_hash")]
     try:
-        ranked = rank_candidates_by_priority(candidates, recent_context, config, trending_anime)
+        pool = editorial.publishing_pool(candidates, history)
+        ranked = rank_candidates_by_priority(pool, recent_context, config, trending_anime)
     except Exception as exc:
         if not model_busy(exc):
             raise
