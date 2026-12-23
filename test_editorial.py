@@ -92,6 +92,18 @@ class EditorialTests(unittest.TestCase):
             self.assertFalse(ed.same_event(ed.event(title), ed.event(changed)))
         self.assertIsNone(ed.event("作品名 2 Trailer Cast Promo"))
 
+    def test_announcement_preview(self):
+        first = "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027"
+        second = "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027"
+        titles = [first, second, second.replace("2027", "2028"),
+                  second.replace("Advent", "Advent Season 2"),
+                  second.replace("Announced", "Trailer Announced"),
+                  second.replace("Advent", "Another")]
+        queue = [dict(title=t) for t in titles]
+        self.assertEqual(ed.duplicates(queue, []), [1])
+        self.assertEqual(ed.duplicates(queue[1:2], [queue[0]]), [0])
+        self.assertEqual([r["title"] for r in queue], titles)
+
     def test_local_only(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(bot, "PORTAL_DATA_FILE", Path(tmp)/"data.json"), \
                 patch.object(bot.requests.sessions.Session, "request", side_effect=AssertionError) as http:
