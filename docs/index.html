@@ -7,20 +7,23 @@
   <link rel="stylesheet" href="studio.css">
   <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <style>
-    #targets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin:20px 0 8px}
-    #targets>div{font-size:13px;color:#cbc8dc}
-    #targets b{font-size:24px;color:white}
-    #targets [dir=ltr]{text-align:right;margin-top:4px}
-    #targets progress{width:100%;height:6px;border:none;appearance:none;background:#30303e;border-radius:8px;overflow:hidden}
+    .goals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin:20px 0 8px}
+    .goals>div{font-size:13px;color:#cbc8dc}
+    .goals b{font-size:24px;color:white}
+    .goals [dir=ltr]{text-align:right;margin-top:4px}
+    .goals progress{width:100%;height:6px;border:none;appearance:none;background:#30303e;border-radius:8px;overflow:hidden}
     progress::-webkit-progress-bar{background:#30303e}
     progress::-webkit-progress-value{background:#b19cff}
     progress::-moz-progress-bar{background:#b19cff}
+    #week-targets{grid-template-columns:repeat(6,minmax(0,1fr))}
+    #week-targets>div:first-child b,.week-title{color:var(--red)}
+    #week-panel{padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--edge)}
     .campaign p{font-size:12px;color:#b3b2c5;line-height:1.8;margin-top:10px}
     .campaign summary{font-size:14px;color:#ff8992;cursor:pointer;margin-top:12px}
     .report-table{overflow:auto}.campaign table{width:100%;white-space:nowrap;text-align:right;font-size:13px}
     .campaign :is(th,td){padding:12px 10px;border-bottom:1px solid #ffffff12}
     .campaign th{color:#bfb8d9}
-    @media(max-width:760px){#targets{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.campaign .row{align-items:start;flex-direction:column}}
+    @media(max-width:760px){.goals,#week-targets{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.campaign .row{align-items:start;flex-direction:column}}
   </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-rose-600 selection:text-white">
@@ -55,8 +58,14 @@
     <article><i data-lucide="repeat-2"></i>الحفظ وإعادة النشر<strong id="kpi-bookmarks-rts">—</strong><small>حفظ <b id="kpi-bookmarks"></b>　 إعادة نشر <b id="kpi-rts"></b></small></article>
   </div>
   <section class="plate campaign" id="campaign">
+    <section id="week-panel" hidden>
+      <div class="row"><h2 class="week-title">أسبوع النمو</h2><small>24 – 30 ديسمبر 2026 · الرياض</small></div>
+      <div class="goals" id="week-targets"></div>
+      <p id="week-followers"></p>
+      <p id="week-coverage"></p>
+    </section>
     <div class="row"><h2>تحدّي 30 يومًا</h2><small>21 ديسمبر 2026 – 19 يناير 2027 · الرياض</small></div>
-    <div id="targets"></div>
+    <div class="goals" id="targets"></div>
     <p id="coverage"></p>
     <details><summary>مقارنة أنواع المحتوى</summary>
       <div class="report-table"><table>
@@ -570,12 +579,10 @@
     }
 
     const formatNames={calendar:'التقويم',picks:'الترشيحات',ranking:'الرائج',news:'الأخبار',amv:'المقاطع'};
-    function renderGrowth() {
-      const c=state.campaign||{}, t=c.total||{};
-      const goals=c.goals||{followers:100,views:15000,mean:100,best:1000,reposts:30};
-      const box=el("targets");
+    const targetNames={followers:"المتابعون",views:"مشاهدات الفترة",mean:"متوسط المنشور",best:"أفضل منشور",reposts:"إعادات النشر"};
+    function renderTargets(box, labels, t, goals) {
       box.replaceChildren();
-      for(const [id,name] of Object.entries({followers:"المتابعون",views:"مشاهدات الفترة",mean:"متوسط المنشور",best:"أفضل منشور",reposts:"إعادات النشر"})){
+      for(const [id,name] of Object.entries(labels)){
         const tile=document.createElement('div');
         const value=t[id],goal=goals[id];
         tile.innerHTML='<span></span><div dir="ltr"><b></b> / <small></small></div><progress></progress>';
@@ -583,10 +590,32 @@
         tile.querySelector('b').textContent=value==null?'—':value.toLocaleString('en-US');
         tile.querySelector('small').textContent=goal.toLocaleString('en-US');
         const bar=tile.querySelector('progress');
-        bar.max=goal;bar.value=value??0;bar.setAttribute('aria-label',name);
+        bar.max=goal;bar.value=Math.max(0,value??0);bar.setAttribute('aria-label',name);
         if(value==null)bar.hidden=true;
         box.append(tile);
       }
+    }
+    function renderWeek(w) {
+      el("week-panel").hidden=!w?.goals;
+      if(!w?.goals) return;
+      const t=w.total, labels={...targetNames,followers:"صافي المتابعين",views:"مشاهدات منشورات الأسبوع",saves:"الحفظ"};
+      renderTargets(el("week-targets"),labels,{...t,followers:w.net_followers},w.goals);
+      const day=Number(w.audience_day.slice(-2));
+      el("week-followers").textContent="بداية الأسبوع يوم 24 ديسمبر · "+(w.baseline??"—")+
+        (day===24?"":"   |   المتابعون يوم "+day+" ديسمبر · "+(w.followers??"—"))+
+        (w.net_followers==null?"   |   القياس غير مكتمل.":"   |   الصافي يشمل المتابعات وإلغاءها.");
+      el("week-coverage").textContent=t?
+        (w.closed?"أُغلق قياس المنشورات. ":"")+"قِيس "+t.measured+" من "+t.published+
+        " حتى "+formatTime(w.as_of)+" · متوسط المشاهدات بعمر 24–32 ساعة "+(w.window.day_mean??"—")+
+        " لعينة من "+w.window.day_count+" · التفاعل "+(t.rate==null?"—":t.rate+"%")+
+        " لعينة من "+t.rate_count+". الشرطة تعني أن القياس غير متاح.":
+        "لا تتوفر لقطة لمنشورات الأسبوع.";
+    }
+    function renderGrowth() {
+      const c=state.campaign||{}, t=c.total||{};
+      const goals=c.goals||{followers:100,views:15000,mean:100,best:1000,reposts:30};
+      renderWeek(c.week);
+      renderTargets(el("targets"),targetNames,t,goals);
       el("coverage").textContent=(c.frozen?"انتهت الفترة. ":"")+(c.total?
         "قِيس "+t.measured+" من "+t.published+" منشورًا خلال التحدي، بما فيها المنشورات بلا مشاهدات. يُحدَّث كل منشور خلال أول 7 أيام.":"بانتظار أول مزامنة لبيانات التحدي.")+
         (c.audience_at?" آخر قياس للمتابعين "+formatTime(c.audience_at):" لم يصل قياس المتابعين من X بعد.");
