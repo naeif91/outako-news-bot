@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:01:02Z",
+  "updated_at": "2026-12-23T10:30:49Z",
   "today_utc": "2026-12-23",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-23T09:01:00.399459+00:00",
-      "queue_count": 24
+      "queue_count": 25
     },
     "amv": {
       "today": 2,
@@ -1046,7 +1046,7 @@
     "news_avg_eng": 1.75,
     "amv_avg_eng": 1.9
   },
-  "queue_count": 24,
+  "queue_count": 25,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1148,7 +1148,7 @@
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 615563,
+      "popularity": 615814,
       "trending": 66,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
@@ -1220,7 +1220,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 1042,
+      "age_minutes": 1072,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1228,15 +1228,31 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 1084,
+      "age_minutes": 1113,
       "is_boosted": false,
       "is_trending": true
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
+      "link": "https://animeanime.jp/article/2026/12/23/105902.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
+      "link": "https://animeanime.jp/article/2026/12/23/105900.html",
+      "age_minutes": 20,
+      "is_boosted": false,
+      "is_trending": false
     },
     {
       "source": "Anime News Network",
       "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-      "age_minutes": 24,
+      "age_minutes": 54,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1244,7 +1260,7 @@
       "source": "Anime News Network",
       "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
-      "age_minutes": 37,
+      "age_minutes": 67,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1252,7 +1268,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「メダリスト」主題歌はキタニタツヤの新曲「夜間飛行」　「超プレッシャー」　本予告で楽曲公開＆特典は描き下ろし漫画",
       "link": "https://animeanime.jp/article/2026/12/23/105894.html",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1260,7 +1276,7 @@
       "source": "Anime! Anime!",
       "title": "「ツイステ エピソード オブ サバナクロー」いよいよ配信！ 物語の幕開け飾るOPお披露目",
       "link": "https://animeanime.jp/article/2026/12/23/105893.html",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1268,7 +1284,7 @@
       "source": "Anime! Anime!",
       "title": "「ひろしファンをかき集めれば100万人はいる」森川智之も期待！「クレヨンしんちゃん」35周年は“ひろしSP”で幕開け",
       "link": "https://animeanime.jp/article/2026/12/23/105891.html",
-      "age_minutes": 75,
+      "age_minutes": 105,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1276,7 +1292,7 @@
       "source": "Anime! Anime!",
       "title": "「あかね噺」第2期の配信はどこで見れる？放送日と1期の見放題サブスク",
       "link": "https://animeanime.jp/article/2026/12/23/105882.html",
-      "age_minutes": 205,
+      "age_minutes": 235,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1284,7 +1300,7 @@
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 359,
+      "age_minutes": 389,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1292,7 +1308,7 @@
       "source": "Anime News Network",
       "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "age_minutes": 363,
+      "age_minutes": 393,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1300,7 +1316,7 @@
       "source": "MyAnimeList",
       "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
       "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "age_minutes": 419,
+      "age_minutes": 449,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1308,7 +1324,7 @@
       "source": "Anime News Network",
       "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-      "age_minutes": 421,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1316,23 +1332,7 @@
       "source": "Anime! Anime!",
       "title": "このロゴはもしや…!? ローソン公式の意味深な投稿に「ヒロアカ」ファンがざわつく！「嬉しすぎて逆立ちして待ってるわ」「うぉぉおおおおおおおおお!!!!」",
       "link": "https://animeanime.jp/article/2026/12/23/105875.html",
-      "age_minutes": 435,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
-      "age_minutes": 541,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
-      "age_minutes": 554,
+      "age_minutes": 465,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3083,7 +3083,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T10:01:02.624238+00:00",
+    "as_of": "2026-12-23T10:30:49.939791+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3640,7 +3640,7 @@
           }
         },
         {
-          "at": "2026-12-23T10:01:02.624238+00:00",
+          "at": "2026-12-23T10:30:49.939791+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -3718,7 +3718,7 @@
     },
     "memory_preview": "لو تقدر ترجع تشوف أنمي من طفولتك لأول مرة، وش تختار؟",
     "duplicate_preview_indexes": [
-      10
+      12
     ],
     "shortlist_preview_indexes": [
       0,
@@ -3731,8 +3731,8 @@
       7,
       8,
       9,
+      10,
       11,
-      12,
       13,
       14
     ],
