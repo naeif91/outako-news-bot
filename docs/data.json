@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T06:31:04Z",
+  "updated_at": "2026-12-23T07:01:02Z",
   "today_utc": "2026-12-23",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 4,
   "today_clips": 0,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-22T16:01:01.917442+00:00",
-      "queue_count": 25
+      "last_post_at": "2026-12-23T07:01:02Z",
+      "queue_count": 5
     },
     "amv": {
       "today": 0,
@@ -315,6 +315,11 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2135631751133475080": {
+        "group": "news",
+        "posted": "2026-12-23T07:01:02+00:00",
+        "style": "viral_hook"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -329,7 +334,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 16,
+      "published": 17,
       "measured": 16,
       "views": 38,
       "mean": 2.38,
@@ -383,7 +388,7 @@
         "day_mean": null
       },
       "news": {
-        "published": 4,
+        "published": 5,
         "measured": 4,
         "views": 6,
         "mean": 1.5,
@@ -892,7 +897,7 @@
   },
   "experiment": {
     "viral_hook": {
-      "published": 2,
+      "published": 3,
       "measured": 0,
       "mean_views": null,
       "rate": null
@@ -918,7 +923,7 @@
     "news_avg_eng": 1.75,
     "amv_avg_eng": 1.9
   },
-  "queue_count": 25,
+  "queue_count": 5,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -931,7 +936,7 @@
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 73,
       "popularity": 64569,
-      "trending": 292,
+      "trending": 302,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
@@ -941,47 +946,57 @@
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 779440,
-      "trending": 141,
+      "trending": 136,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 84,
-      "popularity": 127047,
-      "trending": 117,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
-    },
-    {
-      "title": "The Cold Sato-san is Only Sweet to Me",
-      "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-      "score": 65,
-      "popularity": 27810,
-      "trending": 108,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
-      "url": "https://anilist.co/anime/209502"
     },
     {
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 95879,
-      "trending": 98,
+      "trending": 108,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
+    },
+    {
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "score": 84,
+      "popularity": 127047,
+      "trending": 100,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "Black Clover Season 2",
+      "romaji": "Black Clover 2nd Season",
+      "score": 88,
+      "popularity": 122914,
+      "trending": 88,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+      "url": "https://anilist.co/anime/195604"
+    },
+    {
+      "title": "The Cold Sato-san is Only Sweet to Me",
+      "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "score": 65,
+      "popularity": 27810,
+      "trending": 83,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
+      "url": "https://anilist.co/anime/209502"
     },
     {
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
       "score": 78,
       "popularity": 42678,
-      "trending": 90,
+      "trending": 82,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "url": "https://anilist.co/anime/207191"
@@ -991,100 +1006,90 @@
       "romaji": "Kyouran Reijou Nia Liston",
       "score": 73,
       "popularity": 38379,
-      "trending": 83,
+      "trending": 79,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
       "url": "https://anilist.co/anime/206949"
-    },
-    {
-      "title": "Black Clover Season 2",
-      "romaji": "Black Clover 2nd Season",
-      "score": 88,
-      "popularity": 122914,
-      "trending": 80,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
-      "url": "https://anilist.co/anime/195604"
-    },
-    {
-      "title": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
-      "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
-      "score": 0,
-      "popularity": 0,
-      "trending": 78,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221468-qluT8riRpiJL.png",
-      "url": "https://anilist.co/anime/221468"
-    },
-    {
-      "title": "Black Clover",
-      "romaji": "Black Clover",
-      "score": 79,
-      "popularity": 615563,
-      "trending": 74,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-      "url": "https://anilist.co/anime/97940"
-    },
-    {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 63216,
-      "trending": 66,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
-    },
-    {
-      "title": "Chitose Is in the Ramune Bottle 2nd Cour",
-      "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
-      "score": 79,
-      "popularity": 19349,
-      "trending": 62,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
-      "url": "https://anilist.co/anime/198727"
-    },
-    {
-      "title": "So What's Wrong with Getting Reborn as a Goblin?",
-      "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
-      "score": 65,
-      "popularity": 28558,
-      "trending": 60,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
-      "url": "https://anilist.co/anime/209219"
-    },
-    {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 545763,
-      "trending": 60,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 67543,
-      "trending": 59,
+      "trending": 70,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
     },
     {
-      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-      "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-      "score": 63,
-      "popularity": 33987,
-      "trending": 54,
+      "title": "Black Clover",
+      "romaji": "Black Clover",
+      "score": 79,
+      "popularity": 615563,
+      "trending": 70,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
-      "url": "https://anilist.co/anime/202250"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
+    },
+    {
+      "title": "Blue Box Season 2",
+      "romaji": "Ao no Hako Season 2",
+      "score": 83,
+      "popularity": 59190,
+      "trending": 65,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
+      "url": "https://anilist.co/anime/189123"
+    },
+    {
+      "title": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
+      "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
+      "score": 0,
+      "popularity": 0,
+      "trending": 61,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221468-qluT8riRpiJL.png",
+      "url": "https://anilist.co/anime/221468"
+    },
+    {
+      "title": "Chitose Is in the Ramune Bottle 2nd Cour",
+      "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
+      "score": 79,
+      "popularity": 19349,
+      "trending": 61,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
+      "url": "https://anilist.co/anime/198727"
+    },
+    {
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 63216,
+      "trending": 60,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
+    },
+    {
+      "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? - Hangure-hen",
+      "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? - Hangure-hen",
+      "score": 0,
+      "popularity": 0,
+      "trending": 58,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221443-xIRCWnfAhKsQ.jpg",
+      "url": "https://anilist.co/anime/221443"
+    },
+    {
+      "title": "Bleach",
+      "romaji": "BLEACH",
+      "score": 79,
+      "popularity": 545763,
+      "trending": 53,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
+      "url": "https://anilist.co/anime/269"
     }
   ],
   "queue_preview": [
@@ -1092,23 +1097,7 @@
       "source": "Anime News Network",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
-      "age_minutes": 806,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
-      "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 832,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Cheat Fuyo' Sequel Anime in Production",
-      "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 874,
+      "age_minutes": 836,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1116,87 +1105,7 @@
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 149,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "age_minutes": 154,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
-      "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "age_minutes": 209,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-      "age_minutes": 211,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
-      "age_minutes": 211,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "このロゴはもしや…!? ローソン公式の意味深な投稿に「ヒロアカ」ファンがざわつく！「嬉しすぎて逆立ちして待ってるわ」「うぉぉおおおおおおおおお!!!!」",
-      "link": "https://animeanime.jp/article/2026/12/23/105875.html",
-      "age_minutes": 225,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
-      "age_minutes": 331,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
-      "age_minutes": 344,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「orange－未来－」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法",
-      "link": "https://animeanime.jp/article/2026/12/23/105874.html",
-      "age_minutes": 372,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "映画「ペンギン・ハイウェイ」の配信はどこで見れる？見放題のサブスクとアマプラで見る方法を調査",
-      "link": "https://animeanime.jp/article/2026/12/23/105873.html",
-      "age_minutes": 376,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-      "age_minutes": 631,
+      "age_minutes": 179,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1204,12 +1113,43 @@
       "source": "Anime News Network",
       "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "age_minutes": 661,
+      "age_minutes": 690,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+      "age_minutes": 374,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2135631751133475080",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-23T07:01:02Z",
+      "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
+      "source": "Anime News Network",
+      "style": "viral_hook",
+      "experiment": "viewer-context-v3",
+      "has_trailer_reply": false,
+      "tweet": "تحديد مواعيد عرض الأجزاء المتبقية من الموسم الرابع لأنمي سلايم Tensei Shitara Slime Datta Ken في يوليو 2027 وأبريل 2028.\nمع الكشف عن العرض التشويقي الأول لأنمي الفرعي Clayman's Revenge وعودة طاقم الصوت.",
+      "image_hash": "1e971313dbd35346",
+      "sort_ts": "2026-12-23T07:01:02Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2135420641192935563",
@@ -2823,32 +2763,6 @@
       },
       "source": "neptun.",
       "sort_ts": "2026-12-17T15:02:27Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2133548866410594540",
-      "youtube_id": "mMSEtBFZ0po",
-      "title": "I Want to Eat Your Pancreas",
-      "video_title": "I Spent 3600 Minutes on This | Jannatein Kahan [AMV/EDIT] 4K! By Zyime",
-      "channel": "Zyime",
-      "duration": 37.0,
-      "upload_date": "20261129",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-17T13:04:24Z",
-      "caption_style": "short_question",
-      "tweet": "مؤلم ولا لا؟\n\nالمونتاج من قناة: Zyime",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-17T13:30:48Z"
-      },
-      "source": "Zyime",
-      "sort_ts": "2026-12-17T13:04:24Z"
     }
   ],
   "config": {
@@ -2887,7 +2801,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T06:31:04.533191+00:00",
+    "as_of": "2026-12-23T07:01:02.452311+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3442,9 +3356,78 @@
               54
             ]
           }
+        },
+        {
+          "at": "2026-12-23T07:01:02.452311+00:00",
+          "values": {
+            "https://anilist.co/anime/207329": [
+              1,
+              302
+            ],
+            "https://anilist.co/anime/21": [
+              2,
+              136
+            ],
+            "https://anilist.co/anime/212888": [
+              3,
+              108
+            ],
+            "https://anilist.co/anime/195516": [
+              4,
+              100
+            ],
+            "https://anilist.co/anime/195604": [
+              5,
+              88
+            ],
+            "https://anilist.co/anime/209502": [
+              6,
+              83
+            ],
+            "https://anilist.co/anime/207191": [
+              7,
+              82
+            ],
+            "https://anilist.co/anime/206949": [
+              8,
+              79
+            ],
+            "https://anilist.co/anime/191656": [
+              9,
+              70
+            ],
+            "https://anilist.co/anime/97940": [
+              10,
+              70
+            ],
+            "https://anilist.co/anime/189123": [
+              11,
+              65
+            ],
+            "https://anilist.co/anime/221468": [
+              12,
+              61
+            ],
+            "https://anilist.co/anime/198727": [
+              13,
+              61
+            ],
+            "https://anilist.co/anime/213457": [
+              14,
+              60
+            ],
+            "https://anilist.co/anime/221443": [
+              15,
+              58
+            ],
+            "https://anilist.co/anime/269": [
+              16,
+              53
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-23T00:30:55.333985+00:00",
+      "baseline": "2026-12-23T01:30:53.024746+00:00",
       "compared": 14,
       "rising": []
     },
@@ -3452,24 +3435,13 @@
       "status": "approval_required"
     },
     "memory_preview": "لو تقدر ترجع تشوف أنمي من طفولتك لأول مرة، وش تختار؟",
-    "duplicate_preview_indexes": [
-      5
-    ],
+    "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
       0,
       1,
       2,
       3,
-      4,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
+      4
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -3502,7 +3474,7 @@
         "rate": 0.0
       },
       "news": {
-        "published": 4,
+        "published": 5,
         "day_count": 2,
         "day_mean": 1.0,
         "saves": 0,
@@ -3538,7 +3510,7 @@
         "rate": null
       },
       "viral_hook": {
-        "published": 2,
+        "published": 3,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
@@ -3559,11 +3531,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-23T05:31:06.668852+00:00",
+      "attempt_at": "2026-12-23T07:01:02.453593+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-23T05:31:06.668852+00:00",
+      "success_at": "2026-12-23T07:01:02.453593+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
