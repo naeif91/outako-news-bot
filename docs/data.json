@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:00:59Z",
+  "updated_at": "2026-12-23T05:31:06Z",
   "today_utc": "2026-12-23",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -96,7 +96,7 @@
         "posted": "2026-12-21T09:02:20+00:00",
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-22T23:01:02Z",
+          "updated_at": "2026-12-23T05:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -119,7 +119,7 @@
         "posted": "2026-12-21T10:01:10+00:00",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-22T23:31:04Z",
+          "updated_at": "2026-12-23T05:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -189,7 +189,7 @@
         "posted": "2026-12-21T16:01:03.995382+00:00",
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-22T23:31:04Z",
+          "updated_at": "2026-12-23T05:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -281,7 +281,7 @@
         "posted": "2026-12-22T11:02:10+00:00",
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-22T23:31:04Z",
+          "updated_at": "2026-12-23T05:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -295,7 +295,7 @@
         "style": "studio",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-22T23:01:02Z",
+          "updated_at": "2026-12-23T05:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -308,7 +308,7 @@
         "posted": "2026-12-22T17:02:09+00:00",
         "metrics": {
           "views": 5,
-          "updated_at": "2026-12-22T23:31:04Z",
+          "updated_at": "2026-12-23T05:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -847,37 +847,37 @@
           "withheld_sa": null
         },
         "2135405256250892687": {
-          "checked_at": "2026-12-22T23:01:02.693020+00:00",
+          "checked_at": "2026-12-23T05:31:06.469082+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134937502691532846": {
-          "checked_at": "2026-12-22T23:01:02.693020+00:00",
+          "checked_at": "2026-12-23T05:31:06.469082+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134952307116667324": {
-          "checked_at": "2026-12-22T23:31:04.641165+00:00",
+          "checked_at": "2026-12-23T05:31:06.469082+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135042876585238637": {
-          "checked_at": "2026-12-22T23:31:04.641165+00:00",
+          "checked_at": "2026-12-23T05:31:06.469082+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135330047187681535": {
-          "checked_at": "2026-12-22T23:31:04.641165+00:00",
+          "checked_at": "2026-12-23T05:31:06.469082+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135420641192935563": {
-          "checked_at": "2026-12-22T23:31:04.641165+00:00",
+          "checked_at": "2026-12-23T05:31:06.469082+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1092,7 +1092,7 @@
       "source": "Anime News Network",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
-      "age_minutes": 716,
+      "age_minutes": 746,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1100,7 +1100,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 742,
+      "age_minutes": 772,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1108,7 +1108,7 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 784,
+      "age_minutes": 814,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1116,7 +1116,7 @@
       "source": "Anime! Anime!",
       "title": "中国発アニメ「THE CROW -楚烏-」27年春に日本語吹替版放送！内山昂輝＆田丸篤志が出演♪ 中華ホラーアクションファンタジー、開幕",
       "link": "https://animeanime.jp/article/2026/12/23/105880.html",
-      "age_minutes": 59,
+      "age_minutes": 89,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1124,7 +1124,7 @@
       "source": "Anime News Network",
       "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "age_minutes": 63,
+      "age_minutes": 94,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1132,7 +1132,7 @@
       "source": "MyAnimeList",
       "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
       "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "age_minutes": 119,
+      "age_minutes": 149,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1140,7 +1140,7 @@
       "source": "Anime News Network",
       "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-      "age_minutes": 120,
+      "age_minutes": 151,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1148,7 +1148,7 @@
       "source": "Anime News Network",
       "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
-      "age_minutes": 120,
+      "age_minutes": 151,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1156,7 +1156,7 @@
       "source": "Anime! Anime!",
       "title": "このロゴはもしや…!? ローソン公式の意味深な投稿に「ヒロアカ」ファンがざわつく！「嬉しすぎて逆立ちして待ってるわ」「うぉぉおおおおおおおおお!!!!」",
       "link": "https://animeanime.jp/article/2026/12/23/105875.html",
-      "age_minutes": 135,
+      "age_minutes": 166,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1164,7 +1164,7 @@
       "source": "Anime News Network",
       "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
-      "age_minutes": 240,
+      "age_minutes": 271,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1172,7 +1172,7 @@
       "source": "Anime News Network",
       "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
-      "age_minutes": 254,
+      "age_minutes": 284,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1180,7 +1180,7 @@
       "source": "Anime! Anime!",
       "title": "「orange－未来－」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法",
       "link": "https://animeanime.jp/article/2026/12/23/105874.html",
-      "age_minutes": 282,
+      "age_minutes": 312,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1188,7 +1188,7 @@
       "source": "Anime! Anime!",
       "title": "映画「ペンギン・ハイウェイ」の配信はどこで見れる？見放題のサブスクとアマプラで見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/23/105873.html",
-      "age_minutes": 286,
+      "age_minutes": 316,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1196,7 +1196,7 @@
       "source": "Anime News Network",
       "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-      "age_minutes": 540,
+      "age_minutes": 571,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1204,7 +1204,7 @@
       "source": "Anime News Network",
       "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "age_minutes": 570,
+      "age_minutes": 601,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1231,7 +1231,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T23:31:04Z"
+        "updated_at": "2026-12-23T05:31:06Z"
       },
       "source": "TokiTeio",
       "sort_ts": "2026-12-22T17:02:09Z"
@@ -1284,7 +1284,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T23:01:02Z"
+        "updated_at": "2026-12-23T05:31:06Z"
       },
       "sort_ts": "2026-12-22T16:01:01.917442+00:00"
     },
@@ -1309,7 +1309,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T23:31:04Z"
+        "updated_at": "2026-12-23T05:31:06Z"
       },
       "source": "Manda editz",
       "sort_ts": "2026-12-22T11:02:10Z"
@@ -1530,7 +1530,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T23:31:04Z"
+        "updated_at": "2026-12-23T05:31:06Z"
       },
       "sort_ts": "2026-12-21T16:01:03.995382+00:00"
     },
@@ -1607,7 +1607,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T23:31:04Z"
+        "updated_at": "2026-12-23T05:31:06Z"
       },
       "day_one": {
         "views": 1,
@@ -1642,7 +1642,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T23:01:02Z"
+        "updated_at": "2026-12-23T05:31:06Z"
       },
       "source": "TricxxyEdits",
       "sort_ts": "2026-12-21T09:02:20Z"
@@ -2887,79 +2887,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T05:00:59.349257+00:00",
+    "as_of": "2026-12-23T05:31:06.667930+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-22T21:30:49.399433+00:00",
-          "values": {
-            "https://anilist.co/anime/207329": [
-              1,
-              558
-            ],
-            "https://anilist.co/anime/206949": [
-              2,
-              215
-            ],
-            "https://anilist.co/anime/21": [
-              3,
-              193
-            ],
-            "https://anilist.co/anime/195516": [
-              4,
-              184
-            ],
-            "https://anilist.co/anime/221443": [
-              5,
-              179
-            ],
-            "https://anilist.co/anime/198727": [
-              6,
-              168
-            ],
-            "https://anilist.co/anime/207191": [
-              7,
-              165
-            ],
-            "https://anilist.co/anime/209502": [
-              8,
-              163
-            ],
-            "https://anilist.co/anime/195604": [
-              9,
-              148
-            ],
-            "https://anilist.co/anime/212888": [
-              10,
-              140
-            ],
-            "https://anilist.co/anime/209219": [
-              11,
-              111
-            ],
-            "https://anilist.co/anime/191656": [
-              12,
-              108
-            ],
-            "https://anilist.co/anime/97940": [
-              13,
-              94
-            ],
-            "https://anilist.co/anime/189123": [
-              14,
-              91
-            ],
-            "https://anilist.co/anime/213457": [
-              15,
-              89
-            ],
-            "https://anilist.co/anime/269": [
-              16,
-              83
-            ]
-          }
-        },
         {
           "at": "2026-12-22T22:30:49.075527+00:00",
           "values": {
@@ -3444,7 +3375,7 @@
           }
         },
         {
-          "at": "2026-12-23T05:00:59.349257+00:00",
+          "at": "2026-12-23T05:31:06.667930+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -3627,11 +3558,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-23T04:01:02.980307+00:00",
+      "attempt_at": "2026-12-23T05:31:06.668852+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-23T04:01:02.980307+00:00",
+      "success_at": "2026-12-23T05:31:06.668852+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
