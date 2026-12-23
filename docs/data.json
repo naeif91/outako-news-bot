@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:01:03Z",
+  "updated_at": "2026-12-23T03:30:50Z",
   "today_utc": "2026-12-23",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-22T16:01:01.917442+00:00",
-      "queue_count": 22
+      "queue_count": 24
     },
     "amv": {
       "today": 0,
@@ -918,7 +918,7 @@
     "news_avg_eng": 1.75,
     "amv_avg_eng": 1.9
   },
-  "queue_count": 22,
+  "queue_count": 24,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1092,7 +1092,7 @@
       "source": "Anime News Network",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
-      "age_minutes": 596,
+      "age_minutes": 626,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1100,7 +1100,7 @@
       "source": "MyAnimeList",
       "title": "'Gensou Suikoden' Reveals Additional Cast Pair",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "age_minutes": 622,
+      "age_minutes": 652,
       "is_boosted": false,
       "is_trending": true
     },
@@ -1108,15 +1108,39 @@
       "source": "MyAnimeList",
       "title": "'Cheat Fuyo' Sequel Anime in Production",
       "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "age_minutes": 664,
+      "age_minutes": 693,
       "is_boosted": false,
       "is_trending": true
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
+      "link": "https://myanimelist.net/news/75083946?_location=rss",
+      "age_minutes": 29,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+      "age_minutes": 30,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+      "age_minutes": 30,
+      "is_boosted": false,
+      "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "このロゴはもしや…!? ローソン公式の意味深な投稿に「ヒロアカ」ファンがざわつく！「嬉しすぎて逆立ちして待ってるわ」「うぉぉおおおおおおおおお!!!!」",
       "link": "https://animeanime.jp/article/2026/12/23/105875.html",
-      "age_minutes": 15,
+      "age_minutes": 45,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1124,7 +1148,7 @@
       "source": "Anime News Network",
       "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
-      "age_minutes": 121,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1132,7 +1156,7 @@
       "source": "Anime News Network",
       "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
-      "age_minutes": 134,
+      "age_minutes": 164,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1140,7 +1164,7 @@
       "source": "Anime! Anime!",
       "title": "「orange－未来－」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法",
       "link": "https://animeanime.jp/article/2026/12/23/105874.html",
-      "age_minutes": 162,
+      "age_minutes": 192,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1148,7 +1172,7 @@
       "source": "Anime! Anime!",
       "title": "映画「ペンギン・ハイウェイ」の配信はどこで見れる？見放題のサブスクとアマプラで見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/23/105873.html",
-      "age_minutes": 166,
+      "age_minutes": 196,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1156,7 +1180,7 @@
       "source": "Anime News Network",
       "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-      "age_minutes": 421,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1164,7 +1188,7 @@
       "source": "Anime News Network",
       "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "age_minutes": 451,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1172,7 +1196,7 @@
       "source": "Anime News Network",
       "title": "Aikatsu Stars 10th Anniversary Film Casts Anna Nagase",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
-      "age_minutes": 481,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1180,31 +1204,7 @@
       "source": "Anime News Network",
       "title": "Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
-      "age_minutes": 540,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Webtoon 'My Bias is Obsessed with Me' Gets TV Anime in Spring 2027",
-      "link": "https://myanimelist.net/news/75081559?_location=rss",
-      "age_minutes": 614,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
-      "age_minutes": 706,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
-      "link": "https://myanimelist.net/news/75080522?_location=rss",
-      "age_minutes": 991,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2887,7 +2887,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T03:01:03.310777+00:00",
+    "as_of": "2026-12-23T03:30:50.334555+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3444,7 +3444,7 @@
           }
         },
         {
-          "at": "2026-12-23T03:01:03.310777+00:00",
+          "at": "2026-12-23T03:30:50.334555+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -3513,9 +3513,16 @@
           }
         }
       ],
-      "baseline": "2026-12-22T20:51:05.982452+00:00",
-      "compared": 14,
-      "rising": []
+      "baseline": "2026-12-22T21:30:49.399433+00:00",
+      "compared": 15,
+      "rising": [
+        {
+          "url": "https://anilist.co/anime/213457",
+          "gain": 5,
+          "delta": 1,
+          "rank": 10
+        }
+      ]
     },
     "reddit": {
       "status": "approval_required"
