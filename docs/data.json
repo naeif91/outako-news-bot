@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:30:54Z",
+  "updated_at": "2026-12-23T20:56:05Z",
   "today_utc": "2026-12-23",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -1169,7 +1169,7 @@
       "popularity": 0,
       "trending": 407,
       "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/default.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221501-RMXCO4PX6BSX.jpg",
       "url": "https://anilist.co/anime/221501"
     },
     {
@@ -1328,7 +1328,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Historie Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-      "age_minutes": 90,
+      "age_minutes": 116,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1336,7 +1336,7 @@
       "source": "Anime News Network",
       "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-      "age_minutes": 121,
+      "age_minutes": 146,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1344,7 +1344,7 @@
       "source": "MyAnimeList",
       "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
       "link": "https://myanimelist.net/news/75086311?_location=rss",
-      "age_minutes": 147,
+      "age_minutes": 173,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1352,7 +1352,7 @@
       "source": "Anime News Network",
       "title": "Reincarnated as a Sword Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "age_minutes": 159,
+      "age_minutes": 184,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1360,7 +1360,7 @@
       "source": "Anime News Network",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "age_minutes": 192,
+      "age_minutes": 217,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1368,7 +1368,7 @@
       "source": "Anime News Network",
       "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "age_minutes": 240,
+      "age_minutes": 265,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1376,7 +1376,7 @@
       "source": "Anime News Network",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "age_minutes": 265,
+      "age_minutes": 291,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1384,7 +1384,7 @@
       "source": "Anime News Network",
       "title": "Latair the Earth Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "age_minutes": 292,
+      "age_minutes": 317,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1392,7 +1392,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "age_minutes": 300,
+      "age_minutes": 326,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1400,7 +1400,7 @@
       "source": "Anime! Anime!",
       "title": "「ひらやすみ」アニメの配信はどこで見れる？配信開始日と放送日・声優を調査",
       "link": "https://animeanime.jp/article/2026/12/24/105908.html",
-      "age_minutes": 329,
+      "age_minutes": 355,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1408,7 +1408,7 @@
       "source": "Anime! Anime!",
       "title": "米津玄師「春が灯り」がオリコン史上初の10年連続1位　『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌が初週4冠",
       "link": "https://animeanime.jp/article/2026/12/23/105907.html",
-      "age_minutes": 509,
+      "age_minutes": 534,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1416,7 +1416,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
       "link": "https://animeanime.jp/article/2026/12/23/105902.html",
-      "age_minutes": 600,
+      "age_minutes": 626,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1424,7 +1424,7 @@
       "source": "Anime! Anime!",
       "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
       "link": "https://animeanime.jp/article/2026/12/23/105900.html",
-      "age_minutes": 620,
+      "age_minutes": 645,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1432,7 +1432,7 @@
       "source": "Anime News Network",
       "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-      "age_minutes": 625,
+      "age_minutes": 650,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1440,7 +1440,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-      "age_minutes": 654,
+      "age_minutes": 679,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3251,7 +3251,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T20:30:54.861223+00:00",
+    "as_of": "2026-12-23T20:56:05.587354+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3739,7 +3739,7 @@
           }
         },
         {
-          "at": "2026-12-23T20:30:54.861223+00:00",
+          "at": "2026-12-23T20:56:05.587354+00:00",
           "values": {
             "https://anilist.co/anime/221501": [
               1,
