@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:00Z",
+  "updated_at": "2026-12-23T19:30:54Z",
   "today_utc": "2026-12-23",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-23T16:00:59.021943+00:00",
-      "queue_count": 28
+      "queue_count": 27
     },
     "amv": {
       "today": 4,
@@ -1124,7 +1124,8 @@
         "protected": false,
         "withheld_sa": null
       }
-    }
+    },
+    "week": null
   },
   "experiment": {
     "viral_hook": {
@@ -1154,7 +1155,7 @@
     "news_avg_eng": 1.64,
     "amv_avg_eng": 1.82
   },
-  "queue_count": 28,
+  "queue_count": 27,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1328,7 +1329,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Historie Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-      "age_minutes": 0,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1336,7 +1337,7 @@
       "source": "Anime News Network",
       "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-      "age_minutes": 31,
+      "age_minutes": 61,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1344,7 +1345,7 @@
       "source": "MyAnimeList",
       "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
       "link": "https://myanimelist.net/news/75086311?_location=rss",
-      "age_minutes": 57,
+      "age_minutes": 87,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1352,7 +1353,7 @@
       "source": "Anime News Network",
       "title": "Reincarnated as a Sword Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "age_minutes": 69,
+      "age_minutes": 99,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1360,7 +1361,7 @@
       "source": "Anime News Network",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "age_minutes": 102,
+      "age_minutes": 132,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1368,7 +1369,7 @@
       "source": "Anime News Network",
       "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "age_minutes": 150,
+      "age_minutes": 180,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1376,7 +1377,7 @@
       "source": "Anime News Network",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "age_minutes": 175,
+      "age_minutes": 205,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1384,7 +1385,7 @@
       "source": "Anime News Network",
       "title": "Latair the Earth Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "age_minutes": 202,
+      "age_minutes": 232,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1392,7 +1393,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "age_minutes": 210,
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1400,7 +1401,7 @@
       "source": "Anime! Anime!",
       "title": "「ひらやすみ」アニメの配信はどこで見れる？配信開始日と放送日・声優を調査",
       "link": "https://animeanime.jp/article/2026/12/24/105908.html",
-      "age_minutes": 240,
+      "age_minutes": 269,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1408,7 +1409,7 @@
       "source": "Anime! Anime!",
       "title": "米津玄師「春が灯り」がオリコン史上初の10年連続1位　『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌が初週4冠",
       "link": "https://animeanime.jp/article/2026/12/23/105907.html",
-      "age_minutes": 419,
+      "age_minutes": 449,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1416,7 +1417,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
       "link": "https://animeanime.jp/article/2026/12/23/105902.html",
-      "age_minutes": 510,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1424,7 +1425,7 @@
       "source": "Anime! Anime!",
       "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
       "link": "https://animeanime.jp/article/2026/12/23/105900.html",
-      "age_minutes": 530,
+      "age_minutes": 560,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1432,7 +1433,7 @@
       "source": "Anime News Network",
       "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-      "age_minutes": 535,
+      "age_minutes": 565,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1440,7 +1441,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-      "age_minutes": 564,
+      "age_minutes": 594,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3251,7 +3252,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T19:01:00.288318+00:00",
+    "as_of": "2026-12-23T19:30:54.386358+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3808,7 +3809,7 @@
           }
         },
         {
-          "at": "2026-12-23T19:01:00.288318+00:00",
+          "at": "2026-12-23T19:30:54.386358+00:00",
           "values": {
             "https://anilist.co/anime/172192": [
               1,
@@ -3892,17 +3893,26 @@
       "status": "approval_required"
     },
     "memory_preview": "لو تقدر ترجع تشوف أنمي من طفولتك لأول مرة، وش تختار؟",
-    "duplicate_preview_indexes": [],
+    "watchtime_preview": {
+      "for_id": "2135405256250892687",
+      "draft": "كم تحتاج عشان تخلّص موسم؟ 🍿\nERASED — 4:36\nKaguya-sama: Love is War — 4:48\nChainsaw Man — 5:00\nالمدة التقريبية بالساعات والدقائق حسب AniList"
+    },
+    "strict_duplicate_indexes": [
+      4,
+      8
+    ],
+    "duplicate_preview_indexes": [
+      4,
+      8
+    ],
     "shortlist_preview_indexes": [
       0,
       1,
       2,
       3,
-      4,
       5,
       6,
       7,
-      8,
       9,
       10,
       11,
@@ -3993,23 +4003,59 @@
         "reposts": 0,
         "rate_count": 2,
         "rate": 0.0
+      },
+      "calendar_named": {
+        "published": 0,
+        "day_count": 0,
+        "day_mean": null,
+        "saves": null,
+        "reposts": null,
+        "rate_count": 0,
+        "rate": null
+      },
+      "calendar_standard": {
+        "published": 3,
+        "day_count": 1,
+        "day_mean": 1.0,
+        "saves": 0,
+        "reposts": 0,
+        "rate_count": 1,
+        "rate": 0.0
+      },
+      "picks_time": {
+        "published": 0,
+        "day_count": 0,
+        "day_mean": null,
+        "saves": null,
+        "reposts": null,
+        "rate_count": 0,
+        "rate": null
+      },
+      "picks_standard": {
+        "published": 2,
+        "day_count": 2,
+        "day_mean": 2.5,
+        "saves": 0,
+        "reposts": 0,
+        "rate_count": 2,
+        "rate": 0.0
       }
     },
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-23T18:30:52.806667+00:00",
+      "attempt_at": "2026-12-23T19:30:54.388750+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-23T18:30:52.806667+00:00",
+      "success_at": "2026-12-23T19:30:54.388750+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
     "calendar_preview": {
       "for_id": "2135661940894572587",
       "date": "23/12/2026",
-      "draft": "The Detective Is Already Dead Season 2 | الحلقة 12\nاليوم الساعة 15:30 بتوقيت الرياض.\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
+      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 15:30 · The Detective Is Already Dead Season 2 | الحلقة 12\nاليوم 16:00 · The World's Strongest Witch | الحلقة 12\nاليوم 18:30 · Dandivine | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     }
   }
 }
