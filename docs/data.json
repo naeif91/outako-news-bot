@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:01:00Z",
+  "updated_at": "2026-12-23T18:30:52Z",
   "today_utc": "2026-12-23",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-23T16:00:59.021943+00:00",
-      "queue_count": 25
+      "queue_count": 27
     },
     "amv": {
       "today": 4,
@@ -1154,7 +1154,7 @@
     "news_avg_eng": 1.64,
     "amv_avg_eng": 1.82
   },
-  "queue_count": 25,
+  "queue_count": 27,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1325,10 +1325,26 @@
   ],
   "queue_preview": [
     {
+      "source": "MyAnimeList",
+      "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
+      "link": "https://myanimelist.net/news/75086311?_location=rss",
+      "age_minutes": 27,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Reincarnated as a Sword Anime Gets 3rd Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
+      "age_minutes": 39,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "Anime News Network",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "age_minutes": 42,
+      "age_minutes": 72,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1336,7 +1352,7 @@
       "source": "Anime News Network",
       "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1344,7 +1360,7 @@
       "source": "Anime News Network",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "age_minutes": 115,
+      "age_minutes": 145,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1352,7 +1368,7 @@
       "source": "Anime News Network",
       "title": "Latair the Earth Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "age_minutes": 142,
+      "age_minutes": 171,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1360,7 +1376,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shitara Ken deshita' Third Season in Production",
       "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "age_minutes": 150,
+      "age_minutes": 180,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1368,7 +1384,7 @@
       "source": "Anime! Anime!",
       "title": "「ひらやすみ」アニメの配信はどこで見れる？配信開始日と放送日・声優を調査",
       "link": "https://animeanime.jp/article/2026/12/24/105908.html",
-      "age_minutes": 180,
+      "age_minutes": 209,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1376,7 +1392,7 @@
       "source": "Anime! Anime!",
       "title": "米津玄師「春が灯り」がオリコン史上初の10年連続1位　『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌が初週4冠",
       "link": "https://animeanime.jp/article/2026/12/23/105907.html",
-      "age_minutes": 359,
+      "age_minutes": 389,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1384,7 +1400,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
       "link": "https://animeanime.jp/article/2026/12/23/105902.html",
-      "age_minutes": 450,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1392,7 +1408,7 @@
       "source": "Anime! Anime!",
       "title": "「マリオ」「ポケモン」「ワンピース」「セーラームーン」…人気作品が集結！「NHK紅白歌合戦」特別企画が決定",
       "link": "https://animeanime.jp/article/2026/12/23/105900.html",
-      "age_minutes": 470,
+      "age_minutes": 500,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1400,7 +1416,7 @@
       "source": "Anime News Network",
       "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-      "age_minutes": 475,
+      "age_minutes": 505,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1408,7 +1424,7 @@
       "source": "Anime News Network",
       "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-      "age_minutes": 504,
+      "age_minutes": 534,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1416,7 +1432,7 @@
       "source": "Anime News Network",
       "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
-      "age_minutes": 517,
+      "age_minutes": 547,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1424,23 +1440,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「メダリスト」主題歌はキタニタツヤの新曲「夜間飛行」　「超プレッシャー」　本予告で楽曲公開＆特典は描き下ろし漫画",
       "link": "https://animeanime.jp/article/2026/12/23/105894.html",
-      "age_minutes": 540,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ツイステ エピソード オブ サバナクロー」いよいよ配信！ 物語の幕開け飾るOPお披露目",
-      "link": "https://animeanime.jp/article/2026/12/23/105893.html",
-      "age_minutes": 540,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ひろしファンをかき集めれば100万人はいる」森川智之も期待！「クレヨンしんちゃん」35周年は“ひろしSP”で幕開け",
-      "link": "https://animeanime.jp/article/2026/12/23/105891.html",
-      "age_minutes": 555,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3251,79 +3251,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-23T18:01:00.780506+00:00",
+    "as_of": "2026-12-23T18:30:52.805565+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-23T10:30:49.939791+00:00",
-          "values": {
-            "https://anilist.co/anime/207329": [
-              1,
-              239
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              144
-            ],
-            "https://anilist.co/anime/195516": [
-              3,
-              114
-            ],
-            "https://anilist.co/anime/212888": [
-              4,
-              86
-            ],
-            "https://anilist.co/anime/206949": [
-              5,
-              79
-            ],
-            "https://anilist.co/anime/221468": [
-              6,
-              77
-            ],
-            "https://anilist.co/anime/195604": [
-              7,
-              73
-            ],
-            "https://anilist.co/anime/207191": [
-              8,
-              72
-            ],
-            "https://anilist.co/anime/209502": [
-              9,
-              66
-            ],
-            "https://anilist.co/anime/97940": [
-              10,
-              66
-            ],
-            "https://anilist.co/anime/198727": [
-              11,
-              61
-            ],
-            "https://anilist.co/anime/209219": [
-              12,
-              57
-            ],
-            "https://anilist.co/anime/269": [
-              13,
-              55
-            ],
-            "https://anilist.co/anime/213457": [
-              14,
-              53
-            ],
-            "https://anilist.co/anime/191656": [
-              15,
-              50
-            ],
-            "https://anilist.co/anime/202250": [
-              16,
-              49
-            ]
-          }
-        },
         {
           "at": "2026-12-23T11:31:00.499636+00:00",
           "values": {
@@ -3808,7 +3739,7 @@
           }
         },
         {
-          "at": "2026-12-23T18:01:00.780506+00:00",
+          "at": "2026-12-23T18:30:52.805565+00:00",
           "values": {
             "https://anilist.co/anime/211778": [
               1,
@@ -3998,11 +3929,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-23T17:01:03.599487+00:00",
+      "attempt_at": "2026-12-23T18:30:52.806667+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-23T17:01:03.599487+00:00",
+      "success_at": "2026-12-23T18:30:52.806667+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
