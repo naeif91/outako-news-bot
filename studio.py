@@ -371,7 +371,7 @@ def campaign(state, news, clips, now):
             continue
         group = post.get("category") or ("amv" if post.get("type") == "amv" else "news")
         row = ledger.setdefault(tid, {"group": group, "posted": published.isoformat()})
-        for field in ("style", "v5_arm"):
+        for field in ("style", "v5_arm", "card_copy"):
             if post.get(field):
                 row.setdefault(field, post[field])
         m = post.get("metrics") or {}

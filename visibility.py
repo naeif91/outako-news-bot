@@ -40,10 +40,13 @@ def observe_posts(audit, requested, posts, errors, now):
 
 
 def calendar_preview(news, blocked):
-    """Draft only. Name and time from the same approved row, no extra lookup."""
+    """Build a caption from the supplied card, retaining each row’s day and time."""
     card = next((p for p in news if p.get("category") == "calendar"), None)
     if not card:
         return None
+    lines = []
+    header = "من مواعيد البث بتوقيت الرياض"
+    footer = "قد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     for key, name, detail, time in card.get("rows", []):
         if (not re.fullmatch(r"\d+:\d+", key) or not re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", time)
                 or not name.strip() or len(name) > 60 or re.search(r"[@#]|https?:|[\x00-\x1f]", name, re.I)
@@ -52,8 +55,20 @@ def calendar_preview(news, blocked):
         day = detail.split()[0] if detail else ""
         if day not in {"اليوم", "غدًا"}:
             continue
-        copy = (f"{name} | الحلقة {key.split(':')[1]}\n"
-                f"{day} الساعة {time} بتوقيت الرياض.\n"
-                "قد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList")
-        return {"for_id": card.get("tweet_id"), "date": card.get("stamp"), "draft": copy}
+        line = f"{day} {time} · {name} | الحلقة {key.split(':')[1]}"
+        candidate = "\n".join([header, *lines, line, footer])
+        if caption_ok(candidate, blocked):
+            lines.append(line)
+        if len(lines) == 3:
+            break
+    if lines:
+        return {"for_id": card.get("tweet_id"), "date": card.get("stamp"),
+                "draft": "\n".join([header, *lines, footer])}
     return None
+
+
+def caption_ok(text, blocked):
+    # Count non-Latin/non-Arabic symbols conservatively, without splitting titles.
+    weight = sum(1 if ord(ch) <= 0x10ff else 2 for ch in text)
+    return (weight <= 250 and not re.search(r"[@#]|https?:|www\.|[\x00-\x09\x0b-\x1f]", text, re.I)
+            and not any(k.strip() and k.strip().casefold() in text.casefold() for k in blocked))

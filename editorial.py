@@ -3,6 +3,10 @@ import re
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
+import visibility
+
+LIVE_CARDS = True
+LIVE_DEDUP = True
 KSA = timezone(timedelta(hours=3))
 START = datetime(2027, 1, 6, 12, tzinfo=KSA)
 STOP = datetime(2027, 1, 18, tzinfo=KSA)
@@ -75,7 +79,7 @@ def apply_trial(card, state, history, now, blocked=()):
         return card
     local = now.astimezone(KSA)
     variant = opening(card["rows"], local.weekday() in (3, 4, 5)) + sep + rest
-    if len(variant) > 250 or any(k.strip() and k.casefold() in variant.casefold() for k in blocked):
+    if not visibility.caption_ok(variant, blocked):
         return card
     # Alternate across eligible posts, based only on committed posts.
     previous = {p["tweet_id"] for p in history if p.get("v5_arm") and p.get("tweet_id")}
@@ -145,7 +149,7 @@ def event(title):
     # Conservative shadow detector. Keep all numbers, especially season/episode.
     if not title.isascii():
         return None  # Don't collapse distinct titles by stripping non-Latin characters.
-    # Preview only: normalize the two observed RSS season-announcement formats.
+    # Normalize the two observed RSS season-announcement formats.
     production = re.fullmatch(
         r"'(.+)' (first|second|third|fourth) season in production"
         r"|(.+) anime gets ([1-9][0-9]*)(?:st|nd|rd|th) season", title.casefold())
@@ -166,7 +170,7 @@ def event(title):
     signals = keys & {"trailer", "premiere", "visual", "cast", "delay", "theme", "date"}
     numbers = frozenset(w for w in keys if w.isdigit())
     identity = keys - signals - numbers - {"season", "part", "songs", "song", "main", "supporting"}
-    # Preview only. Compare the announced title, not the source manga's name.
+    # Compare the announced title, not the source manga's name.
     # Keep word order and all numbers, allowing compound names to vary in spacing.
     if not signals and "anime" in words:
         match = re.fullmatch(
@@ -204,6 +208,39 @@ def duplicates(queue, news):
     return flagged
 
 
+def strict_duplicates(queue, news):
+    """Only full season-production or dated announcement matches, never fuzzy similarity."""
+    if not LIVE_DEDUP:
+        return []
+    def key(item):
+        title = item.get("title")
+        parsed = event(title) if isinstance(title, str) else None
+        if parsed and parsed[1] in ({"production"}, {"announcement"}):
+            return parsed
+        return None
+
+    published = [p for p in news if p.get("tweet_id") and not p.get("category")]
+    seen = {key(p) for p in published[:40]}
+    flagged = []
+    for index, item in enumerate(queue):
+        k = key(item)
+        if k is None:
+            continue
+        if k in seen:
+            flagged.append(index)
+        seen.add(k)
+    return flagged
+
+
+def publishing_pool(queue, history):
+    # Work inside the existing ranking budget; do not mark suppressed links as posted.
+    pool = queue[:18]
+    skip = set(strict_duplicates(pool, reversed(history)))
+    if skip:
+        print(f"Duplicate announcements withheld from ranking: {len(skip)}")
+    return [item for i, item in enumerate(pool) if i not in skip]
+
+
 def report(old, state, trends, queue, news, config, now):
     rows = list(state.get("ledger", {}).values())
     cohorts = {key: [r for r in rows if r["group"] == key]
@@ -211,6 +248,9 @@ def report(old, state, trends, queue, news, config, now):
     for field, labels in (("v5_arm", ("saudi", "original")), ("style", ("viral_hook", "clean_breaking"))):
         for label in labels:
             cohorts[label] = [r for r in rows if r.get(field) == label]
+    for kind, version in (("calendar", "calendar_named"), ("picks", "picks_time")):
+        cohorts[version] = [r for r in cohorts[kind] if r.get("card_copy") == version]
+        cohorts[kind + "_standard"] = [r for r in cohorts[kind] if not r.get("card_copy")]
     flagged = duplicates(queue, news)
     signals = radar(old.get("radar", {}).get("samples", []), trends, now)
     gains = {r["url"]: r["gain"] for r in signals["rising"]}
@@ -223,13 +263,14 @@ def report(old, state, trends, queue, news, config, now):
     return dict(as_of=now.isoformat(), radar=signals,
                 reddit={"status": "approval_required"}, memory_preview=memory(now, config),
                 watchtime_preview=watchtime_preview(news, config.get("extra_exclude_keywords", [])),
+                strict_duplicate_indexes=strict_duplicates(queue, news),
                 duplicate_preview_indexes=flagged, shortlist_preview_indexes=shortlist,
                 rss_topics=topics(item["title"] for item in queue),
                 picks_trial=eligible(state, now), windows={k: score(v) for k, v in cohorts.items()})
 
 
 def watchtime_preview(news, blocked):
-    """Draft from one existing picks card. Never feed the copy into the live trial."""
+    """Use only the episode count and duration from the same approved card row."""
     card = next((item for item in news if item.get("category") == "picks"), None)
     if not card:
         return None
@@ -251,5 +292,23 @@ def watchtime_preview(news, blocked):
     draft = ("كم تحتاج عشان تخلّص موسم؟ 🍿\n" +
              "\n".join(line for _, line in sorted(suggestions)) +
              "\nالمدة التقريبية بالساعات والدقائق حسب AniList")
-    if len(draft) <= 250 and not any(k.strip() and k.casefold() in draft.casefold() for k in blocked):
+    if visibility.caption_ok(draft, blocked):
         return {"for_id": card.get("tweet_id"), "draft": draft}
+
+
+def live_card(card, blocked):
+    """Use just the current approved card. Never republish text from a prior export."""
+    if not LIVE_CARDS:
+        return card
+    kind = card.get("category")
+    if kind == "calendar":
+        result = visibility.calendar_preview([card], blocked)
+        version = "calendar_named"
+    elif kind == "picks":
+        result = watchtime_preview([card], blocked)
+        version = "picks_time"
+    else:
+        return card
+    if not result:
+        return card
+    return dict(card, tweet=result["draft"], card_copy=version)
