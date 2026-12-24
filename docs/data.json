@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:01:00Z",
+  "updated_at": "2026-12-24T23:30:55Z",
   "today_utc": "2026-12-24",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -77,7 +77,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 1
+        "day_one": 1,
+        "caption_style": "credit_only"
       },
       "2134929606721393069": {
         "group": "calendar",
@@ -114,7 +115,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 2
+        "day_one": 2,
+        "caption_style": "credit_only"
       },
       "2134952307116667324": {
         "group": "news",
@@ -161,7 +163,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 3
+        "day_one": 3,
+        "caption_style": "credit_only"
       },
       "2134998403738222675": {
         "group": "amv",
@@ -184,7 +187,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 4
+        "day_one": 4,
+        "caption_style": "credit_only"
       },
       "2135042876585238637": {
         "group": "picks",
@@ -231,7 +235,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 2
+        "day_one": 2,
+        "caption_style": "credit_only"
       },
       "2135276911668682952": {
         "group": "news",
@@ -326,7 +331,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 2
+        "day_one": 2,
+        "caption_style": "credit_only"
       },
       "2135330047187681535": {
         "group": "amv",
@@ -349,7 +355,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 3
+        "day_one": 3,
+        "caption_style": "credit_only"
       },
       "2135405256250892687": {
         "group": "picks",
@@ -396,7 +403,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 6
+        "day_one": 6,
+        "caption_style": "credit_only"
       },
       "2135631751133475080": {
         "group": "news",
@@ -443,7 +451,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 2
+        "day_one": 2,
+        "caption_style": "credit_only"
       },
       "2135644464953847899": {
         "group": "news",
@@ -514,7 +523,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 5
+        "day_one": 5,
+        "caption_style": "credit_only"
       },
       "2135692445652226160": {
         "group": "amv",
@@ -537,7 +547,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 3
+        "day_one": 3,
+        "caption_style": "credit_only"
       },
       "2135722700798677392": {
         "group": "amv",
@@ -560,7 +571,8 @@
           "quotes": 0,
           "bookmarks": 0
         },
-        "day_one": 3
+        "day_one": 3,
+        "caption_style": "credit_only"
       },
       "2135767631856623989": {
         "group": "ranking",
@@ -611,7 +623,8 @@
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "caption_style": "credit_only"
       },
       "2136016742899970161": {
         "group": "calendar",
@@ -653,7 +666,8 @@
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "caption_style": "anime_en_credit_v4"
       },
       "2136054870503199133": {
         "group": "amv",
@@ -666,7 +680,8 @@
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "caption_style": "credit_only"
       },
       "2136130058154598572": {
         "group": "picks",
@@ -694,6 +709,12 @@
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
+        },
+        "caption_style": "anime_en_credit_v4",
+        "early": {
+          "age_seconds": 1780.0,
+          "views": 0,
+          "updated_at": "2026-12-24T17:30:57Z"
         }
       }
     },
@@ -1373,7 +1394,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T23:01:00.128382+00:00",
+      "as_of": "2026-12-24T23:30:55.553996+00:00",
       "total": {
         "published": 8,
         "measured": 8,
@@ -1400,6 +1421,253 @@
       "audience_day": "2026-12-25",
       "followers": 0,
       "net_followers": 0
+    },
+    "v6": {
+      "as_of": "2026-12-25T02:30:55.553996+03:00",
+      "gap_seconds": {
+        "2134914507583467924": 1768.0,
+        "2134929606721393069": 3600.251733,
+        "2134937502691532846": 1881.748267,
+        "2134952307116667324": 3530.0,
+        "2134967502178238627": 3623.0,
+        "2134998403738222675": 7367.0,
+        "2135042876585238637": 10603.995382,
+        "2135269757448233261": 54092.004618,
+        "2135276911668682952": 1706.0,
+        "2135291987699871949": 3594.599852,
+        "2135299987114266979": 1906.400148,
+        "2135307117309362187": 1700.0,
+        "2135330047187681535": 5467.0,
+        "2135405256250892687": 17931.917442,
+        "2135420641192935563": 3667.082558,
+        "2135631751133475080": 50333.0,
+        "2135631802064662886": 12.0,
+        "2135644464953847899": 3019.0,
+        "2135661940894572587": 4167.399459,
+        "2135662159925305536": 51.600541,
+        "2135692445652226160": 7221.0,
+        "2135722700798677392": 7213.0,
+        "2135767631856623989": 10713.021943,
+        "2135994307916030269": 54042.978057,
+        "2136001670534549841": 1756.0,
+        "2136016742899970161": 3593.72438,
+        "2136025059105890455": 1982.27562,
+        "2136031909943607400": 1633.0,
+        "2136054870503199133": 5475.0,
+        "2136130058154598572": 17926.161158,
+        "2136145198157619658": 3608.838842
+      },
+      "net_followers_day": 0,
+      "groups": {
+        "amv": {
+          "published": 16,
+          "day_count": 12,
+          "day_mean": 3.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 12,
+          "rate": 0.0,
+          "early_count": 1,
+          "early_mean": 0.0,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "news": {
+          "published": 8,
+          "day_count": 6,
+          "day_mean": 1.5,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 6,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "news/under_60m": {
+          "published": 7,
+          "day_count": 5,
+          "day_mean": 1.2,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 5,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "news/legacy/clean_breaking": {
+          "published": 3,
+          "day_count": 2,
+          "day_mean": 1.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 2,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "calendar": {
+          "published": 4,
+          "day_count": 2,
+          "day_mean": 1.5,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 2,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "calendar/60_to_119m": {
+          "published": 2,
+          "day_count": 1,
+          "day_mean": 2.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 1,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "amv/under_60m": {
+          "published": 5,
+          "day_count": 4,
+          "day_mean": 2.75,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 4,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "amv/60_to_119m": {
+          "published": 5,
+          "day_count": 3,
+          "day_mean": 4.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 3,
+          "rate": 0.0,
+          "early_count": 1,
+          "early_mean": 0.0,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "amv/120m_plus": {
+          "published": 5,
+          "day_count": 4,
+          "day_mean": 3.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 4,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "picks": {
+          "published": 3,
+          "day_count": 2,
+          "day_mean": 2.5,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 2,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "picks/120m_plus": {
+          "published": 3,
+          "day_count": 2,
+          "day_mean": 2.5,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 2,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "news/legacy/viral_hook": {
+          "published": 5,
+          "day_count": 4,
+          "day_mean": 1.75,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 4,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "calendar/under_60m": {
+          "published": 2,
+          "day_count": 1,
+          "day_mean": 1.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 1,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "news/120m_plus": {
+          "published": 1,
+          "day_count": 1,
+          "day_mean": 3.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 1,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "ranking": {
+          "published": 1,
+          "day_count": 1,
+          "day_mean": 4.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 1,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        },
+        "ranking/120m_plus": {
+          "published": 1,
+          "day_count": 1,
+          "day_mean": 4.0,
+          "saves": 0,
+          "reposts": 0,
+          "rate_count": 1,
+          "rate": 0.0,
+          "early_count": 0,
+          "early_mean": null,
+          "saves_per_100": 0.0,
+          "reposts_per_100": 0.0
+        }
+      }
     }
   },
   "experiment": {
@@ -1604,7 +1872,7 @@
       "source": "Anime! Anime!",
       "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105942.html",
-      "age_minutes": 463,
+      "age_minutes": 493,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1612,7 +1880,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 735,
+      "age_minutes": 765,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1620,7 +1888,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 737,
+      "age_minutes": 766,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1628,7 +1896,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 740,
+      "age_minutes": 770,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1636,7 +1904,7 @@
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
       "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 747,
+      "age_minutes": 777,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1644,7 +1912,7 @@
       "source": "Anime! Anime!",
       "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位　締めくりは特番で？",
       "link": "https://animeanime.jp/article/2026/12/24/105936.html",
-      "age_minutes": 778,
+      "age_minutes": 808,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1652,7 +1920,7 @@
       "source": "Anime! Anime!",
       "title": "金曜ロードショー、4週連続『ハリー・ポッター』放送！  1月29日“原点”からスタート",
       "link": "https://animeanime.jp/article/2026/12/24/105935.html",
-      "age_minutes": 780,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1660,7 +1928,7 @@
       "source": "Anime News Network",
       "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-      "age_minutes": 787,
+      "age_minutes": 817,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1668,7 +1936,7 @@
       "source": "MyAnimeList",
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "age_minutes": 801,
+      "age_minutes": 831,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1676,7 +1944,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-      "age_minutes": 825,
+      "age_minutes": 855,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1684,7 +1952,7 @@
       "source": "Anime News Network",
       "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "age_minutes": 829,
+      "age_minutes": 859,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1692,7 +1960,7 @@
       "source": "Anime! Anime!",
       "title": "「ついにきた！」「ずっと聴いたから嬉しい」―NHK紅白歌合戦で「呪術廻戦 死滅回游」！ King gnuがOP「AIZO」を白組としてパフォーマンス",
       "link": "https://animeanime.jp/article/2026/12/24/105931.html",
-      "age_minutes": 834,
+      "age_minutes": 863,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1700,7 +1968,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“男性”キャラは？ 3位「名探偵コナン」工藤新一、2位「呪術廻戦」五条悟、1位は…「雪降る街でプレゼントを贈り合いたい！」＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/24/105929.html",
-      "age_minutes": 855,
+      "age_minutes": 885,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1708,7 +1976,7 @@
       "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
       "link": "https://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 900,
+      "age_minutes": 930,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1716,7 +1984,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
       "link": "https://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 930,
+      "age_minutes": 960,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3623,7 +3891,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T23:01:00.131671+00:00",
+    "as_of": "2026-12-24T23:30:55.557046+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4180,7 +4448,7 @@
           }
         },
         {
-          "at": "2026-12-24T23:01:00.131671+00:00",
+          "at": "2026-12-24T23:30:55.557046+00:00",
           "values": {
             "https://anilist.co/anime/213805": [
               1,
