@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-24T17:00:58Z",
+  "updated_at": "2026-12-24T17:30:57Z",
   "today_utc": "2026-12-24",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
-  "today_clips": 3,
+  "today_clips": 4,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-24T16:01:08.161158+00:00",
-      "queue_count": 35
+      "queue_count": 34
     },
     "amv": {
-      "today": 3,
+      "today": 4,
       "limit": 4,
-      "last_post_at": "2026-12-24T11:02:22Z",
-      "last_title": "Record of Ragnarok",
-      "total_tracked": 51
+      "last_post_at": "2026-12-24T17:01:17Z",
+      "last_title": "Jujutsu Kaisen",
+      "total_tracked": 52
     }
   },
   "campaign": {
@@ -681,6 +681,19 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2136145198157619658": {
+        "group": "amv",
+        "posted": "2026-12-24T17:01:17+00:00",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-24T17:30:57Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -695,14 +708,14 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 31,
-      "measured": 31,
+      "published": 32,
+      "measured": 32,
       "views": 83,
-      "mean": 2.68,
+      "mean": 2.59,
       "best": 6,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 31,
+      "rate_count": 32,
       "rate": 0.0,
       "day_count": 23,
       "day_mean": 2.48,
@@ -762,14 +775,14 @@
         "day_mean": 1.5
       },
       "amv": {
-        "published": 15,
-        "measured": 15,
+        "published": 16,
+        "measured": 16,
         "views": 47,
-        "mean": 3.13,
+        "mean": 2.94,
         "best": 6,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 15,
+        "rate_count": 16,
         "rate": 0.0,
         "day_count": 12,
         "day_mean": 3.0
@@ -1335,6 +1348,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2136145198157619658": {
+          "checked_at": "2026-12-24T17:30:57.738141+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1355,22 +1374,22 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T17:00:58.845817+00:00",
+      "as_of": "2026-12-24T17:30:57.961578+00:00",
       "total": {
-        "published": 7,
-        "measured": 7,
+        "published": 8,
+        "measured": 8,
         "views": 16,
-        "mean": 2.29,
+        "mean": 2.0,
         "best": 5,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 7,
+        "rate_count": 8,
         "rate": 0.0,
         "day_count": 0,
         "day_mean": null
       },
       "window": {
-        "published": 7,
+        "published": 8,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
@@ -1412,7 +1431,7 @@
     "news_avg_eng": 1.23,
     "amv_avg_eng": 1.67
   },
-  "queue_count": 35,
+  "queue_count": 34,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1586,7 +1605,7 @@
       "source": "Anime! Anime!",
       "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105942.html",
-      "age_minutes": 103,
+      "age_minutes": 133,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1594,7 +1613,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 375,
+      "age_minutes": 405,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1602,7 +1621,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 376,
+      "age_minutes": 406,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1610,7 +1629,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 380,
+      "age_minutes": 410,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1618,7 +1637,7 @@
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
       "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 387,
+      "age_minutes": 417,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1626,7 +1645,7 @@
       "source": "Anime! Anime!",
       "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位　締めくりは特番で？",
       "link": "https://animeanime.jp/article/2026/12/24/105936.html",
-      "age_minutes": 418,
+      "age_minutes": 448,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1634,7 +1653,7 @@
       "source": "Anime! Anime!",
       "title": "金曜ロードショー、4週連続『ハリー・ポッター』放送！  1月29日“原点”からスタート",
       "link": "https://animeanime.jp/article/2026/12/24/105935.html",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1642,7 +1661,7 @@
       "source": "Anime News Network",
       "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-      "age_minutes": 427,
+      "age_minutes": 457,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1650,7 +1669,7 @@
       "source": "MyAnimeList",
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "age_minutes": 441,
+      "age_minutes": 471,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1658,7 +1677,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-      "age_minutes": 465,
+      "age_minutes": 495,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1666,7 +1685,7 @@
       "source": "Anime News Network",
       "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "age_minutes": 469,
+      "age_minutes": 499,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1674,7 +1693,7 @@
       "source": "Anime! Anime!",
       "title": "「ついにきた！」「ずっと聴いたから嬉しい」―NHK紅白歌合戦で「呪術廻戦 死滅回游」！ King gnuがOP「AIZO」を白組としてパフォーマンス",
       "link": "https://animeanime.jp/article/2026/12/24/105931.html",
-      "age_minutes": 474,
+      "age_minutes": 504,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1682,7 +1701,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“男性”キャラは？ 3位「名探偵コナン」工藤新一、2位「呪術廻戦」五条悟、1位は…「雪降る街でプレゼントを贈り合いたい！」＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/24/105929.html",
-      "age_minutes": 495,
+      "age_minutes": 525,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1690,7 +1709,7 @@
       "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
       "link": "https://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 540,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1698,12 +1717,38 @@
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
       "link": "https://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 570,
+      "age_minutes": 600,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2136145198157619658",
+      "youtube_id": "aysQsR2-Sqk",
+      "title": "Jujutsu Kaisen",
+      "video_title": "U Weren't here I really miss you - Jujutsu Kaisen S4 [ AMV/Edit]",
+      "channel": "Zept",
+      "duration": 22.0,
+      "upload_date": "20261222",
+      "date": "2026-12-24",
+      "posted_at": "2026-12-24T17:01:17Z",
+      "caption_style": "anime_en_credit_v4",
+      "tweet": "Jujutsu Kaisen\nالمونتاج من قناة: Zept",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-24T17:30:57Z"
+      },
+      "source": "Zept",
+      "sort_ts": "2026-12-24T17:01:17Z"
+    },
     {
       "category": "picks",
       "title": "ترشيحات قصيرة",
@@ -3541,30 +3586,6 @@
       },
       "source": "Yoriichi",
       "sort_ts": "2026-12-19T15:02:13Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2134295399255199858",
-      "url": "https://myanimelist.net/news/75068788?_location=rss",
-      "date": "2026-12-19",
-      "posted_at": "2026-12-19T14:30:51Z",
-      "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
-      "source": "MyAnimeList",
-      "style": "viral_hook",
-      "has_trailer_reply": false,
-      "tweet": "رسمياً | إعلان إنتاج أنمي لمانغا الفانتازيا Last Boss Shoujo Akari مع الكشف عن العرض التشويقي الأول وطاقم العمل! متحمسين له؟",
-      "image_hash": "0d29313529692927",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T15:01:00Z"
-      },
-      "sort_ts": "2026-12-19T14:30:51Z"
     }
   ],
   "config": {
@@ -3603,7 +3624,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T17:00:58.848438+00:00",
+    "as_of": "2026-12-24T17:30:57.965392+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4160,7 +4181,7 @@
           }
         },
         {
-          "at": "2026-12-24T17:00:58.848438+00:00",
+          "at": "2026-12-24T17:30:57.965392+00:00",
           "values": {
             "https://anilist.co/anime/213805": [
               1,
@@ -4229,32 +4250,38 @@
           }
         }
       ],
-      "baseline": "2026-12-24T10:30:51.021170+00:00",
+      "baseline": "2026-12-24T11:31:07.529413+00:00",
       "compared": 13,
       "rising": [
         {
           "url": "https://anilist.co/anime/180136",
           "gain": 14,
-          "delta": 421,
+          "delta": 424,
           "rank": 2
         },
         {
-          "url": "https://anilist.co/anime/195516",
-          "gain": 2,
-          "delta": 49,
-          "rank": 6
+          "url": "https://anilist.co/anime/195604",
+          "gain": 1,
+          "delta": 26,
+          "rank": 8
         },
         {
           "url": "https://anilist.co/anime/213457",
           "gain": 1,
-          "delta": 26,
+          "delta": 21,
           "rank": 9
         },
         {
           "url": "https://anilist.co/anime/269",
           "gain": 1,
-          "delta": 22,
+          "delta": 18,
           "rank": 12
+        },
+        {
+          "url": "https://anilist.co/anime/207191",
+          "gain": 1,
+          "delta": 20,
+          "rank": 13
         }
       ]
     },
@@ -4325,7 +4352,7 @@
         "rate": 0.0
       },
       "amv": {
-        "published": 15,
+        "published": 16,
         "day_count": 12,
         "day_mean": 3.0,
         "saves": 0,
