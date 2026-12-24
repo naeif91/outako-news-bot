@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:30:57Z",
+  "updated_at": "2026-12-24T14:01:08Z",
   "today_utc": "2026-12-24",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -570,8 +570,8 @@
         "posted": "2026-12-24T07:30:58+00:00",
         "style": "viral_hook",
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-24T07:52:56Z",
+          "views": 3,
+          "updated_at": "2026-12-24T14:01:07Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -662,8 +662,8 @@
     "total": {
       "published": 30,
       "measured": 30,
-      "views": 70,
-      "mean": 2.33,
+      "views": 73,
+      "mean": 2.43,
       "best": 6,
       "saves": 0,
       "reposts": 0,
@@ -716,8 +716,8 @@
       "news": {
         "published": 8,
         "measured": 8,
-        "views": 14,
-        "mean": 1.75,
+        "views": 17,
+        "mean": 2.12,
         "best": 3,
         "saves": 0,
         "reposts": 0,
@@ -1267,7 +1267,7 @@
           "withheld_sa": null
         },
         "2136001670534549841": {
-          "checked_at": "2026-12-24T07:52:56.507686+00:00",
+          "checked_at": "2026-12-24T14:01:07.853322+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1315,13 +1315,13 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T13:30:57.064922+00:00",
+      "as_of": "2026-12-24T14:01:08.265097+00:00",
       "total": {
         "published": 6,
         "measured": 6,
-        "views": 4,
-        "mean": 0.67,
-        "best": 2,
+        "views": 7,
+        "mean": 1.17,
+        "best": 3,
         "saves": 0,
         "reposts": 0,
         "rate_count": 6,
@@ -1360,16 +1360,16 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 76,
-    "total_views": 247,
+    "measured_count": 77,
+    "total_views": 250,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.62,
+    "avg_engagement_rate": 1.6,
     "news_avg_views": 2,
     "amv_avg_views": 4,
-    "news_avg_eng": 1.35,
+    "news_avg_eng": 1.3,
     "amv_avg_eng": 1.73
   },
   "queue_count": 38,
@@ -1385,7 +1385,7 @@
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 74,
       "popularity": 66073,
-      "trending": 161,
+      "trending": 148,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
@@ -1395,7 +1395,7 @@
       "romaji": "ONE PIECE",
       "score": 87,
       "popularity": 779930,
-      "trending": 143,
+      "trending": 148,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -1415,7 +1415,7 @@
       "romaji": "Sekai Saikyou no Majo, Hajimemashita",
       "score": 72,
       "popularity": 28780,
-      "trending": 107,
+      "trending": 115,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
       "url": "https://anilist.co/anime/211778"
@@ -1425,7 +1425,7 @@
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 127804,
-      "trending": 92,
+      "trending": 104,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
@@ -1435,7 +1435,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 97028,
-      "trending": 82,
+      "trending": 96,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -1445,7 +1445,7 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 123488,
-      "trending": 81,
+      "trending": 74,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -1455,20 +1455,30 @@
       "romaji": "Fool Night",
       "score": 82,
       "popularity": 64511,
-      "trending": 63,
+      "trending": 66,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "url": "https://anilist.co/anime/213457"
     },
     {
-      "title": "Bleach",
-      "romaji": "BLEACH",
+      "title": "Black Clover",
+      "romaji": "Black Clover",
       "score": 79,
-      "popularity": 546177,
-      "trending": 60,
+      "popularity": 616057,
+      "trending": 65,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
+    },
+    {
+      "title": "Tensei Shitara Ken Deshita 3rd Season",
+      "romaji": "Tensei Shitara Ken Deshita 3rd Season",
+      "score": 0,
+      "popularity": 2530,
+      "trending": 59,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221501-RMXCO4PX6BSX.jpg",
+      "url": "https://anilist.co/anime/221501"
     },
     {
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
@@ -1485,20 +1495,30 @@
       "romaji": "Kyouran Reijou Nia Liston",
       "score": 73,
       "popularity": 38892,
-      "trending": 53,
+      "trending": 59,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
       "url": "https://anilist.co/anime/206949"
     },
     {
-      "title": "Tensei Shitara Ken Deshita 3rd Season",
-      "romaji": "Tensei Shitara Ken Deshita 3rd Season",
-      "score": 0,
-      "popularity": 2530,
-      "trending": 52,
-      "status": "NOT_YET_RELEASED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221501-RMXCO4PX6BSX.jpg",
-      "url": "https://anilist.co/anime/221501"
+      "title": "Bleach",
+      "romaji": "BLEACH",
+      "score": 79,
+      "popularity": 546177,
+      "trending": 56,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
+      "url": "https://anilist.co/anime/269"
+    },
+    {
+      "title": "Hunter x Hunter (2011)",
+      "romaji": "HUNTER×HUNTER (2011)",
+      "score": 89,
+      "popularity": 868427,
+      "trending": 53,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11061-y5gsT1hoHuHw.png",
+      "url": "https://anilist.co/anime/11061"
     },
     {
       "title": "Sasaki and Peeps Season 2",
@@ -1511,34 +1531,14 @@
       "url": "https://anilist.co/anime/176314"
     },
     {
-      "title": "Reincarnated as a Sword Season 2",
-      "romaji": "Tensei Shitara Ken Deshita 2nd Season",
-      "score": 75,
-      "popularity": 61698,
-      "trending": 52,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
-      "url": "https://anilist.co/anime/159042"
-    },
-    {
-      "title": "Black Clover",
-      "romaji": "Black Clover",
-      "score": 79,
-      "popularity": 616057,
-      "trending": 52,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-      "url": "https://anilist.co/anime/97940"
-    },
-    {
-      "title": "Magical Explorer",
-      "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-      "score": 71,
-      "popularity": 33191,
-      "trending": 46,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
-      "url": "https://anilist.co/anime/169581"
+      "title": "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
+      "romaji": "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
+      "score": 0,
+      "popularity": 1190,
+      "trending": 48,
+      "status": "NOT_YET_RELEASED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221500-P4FOSCsBPmgi.jpg",
+      "url": "https://anilist.co/anime/221500"
     }
   ],
   "queue_preview": [
@@ -1546,7 +1546,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 165,
+      "age_minutes": 196,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1554,7 +1554,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 166,
+      "age_minutes": 197,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1562,7 +1562,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 170,
+      "age_minutes": 200,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1570,7 +1570,7 @@
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
       "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 177,
+      "age_minutes": 208,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1578,7 +1578,7 @@
       "source": "Anime! Anime!",
       "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位　締めくりは特番で？",
       "link": "https://animeanime.jp/article/2026/12/24/105936.html",
-      "age_minutes": 208,
+      "age_minutes": 238,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1586,7 +1586,7 @@
       "source": "Anime! Anime!",
       "title": "金曜ロードショー、4週連続『ハリー・ポッター』放送！  1月29日“原点”からスタート",
       "link": "https://animeanime.jp/article/2026/12/24/105935.html",
-      "age_minutes": 210,
+      "age_minutes": 241,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1594,7 +1594,7 @@
       "source": "Anime News Network",
       "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-      "age_minutes": 217,
+      "age_minutes": 247,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1602,7 +1602,7 @@
       "source": "MyAnimeList",
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "age_minutes": 231,
+      "age_minutes": 261,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1610,7 +1610,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-      "age_minutes": 255,
+      "age_minutes": 285,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1618,7 +1618,7 @@
       "source": "Anime News Network",
       "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "age_minutes": 259,
+      "age_minutes": 289,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1626,7 +1626,7 @@
       "source": "Anime! Anime!",
       "title": "「ついにきた！」「ずっと聴いたから嬉しい」―NHK紅白歌合戦で「呪術廻戦 死滅回游」！ King gnuがOP「AIZO」を白組としてパフォーマンス",
       "link": "https://animeanime.jp/article/2026/12/24/105931.html",
-      "age_minutes": 264,
+      "age_minutes": 294,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1634,7 +1634,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“男性”キャラは？ 3位「名探偵コナン」工藤新一、2位「呪術廻戦」五条悟、1位は…「雪降る街でプレゼントを贈り合いたい！」＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/24/105929.html",
-      "age_minutes": 285,
+      "age_minutes": 316,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1642,7 +1642,7 @@
       "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
       "link": "https://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 330,
+      "age_minutes": 361,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1650,7 +1650,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
       "link": "https://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 360,
+      "age_minutes": 391,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1658,7 +1658,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスは「青ブタ」イッキ見で決まり！ シリーズ5作がABEMAで無料♪「サンタクロースの夢を見ない」は12月25日",
       "link": "https://animeanime.jp/article/2026/12/24/105924.html",
-      "age_minutes": 390,
+      "age_minutes": 421,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1822,14 +1822,14 @@
       "tweet": "ميعادنا مع أنمي الرومانسية في أبريل 2027 من إنتاج استوديو مابا، مع كشف الملصق الرسمي وانضمام طاقم العمل لأداء دور البطولة.",
       "image_hash": "0f3b75746c1e5e2e",
       "metrics": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T07:52:56Z"
+        "updated_at": "2026-12-24T14:01:07Z"
       },
       "sort_ts": "2026-12-24T07:30:58Z"
     },
@@ -3534,7 +3534,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T13:30:57.066967+00:00",
+    "as_of": "2026-12-24T14:01:08.267466+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4089,33 +4089,108 @@
               46
             ]
           }
+        },
+        {
+          "at": "2026-12-24T14:01:08.267466+00:00",
+          "values": {
+            "https://anilist.co/anime/207329": [
+              1,
+              148
+            ],
+            "https://anilist.co/anime/21": [
+              2,
+              148
+            ],
+            "https://anilist.co/anime/172192": [
+              3,
+              123
+            ],
+            "https://anilist.co/anime/211778": [
+              4,
+              115
+            ],
+            "https://anilist.co/anime/195516": [
+              5,
+              104
+            ],
+            "https://anilist.co/anime/212888": [
+              6,
+              96
+            ],
+            "https://anilist.co/anime/195604": [
+              7,
+              74
+            ],
+            "https://anilist.co/anime/213457": [
+              8,
+              66
+            ],
+            "https://anilist.co/anime/97940": [
+              9,
+              65
+            ],
+            "https://anilist.co/anime/221501": [
+              10,
+              59
+            ],
+            "https://anilist.co/anime/207191": [
+              11,
+              59
+            ],
+            "https://anilist.co/anime/206949": [
+              12,
+              59
+            ],
+            "https://anilist.co/anime/269": [
+              13,
+              56
+            ],
+            "https://anilist.co/anime/11061": [
+              14,
+              53
+            ],
+            "https://anilist.co/anime/176314": [
+              15,
+              52
+            ],
+            "https://anilist.co/anime/221500": [
+              16,
+              48
+            ]
+          }
         }
       ],
       "baseline": "2026-12-24T07:52:56.785650+00:00",
       "compared": 13,
       "rising": [
         {
-          "url": "https://anilist.co/anime/269",
-          "gain": 6,
-          "delta": 9,
-          "rank": 9
-        },
-        {
           "url": "https://anilist.co/anime/195516",
           "gain": 2,
-          "delta": 13,
+          "delta": 25,
           "rank": 5
         },
         {
           "url": "https://anilist.co/anime/213457",
           "gain": 2,
-          "delta": 2,
+          "delta": 5,
           "rank": 8
+        },
+        {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 2,
+          "delta": 4,
+          "rank": 9
+        },
+        {
+          "url": "https://anilist.co/anime/269",
+          "gain": 2,
+          "delta": 5,
+          "rank": 13
         },
         {
           "url": "https://anilist.co/anime/21",
           "gain": 1,
-          "delta": 25,
+          "delta": 30,
           "rank": 2
         }
       ]
@@ -4271,11 +4346,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-24T13:01:05.107065+00:00",
+      "attempt_at": "2026-12-24T14:01:08.269673+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-24T13:01:05.107065+00:00",
+      "success_at": "2026-12-24T14:01:08.269673+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
