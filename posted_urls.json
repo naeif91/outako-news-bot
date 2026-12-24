@@ -2372,6 +2372,16 @@
     "experiment": "viewer-context-v3",
     "has_trailer_reply": false,
     "tweet": "الإعلان عن عرض أحدث أعمال سلسلة Monogatari Series بعنوان Orokamonogatari Karen Ouga عبر منصة ABEMA في 31 ديسمبر 2026، مع إعادة بث 10 أعمال سابقة مجاناً ابتداءً من 24 ديسمبر.",
-    "image_hash": "06d0950c0d4cd51d"
+    "image_hash": "06d0950c0d4cd51d",
+    "metrics": {
+      "views": 2,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-24T10:00:59Z"
+    }
   }
 ]
