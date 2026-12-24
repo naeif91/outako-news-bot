@@ -2249,5 +2249,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-24T05:00:58Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2136001670534549841",
+    "url": "https://animeanime.jp/article/2026/12/24/105921.html",
+    "date": "2026-12-24",
+    "posted_at": "2026-12-24T07:30:58Z",
+    "title": "「恋せよまやかし天使ども」2027年4月より放送開始！ MAPPA描き下ろしクリスマスビジュアル＆録りおろしボイス公開",
+    "source": "Anime! Anime!",
+    "style": "viral_hook",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "ميعادنا مع أنمي الرومانسية في أبريل 2027 من إنتاج استوديو مابا، مع كشف الملصق الرسمي وانضمام طاقم العمل لأداء دور البطولة.",
+    "image_hash": "0f3b75746c1e5e2e"
   }
 ]
