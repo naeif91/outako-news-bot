@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:27:00Z",
+  "updated_at": "2026-12-24T01:30:57Z",
   "today_utc": "2026-12-24",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -1138,7 +1138,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T01:27:00.898123+00:00",
+      "as_of": "2026-12-24T01:30:57.057318+00:00",
       "total": {
         "published": 0,
         "measured": 0,
@@ -1369,7 +1369,7 @@
       "source": "Anime News Network",
       "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
-      "age_minutes": 68,
+      "age_minutes": 72,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1377,7 +1377,7 @@
       "source": "Anime News Network",
       "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
-      "age_minutes": 86,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1385,7 +1385,7 @@
       "source": "Anime News Network",
       "title": "The Darwin Incident Manga Ends With 13th Volume",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
-      "age_minutes": 146,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1393,7 +1393,7 @@
       "source": "MyAnimeList",
       "title": "'Gattai-shin Series' Announces Second Installment for 2027",
       "link": "https://myanimelist.net/news/75087665?_location=rss",
-      "age_minutes": 194,
+      "age_minutes": 198,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1401,7 +1401,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 20-26",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
-      "age_minutes": 206,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1409,7 +1409,7 @@
       "source": "Anime News Network",
       "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
-      "age_minutes": 236,
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1417,7 +1417,7 @@
       "source": "Anime News Network",
       "title": "Bocchi the Rock! Gets New Spinoff Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181",
-      "age_minutes": 266,
+      "age_minutes": 270,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1425,7 +1425,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Historie Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-      "age_minutes": 386,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1433,7 +1433,7 @@
       "source": "Anime News Network",
       "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-      "age_minutes": 417,
+      "age_minutes": 421,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1441,7 +1441,7 @@
       "source": "MyAnimeList",
       "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
       "link": "https://myanimelist.net/news/75086311?_location=rss",
-      "age_minutes": 443,
+      "age_minutes": 447,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1449,7 +1449,7 @@
       "source": "Anime News Network",
       "title": "Reincarnated as a Sword Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "age_minutes": 455,
+      "age_minutes": 459,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1457,7 +1457,7 @@
       "source": "Anime News Network",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "age_minutes": 488,
+      "age_minutes": 492,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1465,7 +1465,7 @@
       "source": "Anime News Network",
       "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "age_minutes": 536,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1473,7 +1473,7 @@
       "source": "Anime News Network",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "age_minutes": 561,
+      "age_minutes": 565,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1481,7 +1481,7 @@
       "source": "Anime News Network",
       "title": "Latair the Earth Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "age_minutes": 588,
+      "age_minutes": 592,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3292,79 +3292,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T01:27:00.899592+00:00",
+    "as_of": "2026-12-24T01:30:57.059039+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-23T17:30:53.927086+00:00",
-          "values": {
-            "https://anilist.co/anime/211778": [
-              1,
-              335
-            ],
-            "https://anilist.co/anime/207329": [
-              2,
-              305
-            ],
-            "https://anilist.co/anime/21": [
-              3,
-              193
-            ],
-            "https://anilist.co/anime/176314": [
-              4,
-              167
-            ],
-            "https://anilist.co/anime/195516": [
-              5,
-              130
-            ],
-            "https://anilist.co/anime/195604": [
-              6,
-              111
-            ],
-            "https://anilist.co/anime/212888": [
-              7,
-              105
-            ],
-            "https://anilist.co/anime/206949": [
-              8,
-              102
-            ],
-            "https://anilist.co/anime/207191": [
-              9,
-              97
-            ],
-            "https://anilist.co/anime/97940": [
-              10,
-              96
-            ],
-            "https://anilist.co/anime/209502": [
-              11,
-              78
-            ],
-            "https://anilist.co/anime/152677": [
-              12,
-              74
-            ],
-            "https://anilist.co/anime/269": [
-              13,
-              72
-            ],
-            "https://anilist.co/anime/198727": [
-              14,
-              69
-            ],
-            "https://anilist.co/anime/221468": [
-              15,
-              68
-            ],
-            "https://anilist.co/anime/213457": [
-              16,
-              65
-            ]
-          }
-        },
         {
           "at": "2026-12-23T18:30:52.805565+00:00",
           "values": {
@@ -3849,7 +3780,7 @@
           }
         },
         {
-          "at": "2026-12-24T01:27:00.899592+00:00",
+          "at": "2026-12-24T01:30:57.059039+00:00",
           "values": {
             "https://anilist.co/anime/172192": [
               1,
@@ -4083,11 +4014,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-24T00:30:54.667456+00:00",
+      "attempt_at": "2026-12-24T01:30:57.060890+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-24T00:30:54.667456+00:00",
+      "success_at": "2026-12-24T01:30:57.060890+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
