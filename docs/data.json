@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:30:58Z",
+  "updated_at": "2026-12-24T07:52:56Z",
   "today_utc": "2026-12-24",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 1,
       "limit": 4,
       "last_post_at": "2026-12-24T07:30:58Z",
-      "queue_count": 0
+      "queue_count": 32
     },
     "amv": {
       "today": 1,
@@ -508,7 +508,16 @@
       "2136001670534549841": {
         "group": "news",
         "posted": "2026-12-24T07:30:58+00:00",
-        "style": "viral_hook"
+        "style": "viral_hook",
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-24T07:52:56Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       },
       "2135994307916030269": {
         "group": "amv",
@@ -537,13 +546,13 @@
     "frozen": false,
     "total": {
       "published": 26,
-      "measured": 25,
+      "measured": 26,
       "views": 64,
-      "mean": 2.56,
+      "mean": 2.46,
       "best": 6,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 25,
+      "rate_count": 26,
       "rate": 0.0,
       "day_count": 15,
       "day_mean": 2.2,
@@ -591,13 +600,13 @@
       },
       "news": {
         "published": 7,
-        "measured": 6,
+        "measured": 7,
         "views": 12,
-        "mean": 2.0,
+        "mean": 1.71,
         "best": 3,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 6,
+        "rate_count": 7,
         "rate": 0.0,
         "day_count": 4,
         "day_mean": 1.0
@@ -1141,6 +1150,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2136001670534549841": {
+          "checked_at": "2026-12-24T07:52:56.507686+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1161,16 +1176,16 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T07:30:58.186947+00:00",
+      "as_of": "2026-12-24T07:52:56.784621+00:00",
       "total": {
         "published": 2,
-        "measured": 1,
+        "measured": 2,
         "views": 0,
         "mean": 0.0,
         "best": 0,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 1,
+        "rate_count": 2,
         "rate": null,
         "day_count": 0,
         "day_mean": null
@@ -1218,7 +1233,7 @@
     "news_avg_eng": 1.43,
     "amv_avg_eng": 1.75
   },
-  "queue_count": 0,
+  "queue_count": 32,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1387,7 +1402,128 @@
       "url": "https://anilist.co/anime/180136"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
+      "link": "https://animeanime.jp/article/2026/12/24/105925.html",
+      "age_minutes": 22,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "クリスマスは「青ブタ」イッキ見で決まり！ シリーズ5作がABEMAで無料♪「サンタクロースの夢を見ない」は12月25日",
+      "link": "https://animeanime.jp/article/2026/12/24/105924.html",
+      "age_minutes": 52,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
+      "age_minutes": 152,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「コードギアス」ルルーシュなど人気男性キャラ10名が描き下ろし♪サンライズワールドで「推しキャラフェア」開催【1月22日～】",
+      "link": "https://animeanime.jp/article/2026/12/24/105923.html",
+      "age_minutes": 172,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+      "age_minutes": 206,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
+      "age_minutes": 211,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "アニメ「mofusand」1月10日よりテレ東系でTV放送スタート！原作者描き下ろしの記念イラスト公開",
+      "link": "https://animeanime.jp/article/2026/12/24/105920.html",
+      "age_minutes": 252,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「家庭教師ヒットマンREBORN!」新作アニメはリメイクか続編か…声優陣は続投か一新か…!? 注目すべき3つのポイント",
+      "link": "https://animeanime.jp/article/2026/12/24/105918.html",
+      "age_minutes": 272,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
+      "age_minutes": 352,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
+      "age_minutes": 454,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
+      "age_minutes": 472,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "The Darwin Incident Manga Ends With 13th Volume",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
+      "age_minutes": 532,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Gattai-shin Series' Announces Second Installment for 2027",
+      "link": "https://myanimelist.net/news/75087665?_location=rss",
+      "age_minutes": 580,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "North American Anime, Manga Releases, December 20-26",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
+      "age_minutes": 592,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
+      "age_minutes": 622,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "type": "news",
@@ -1402,6 +1538,16 @@
       "has_trailer_reply": false,
       "tweet": "ميعادنا مع أنمي الرومانسية في أبريل 2027 من إنتاج استوديو مابا، مع كشف الملصق الرسمي وانضمام طاقم العمل لأداء دور البطولة.",
       "image_hash": "0f3b75746c1e5e2e",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-24T07:52:56Z"
+      },
       "sort_ts": "2026-12-24T07:30:58Z"
     },
     {
@@ -3185,7 +3331,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T07:30:58.188950+00:00",
+    "as_of": "2026-12-24T07:52:56.785650+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3673,7 +3819,7 @@
           }
         },
         {
-          "at": "2026-12-24T07:30:58.188950+00:00",
+          "at": "2026-12-24T07:52:56.785650+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -3763,8 +3909,26 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [],
-    "rss_topics": {},
+    "shortlist_preview_indexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "rss_topics": {
+      "short": 1
+    },
     "picks_trial": false,
     "windows": {
       "calendar": {
@@ -3888,11 +4052,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-24T06:31:03.807534+00:00",
+      "attempt_at": "2026-12-24T07:52:56.787086+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-24T06:31:03.807534+00:00",
+      "success_at": "2026-12-24T07:52:56.787086+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
