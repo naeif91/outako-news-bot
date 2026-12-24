@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:01:05Z",
+  "updated_at": "2026-12-24T13:30:57Z",
   "today_utc": "2026-12-24",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-24T09:31:07Z",
-      "queue_count": 40
+      "queue_count": 38
     },
     "amv": {
       "today": 3,
@@ -583,8 +583,8 @@
         "group": "amv",
         "posted": "2026-12-24T07:01:42+00:00",
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-24T07:30:52Z",
+          "views": 1,
+          "updated_at": "2026-12-24T13:30:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -662,8 +662,8 @@
     "total": {
       "published": 30,
       "measured": 30,
-      "views": 69,
-      "mean": 2.3,
+      "views": 70,
+      "mean": 2.33,
       "best": 6,
       "saves": 0,
       "reposts": 0,
@@ -729,8 +729,8 @@
       "amv": {
         "published": 15,
         "measured": 15,
-        "views": 40,
-        "mean": 2.67,
+        "views": 41,
+        "mean": 2.73,
         "best": 6,
         "saves": 0,
         "reposts": 0,
@@ -1261,7 +1261,7 @@
           "withheld_sa": null
         },
         "2135994307916030269": {
-          "checked_at": "2026-12-24T07:30:52.109165+00:00",
+          "checked_at": "2026-12-24T13:30:56.840976+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1315,12 +1315,12 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T13:01:05.102088+00:00",
+      "as_of": "2026-12-24T13:30:57.064922+00:00",
       "total": {
         "published": 6,
         "measured": 6,
-        "views": 3,
-        "mean": 0.5,
+        "views": 4,
+        "mean": 0.67,
         "best": 2,
         "saves": 0,
         "reposts": 0,
@@ -1360,19 +1360,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 75,
-    "total_views": 246,
+    "measured_count": 76,
+    "total_views": 247,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.63,
+    "avg_engagement_rate": 1.62,
     "news_avg_views": 2,
     "amv_avg_views": 4,
     "news_avg_eng": 1.35,
-    "amv_avg_eng": 1.74
+    "amv_avg_eng": 1.73
   },
-  "queue_count": 40,
+  "queue_count": 38,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1545,8 +1545,8 @@
     {
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
-      "link": "http://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 135,
+      "link": "https://animeanime.jp/article/2026/12/24/105940.html",
+      "age_minutes": 165,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1554,7 +1554,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 137,
+      "age_minutes": 166,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1562,31 +1562,31 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 140,
+      "age_minutes": 170,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
-      "link": "http://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 147,
+      "link": "https://animeanime.jp/article/2026/12/24/105939.html",
+      "age_minutes": 177,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位　締めくりは特番で？",
-      "link": "http://animeanime.jp/article/2026/12/24/105936.html",
-      "age_minutes": 178,
+      "link": "https://animeanime.jp/article/2026/12/24/105936.html",
+      "age_minutes": 208,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "金曜ロードショー、4週連続『ハリー・ポッター』放送！  1月29日“原点”からスタート",
-      "link": "http://animeanime.jp/article/2026/12/24/105935.html",
-      "age_minutes": 180,
+      "link": "https://animeanime.jp/article/2026/12/24/105935.html",
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1594,7 +1594,7 @@
       "source": "Anime News Network",
       "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-      "age_minutes": 187,
+      "age_minutes": 217,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1602,15 +1602,7 @@
       "source": "MyAnimeList",
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "age_minutes": 201,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "化物語、偽物語…「〈物語〉シリーズ」過去作10作品が全話無料一挙放送！新作「業物語 かれんオウガ」も大晦日に無料放送【ABEMA】",
-      "link": "http://animeanime.jp/article/2026/12/24/105933.html",
-      "age_minutes": 210,
+      "age_minutes": 231,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1618,7 +1610,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-      "age_minutes": 225,
+      "age_minutes": 255,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1626,39 +1618,47 @@
       "source": "Anime News Network",
       "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "age_minutes": 229,
+      "age_minutes": 259,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "「ついにきた！」「ずっと聴いたから嬉しい」―NHK紅白歌合戦で「呪術廻戦 死滅回游」！ King gnuがOP「AIZO」を白組としてパフォーマンス",
-      "link": "http://animeanime.jp/article/2026/12/24/105931.html",
-      "age_minutes": 234,
+      "link": "https://animeanime.jp/article/2026/12/24/105931.html",
+      "age_minutes": 264,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“男性”キャラは？ 3位「名探偵コナン」工藤新一、2位「呪術廻戦」五条悟、1位は…「雪降る街でプレゼントを贈り合いたい！」＜26年版＞",
-      "link": "http://animeanime.jp/article/2026/12/24/105929.html",
-      "age_minutes": 255,
+      "link": "https://animeanime.jp/article/2026/12/24/105929.html",
+      "age_minutes": 285,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
-      "link": "http://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 300,
+      "link": "https://animeanime.jp/article/2026/12/24/105926.html",
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
     {
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
-      "link": "http://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 330,
+      "link": "https://animeanime.jp/article/2026/12/24/105925.html",
+      "age_minutes": 360,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "クリスマスは「青ブタ」イッキ見で決まり！ シリーズ5作がABEMAで無料♪「サンタクロースの夢を見ない」は12月25日",
+      "link": "https://animeanime.jp/article/2026/12/24/105924.html",
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1847,14 +1847,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: MuyoXplosion",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T07:30:52Z"
+        "updated_at": "2026-12-24T13:30:56Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-24T07:01:42Z"
@@ -3534,79 +3534,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T13:01:05.104634+00:00",
+    "as_of": "2026-12-24T13:30:57.066967+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-24T05:30:51.406829+00:00",
-          "values": {
-            "https://anilist.co/anime/172192": [
-              1,
-              174
-            ],
-            "https://anilist.co/anime/207329": [
-              2,
-              155
-            ],
-            "https://anilist.co/anime/21": [
-              3,
-              150
-            ],
-            "https://anilist.co/anime/211778": [
-              4,
-              138
-            ],
-            "https://anilist.co/anime/212888": [
-              5,
-              95
-            ],
-            "https://anilist.co/anime/221501": [
-              6,
-              88
-            ],
-            "https://anilist.co/anime/195604": [
-              7,
-              86
-            ],
-            "https://anilist.co/anime/97940": [
-              8,
-              84
-            ],
-            "https://anilist.co/anime/195516": [
-              9,
-              81
-            ],
-            "https://anilist.co/anime/206949": [
-              10,
-              78
-            ],
-            "https://anilist.co/anime/221500": [
-              11,
-              71
-            ],
-            "https://anilist.co/anime/176314": [
-              12,
-              70
-            ],
-            "https://anilist.co/anime/191656": [
-              13,
-              67
-            ],
-            "https://anilist.co/anime/269": [
-              14,
-              65
-            ],
-            "https://anilist.co/anime/213457": [
-              15,
-              64
-            ],
-            "https://anilist.co/anime/207191": [
-              16,
-              62
-            ]
-          }
-        },
         {
           "at": "2026-12-24T06:31:03.805031+00:00",
           "values": {
@@ -4091,7 +4022,7 @@
           }
         },
         {
-          "at": "2026-12-24T13:01:05.104634+00:00",
+          "at": "2026-12-24T13:30:57.066967+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -4160,32 +4091,32 @@
           }
         }
       ],
-      "baseline": "2026-12-24T06:31:03.805031+00:00",
-      "compared": 14,
+      "baseline": "2026-12-24T07:52:56.785650+00:00",
+      "compared": 13,
       "rising": [
         {
-          "url": "https://anilist.co/anime/213457",
-          "gain": 8,
-          "delta": 11,
-          "rank": 8
-        },
-        {
           "url": "https://anilist.co/anime/269",
-          "gain": 4,
-          "delta": 4,
+          "gain": 6,
+          "delta": 9,
           "rank": 9
         },
         {
-          "url": "https://anilist.co/anime/21",
+          "url": "https://anilist.co/anime/195516",
           "gain": 2,
-          "delta": 18,
-          "rank": 2
+          "delta": 13,
+          "rank": 5
         },
         {
-          "url": "https://anilist.co/anime/195516",
+          "url": "https://anilist.co/anime/213457",
+          "gain": 2,
+          "delta": 2,
+          "rank": 8
+        },
+        {
+          "url": "https://anilist.co/anime/21",
           "gain": 1,
-          "delta": 4,
-          "rank": 5
+          "delta": 25,
+          "rank": 2
         }
       ]
     },
