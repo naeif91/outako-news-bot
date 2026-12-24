@@ -9,6 +9,7 @@ from pathlib import Path
 from textwrap import wrap
 
 import editorial
+import discovery
 import visibility
 import requests
 from PIL import Image, ImageDraw, ImageFont, features
@@ -371,7 +372,7 @@ def campaign(state, news, clips, now):
             continue
         group = post.get("category") or ("amv" if post.get("type") == "amv" else "news")
         row = ledger.setdefault(tid, {"group": group, "posted": published.isoformat()})
-        for field in ("style", "v5_arm", "card_copy"):
+        for field in ("style", "v5_arm", "card_copy", "news_prompt", "caption_style"):
             if post.get(field):
                 row.setdefault(field, post[field])
         m = post.get("metrics") or {}
@@ -381,6 +382,7 @@ def campaign(state, news, clips, now):
             measured = datetime.fromisoformat(m["updated_at"].replace("Z", "+00:00"))
             if not published <= measured <= min(now, END):
                 continue
+            discovery.capture(row, m, published, measured)
             if timedelta(hours=24) <= measured - published <= timedelta(hours=32):
                 editorial.capture(row, m)
                 row.setdefault("day_one", m["views"])
@@ -406,6 +408,10 @@ def campaign(state, news, clips, now):
     state["total"]["followers"] = next(
         iter(dict(sorted(state.get("audience", {}).items(), reverse=True)).values()), None
     )
+    try:
+        state["v6"] = discovery.report(state, now.astimezone(KSA))
+    except (KeyError, TypeError, ValueError, AttributeError) as exc:
+        print("V6 summary unavailable:", type(exc).__name__)
     try:
         state["week"] = growth_week(state, now)
     except (KeyError, TypeError, ValueError, AttributeError) as exc:
