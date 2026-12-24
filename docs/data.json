@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:01:00Z",
+  "updated_at": "2026-12-24T15:30:54Z",
   "today_utc": "2026-12-24",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -1314,7 +1314,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T15:01:00.876661+00:00",
+      "as_of": "2026-12-24T15:30:54.425845+00:00",
       "total": {
         "published": 6,
         "measured": 6,
@@ -1543,9 +1543,17 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
+      "link": "https://animeanime.jp/article/2026/12/25/105942.html",
+      "age_minutes": 13,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 255,
+      "age_minutes": 285,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1553,7 +1561,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 257,
+      "age_minutes": 286,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1561,7 +1569,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 260,
+      "age_minutes": 290,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1569,7 +1577,7 @@
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
       "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 267,
+      "age_minutes": 297,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1577,7 +1585,7 @@
       "source": "Anime! Anime!",
       "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位　締めくりは特番で？",
       "link": "https://animeanime.jp/article/2026/12/24/105936.html",
-      "age_minutes": 298,
+      "age_minutes": 328,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1585,7 +1593,7 @@
       "source": "Anime! Anime!",
       "title": "金曜ロードショー、4週連続『ハリー・ポッター』放送！  1月29日“原点”からスタート",
       "link": "https://animeanime.jp/article/2026/12/24/105935.html",
-      "age_minutes": 300,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1593,7 +1601,7 @@
       "source": "Anime News Network",
       "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-      "age_minutes": 307,
+      "age_minutes": 337,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1601,7 +1609,7 @@
       "source": "MyAnimeList",
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "age_minutes": 321,
+      "age_minutes": 351,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1609,7 +1617,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-      "age_minutes": 345,
+      "age_minutes": 375,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1617,7 +1625,7 @@
       "source": "Anime News Network",
       "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "age_minutes": 349,
+      "age_minutes": 379,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1625,7 +1633,7 @@
       "source": "Anime! Anime!",
       "title": "「ついにきた！」「ずっと聴いたから嬉しい」―NHK紅白歌合戦で「呪術廻戦 死滅回游」！ King gnuがOP「AIZO」を白組としてパフォーマンス",
       "link": "https://animeanime.jp/article/2026/12/24/105931.html",
-      "age_minutes": 354,
+      "age_minutes": 383,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1633,7 +1641,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“男性”キャラは？ 3位「名探偵コナン」工藤新一、2位「呪術廻戦」五条悟、1位は…「雪降る街でプレゼントを贈り合いたい！」＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/24/105929.html",
-      "age_minutes": 375,
+      "age_minutes": 405,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1641,7 +1649,7 @@
       "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
       "link": "https://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1649,14 +1657,6 @@
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
       "link": "https://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 450,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "クリスマスは「青ブタ」イッキ見で決まり！ シリーズ5作がABEMAで無料♪「サンタクロースの夢を見ない」は12月25日",
-      "link": "https://animeanime.jp/article/2026/12/24/105924.html",
       "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
@@ -3533,7 +3533,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T15:01:00.878644+00:00",
+    "as_of": "2026-12-24T15:30:54.428475+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4090,7 +4090,7 @@
           }
         },
         {
-          "at": "2026-12-24T15:01:00.878644+00:00",
+          "at": "2026-12-24T15:30:54.428475+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -4339,11 +4339,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-24T14:01:08.269673+00:00",
+      "attempt_at": "2026-12-24T15:30:54.430831+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-24T14:01:08.269673+00:00",
+      "success_at": "2026-12-24T15:30:54.430831+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
