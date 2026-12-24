@@ -2374,14 +2374,56 @@
     "tweet": "الإعلان عن عرض أحدث أعمال سلسلة Monogatari Series بعنوان Orokamonogatari Karen Ouga عبر منصة ABEMA في 31 ديسمبر 2026، مع إعادة بث 10 أعمال سابقة مجاناً ابتداءً من 24 ديسمبر.",
     "image_hash": "06d0950c0d4cd51d",
     "metrics": {
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T10:00:59Z"
+      "updated_at": "2026-12-24T16:01:06Z"
     }
+  },
+  {
+    "category": "picks",
+    "title": "ترشيحات قصيرة",
+    "subtitle": "مواسم اكتمل عرضها  •  عدد الحلقات",
+    "stamp": "24/12/2026",
+    "rows": [
+      [
+        "21507",
+        "Mob Psycho 100",
+        "أكشن • كوميديا  |  24 دقيقة للحلقة",
+        "12"
+      ],
+      [
+        "124080",
+        "Horimiya",
+        "كوميديا • رومانسي  |  24 دقيقة للحلقة",
+        "13"
+      ],
+      [
+        "21827",
+        "Violet Evergarden",
+        "دراما • فانتازيا  |  24 دقيقة للحلقة",
+        "13"
+      ]
+    ],
+    "items": [
+      "21507",
+      "124080",
+      "21827"
+    ],
+    "card_key": "70f17b7904c02523d058f18b",
+    "tweet": "كم تحتاج عشان تخلّص موسم؟ 🍿\nMob Psycho 100 — 4:48\nHorimiya — 5:12\nViolet Evergarden — 5:12\nالمدة التقريبية بالساعات والدقائق حسب AniList",
+    "url": "https://anilist.co/search/anime#outako-70f17b7904c02523d058f18b",
+    "card_copy": "picks_time",
+    "type": "news",
+    "tweet_id": "2136130058154598572",
+    "style": "studio",
+    "date": "2026-12-24",
+    "posted_at": "2026-12-24T16:01:08.161158+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
