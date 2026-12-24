@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:30:51Z",
+  "updated_at": "2026-12-24T09:00:56Z",
   "today_utc": "2026-12-24",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -144,7 +144,7 @@
         "posted": "2026-12-21T11:01:33+00:00",
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-24T02:30:52Z",
+          "updated_at": "2026-12-24T09:00:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -403,26 +403,46 @@
         "style": "viral_hook",
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-24T02:30:52Z",
+          "updated_at": "2026-12-24T09:00:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 3,
+          "updated_at": "2026-12-24T09:00:55Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 3
       },
       "2135631802064662886": {
         "group": "amv",
         "posted": "2026-12-23T07:01:14+00:00",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-24T02:30:52Z",
+          "updated_at": "2026-12-24T09:00:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 2,
+          "updated_at": "2026-12-24T09:00:55Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 2
       },
       "2135644464953847899": {
         "group": "news",
@@ -483,7 +503,7 @@
         "posted": "2026-12-23T13:02:26+00:00",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-24T02:30:52Z",
+          "updated_at": "2026-12-24T09:00:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -536,7 +556,16 @@
         "group": "calendar",
         "posted": "2026-12-24T08:30:51.724380+00:00",
         "style": "studio",
-        "card_copy": "calendar_named"
+        "card_copy": "calendar_named",
+        "metrics": {
+          "views": 1,
+          "updated_at": "2026-12-24T09:00:55Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -552,28 +581,28 @@
     "frozen": false,
     "total": {
       "published": 27,
-      "measured": 26,
-      "views": 64,
-      "mean": 2.46,
+      "measured": 27,
+      "views": 65,
+      "mean": 2.41,
       "best": 6,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 26,
+      "rate_count": 27,
       "rate": 0.0,
-      "day_count": 15,
-      "day_mean": 2.2,
+      "day_count": 17,
+      "day_mean": 2.24,
       "followers": 0
     },
     "groups": {
       "calendar": {
         "published": 4,
-        "measured": 3,
-        "views": 3,
+        "measured": 4,
+        "views": 4,
         "mean": 1.0,
         "best": 2,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 3,
+        "rate_count": 4,
         "rate": 0.0,
         "day_count": 1,
         "day_mean": 1.0
@@ -614,8 +643,8 @@
         "reposts": 0,
         "rate_count": 7,
         "rate": 0.0,
-        "day_count": 4,
-        "day_mean": 1.0
+        "day_count": 5,
+        "day_mean": 1.4
       },
       "amv": {
         "published": 13,
@@ -627,17 +656,17 @@
         "reposts": 0,
         "rate_count": 13,
         "rate": 0.0,
-        "day_count": 8,
-        "day_mean": 2.88
+        "day_count": 9,
+        "day_mean": 2.78
       }
     },
     "missing_metrics_at": {
-      "2134929606721393069": "2026-12-24T02:30:52Z",
-      "2133548866410594540": "2026-12-24T02:30:52Z",
-      "2133638839394594891": "2026-12-24T02:30:52Z",
-      "2133669249705005477": "2026-12-24T02:30:52Z",
-      "2133880382781043146": "2026-12-24T02:30:52Z",
-      "2135420641192935563": "2026-12-24T06:31:03Z"
+      "2135420641192935563": "2026-12-24T06:31:03Z",
+      "2134929606721393069": "2026-12-24T09:00:55Z",
+      "2133548866410594540": "2026-12-24T09:00:55Z",
+      "2133638839394594891": "2026-12-24T09:00:55Z",
+      "2133669249705005477": "2026-12-24T09:00:55Z",
+      "2133880382781043146": "2026-12-24T09:00:55Z"
     },
     "visibility": {
       "posts": {
@@ -666,121 +695,121 @@
           "withheld_sa": null
         },
         "2133502704769224797": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2133517800165568954": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2133540413692657855": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134238218132324658": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134265206230454430": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134280304445792341": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134295399255199858": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134310520627056992": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134325629411606620": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134363399488504303": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134375595098112343": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134491679407157642": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134499280446435833": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134514386861707613": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134552175376318929": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134559679397101824": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134574771736351127": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134657800726819212": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134703218374672745": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134929606721393069": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "resource-not-found",
           "possibly_sensitive": null,
           "withheld_sa": null
@@ -798,31 +827,31 @@
           "withheld_sa": null
         },
         "2133548866410594540": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "resource-not-found",
           "possibly_sensitive": null,
           "withheld_sa": null
         },
         "2133638839394594891": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "resource-not-found",
           "possibly_sensitive": null,
           "withheld_sa": null
         },
         "2133669249705005477": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "resource-not-found",
           "possibly_sensitive": null,
           "withheld_sa": null
         },
         "2133880382781043146": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "resource-not-found",
           "possibly_sensitive": null,
           "withheld_sa": null
         },
         "2134967502178238627": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1104,13 +1133,13 @@
           "withheld_sa": null
         },
         "2135631751133475080": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135631802064662886": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1140,7 +1169,7 @@
           "withheld_sa": null
         },
         "2135722700798677392": {
-          "checked_at": "2026-12-24T02:30:52.306484+00:00",
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1159,6 +1188,12 @@
         },
         "2136001670534549841": {
           "checked_at": "2026-12-24T07:52:56.507686+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
+        },
+        "2136016742899970161": {
+          "checked_at": "2026-12-24T09:00:55.753541+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1182,17 +1217,17 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T08:30:51.726674+00:00",
+      "as_of": "2026-12-24T09:00:56.057294+00:00",
       "total": {
         "published": 3,
-        "measured": 2,
-        "views": 0,
-        "mean": 0.0,
-        "best": 0,
+        "measured": 3,
+        "views": 1,
+        "mean": 0.33,
+        "best": 1,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 2,
-        "rate": null,
+        "rate_count": 3,
+        "rate": 0.0,
         "day_count": 0,
         "day_mean": null
       },
@@ -1214,8 +1249,8 @@
   "experiment": {
     "viral_hook": {
       "published": 5,
-      "measured": 2,
-      "mean_views": 1.0,
+      "measured": 3,
+      "mean_views": 1.7,
       "rate": 0.0
     },
     "clean_breaking": {
@@ -1227,16 +1262,16 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 73,
-    "total_views": 241,
+    "measured_count": 74,
+    "total_views": 242,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.66,
+    "avg_engagement_rate": 1.65,
     "news_avg_views": 2,
     "amv_avg_views": 4,
-    "news_avg_eng": 1.43,
+    "news_avg_eng": 1.41,
     "amv_avg_eng": 1.75
   },
   "queue_count": 33,
@@ -1341,7 +1376,7 @@
       "title": "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
       "romaji": "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
       "score": 0,
-      "popularity": 0,
+      "popularity": 1190,
       "trending": 55,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221500-P4FOSCsBPmgi.jpg",
@@ -1361,7 +1396,7 @@
       "title": "Tensei Shitara Ken Deshita 3rd Season",
       "romaji": "Tensei Shitara Ken Deshita 3rd Season",
       "score": 0,
-      "popularity": 0,
+      "popularity": 2530,
       "trending": 52,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221501-RMXCO4PX6BSX.jpg",
@@ -1411,9 +1446,17 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "クリスマスを一緒に過ごしたい“男性”キャラは？ 3位「名探偵コナン」工藤新一、2位「呪術廻戦」五条悟、1位は…「雪降る街でプレゼントを贈り合いたい！」＜26年版＞",
+      "link": "https://animeanime.jp/article/2026/12/24/105929.html",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
       "link": "https://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1421,7 +1464,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
       "link": "https://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1429,7 +1472,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスは「青ブタ」イッキ見で決まり！ シリーズ5作がABEMAで無料♪「サンタクロースの夢を見ない」は12月25日",
       "link": "https://animeanime.jp/article/2026/12/24/105924.html",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1437,7 +1480,7 @@
       "source": "Anime News Network",
       "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
-      "age_minutes": 190,
+      "age_minutes": 220,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1445,7 +1488,7 @@
       "source": "Anime! Anime!",
       "title": "「コードギアス」ルルーシュなど人気男性キャラ10名が描き下ろし♪サンライズワールドで「推しキャラフェア」開催【1月22日～】",
       "link": "https://animeanime.jp/article/2026/12/24/105923.html",
-      "age_minutes": 210,
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1453,7 +1496,7 @@
       "source": "Anime News Network",
       "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-      "age_minutes": 244,
+      "age_minutes": 274,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1461,7 +1504,7 @@
       "source": "Anime News Network",
       "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
-      "age_minutes": 249,
+      "age_minutes": 279,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1469,7 +1512,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「mofusand」1月10日よりテレ東系でTV放送スタート！原作者描き下ろしの記念イラスト公開",
       "link": "https://animeanime.jp/article/2026/12/24/105920.html",
-      "age_minutes": 290,
+      "age_minutes": 320,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1477,7 +1520,7 @@
       "source": "Anime! Anime!",
       "title": "「家庭教師ヒットマンREBORN!」新作アニメはリメイクか続編か…声優陣は続投か一新か…!? 注目すべき3つのポイント",
       "link": "https://animeanime.jp/article/2026/12/24/105918.html",
-      "age_minutes": 310,
+      "age_minutes": 340,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1485,7 +1528,7 @@
       "source": "Anime News Network",
       "title": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
-      "age_minutes": 390,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1493,7 +1536,7 @@
       "source": "Anime News Network",
       "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
-      "age_minutes": 492,
+      "age_minutes": 522,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1501,7 +1544,7 @@
       "source": "Anime News Network",
       "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
-      "age_minutes": 510,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1509,7 +1552,7 @@
       "source": "Anime News Network",
       "title": "The Darwin Incident Manga Ends With 13th Volume",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
-      "age_minutes": 570,
+      "age_minutes": 600,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1517,15 +1560,7 @@
       "source": "MyAnimeList",
       "title": "'Gattai-shin Series' Announces Second Installment for 2027",
       "link": "https://myanimelist.net/news/75087665?_location=rss",
-      "age_minutes": 618,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "North American Anime, Manga Releases, December 20-26",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
-      "age_minutes": 630,
+      "age_minutes": 648,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1586,6 +1621,16 @@
       "posted_at": "2026-12-24T08:30:51.724380+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-24T09:00:55Z"
+      },
       "sort_ts": "2026-12-24T08:30:51.724380+00:00"
     },
     {
@@ -1726,7 +1771,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "source": "RXDXVIL",
       "sort_ts": "2026-12-23T13:02:26Z"
@@ -1895,7 +1940,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "source": "MARS神",
       "sort_ts": "2026-12-23T07:01:14Z"
@@ -1921,7 +1966,17 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
+      },
+      "day_one": {
+        "views": 3,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-23T07:01:02Z"
     },
@@ -2316,7 +2371,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "source": "Pushplar",
       "sort_ts": "2026-12-21T11:01:33Z"
@@ -2555,7 +2610,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-20T17:31:23Z"
     },
@@ -2631,7 +2686,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-20T14:30:54Z"
     },
@@ -2733,7 +2788,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-20T09:00:59Z"
     },
@@ -2757,7 +2812,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-20T08:01:00Z"
     },
@@ -2781,7 +2836,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-20T07:31:11Z"
     },
@@ -2881,7 +2936,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-20T05:01:02Z"
     },
@@ -2905,7 +2960,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-20T04:01:00Z"
     },
@@ -2929,7 +2984,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-20T03:30:48Z"
     },
@@ -3031,7 +3086,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-19T19:49:31Z"
     },
@@ -3055,7 +3110,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-19T19:01:03Z"
     },
@@ -3155,7 +3210,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-19T16:30:58Z"
     },
@@ -3179,7 +3234,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-19T15:30:56Z"
     },
@@ -3229,7 +3284,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-19T14:30:51Z"
     },
@@ -3253,7 +3308,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-19T13:30:52Z"
     },
@@ -3303,7 +3358,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T02:30:52Z"
+        "updated_at": "2026-12-24T09:00:55Z"
       },
       "sort_ts": "2026-12-19T12:30:52Z"
     },
@@ -3368,79 +3423,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T08:30:51.728606+00:00",
+    "as_of": "2026-12-24T09:00:56.058882+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-24T00:30:54.664967+00:00",
-          "values": {
-            "https://anilist.co/anime/172192": [
-              1,
-              208
-            ],
-            "https://anilist.co/anime/211778": [
-              2,
-              204
-            ],
-            "https://anilist.co/anime/207329": [
-              3,
-              199
-            ],
-            "https://anilist.co/anime/221501": [
-              4,
-              166
-            ],
-            "https://anilist.co/anime/21": [
-              5,
-              165
-            ],
-            "https://anilist.co/anime/195516": [
-              6,
-              127
-            ],
-            "https://anilist.co/anime/212888": [
-              7,
-              121
-            ],
-            "https://anilist.co/anime/97940": [
-              8,
-              104
-            ],
-            "https://anilist.co/anime/213457": [
-              9,
-              103
-            ],
-            "https://anilist.co/anime/176314": [
-              10,
-              102
-            ],
-            "https://anilist.co/anime/207191": [
-              11,
-              98
-            ],
-            "https://anilist.co/anime/195604": [
-              12,
-              92
-            ],
-            "https://anilist.co/anime/206949": [
-              13,
-              89
-            ],
-            "https://anilist.co/anime/191656": [
-              14,
-              79
-            ],
-            "https://anilist.co/anime/213805": [
-              15,
-              74
-            ],
-            "https://anilist.co/anime/269": [
-              16,
-              71
-            ]
-          }
-        },
         {
           "at": "2026-12-24T01:30:57.059039+00:00",
           "values": {
@@ -3992,22 +3978,85 @@
               48
             ]
           }
+        },
+        {
+          "at": "2026-12-24T09:00:56.058882+00:00",
+          "values": {
+            "https://anilist.co/anime/207329": [
+              1,
+              151
+            ],
+            "https://anilist.co/anime/172192": [
+              2,
+              122
+            ],
+            "https://anilist.co/anime/211778": [
+              3,
+              114
+            ],
+            "https://anilist.co/anime/21": [
+              4,
+              113
+            ],
+            "https://anilist.co/anime/195604": [
+              5,
+              92
+            ],
+            "https://anilist.co/anime/212888": [
+              6,
+              83
+            ],
+            "https://anilist.co/anime/195516": [
+              7,
+              79
+            ],
+            "https://anilist.co/anime/97940": [
+              8,
+              73
+            ],
+            "https://anilist.co/anime/213457": [
+              9,
+              58
+            ],
+            "https://anilist.co/anime/221500": [
+              10,
+              55
+            ],
+            "https://anilist.co/anime/205909": [
+              11,
+              53
+            ],
+            "https://anilist.co/anime/221501": [
+              12,
+              52
+            ],
+            "https://anilist.co/anime/207191": [
+              13,
+              52
+            ],
+            "https://anilist.co/anime/176314": [
+              14,
+              52
+            ],
+            "https://anilist.co/anime/159042": [
+              15,
+              49
+            ],
+            "https://anilist.co/anime/180136": [
+              16,
+              48
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-24T02:30:52.572257+00:00",
-      "compared": 14,
+      "baseline": "2026-12-24T03:30:58.719910+00:00",
+      "compared": 13,
       "rising": [
         {
           "url": "https://anilist.co/anime/195604",
-          "gain": 7,
-          "delta": 13,
+          "gain": 4,
+          "delta": 4,
           "rank": 5
-        },
-        {
-          "url": "https://anilist.co/anime/97940",
-          "gain": 7,
-          "delta": 2,
-          "rank": 8
         }
       ]
     },
@@ -4072,20 +4121,20 @@
       },
       "news": {
         "published": 7,
-        "day_count": 4,
-        "day_mean": 1.0,
+        "day_count": 5,
+        "day_mean": 1.4,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 4,
+        "rate_count": 5,
         "rate": 0.0
       },
       "amv": {
         "published": 13,
-        "day_count": 8,
-        "day_mean": 2.88,
+        "day_count": 9,
+        "day_mean": 2.78,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 8,
+        "rate_count": 9,
         "rate": 0.0
       },
       "saudi": {
@@ -4108,11 +4157,11 @@
       },
       "viral_hook": {
         "published": 5,
-        "day_count": 2,
-        "day_mean": 1.0,
+        "day_count": 3,
+        "day_mean": 1.67,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 2,
+        "rate_count": 3,
         "rate": 0.0
       },
       "clean_breaking": {
@@ -4164,11 +4213,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-24T07:52:56.787086+00:00",
+      "attempt_at": "2026-12-24T09:00:56.060388+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-24T07:52:56.787086+00:00",
+      "success_at": "2026-12-24T09:00:56.060388+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
