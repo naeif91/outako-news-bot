@@ -1909,7 +1909,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T03:30:58Z"
+      "updated_at": "2026-12-24T09:31:03Z"
     },
     "day_one": {
       "views": 1,
@@ -2127,7 +2127,17 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T03:00:57Z"
+      "updated_at": "2026-12-24T09:31:03Z"
+    },
+    "day_one": {
+      "views": 2,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-24T09:31:03Z"
     }
   },
   {
@@ -2349,5 +2359,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-24T09:00:55Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2136031909943607400",
+    "url": "https://animeanime.jp/article/2026/12/24/105933.html",
+    "date": "2026-12-24",
+    "posted_at": "2026-12-24T09:31:07Z",
+    "title": "化物語、偽物語…「〈物語〉シリーズ」過去作10作品が全話無料一挙放送！新作「業物語 かれんオウガ」も大晦日に無料放送【ABEMA】",
+    "source": "Anime! Anime!",
+    "style": "clean_breaking",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "الإعلان عن عرض أحدث أعمال سلسلة Monogatari Series بعنوان Orokamonogatari Karen Ouga عبر منصة ABEMA في 31 ديسمبر 2026، مع إعادة بث 10 أعمال سابقة مجاناً ابتداءً من 24 ديسمبر.",
+    "image_hash": "06d0950c0d4cd51d"
   }
 ]
