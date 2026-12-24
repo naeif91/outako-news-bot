@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:00:59Z",
+  "updated_at": "2026-12-24T01:27:00Z",
   "today_utc": "2026-12-24",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-23T16:00:59.021943+00:00",
-      "queue_count": 28
+      "queue_count": 29
     },
     "amv": {
       "today": 0,
@@ -1138,7 +1138,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T01:00:59.652782+00:00",
+      "as_of": "2026-12-24T01:27:00.898123+00:00",
       "total": {
         "published": 0,
         "measured": 0,
@@ -1195,7 +1195,7 @@
     "news_avg_eng": 1.45,
     "amv_avg_eng": 1.78
   },
-  "queue_count": 28,
+  "queue_count": 29,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1367,9 +1367,17 @@
   "queue_preview": [
     {
       "source": "Anime News Network",
+      "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
+      "age_minutes": 68,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
       "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
-      "age_minutes": 60,
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
+      "age_minutes": 86,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1377,7 +1385,7 @@
       "source": "Anime News Network",
       "title": "The Darwin Incident Manga Ends With 13th Volume",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
-      "age_minutes": 120,
+      "age_minutes": 146,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1385,7 +1393,7 @@
       "source": "MyAnimeList",
       "title": "'Gattai-shin Series' Announces Second Installment for 2027",
       "link": "https://myanimelist.net/news/75087665?_location=rss",
-      "age_minutes": 168,
+      "age_minutes": 194,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1393,7 +1401,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 20-26",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
-      "age_minutes": 180,
+      "age_minutes": 206,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1401,7 +1409,7 @@
       "source": "Anime News Network",
       "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
-      "age_minutes": 210,
+      "age_minutes": 236,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1409,7 +1417,7 @@
       "source": "Anime News Network",
       "title": "Bocchi the Rock! Gets New Spinoff Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181",
-      "age_minutes": 240,
+      "age_minutes": 266,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1417,7 +1425,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Historie Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-      "age_minutes": 360,
+      "age_minutes": 386,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1425,7 +1433,7 @@
       "source": "Anime News Network",
       "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-      "age_minutes": 391,
+      "age_minutes": 417,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1433,7 +1441,7 @@
       "source": "MyAnimeList",
       "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
       "link": "https://myanimelist.net/news/75086311?_location=rss",
-      "age_minutes": 417,
+      "age_minutes": 443,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1441,7 +1449,7 @@
       "source": "Anime News Network",
       "title": "Reincarnated as a Sword Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "age_minutes": 429,
+      "age_minutes": 455,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1449,7 +1457,7 @@
       "source": "Anime News Network",
       "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "age_minutes": 462,
+      "age_minutes": 488,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1457,7 +1465,7 @@
       "source": "Anime News Network",
       "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "age_minutes": 510,
+      "age_minutes": 536,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1465,7 +1473,7 @@
       "source": "Anime News Network",
       "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "age_minutes": 535,
+      "age_minutes": 561,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1473,15 +1481,7 @@
       "source": "Anime News Network",
       "title": "Latair the Earth Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "age_minutes": 562,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Tensei shitara Ken deshita' Third Season in Production",
-      "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "age_minutes": 570,
+      "age_minutes": 588,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3292,7 +3292,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T01:00:59.655214+00:00",
+    "as_of": "2026-12-24T01:27:00.899592+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3849,7 +3849,7 @@
           }
         },
         {
-          "at": "2026-12-24T01:00:59.655214+00:00",
+          "at": "2026-12-24T01:27:00.899592+00:00",
           "values": {
             "https://anilist.co/anime/172192": [
               1,
@@ -3938,12 +3938,10 @@
       "draft": "كم تحتاج عشان تخلّص موسم؟ 🍿\nERASED — 4:36\nKaguya-sama: Love is War — 4:48\nChainsaw Man — 5:00\nالمدة التقريبية بالساعات والدقائق حسب AniList"
     },
     "strict_duplicate_indexes": [
-      10,
-      14
+      11
     ],
     "duplicate_preview_indexes": [
-      10,
-      14
+      11
     ],
     "shortlist_preview_indexes": [
       0,
@@ -3956,9 +3954,10 @@
       7,
       8,
       9,
-      11,
+      10,
       12,
-      13
+      13,
+      14
     ],
     "rss_topics": {},
     "picks_trial": false,
