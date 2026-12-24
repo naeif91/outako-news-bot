@@ -2273,5 +2273,61 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-24T07:52:56Z"
     }
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "24/12/2026",
+    "rows": [
+      [
+        "188034:12",
+        "Girls und Panzer: Motto Love Love Sakusen desu!",
+        "اليوم  •  الحلقة 12",
+        "17:30"
+      ],
+      [
+        "213805:13",
+        "The Ramparts of Ice Season 2",
+        "اليوم  •  الحلقة 13",
+        "17:56"
+      ],
+      [
+        "199594:12",
+        "TETSURYO! Meet With Tetsudou Musume",
+        "اليوم  •  الحلقة 12",
+        "18:00"
+      ],
+      [
+        "180136:26",
+        "The Exiled Heavy Knight Knows How to Game the System",
+        "اليوم  •  الحلقة 26",
+        "18:26"
+      ],
+      [
+        "212503:12",
+        "The Iceblade Sorcerer Shall Rule the World II",
+        "اليوم  •  الحلقة 12",
+        "20:28"
+      ]
+    ],
+    "items": [
+      "188034:12",
+      "213805:13",
+      "199594:12",
+      "180136:26",
+      "212503:12"
+    ],
+    "card_key": "530c45b6c2ce1b020c2d2fdf",
+    "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 17:30 · Girls und Panzer: Motto Love Love Sakusen desu! | الحلقة 12\nاليوم 17:56 · The Ramparts of Ice Season 2 | الحلقة 13\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-530c45b6c2ce1b020c2d2fdf",
+    "card_copy": "calendar_named",
+    "type": "news",
+    "tweet_id": "2136016742899970161",
+    "style": "studio",
+    "date": "2026-12-24",
+    "posted_at": "2026-12-24T08:30:51.724380+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]

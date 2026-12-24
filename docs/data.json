@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-24T08:00:59Z",
+  "updated_at": "2026-12-24T08:30:51Z",
   "today_utc": "2026-12-24",
-  "today_tweets": 1,
+  "today_tweets": 2,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-24T07:30:58Z",
+      "last_post_at": "2026-12-24T08:30:51.724380+00:00",
       "queue_count": 33
     },
     "amv": {
@@ -531,6 +531,12 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2136016742899970161": {
+        "group": "calendar",
+        "posted": "2026-12-24T08:30:51.724380+00:00",
+        "style": "studio",
+        "card_copy": "calendar_named"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -545,7 +551,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 26,
+      "published": 27,
       "measured": 26,
       "views": 64,
       "mean": 2.46,
@@ -560,7 +566,7 @@
     },
     "groups": {
       "calendar": {
-        "published": 3,
+        "published": 4,
         "measured": 3,
         "views": 3,
         "mean": 1.0,
@@ -1176,9 +1182,9 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T08:00:59.665456+00:00",
+      "as_of": "2026-12-24T08:30:51.726674+00:00",
       "total": {
-        "published": 2,
+        "published": 3,
         "measured": 2,
         "views": 0,
         "mean": 0.0,
@@ -1191,7 +1197,7 @@
         "day_mean": null
       },
       "window": {
-        "published": 2,
+        "published": 3,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
@@ -1407,7 +1413,7 @@
       "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
       "link": "https://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 0,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1415,7 +1421,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
       "link": "https://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1423,7 +1429,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスは「青ブタ」イッキ見で決まり！ シリーズ5作がABEMAで無料♪「サンタクロースの夢を見ない」は12月25日",
       "link": "https://animeanime.jp/article/2026/12/24/105924.html",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1431,7 +1437,7 @@
       "source": "Anime News Network",
       "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
-      "age_minutes": 160,
+      "age_minutes": 190,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1439,7 +1445,7 @@
       "source": "Anime! Anime!",
       "title": "「コードギアス」ルルーシュなど人気男性キャラ10名が描き下ろし♪サンライズワールドで「推しキャラフェア」開催【1月22日～】",
       "link": "https://animeanime.jp/article/2026/12/24/105923.html",
-      "age_minutes": 180,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1447,7 +1453,7 @@
       "source": "Anime News Network",
       "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-      "age_minutes": 214,
+      "age_minutes": 244,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1455,7 +1461,7 @@
       "source": "Anime News Network",
       "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
-      "age_minutes": 219,
+      "age_minutes": 249,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1463,7 +1469,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「mofusand」1月10日よりテレ東系でTV放送スタート！原作者描き下ろしの記念イラスト公開",
       "link": "https://animeanime.jp/article/2026/12/24/105920.html",
-      "age_minutes": 260,
+      "age_minutes": 290,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1471,7 +1477,7 @@
       "source": "Anime! Anime!",
       "title": "「家庭教師ヒットマンREBORN!」新作アニメはリメイクか続編か…声優陣は続投か一新か…!? 注目すべき3つのポイント",
       "link": "https://animeanime.jp/article/2026/12/24/105918.html",
-      "age_minutes": 280,
+      "age_minutes": 310,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1479,7 +1485,7 @@
       "source": "Anime News Network",
       "title": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
-      "age_minutes": 360,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1487,7 +1493,7 @@
       "source": "Anime News Network",
       "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
-      "age_minutes": 462,
+      "age_minutes": 492,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1495,7 +1501,7 @@
       "source": "Anime News Network",
       "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1503,7 +1509,7 @@
       "source": "Anime News Network",
       "title": "The Darwin Incident Manga Ends With 13th Volume",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
-      "age_minutes": 540,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1511,7 +1517,7 @@
       "source": "MyAnimeList",
       "title": "'Gattai-shin Series' Announces Second Installment for 2027",
       "link": "https://myanimelist.net/news/75087665?_location=rss",
-      "age_minutes": 588,
+      "age_minutes": 618,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1519,12 +1525,69 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 20-26",
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
-      "age_minutes": 600,
+      "age_minutes": 630,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "24/12/2026",
+      "rows": [
+        [
+          "188034:12",
+          "Girls und Panzer: Motto Love Love Sakusen desu!",
+          "اليوم  •  الحلقة 12",
+          "17:30"
+        ],
+        [
+          "213805:13",
+          "The Ramparts of Ice Season 2",
+          "اليوم  •  الحلقة 13",
+          "17:56"
+        ],
+        [
+          "199594:12",
+          "TETSURYO! Meet With Tetsudou Musume",
+          "اليوم  •  الحلقة 12",
+          "18:00"
+        ],
+        [
+          "180136:26",
+          "The Exiled Heavy Knight Knows How to Game the System",
+          "اليوم  •  الحلقة 26",
+          "18:26"
+        ],
+        [
+          "212503:12",
+          "The Iceblade Sorcerer Shall Rule the World II",
+          "اليوم  •  الحلقة 12",
+          "20:28"
+        ]
+      ],
+      "items": [
+        "188034:12",
+        "213805:13",
+        "199594:12",
+        "180136:26",
+        "212503:12"
+      ],
+      "card_key": "530c45b6c2ce1b020c2d2fdf",
+      "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 17:30 · Girls und Panzer: Motto Love Love Sakusen desu! | الحلقة 12\nاليوم 17:56 · The Ramparts of Ice Season 2 | الحلقة 13\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-530c45b6c2ce1b020c2d2fdf",
+      "card_copy": "calendar_named",
+      "type": "news",
+      "tweet_id": "2136016742899970161",
+      "style": "studio",
+      "date": "2026-12-24",
+      "posted_at": "2026-12-24T08:30:51.724380+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-24T08:30:51.724380+00:00"
+    },
     {
       "type": "news",
       "tweet_id": "2136001670534549841",
@@ -3267,32 +3330,6 @@
         "updated_at": "2026-12-24T04:01:06Z"
       },
       "sort_ts": "2026-12-19T11:30:53Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2134242590958436785",
-      "youtube_id": "mqJnN57klx0",
-      "title": "Chainsaw Man",
-      "video_title": "Forgiveness - Chainsaw Man [Edit/AMV] (4K)",
-      "channel": "Maniac",
-      "duration": 53.0,
-      "upload_date": "20261214",
-      "date": "2026-12-19",
-      "posted_at": "2026-12-19T11:01:00Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: Maniac",
-      "metrics": {
-        "views": 21,
-        "likes": 1,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 4.76,
-        "updated_at": "2026-12-24T03:00:57Z"
-      },
-      "source": "Maniac",
-      "sort_ts": "2026-12-19T11:01:00Z"
     }
   ],
   "config": {
@@ -3331,7 +3368,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T08:00:59.667199+00:00",
+    "as_of": "2026-12-24T08:30:51.728606+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -3888,7 +3925,7 @@
           }
         },
         {
-          "at": "2026-12-24T08:00:59.667199+00:00",
+          "at": "2026-12-24T08:30:51.728606+00:00",
           "values": {
             "https://anilist.co/anime/207329": [
               1,
@@ -4007,7 +4044,7 @@
     "picks_trial": false,
     "windows": {
       "calendar": {
-        "published": 3,
+        "published": 4,
         "day_count": 1,
         "day_mean": 1.0,
         "saves": 0,
@@ -4088,7 +4125,7 @@
         "rate": 0.0
       },
       "calendar_named": {
-        "published": 0,
+        "published": 1,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
@@ -4136,9 +4173,9 @@
       "seen_24h": {}
     },
     "calendar_preview": {
-      "for_id": "2135661940894572587",
-      "date": "23/12/2026",
-      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 15:30 · The Detective Is Already Dead Season 2 | الحلقة 12\nاليوم 16:00 · The World's Strongest Witch | الحلقة 12\nاليوم 18:30 · Dandivine | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
+      "for_id": "2136016742899970161",
+      "date": "24/12/2026",
+      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 17:30 · Girls und Panzer: Motto Love Love Sakusen desu! | الحلقة 12\nاليوم 17:56 · The Ramparts of Ice Season 2 | الحلقة 13\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     }
   }
 }
