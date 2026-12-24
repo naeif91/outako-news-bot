@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:00:57Z",
+  "updated_at": "2026-12-24T22:30:47Z",
   "today_utc": "2026-12-24",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-24T16:01:08.161158+00:00",
-      "queue_count": 27
+      "queue_count": 26
     },
     "amv": {
       "today": 4,
@@ -633,8 +633,8 @@
         "posted": "2026-12-24T09:31:07+00:00",
         "style": "clean_breaking",
         "metrics": {
-          "views": 3,
-          "updated_at": "2026-12-24T16:01:06Z",
+          "views": 4,
+          "updated_at": "2026-12-24T22:30:47Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -711,8 +711,8 @@
     "total": {
       "published": 32,
       "measured": 32,
-      "views": 92,
-      "mean": 2.88,
+      "views": 93,
+      "mean": 2.91,
       "best": 7,
       "saves": 0,
       "reposts": 0,
@@ -765,8 +765,8 @@
       "news": {
         "published": 8,
         "measured": 8,
-        "views": 20,
-        "mean": 2.5,
+        "views": 21,
+        "mean": 2.62,
         "best": 5,
         "saves": 0,
         "reposts": 0,
@@ -1331,7 +1331,7 @@
           "withheld_sa": null
         },
         "2136031909943607400": {
-          "checked_at": "2026-12-24T16:01:06.948593+00:00",
+          "checked_at": "2026-12-24T22:30:47.083894+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1373,12 +1373,12 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T22:00:57.900358+00:00",
+      "as_of": "2026-12-24T22:30:47.390497+00:00",
       "total": {
         "published": 8,
         "measured": 8,
-        "views": 25,
-        "mean": 3.12,
+        "views": 26,
+        "mean": 3.25,
         "best": 7,
         "saves": 0,
         "reposts": 0,
@@ -1419,18 +1419,18 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 79,
-    "total_views": 273,
+    "total_views": 274,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.47,
+    "avg_engagement_rate": 1.46,
     "news_avg_views": 2,
     "amv_avg_views": 4,
-    "news_avg_eng": 1.16,
+    "news_avg_eng": 1.15,
     "amv_avg_eng": 1.6
   },
-  "queue_count": 27,
+  "queue_count": 26,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1604,7 +1604,7 @@
       "source": "Anime! Anime!",
       "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105942.html",
-      "age_minutes": 403,
+      "age_minutes": 433,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1612,7 +1612,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 675,
+      "age_minutes": 705,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1620,7 +1620,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 676,
+      "age_minutes": 706,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1628,7 +1628,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 680,
+      "age_minutes": 710,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1636,7 +1636,7 @@
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
       "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 687,
+      "age_minutes": 717,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1644,7 +1644,7 @@
       "source": "Anime! Anime!",
       "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位　締めくりは特番で？",
       "link": "https://animeanime.jp/article/2026/12/24/105936.html",
-      "age_minutes": 718,
+      "age_minutes": 748,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1652,7 +1652,7 @@
       "source": "Anime! Anime!",
       "title": "金曜ロードショー、4週連続『ハリー・ポッター』放送！  1月29日“原点”からスタート",
       "link": "https://animeanime.jp/article/2026/12/24/105935.html",
-      "age_minutes": 720,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1660,7 +1660,7 @@
       "source": "Anime News Network",
       "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-      "age_minutes": 727,
+      "age_minutes": 757,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1668,7 +1668,7 @@
       "source": "MyAnimeList",
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "age_minutes": 741,
+      "age_minutes": 771,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1676,7 +1676,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-      "age_minutes": 765,
+      "age_minutes": 795,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1684,7 +1684,7 @@
       "source": "Anime News Network",
       "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "age_minutes": 769,
+      "age_minutes": 799,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1692,7 +1692,7 @@
       "source": "Anime! Anime!",
       "title": "「ついにきた！」「ずっと聴いたから嬉しい」―NHK紅白歌合戦で「呪術廻戦 死滅回游」！ King gnuがOP「AIZO」を白組としてパフォーマンス",
       "link": "https://animeanime.jp/article/2026/12/24/105931.html",
-      "age_minutes": 774,
+      "age_minutes": 803,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1700,7 +1700,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“男性”キャラは？ 3位「名探偵コナン」工藤新一、2位「呪術廻戦」五条悟、1位は…「雪降る街でプレゼントを贈り合いたい！」＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/24/105929.html",
-      "age_minutes": 795,
+      "age_minutes": 825,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1708,7 +1708,7 @@
       "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
       "link": "https://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 840,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1716,7 +1716,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
       "link": "https://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 870,
+      "age_minutes": 900,
       "is_boosted": false,
       "is_trending": false
     }
@@ -1841,14 +1841,14 @@
       "tweet": "الإعلان عن عرض أحدث أعمال سلسلة Monogatari Series بعنوان Orokamonogatari Karen Ouga عبر منصة ABEMA في 31 ديسمبر 2026، مع إعادة بث 10 أعمال سابقة مجاناً ابتداءً من 24 ديسمبر.",
       "image_hash": "06d0950c0d4cd51d",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T16:01:06Z"
+        "updated_at": "2026-12-24T22:30:47Z"
       },
       "sort_ts": "2026-12-24T09:31:07Z"
     },
@@ -3623,7 +3623,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T22:00:57.903861+00:00",
+    "as_of": "2026-12-24T22:30:47.393193+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4180,7 +4180,7 @@
           }
         },
         {
-          "at": "2026-12-24T22:00:57.903861+00:00",
+          "at": "2026-12-24T22:30:47.393193+00:00",
           "values": {
             "https://anilist.co/anime/213805": [
               1,
@@ -4249,13 +4249,25 @@
           }
         }
       ],
-      "baseline": "2026-12-24T15:41:54.309043+00:00",
-      "compared": 13,
+      "baseline": "2026-12-24T16:30:54.173936+00:00",
+      "compared": 12,
       "rising": [
         {
+          "url": "https://anilist.co/anime/180136",
+          "gain": 7,
+          "delta": 322,
+          "rank": 2
+        },
+        {
+          "url": "https://anilist.co/anime/195516",
+          "gain": 2,
+          "delta": 28,
+          "rank": 6
+        },
+        {
           "url": "https://anilist.co/anime/213805",
-          "gain": 13,
-          "delta": 488,
+          "gain": 1,
+          "delta": 370,
           "rank": 1
         }
       ]
