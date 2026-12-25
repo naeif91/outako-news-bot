@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24T23:30:55Z",
-  "today_utc": "2026-12-24",
-  "today_tweets": 4,
+  "updated_at": "2026-12-25T00:01:06Z",
+  "today_utc": "2026-12-25",
+  "today_tweets": 0,
   "max_tweets_per_day": 4,
-  "today_clips": 4,
+  "today_clips": 0,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 4,
+      "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-24T16:01:08.161158+00:00",
-      "queue_count": 25
+      "queue_count": 24
     },
     "amv": {
-      "today": 4,
+      "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-24T17:01:17Z",
       "last_title": "Jujutsu Kaisen",
@@ -703,7 +703,7 @@
         "posted": "2026-12-24T17:01:17+00:00",
         "metrics": {
           "views": 0,
-          "updated_at": "2026-12-24T17:30:57Z",
+          "updated_at": "2026-12-25T00:01:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1370,7 +1370,7 @@
           "withheld_sa": null
         },
         "2136145198157619658": {
-          "checked_at": "2026-12-24T17:30:57.738141+00:00",
+          "checked_at": "2026-12-25T00:01:06.365852+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1394,7 +1394,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-24T23:30:55.553996+00:00",
+      "as_of": "2026-12-25T00:01:06.576932+00:00",
       "total": {
         "published": 8,
         "measured": 8,
@@ -1423,7 +1423,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-25T02:30:55.553996+03:00",
+      "as_of": "2026-12-25T03:01:06.576932+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1698,7 +1698,7 @@
     "news_avg_eng": 1.12,
     "amv_avg_eng": 1.6
   },
-  "queue_count": 25,
+  "queue_count": 24,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1872,7 +1872,7 @@
       "source": "Anime! Anime!",
       "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105942.html",
-      "age_minutes": 493,
+      "age_minutes": 523,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1880,7 +1880,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 765,
+      "age_minutes": 796,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1888,7 +1888,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 766,
+      "age_minutes": 797,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1896,7 +1896,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 770,
+      "age_minutes": 800,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1904,7 +1904,7 @@
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
       "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 777,
+      "age_minutes": 808,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1912,7 +1912,7 @@
       "source": "Anime! Anime!",
       "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位　締めくりは特番で？",
       "link": "https://animeanime.jp/article/2026/12/24/105936.html",
-      "age_minutes": 808,
+      "age_minutes": 838,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1920,7 +1920,7 @@
       "source": "Anime! Anime!",
       "title": "金曜ロードショー、4週連続『ハリー・ポッター』放送！  1月29日“原点”からスタート",
       "link": "https://animeanime.jp/article/2026/12/24/105935.html",
-      "age_minutes": 810,
+      "age_minutes": 841,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1928,7 +1928,7 @@
       "source": "Anime News Network",
       "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-      "age_minutes": 817,
+      "age_minutes": 847,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1936,7 +1936,7 @@
       "source": "MyAnimeList",
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "age_minutes": 831,
+      "age_minutes": 861,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1944,7 +1944,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-      "age_minutes": 855,
+      "age_minutes": 885,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1952,7 +1952,7 @@
       "source": "Anime News Network",
       "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "age_minutes": 859,
+      "age_minutes": 889,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1960,7 +1960,7 @@
       "source": "Anime! Anime!",
       "title": "「ついにきた！」「ずっと聴いたから嬉しい」―NHK紅白歌合戦で「呪術廻戦 死滅回游」！ King gnuがOP「AIZO」を白組としてパフォーマンス",
       "link": "https://animeanime.jp/article/2026/12/24/105931.html",
-      "age_minutes": 863,
+      "age_minutes": 894,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1968,7 +1968,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“男性”キャラは？ 3位「名探偵コナン」工藤新一、2位「呪術廻戦」五条悟、1位は…「雪降る街でプレゼントを贈り合いたい！」＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/24/105929.html",
-      "age_minutes": 885,
+      "age_minutes": 916,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1976,7 +1976,7 @@
       "source": "Anime! Anime!",
       "title": "戦慄再び…「School Days」伊藤誠と今年も“刺激的な聖夜”を！クリスマスイブに無料一挙放送【ABEMA／18時50分より】",
       "link": "https://animeanime.jp/article/2026/12/24/105926.html",
-      "age_minutes": 930,
+      "age_minutes": 961,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1984,7 +1984,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴールデンカムイ」初の大規模アニメ展覧会が開催決定ッ！ 杉元やアシㇼパら10人の描き下ろしビジュお披露目ッ!!",
       "link": "https://animeanime.jp/article/2026/12/24/105925.html",
-      "age_minutes": 960,
+      "age_minutes": 991,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2011,7 +2011,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T17:30:57Z"
+        "updated_at": "2026-12-25T00:01:06Z"
       },
       "source": "Zept",
       "sort_ts": "2026-12-24T17:01:17Z"
@@ -3891,79 +3891,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-24T23:30:55.557046+00:00",
+    "as_of": "2026-12-25T00:01:06.583033+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-24T15:41:54.309043+00:00",
-          "values": {
-            "https://anilist.co/anime/207329": [
-              1,
-              179
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              155
-            ],
-            "https://anilist.co/anime/172192": [
-              3,
-              145
-            ],
-            "https://anilist.co/anime/195516": [
-              4,
-              116
-            ],
-            "https://anilist.co/anime/211778": [
-              5,
-              92
-            ],
-            "https://anilist.co/anime/195604": [
-              6,
-              87
-            ],
-            "https://anilist.co/anime/212888": [
-              7,
-              84
-            ],
-            "https://anilist.co/anime/213457": [
-              8,
-              74
-            ],
-            "https://anilist.co/anime/207191": [
-              9,
-              67
-            ],
-            "https://anilist.co/anime/97940": [
-              10,
-              67
-            ],
-            "https://anilist.co/anime/269": [
-              11,
-              59
-            ],
-            "https://anilist.co/anime/206949": [
-              12,
-              57
-            ],
-            "https://anilist.co/anime/221501": [
-              13,
-              55
-            ],
-            "https://anilist.co/anime/213805": [
-              14,
-              55
-            ],
-            "https://anilist.co/anime/205909": [
-              15,
-              53
-            ],
-            "https://anilist.co/anime/176314": [
-              16,
-              51
-            ]
-          }
-        },
         {
           "at": "2026-12-24T16:30:54.173936+00:00",
           "values": {
@@ -4515,11 +4446,99 @@
               65
             ]
           }
+        },
+        {
+          "at": "2026-12-25T00:01:06.583033+00:00",
+          "values": {
+            "https://anilist.co/anime/213805": [
+              1,
+              515
+            ],
+            "https://anilist.co/anime/180136": [
+              2,
+              426
+            ],
+            "https://anilist.co/anime/212503": [
+              3,
+              142
+            ],
+            "https://anilist.co/anime/207329": [
+              4,
+              127
+            ],
+            "https://anilist.co/anime/21": [
+              5,
+              127
+            ],
+            "https://anilist.co/anime/195516": [
+              6,
+              119
+            ],
+            "https://anilist.co/anime/172192": [
+              7,
+              103
+            ],
+            "https://anilist.co/anime/195604": [
+              8,
+              93
+            ],
+            "https://anilist.co/anime/212888": [
+              9,
+              86
+            ],
+            "https://anilist.co/anime/97940": [
+              10,
+              79
+            ],
+            "https://anilist.co/anime/213457": [
+              11,
+              78
+            ],
+            "https://anilist.co/anime/178972": [
+              12,
+              78
+            ],
+            "https://anilist.co/anime/211778": [
+              13,
+              77
+            ],
+            "https://anilist.co/anime/269": [
+              14,
+              73
+            ],
+            "https://anilist.co/anime/205909": [
+              15,
+              69
+            ],
+            "https://anilist.co/anime/191656": [
+              16,
+              65
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-24T17:30:57.965392+00:00",
-      "compared": 13,
-      "rising": []
+      "baseline": "2026-12-24T18:30:52.313007+00:00",
+      "compared": 12,
+      "rising": [
+        {
+          "url": "https://anilist.co/anime/195604",
+          "gain": 1,
+          "delta": 6,
+          "rank": 8
+        },
+        {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 1,
+          "delta": 11,
+          "rank": 10
+        },
+        {
+          "url": "https://anilist.co/anime/213457",
+          "gain": 1,
+          "delta": 12,
+          "rank": 11
+        }
+      ]
     },
     "reddit": {
       "status": "approval_required"
@@ -4672,11 +4691,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-24T23:01:00.133705+00:00",
+      "attempt_at": "2026-12-25T00:01:06.586271+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-24T23:01:00.133705+00:00",
+      "success_at": "2026-12-25T00:01:06.586271+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
