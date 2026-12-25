@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:19:13Z",
+  "updated_at": "2026-12-25T01:30:55Z",
   "today_utc": "2026-12-25",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -99,7 +99,7 @@
         "posted": "2026-12-21T09:02:20+00:00",
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-24T19:30:52Z",
+          "updated_at": "2026-12-25T01:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -123,7 +123,7 @@
         "posted": "2026-12-21T10:01:10+00:00",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-24T19:30:52Z",
+          "updated_at": "2026-12-25T01:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -195,7 +195,7 @@
         "posted": "2026-12-21T16:01:03.995382+00:00",
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-24T19:30:52Z",
+          "updated_at": "2026-12-25T01:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -315,7 +315,7 @@
         "posted": "2026-12-22T09:02:43+00:00",
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-24T19:30:52Z",
+          "updated_at": "2026-12-25T01:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -339,7 +339,7 @@
         "posted": "2026-12-22T11:02:10+00:00",
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-24T19:30:52Z",
+          "updated_at": "2026-12-25T01:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -364,7 +364,7 @@
         "style": "studio",
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-24T19:30:52Z",
+          "updated_at": "2026-12-25T01:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -531,7 +531,7 @@
         "posted": "2026-12-23T11:02:13+00:00",
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-24T19:30:52Z",
+          "updated_at": "2026-12-25T01:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -811,9 +811,9 @@
       }
     },
     "missing_metrics_at": {
-      "2135420641192935563": "2026-12-24T19:30:52Z",
       "2134929606721393069": "2026-12-24T21:30:54Z",
-      "2133880382781043146": "2026-12-24T21:30:54Z"
+      "2133880382781043146": "2026-12-24T21:30:54Z",
+      "2135420641192935563": "2026-12-25T01:30:55Z"
     },
     "visibility": {
       "posts": {
@@ -1232,49 +1232,49 @@
           "withheld_sa": null
         },
         "2134725746450927806": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135299987114266979": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135405256250892687": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134937502691532846": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2134952307116667324": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135042876585238637": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135330047187681535": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2135420641192935563": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "resource-not-found",
           "possibly_sensitive": null,
           "withheld_sa": null
@@ -1310,7 +1310,7 @@
           "withheld_sa": null
         },
         "2135692445652226160": {
-          "checked_at": "2026-12-24T19:30:52.470735+00:00",
+          "checked_at": "2026-12-25T01:30:55.265979+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1394,7 +1394,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-25T01:19:13.393682+00:00",
+      "as_of": "2026-12-25T01:30:55.537181+00:00",
       "total": {
         "published": 8,
         "measured": 8,
@@ -1423,7 +1423,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-25T04:19:13.393682+03:00",
+      "as_of": "2026-12-25T04:30:55.537181+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1872,7 +1872,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「ちいかわ」1月5日より新エピソードが放送再開！ 初回は新年を彩る“甘酒／酒まんじゅう回”をお届け",
       "link": "https://animeanime.jp/article/2026/12/25/105948.html",
-      "age_minutes": 34,
+      "age_minutes": 45,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1880,7 +1880,7 @@
       "source": "Anime! Anime!",
       "title": "「カイジ 人生逆転ゲーム」の配信はどこで見れる？見放題のサブスクとレンタルを比較",
       "link": "https://animeanime.jp/article/2026/12/25/105947.html",
-      "age_minutes": 48,
+      "age_minutes": 59,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1888,7 +1888,7 @@
       "source": "Anime! Anime!",
       "title": "「シティーハンター」アニメの配信はどこで見れる？全話見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105946.html",
-      "age_minutes": 50,
+      "age_minutes": 62,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1896,7 +1896,7 @@
       "source": "Anime! Anime!",
       "title": "「同居している剣聖の女師匠が可愛すぎて毎日幸せです」の配信はいつから？どこで見れるか解説",
       "link": "https://animeanime.jp/article/2026/12/25/105945.html",
-      "age_minutes": 53,
+      "age_minutes": 64,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1904,7 +1904,7 @@
       "source": "Anime! Anime!",
       "title": "「すだちの魔王城」の配信はいつから？アニメの放送日とどこで見れるかを解説",
       "link": "https://animeanime.jp/article/2026/12/25/105944.html",
-      "age_minutes": 54,
+      "age_minutes": 66,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1912,7 +1912,7 @@
       "source": "Anime! Anime!",
       "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105942.html",
-      "age_minutes": 601,
+      "age_minutes": 613,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1920,7 +1920,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 874,
+      "age_minutes": 885,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1928,7 +1928,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 875,
+      "age_minutes": 886,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1936,7 +1936,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 878,
+      "age_minutes": 890,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1944,7 +1944,7 @@
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
       "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 886,
+      "age_minutes": 897,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1952,7 +1952,7 @@
       "source": "Anime! Anime!",
       "title": "2026年も米津玄師は強かった！「IRIS OUT」年間19冠、『薬屋のひとりごと』主題歌はオリコン史上初の10年連続1位　締めくりは特番で？",
       "link": "https://animeanime.jp/article/2026/12/24/105936.html",
-      "age_minutes": 916,
+      "age_minutes": 928,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1960,7 +1960,7 @@
       "source": "Anime! Anime!",
       "title": "金曜ロードショー、4週連続『ハリー・ポッター』放送！  1月29日“原点”からスタート",
       "link": "https://animeanime.jp/article/2026/12/24/105935.html",
-      "age_minutes": 919,
+      "age_minutes": 930,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1968,7 +1968,7 @@
       "source": "Anime News Network",
       "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-      "age_minutes": 926,
+      "age_minutes": 937,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1976,7 +1976,7 @@
       "source": "MyAnimeList",
       "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "age_minutes": 939,
+      "age_minutes": 951,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1984,7 +1984,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
-      "age_minutes": 964,
+      "age_minutes": 975,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2377,7 +2377,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T19:30:52Z"
+        "updated_at": "2026-12-25T01:30:55Z"
       },
       "source": "LUMINA ☯︎",
       "sort_ts": "2026-12-23T11:02:13Z"
@@ -2644,7 +2644,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T19:30:52Z"
+        "updated_at": "2026-12-25T01:30:55Z"
       },
       "sort_ts": "2026-12-22T16:01:01.917442+00:00"
     },
@@ -2669,7 +2669,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T19:30:52Z"
+        "updated_at": "2026-12-25T01:30:55Z"
       },
       "source": "Manda editz",
       "sort_ts": "2026-12-22T11:02:10Z"
@@ -2730,7 +2730,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T19:30:52Z"
+        "updated_at": "2026-12-25T01:30:55Z"
       },
       "source": "blurr",
       "sort_ts": "2026-12-22T09:02:43Z"
@@ -2910,7 +2910,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T19:30:52Z"
+        "updated_at": "2026-12-25T01:30:55Z"
       },
       "sort_ts": "2026-12-21T16:01:03.995382+00:00"
     },
@@ -2987,7 +2987,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T19:30:52Z"
+        "updated_at": "2026-12-25T01:30:55Z"
       },
       "day_one": {
         "views": 1,
@@ -3022,7 +3022,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T19:30:52Z"
+        "updated_at": "2026-12-25T01:30:55Z"
       },
       "source": "TricxxyEdits",
       "sort_ts": "2026-12-21T09:02:20Z"
@@ -3175,7 +3175,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T19:30:52Z"
+        "updated_at": "2026-12-25T01:30:55Z"
       },
       "source": "Feyzer",
       "sort_ts": "2026-12-20T19:00:54Z"
@@ -3891,7 +3891,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-25T01:19:13.395852+00:00",
+    "as_of": "2026-12-25T01:30:55.541179+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4448,7 +4448,7 @@
           }
         },
         {
-          "at": "2026-12-25T01:19:13.395852+00:00",
+          "at": "2026-12-25T01:30:55.541179+00:00",
           "values": {
             "https://anilist.co/anime/213805": [
               1,
