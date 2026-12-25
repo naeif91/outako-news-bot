@@ -1173,7 +1173,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-25T07:00:58Z"
+      "updated_at": "2026-12-25T00:30:52Z"
     }
   },
   {
@@ -1199,5 +1199,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-25T06:30:50Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2136356735539356047",
+    "youtube_id": "_iBFhb1RDDs",
+    "title": "Jujutsu Kaisen",
+    "video_title": "Toji Edit But it Took Me WAY too LONG to Make",
+    "channel": "Molob",
+    "duration": 22.0,
+    "upload_date": "20260921",
+    "date": "2026-12-25",
+    "posted_at": "2026-12-25T07:01:52Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Molob"
   }
 ]
