@@ -2291,7 +2291,17 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-25T02:30:54Z"
+      "updated_at": "2026-12-25T08:31:00Z"
+    },
+    "day_one": {
+      "views": 5,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-25T08:31:00Z"
     }
   },
   {
@@ -2469,5 +2479,61 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-25T08:00:57Z"
     }
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "25/12/2026",
+    "rows": [
+      [
+        "203275:9",
+        "Devils' Crest",
+        "اليوم  •  الحلقة 9",
+        "15:00"
+      ],
+      [
+        "186742:11",
+        "A Certain Dark Item",
+        "اليوم  •  الحلقة 11",
+        "16:30"
+      ],
+      [
+        "205909:12",
+        "Firefly Wedding",
+        "اليوم  •  الحلقة 12",
+        "17:30"
+      ],
+      [
+        "178083:13",
+        "Tokyo Revengers: War of the Three Titans Arc",
+        "اليوم  •  الحلقة 13",
+        "19:23"
+      ],
+      [
+        "195571:12",
+        "The Vermilion Mask",
+        "غدًا  •  الحلقة 12",
+        "11:30"
+      ]
+    ],
+    "items": [
+      "203275:9",
+      "186742:11",
+      "205909:12",
+      "178083:13",
+      "195571:12"
+    ],
+    "card_key": "0b67548c8f2a8c925c9dead1",
+    "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 15:00 · Devils' Crest | الحلقة 9\nاليوم 16:30 · A Certain Dark Item | الحلقة 11\nاليوم 17:30 · Firefly Wedding | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-0b67548c8f2a8c925c9dead1",
+    "card_copy": "calendar_named",
+    "type": "news",
+    "tweet_id": "2136379173904281691",
+    "style": "studio",
+    "date": "2026-12-25",
+    "posted_at": "2026-12-25T08:31:01.966263+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]

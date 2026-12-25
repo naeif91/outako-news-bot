@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-25T08:06:56Z",
+  "updated_at": "2026-12-25T08:31:01Z",
   "today_utc": "2026-12-25",
-  "today_tweets": 1,
+  "today_tweets": 2,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-25T07:31:16Z",
+      "last_post_at": "2026-12-25T08:31:01.966263+00:00",
       "queue_count": 21
     },
     "amv": {
@@ -604,27 +604,47 @@
         "style": "viral_hook",
         "metrics": {
           "views": 5,
-          "updated_at": "2026-12-25T02:30:54Z",
-          "likes": 0,
-          "retweets": 0,
-          "quotes": 0,
-          "bookmarks": 0,
-          "replies": 0
-        }
-      },
-      "2135994307916030269": {
-        "group": "amv",
-        "posted": "2026-12-24T07:01:42+00:00",
-        "metrics": {
-          "views": 2,
-          "updated_at": "2026-12-25T02:30:54Z",
+          "updated_at": "2026-12-25T08:31:00Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
         },
-        "caption_style": "credit_only"
+        "first_window": {
+          "views": 5,
+          "updated_at": "2026-12-25T08:31:00Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 5
+      },
+      "2135994307916030269": {
+        "group": "amv",
+        "posted": "2026-12-24T07:01:42+00:00",
+        "metrics": {
+          "views": 2,
+          "updated_at": "2026-12-25T08:31:00Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        },
+        "caption_style": "credit_only",
+        "first_window": {
+          "views": 2,
+          "updated_at": "2026-12-25T08:31:00Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 2
       },
       "2136016742899970161": {
         "group": "calendar",
@@ -755,6 +775,12 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2136379173904281691": {
+        "group": "calendar",
+        "posted": "2026-12-25T08:31:01.966263+00:00",
+        "style": "studio",
+        "card_copy": "calendar_named"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -769,7 +795,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 34,
+      "published": 35,
       "measured": 34,
       "views": 96,
       "mean": 2.82,
@@ -778,13 +804,13 @@
       "reposts": 0,
       "rate_count": 34,
       "rate": 0.0,
-      "day_count": 23,
-      "day_mean": 2.48,
+      "day_count": 25,
+      "day_mean": 2.56,
       "followers": 0
     },
     "groups": {
       "calendar": {
-        "published": 4,
+        "published": 5,
         "measured": 4,
         "views": 10,
         "mean": 2.5,
@@ -832,8 +858,8 @@
         "reposts": 0,
         "rate_count": 9,
         "rate": 0.0,
-        "day_count": 6,
-        "day_mean": 1.5
+        "day_count": 7,
+        "day_mean": 2.0
       },
       "amv": {
         "published": 17,
@@ -845,8 +871,8 @@
         "reposts": 0,
         "rate_count": 17,
         "rate": 0.0,
-        "day_count": 12,
-        "day_mean": 3.0
+        "day_count": 13,
+        "day_mean": 2.92
       }
     },
     "missing_metrics_at": {
@@ -1367,13 +1393,13 @@
           "withheld_sa": null
         },
         "2135994307916030269": {
-          "checked_at": "2026-12-25T02:30:54.052087+00:00",
+          "checked_at": "2026-12-25T08:31:00.750756+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2136001670534549841": {
-          "checked_at": "2026-12-25T02:30:54.052087+00:00",
+          "checked_at": "2026-12-25T08:31:00.750756+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1445,9 +1471,9 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-25T08:06:56.834448+00:00",
+      "as_of": "2026-12-25T08:31:01.968503+00:00",
       "total": {
-        "published": 10,
+        "published": 11,
         "measured": 10,
         "views": 29,
         "mean": 2.9,
@@ -1456,17 +1482,17 @@
         "reposts": 0,
         "rate_count": 10,
         "rate": 0.0,
-        "day_count": 0,
-        "day_mean": null
+        "day_count": 2,
+        "day_mean": 3.5
       },
       "window": {
-        "published": 10,
-        "day_count": 0,
-        "day_mean": null,
-        "saves": null,
-        "reposts": null,
-        "rate_count": 0,
-        "rate": null
+        "published": 11,
+        "day_count": 2,
+        "day_mean": 3.5,
+        "saves": 0,
+        "reposts": 0,
+        "rate_count": 2,
+        "rate": 0.0
       },
       "baseline": 0,
       "audience_day": "2026-12-25",
@@ -1474,7 +1500,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-25T11:06:56.834448+03:00",
+      "as_of": "2026-12-25T11:31:01.968503+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1508,17 +1534,18 @@
         "2136130058154598572": 17926.161158,
         "2136145198157619658": 3608.838842,
         "2136356735539356047": 50435.0,
-        "2136364135587987574": 1764.0
+        "2136364135587987574": 1764.0,
+        "2136379173904281691": 3585.966263
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
           "published": 17,
-          "day_count": 12,
-          "day_mean": 3.0,
+          "day_count": 13,
+          "day_mean": 2.92,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 12,
+          "rate_count": 13,
           "rate": 0.0,
           "early_count": 2,
           "early_mean": 0.0,
@@ -1527,11 +1554,11 @@
         },
         "news": {
           "published": 9,
-          "day_count": 6,
-          "day_mean": 1.5,
+          "day_count": 7,
+          "day_mean": 2.0,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 6,
+          "rate_count": 7,
           "rate": 0.0,
           "early_count": 1,
           "early_mean": 0.0,
@@ -1540,11 +1567,11 @@
         },
         "news/under_60m": {
           "published": 8,
-          "day_count": 5,
-          "day_mean": 1.2,
+          "day_count": 6,
+          "day_mean": 1.83,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 5,
+          "rate_count": 6,
           "rate": 0.0,
           "early_count": 1,
           "early_mean": 0.0,
@@ -1565,7 +1592,7 @@
           "reposts_per_100": 0.0
         },
         "calendar": {
-          "published": 4,
+          "published": 5,
           "day_count": 2,
           "day_mean": 1.5,
           "saves": 0,
@@ -1618,11 +1645,11 @@
         },
         "amv/120m_plus": {
           "published": 6,
-          "day_count": 4,
-          "day_mean": 3.0,
+          "day_count": 5,
+          "day_mean": 2.8,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 4,
+          "rate_count": 5,
           "rate": 0.0,
           "early_count": 1,
           "early_mean": 0.0,
@@ -1657,11 +1684,11 @@
         },
         "news/legacy/viral_hook": {
           "published": 5,
-          "day_count": 4,
-          "day_mean": 1.75,
+          "day_count": 5,
+          "day_mean": 2.4,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 4,
+          "rate_count": 5,
           "rate": 0.0,
           "early_count": 0,
           "early_mean": null,
@@ -1669,7 +1696,7 @@
           "reposts_per_100": 0.0
         },
         "calendar/under_60m": {
-          "published": 2,
+          "published": 3,
           "day_count": 1,
           "day_mean": 1.0,
           "saves": 0,
@@ -1739,8 +1766,8 @@
   "experiment": {
     "viral_hook": {
       "published": 5,
-      "measured": 4,
-      "mean_views": 1.8,
+      "measured": 5,
+      "mean_views": 2.4,
       "rate": 0.0
     },
     "clean_breaking": {
@@ -1938,7 +1965,7 @@
       "source": "Anime! Anime!",
       "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 272,
+      "age_minutes": 296,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1946,7 +1973,7 @@
       "source": "Anime! Anime!",
       "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】",
       "link": "https://animeanime.jp/article/2026/12/25/105956.html",
-      "age_minutes": 284,
+      "age_minutes": 308,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1954,7 +1981,7 @@
       "source": "Anime! Anime!",
       "title": "クリぼっちたちよ集まれ!!「巨人の星」星飛雄馬の“クリぼっち回”を含む3エピソードを無料配信【YouTube／12月25日21時配信】",
       "link": "https://animeanime.jp/article/2026/12/25/105954.html",
-      "age_minutes": 301,
+      "age_minutes": 325,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1962,7 +1989,7 @@
       "source": "Anime News Network",
       "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
-      "age_minutes": 306,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1970,7 +1997,7 @@
       "source": "Anime! Anime!",
       "title": "「Zガンダム」がROBOT魂に登場！ パーツの差し換えでウェイブライダーへの変形＆劇場版クライマックスシーンの再現も可能♪",
       "link": "https://animeanime.jp/article/2026/12/25/105950.html",
-      "age_minutes": 366,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1978,7 +2005,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「ちいかわ」1月5日より新エピソードが放送再開！ 初回は新年を彩る“甘酒／酒まんじゅう回”をお届け",
       "link": "https://animeanime.jp/article/2026/12/25/105948.html",
-      "age_minutes": 441,
+      "age_minutes": 465,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1986,7 +2013,7 @@
       "source": "Anime! Anime!",
       "title": "「カイジ 人生逆転ゲーム」の配信はどこで見れる？見放題のサブスクとレンタルを比較",
       "link": "https://animeanime.jp/article/2026/12/25/105947.html",
-      "age_minutes": 455,
+      "age_minutes": 479,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1994,7 +2021,7 @@
       "source": "Anime! Anime!",
       "title": "「シティーハンター」アニメの配信はどこで見れる？全話見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105946.html",
-      "age_minutes": 458,
+      "age_minutes": 482,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2002,7 +2029,7 @@
       "source": "Anime! Anime!",
       "title": "「同居している剣聖の女師匠が可愛すぎて毎日幸せです」の配信はいつから？どこで見れるか解説",
       "link": "https://animeanime.jp/article/2026/12/25/105945.html",
-      "age_minutes": 460,
+      "age_minutes": 484,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2010,7 +2037,7 @@
       "source": "Anime! Anime!",
       "title": "「すだちの魔王城」の配信はいつから？アニメの放送日とどこで見れるかを解説",
       "link": "https://animeanime.jp/article/2026/12/25/105944.html",
-      "age_minutes": 462,
+      "age_minutes": 486,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2018,7 +2045,7 @@
       "source": "Anime! Anime!",
       "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105942.html",
-      "age_minutes": 1009,
+      "age_minutes": 1033,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2026,7 +2053,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 1281,
+      "age_minutes": 1305,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2034,7 +2061,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 1282,
+      "age_minutes": 1307,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2042,7 +2069,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 1286,
+      "age_minutes": 1310,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2050,12 +2077,69 @@
       "source": "Anime! Anime!",
       "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
       "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 1293,
+      "age_minutes": 1317,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "25/12/2026",
+      "rows": [
+        [
+          "203275:9",
+          "Devils' Crest",
+          "اليوم  •  الحلقة 9",
+          "15:00"
+        ],
+        [
+          "186742:11",
+          "A Certain Dark Item",
+          "اليوم  •  الحلقة 11",
+          "16:30"
+        ],
+        [
+          "205909:12",
+          "Firefly Wedding",
+          "اليوم  •  الحلقة 12",
+          "17:30"
+        ],
+        [
+          "178083:13",
+          "Tokyo Revengers: War of the Three Titans Arc",
+          "اليوم  •  الحلقة 13",
+          "19:23"
+        ],
+        [
+          "195571:12",
+          "The Vermilion Mask",
+          "غدًا  •  الحلقة 12",
+          "11:30"
+        ]
+      ],
+      "items": [
+        "203275:9",
+        "186742:11",
+        "205909:12",
+        "178083:13",
+        "195571:12"
+      ],
+      "card_key": "0b67548c8f2a8c925c9dead1",
+      "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 15:00 · Devils' Crest | الحلقة 9\nاليوم 16:30 · A Certain Dark Item | الحلقة 11\nاليوم 17:30 · Firefly Wedding | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-0b67548c8f2a8c925c9dead1",
+      "card_copy": "calendar_named",
+      "type": "news",
+      "tweet_id": "2136379173904281691",
+      "style": "studio",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T08:31:01.966263+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-25T08:31:01.966263+00:00"
+    },
     {
       "type": "news",
       "tweet_id": "2136364135587987574",
@@ -2352,7 +2436,17 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-25T02:30:54Z"
+        "updated_at": "2026-12-25T08:31:00Z"
+      },
+      "day_one": {
+        "views": 5,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-25T08:31:00Z"
       },
       "sort_ts": "2026-12-24T07:30:58Z"
     },
@@ -2377,7 +2471,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-25T02:30:54Z"
+        "updated_at": "2026-12-25T08:31:00Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-24T07:01:42Z"
@@ -3897,30 +3991,6 @@
       },
       "source": "Unique.",
       "sort_ts": "2026-12-19T17:01:45Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2134325629411606620",
-      "url": "https://myanimelist.net/news/75069736?_location=rss",
-      "date": "2026-12-19",
-      "posted_at": "2026-12-19T16:30:58Z",
-      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
-      "source": "MyAnimeList",
-      "style": "viral_hook",
-      "has_trailer_reply": false,
-      "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لأنمي Gokigen You, Ikkyoku Ikaga? والمقرر عرضه في عام 2027! متحمسين له؟",
-      "image_hash": "cc84808b9791e868",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-25T03:31:00Z"
-      },
-      "sort_ts": "2026-12-19T16:30:58Z"
     }
   ],
   "config": {
@@ -3959,79 +4029,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-25T08:06:56.837670+00:00",
+    "as_of": "2026-12-25T08:31:01.970741+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-25T00:30:52.780422+00:00",
-          "values": {
-            "https://anilist.co/anime/213805": [
-              1,
-              489
-            ],
-            "https://anilist.co/anime/180136": [
-              2,
-              369
-            ],
-            "https://anilist.co/anime/212503": [
-              3,
-              136
-            ],
-            "https://anilist.co/anime/21": [
-              4,
-              132
-            ],
-            "https://anilist.co/anime/207329": [
-              5,
-              125
-            ],
-            "https://anilist.co/anime/195516": [
-              6,
-              122
-            ],
-            "https://anilist.co/anime/212888": [
-              7,
-              95
-            ],
-            "https://anilist.co/anime/172192": [
-              8,
-              95
-            ],
-            "https://anilist.co/anime/213457": [
-              9,
-              86
-            ],
-            "https://anilist.co/anime/195604": [
-              10,
-              81
-            ],
-            "https://anilist.co/anime/97940": [
-              11,
-              77
-            ],
-            "https://anilist.co/anime/211778": [
-              12,
-              76
-            ],
-            "https://anilist.co/anime/178972": [
-              13,
-              71
-            ],
-            "https://anilist.co/anime/207191": [
-              14,
-              64
-            ],
-            "https://anilist.co/anime/205909": [
-              15,
-              56
-            ],
-            "https://anilist.co/anime/1735": [
-              16,
-              55
-            ]
-          }
-        },
         {
           "at": "2026-12-25T01:30:55.541179+00:00",
           "values": {
@@ -4516,7 +4517,7 @@
           }
         },
         {
-          "at": "2026-12-25T08:06:56.837670+00:00",
+          "at": "2026-12-25T08:31:01.970741+00:00",
           "values": {
             "https://anilist.co/anime/213805": [
               1,
@@ -4627,7 +4628,7 @@
     "picks_trial": false,
     "windows": {
       "calendar": {
-        "published": 4,
+        "published": 5,
         "day_count": 2,
         "day_mean": 1.5,
         "saves": 0,
@@ -4655,20 +4656,20 @@
       },
       "news": {
         "published": 9,
-        "day_count": 6,
-        "day_mean": 1.5,
+        "day_count": 7,
+        "day_mean": 2.0,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 6,
+        "rate_count": 7,
         "rate": 0.0
       },
       "amv": {
         "published": 17,
-        "day_count": 12,
-        "day_mean": 3.0,
+        "day_count": 13,
+        "day_mean": 2.92,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 12,
+        "rate_count": 13,
         "rate": 0.0
       },
       "saudi": {
@@ -4691,11 +4692,11 @@
       },
       "viral_hook": {
         "published": 5,
-        "day_count": 4,
-        "day_mean": 1.75,
+        "day_count": 5,
+        "day_mean": 2.4,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 4,
+        "rate_count": 5,
         "rate": 0.0
       },
       "clean_breaking": {
@@ -4708,7 +4709,7 @@
         "rate": 0.0
       },
       "calendar_named": {
-        "published": 1,
+        "published": 2,
         "day_count": 0,
         "day_mean": null,
         "saves": null,
@@ -4756,9 +4757,9 @@
       "seen_24h": {}
     },
     "calendar_preview": {
-      "for_id": "2136016742899970161",
-      "date": "24/12/2026",
-      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 17:30 · Girls und Panzer: Motto Love Love Sakusen desu! | الحلقة 12\nاليوم 17:56 · The Ramparts of Ice Season 2 | الحلقة 13\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
+      "for_id": "2136379173904281691",
+      "date": "25/12/2026",
+      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 15:00 · Devils' Crest | الحلقة 9\nاليوم 16:30 · A Certain Dark Item | الحلقة 11\nاليوم 17:30 · Firefly Wedding | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     }
   }
 }
