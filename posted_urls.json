@@ -1797,7 +1797,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-25T01:30:55Z"
+      "updated_at": "2026-12-25T07:31:03Z"
     },
     "day_one": {
       "views": 1,
@@ -1858,7 +1858,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-25T01:30:55Z"
+      "updated_at": "2026-12-25T07:31:03Z"
     }
   },
   {
@@ -2069,7 +2069,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-25T01:30:55Z"
+      "updated_at": "2026-12-25T07:31:03Z"
     }
   },
   {
@@ -2435,5 +2435,28 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-25T05:01:01Z"
     }
+  },
+  {
+    "url": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
+    "date": "",
+    "title": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
+    "source": "Anime News Network",
+    "tweet": "",
+    "image_hash": "0066d2d8daf2b6ff"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2136364135587987574",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
+    "date": "2026-12-25",
+    "posted_at": "2026-12-25T07:31:16Z",
+    "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
+    "source": "Anime News Network",
+    "style": "clean_breaking",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Otaku Vampire's Love Bite | الكشف عن انضمام المؤدية Kana Ichinose لأداء دور البطلة Hina Arukado في أنمي الفانتازيا والكوميديا المنتظر.",
+    "image_hash": "b1f9743636051d99"
   }
 ]
