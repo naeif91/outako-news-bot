@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:01:00Z",
+  "updated_at": "2026-12-25T12:30:47Z",
   "today_utc": "2026-12-25",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -1597,7 +1597,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-25T12:01:00.297834+00:00",
+      "as_of": "2026-12-25T12:30:47.037066+00:00",
       "total": {
         "published": 14,
         "measured": 14,
@@ -1626,7 +1626,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-25T15:01:00.297834+03:00",
+      "as_of": "2026-12-25T15:30:47.037066+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2107,7 +2107,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 150,
+      "age_minutes": 180,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2115,7 +2115,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 170,
+      "age_minutes": 200,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2123,7 +2123,7 @@
       "source": "Anime! Anime!",
       "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
       "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 205,
+      "age_minutes": 235,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2131,7 +2131,7 @@
       "source": "Anime! Anime!",
       "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 506,
+      "age_minutes": 535,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2139,7 +2139,7 @@
       "source": "Anime! Anime!",
       "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】",
       "link": "https://animeanime.jp/article/2026/12/25/105956.html",
-      "age_minutes": 518,
+      "age_minutes": 548,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2147,7 +2147,7 @@
       "source": "Anime! Anime!",
       "title": "クリぼっちたちよ集まれ!!「巨人の星」星飛雄馬の“クリぼっち回”を含む3エピソードを無料配信【YouTube／12月25日21時配信】",
       "link": "https://animeanime.jp/article/2026/12/25/105954.html",
-      "age_minutes": 535,
+      "age_minutes": 565,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2155,7 +2155,7 @@
       "source": "Anime! Anime!",
       "title": "「Zガンダム」がROBOT魂に登場！ パーツの差し換えでウェイブライダーへの変形＆劇場版クライマックスシーンの再現も可能♪",
       "link": "https://animeanime.jp/article/2026/12/25/105950.html",
-      "age_minutes": 600,
+      "age_minutes": 630,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2163,7 +2163,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「ちいかわ」1月5日より新エピソードが放送再開！ 初回は新年を彩る“甘酒／酒まんじゅう回”をお届け",
       "link": "https://animeanime.jp/article/2026/12/25/105948.html",
-      "age_minutes": 675,
+      "age_minutes": 705,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2171,7 +2171,7 @@
       "source": "Anime! Anime!",
       "title": "「カイジ 人生逆転ゲーム」の配信はどこで見れる？見放題のサブスクとレンタルを比較",
       "link": "https://animeanime.jp/article/2026/12/25/105947.html",
-      "age_minutes": 689,
+      "age_minutes": 719,
       "is_boosted": false,
       "is_trending": false
     }
@@ -4145,7 +4145,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-25T12:01:00.301339+00:00",
+    "as_of": "2026-12-25T12:30:47.039950+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4702,7 +4702,7 @@
           }
         },
         {
-          "at": "2026-12-25T12:01:00.301339+00:00",
+          "at": "2026-12-25T12:30:47.039950+00:00",
           "values": {
             "https://anilist.co/anime/213805": [
               1,
