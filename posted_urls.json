@@ -1121,7 +1121,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T23:00:59Z"
+      "updated_at": "2026-12-25T05:01:01Z"
     }
   },
   {
@@ -1286,7 +1286,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T23:00:59Z"
+      "updated_at": "2026-12-25T05:01:01Z"
     }
   },
   {
@@ -1505,7 +1505,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T23:00:59Z"
+      "updated_at": "2026-12-25T05:01:01Z"
     }
   },
   {
@@ -1698,7 +1698,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T23:00:59Z"
+      "updated_at": "2026-12-25T05:01:01Z"
     },
     "day_one": {
       "views": 1,
@@ -1984,7 +1984,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T23:00:59Z"
+      "updated_at": "2026-12-25T05:01:01Z"
     }
   },
   {
@@ -2202,7 +2202,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T23:00:59Z"
+      "updated_at": "2026-12-25T05:01:01Z"
     }
   },
   {
@@ -2267,7 +2267,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T23:00:59Z"
+      "updated_at": "2026-12-25T05:01:01Z"
     }
   },
   {
@@ -2426,14 +2426,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-24T23:00:59Z"
+      "updated_at": "2026-12-25T05:01:01Z"
     }
   }
 ]
