@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:00:56Z",
+  "updated_at": "2026-12-25T10:30:50Z",
   "today_utc": "2026-12-25",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-25T09:30:58Z",
-      "queue_count": 15
+      "queue_count": 14
     },
     "amv": {
       "today": 2,
@@ -1552,7 +1552,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-25T10:00:56.155312+00:00",
+      "as_of": "2026-12-25T10:30:50.749517+00:00",
       "total": {
         "published": 13,
         "measured": 13,
@@ -1581,7 +1581,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-25T13:00:56.155312+03:00",
+      "as_of": "2026-12-25T13:30:50.749517+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1887,7 +1887,7 @@
     "news_avg_eng": 1.09,
     "amv_avg_eng": 1.6
   },
-  "queue_count": 15,
+  "queue_count": 14,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1979,7 +1979,7 @@
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 616057,
+      "popularity": 616295,
       "trending": 62,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
@@ -2061,7 +2061,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2069,7 +2069,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 50,
+      "age_minutes": 80,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2077,7 +2077,7 @@
       "source": "Anime! Anime!",
       "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
       "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 85,
+      "age_minutes": 115,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2085,7 +2085,7 @@
       "source": "Anime! Anime!",
       "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 386,
+      "age_minutes": 415,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2093,7 +2093,7 @@
       "source": "Anime! Anime!",
       "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】",
       "link": "https://animeanime.jp/article/2026/12/25/105956.html",
-      "age_minutes": 398,
+      "age_minutes": 428,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2101,7 +2101,7 @@
       "source": "Anime! Anime!",
       "title": "クリぼっちたちよ集まれ!!「巨人の星」星飛雄馬の“クリぼっち回”を含む3エピソードを無料配信【YouTube／12月25日21時配信】",
       "link": "https://animeanime.jp/article/2026/12/25/105954.html",
-      "age_minutes": 415,
+      "age_minutes": 445,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2109,7 +2109,7 @@
       "source": "Anime! Anime!",
       "title": "「Zガンダム」がROBOT魂に登場！ パーツの差し換えでウェイブライダーへの変形＆劇場版クライマックスシーンの再現も可能♪",
       "link": "https://animeanime.jp/article/2026/12/25/105950.html",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2117,7 +2117,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「ちいかわ」1月5日より新エピソードが放送再開！ 初回は新年を彩る“甘酒／酒まんじゅう回”をお届け",
       "link": "https://animeanime.jp/article/2026/12/25/105948.html",
-      "age_minutes": 555,
+      "age_minutes": 585,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2125,7 +2125,7 @@
       "source": "Anime! Anime!",
       "title": "「カイジ 人生逆転ゲーム」の配信はどこで見れる？見放題のサブスクとレンタルを比較",
       "link": "https://animeanime.jp/article/2026/12/25/105947.html",
-      "age_minutes": 569,
+      "age_minutes": 599,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2133,7 +2133,7 @@
       "source": "Anime! Anime!",
       "title": "「シティーハンター」アニメの配信はどこで見れる？全話見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105946.html",
-      "age_minutes": 572,
+      "age_minutes": 602,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2141,7 +2141,7 @@
       "source": "Anime! Anime!",
       "title": "「同居している剣聖の女師匠が可愛すぎて毎日幸せです」の配信はいつから？どこで見れるか解説",
       "link": "https://animeanime.jp/article/2026/12/25/105945.html",
-      "age_minutes": 574,
+      "age_minutes": 604,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2149,15 +2149,7 @@
       "source": "Anime! Anime!",
       "title": "「すだちの魔王城」の配信はいつから？アニメの放送日とどこで見れるかを解説",
       "link": "https://animeanime.jp/article/2026/12/25/105944.html",
-      "age_minutes": 576,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
-      "link": "https://animeanime.jp/article/2026/12/25/105942.html",
-      "age_minutes": 1123,
+      "age_minutes": 606,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2165,7 +2157,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 1396,
+      "age_minutes": 1426,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2173,7 +2165,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 1400,
+      "age_minutes": 1430,
       "is_boosted": false,
       "is_trending": false
     }
@@ -4137,7 +4129,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-25T10:00:56.159446+00:00",
+    "as_of": "2026-12-25T10:30:50.753926+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4694,7 +4686,7 @@
           }
         },
         {
-          "at": "2026-12-25T10:00:56.159446+00:00",
+          "at": "2026-12-25T10:30:50.753926+00:00",
           "values": {
             "https://anilist.co/anime/213805": [
               1,
@@ -4763,25 +4755,31 @@
           }
         }
       ],
-      "baseline": "2026-12-25T03:31:00.957514+00:00",
-      "compared": 15,
+      "baseline": "2026-12-25T04:30:52.164439+00:00",
+      "compared": 14,
       "rising": [
+        {
+          "url": "https://anilist.co/anime/172192",
+          "gain": 7,
+          "delta": 11,
+          "rank": 5
+        },
+        {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 4,
+          "delta": 8,
+          "rank": 9
+        },
         {
           "url": "https://anilist.co/anime/269",
           "gain": 3,
-          "delta": 11,
+          "delta": 12,
           "rank": 11
-        },
-        {
-          "url": "https://anilist.co/anime/207191",
-          "gain": 2,
-          "delta": 2,
-          "rank": 14
         },
         {
           "url": "https://anilist.co/anime/21",
           "gain": 1,
-          "delta": 4,
+          "delta": 14,
           "rank": 3
         }
       ]
@@ -4810,8 +4808,7 @@
       10,
       11,
       12,
-      13,
-      14
+      13
     ],
     "rss_topics": {},
     "picks_trial": false,
