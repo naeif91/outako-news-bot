@@ -2545,5 +2545,20 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-25T09:00:54Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2136394259876192449",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
+    "date": "2026-12-25",
+    "posted_at": "2026-12-25T09:30:58Z",
+    "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
+    "source": "Anime News Network",
+    "style": "viral_hook",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Promise Me the Spotlight\nالكشف عن العرض التشويقي الأول لأنمي الدراما والموسيقى الجديد، بإخراج Seiji Kishi في استوديو Team TillDawn وإنتاج Bandai Namco Filmworks.",
+    "image_hash": "c989cdcd8d4c5695"
   }
 ]
