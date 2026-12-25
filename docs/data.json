@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:31:01Z",
+  "updated_at": "2026-12-25T09:00:55Z",
   "today_utc": "2026-12-25",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-25T08:31:01.966263+00:00",
-      "queue_count": 21
+      "queue_count": 20
     },
     "amv": {
       "today": 1,
@@ -780,7 +780,21 @@
         "group": "calendar",
         "posted": "2026-12-25T08:31:01.966263+00:00",
         "style": "studio",
-        "card_copy": "calendar_named"
+        "card_copy": "calendar_named",
+        "early": {
+          "age_seconds": 1792.033737,
+          "views": 0,
+          "updated_at": "2026-12-25T09:00:54Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-25T09:00:54Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -796,13 +810,13 @@
     "frozen": false,
     "total": {
       "published": 35,
-      "measured": 34,
+      "measured": 35,
       "views": 96,
-      "mean": 2.82,
+      "mean": 2.74,
       "best": 7,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 34,
+      "rate_count": 35,
       "rate": 0.0,
       "day_count": 25,
       "day_mean": 2.56,
@@ -811,13 +825,13 @@
     "groups": {
       "calendar": {
         "published": 5,
-        "measured": 4,
+        "measured": 5,
         "views": 10,
-        "mean": 2.5,
+        "mean": 2.0,
         "best": 7,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 4,
+        "rate_count": 5,
         "rate": 0.0,
         "day_count": 2,
         "day_mean": 1.5
@@ -1451,6 +1465,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2136379173904281691": {
+          "checked_at": "2026-12-25T09:00:54.900482+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1471,16 +1491,16 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-25T08:31:01.968503+00:00",
+      "as_of": "2026-12-25T09:00:55.102347+00:00",
       "total": {
         "published": 11,
-        "measured": 10,
+        "measured": 11,
         "views": 29,
-        "mean": 2.9,
+        "mean": 2.64,
         "best": 7,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 10,
+        "rate_count": 11,
         "rate": 0.0,
         "day_count": 2,
         "day_mean": 3.5
@@ -1500,7 +1520,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-25T11:31:01.968503+03:00",
+      "as_of": "2026-12-25T12:00:55.102347+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1599,8 +1619,8 @@
           "reposts": 0,
           "rate_count": 2,
           "rate": 0.0,
-          "early_count": 0,
-          "early_mean": null,
+          "early_count": 1,
+          "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -1703,8 +1723,8 @@
           "reposts": 0,
           "rate_count": 1,
           "rate": 0.0,
-          "early_count": 0,
-          "early_mean": null,
+          "early_count": 1,
+          "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -1791,7 +1811,7 @@
     "news_avg_eng": 1.11,
     "amv_avg_eng": 1.6
   },
-  "queue_count": 21,
+  "queue_count": 20,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -1963,9 +1983,17 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
+      "link": "https://animeanime.jp/article/2026/12/25/105965.html",
+      "age_minutes": 25,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 296,
+      "age_minutes": 326,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1973,7 +2001,7 @@
       "source": "Anime! Anime!",
       "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】",
       "link": "https://animeanime.jp/article/2026/12/25/105956.html",
-      "age_minutes": 308,
+      "age_minutes": 338,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1981,7 +2009,7 @@
       "source": "Anime! Anime!",
       "title": "クリぼっちたちよ集まれ!!「巨人の星」星飛雄馬の“クリぼっち回”を含む3エピソードを無料配信【YouTube／12月25日21時配信】",
       "link": "https://animeanime.jp/article/2026/12/25/105954.html",
-      "age_minutes": 325,
+      "age_minutes": 355,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1989,7 +2017,7 @@
       "source": "Anime News Network",
       "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -1997,7 +2025,7 @@
       "source": "Anime! Anime!",
       "title": "「Zガンダム」がROBOT魂に登場！ パーツの差し換えでウェイブライダーへの変形＆劇場版クライマックスシーンの再現も可能♪",
       "link": "https://animeanime.jp/article/2026/12/25/105950.html",
-      "age_minutes": 390,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2005,7 +2033,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「ちいかわ」1月5日より新エピソードが放送再開！ 初回は新年を彩る“甘酒／酒まんじゅう回”をお届け",
       "link": "https://animeanime.jp/article/2026/12/25/105948.html",
-      "age_minutes": 465,
+      "age_minutes": 495,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2013,7 +2041,7 @@
       "source": "Anime! Anime!",
       "title": "「カイジ 人生逆転ゲーム」の配信はどこで見れる？見放題のサブスクとレンタルを比較",
       "link": "https://animeanime.jp/article/2026/12/25/105947.html",
-      "age_minutes": 479,
+      "age_minutes": 509,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2021,7 +2049,7 @@
       "source": "Anime! Anime!",
       "title": "「シティーハンター」アニメの配信はどこで見れる？全話見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105946.html",
-      "age_minutes": 482,
+      "age_minutes": 512,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2029,7 +2057,7 @@
       "source": "Anime! Anime!",
       "title": "「同居している剣聖の女師匠が可愛すぎて毎日幸せです」の配信はいつから？どこで見れるか解説",
       "link": "https://animeanime.jp/article/2026/12/25/105945.html",
-      "age_minutes": 484,
+      "age_minutes": 514,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2037,7 +2065,7 @@
       "source": "Anime! Anime!",
       "title": "「すだちの魔王城」の配信はいつから？アニメの放送日とどこで見れるかを解説",
       "link": "https://animeanime.jp/article/2026/12/25/105944.html",
-      "age_minutes": 486,
+      "age_minutes": 516,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2045,7 +2073,7 @@
       "source": "Anime! Anime!",
       "title": "「風都探偵 仮面ライダースカルの肖像」の配信はどこで見れる？見放題のサブスクとアマプラ・無料で見る方法を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105942.html",
-      "age_minutes": 1033,
+      "age_minutes": 1063,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2053,7 +2081,7 @@
       "source": "Anime! Anime!",
       "title": "「ゴジラ×モスラ×メカゴジラ 東京SOS」より「3式機龍」がポスターアート付きで再登場！重武装型、高機動型をパーツ付け替えで再現",
       "link": "https://animeanime.jp/article/2026/12/24/105940.html",
-      "age_minutes": 1305,
+      "age_minutes": 1335,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2061,7 +2089,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
       "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "age_minutes": 1307,
+      "age_minutes": 1336,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2069,15 +2097,7 @@
       "source": "Anime News Network",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-      "age_minutes": 1310,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「マリッジトキシン」第2期の配信はいつから？放送日と第1期を見放題で見る方法",
-      "link": "https://animeanime.jp/article/2026/12/24/105939.html",
-      "age_minutes": 1317,
+      "age_minutes": 1340,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2138,6 +2158,16 @@
       "posted_at": "2026-12-25T08:31:01.966263+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-25T09:00:54Z"
+      },
       "sort_ts": "2026-12-25T08:31:01.966263+00:00"
     },
     {
@@ -4029,7 +4059,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-25T08:31:01.970741+00:00",
+    "as_of": "2026-12-25T09:00:55.106377+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4584,6 +4614,75 @@
               46
             ]
           }
+        },
+        {
+          "at": "2026-12-25T09:00:55.106377+00:00",
+          "values": {
+            "https://anilist.co/anime/213805": [
+              1,
+              222
+            ],
+            "https://anilist.co/anime/180136": [
+              2,
+              210
+            ],
+            "https://anilist.co/anime/21": [
+              3,
+              117
+            ],
+            "https://anilist.co/anime/207329": [
+              4,
+              112
+            ],
+            "https://anilist.co/anime/195516": [
+              5,
+              92
+            ],
+            "https://anilist.co/anime/212503": [
+              6,
+              76
+            ],
+            "https://anilist.co/anime/211778": [
+              7,
+              66
+            ],
+            "https://anilist.co/anime/212888": [
+              8,
+              65
+            ],
+            "https://anilist.co/anime/97940": [
+              9,
+              64
+            ],
+            "https://anilist.co/anime/172192": [
+              10,
+              61
+            ],
+            "https://anilist.co/anime/195604": [
+              11,
+              60
+            ],
+            "https://anilist.co/anime/191656": [
+              12,
+              54
+            ],
+            "https://anilist.co/anime/207191": [
+              13,
+              49
+            ],
+            "https://anilist.co/anime/213457": [
+              14,
+              48
+            ],
+            "https://anilist.co/anime/205909": [
+              15,
+              46
+            ],
+            "https://anilist.co/anime/269": [
+              16,
+              46
+            ]
+          }
         }
       ],
       "baseline": "2026-12-25T02:30:54.328675+00:00",
@@ -4748,11 +4847,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-25T07:31:16.529316+00:00",
+      "attempt_at": "2026-12-25T09:00:55.108695+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-25T07:31:16.529316+00:00",
+      "success_at": "2026-12-25T09:00:55.108695+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
