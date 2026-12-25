@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:00:57Z",
+  "updated_at": "2026-12-25T15:30:54Z",
   "today_utc": "2026-12-25",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-25T09:30:58Z",
-      "queue_count": 9
+      "queue_count": 10
     },
     "amv": {
       "today": 4,
@@ -866,8 +866,8 @@
           "updated_at": "2026-12-25T09:30:53Z"
         },
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-25T09:30:53Z",
+          "views": 3,
+          "updated_at": "2026-12-25T15:30:54Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -928,8 +928,8 @@
     "total": {
       "published": 39,
       "measured": 39,
-      "views": 123,
-      "mean": 3.15,
+      "views": 126,
+      "mean": 3.23,
       "best": 8,
       "saves": 0,
       "reposts": 0,
@@ -995,8 +995,8 @@
       "amv": {
         "published": 20,
         "measured": 20,
-        "views": 61,
-        "mean": 3.05,
+        "views": 64,
+        "mean": 3.2,
         "best": 8,
         "saves": 0,
         "reposts": 0,
@@ -1590,7 +1590,7 @@
           "withheld_sa": null
         },
         "2136386770950381889": {
-          "checked_at": "2026-12-25T09:30:53.477880+00:00",
+          "checked_at": "2026-12-25T15:30:54.693371+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1632,12 +1632,12 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-25T15:00:57.515400+00:00",
+      "as_of": "2026-12-25T15:30:54.904964+00:00",
       "total": {
         "published": 15,
         "measured": 15,
-        "views": 53,
-        "mean": 3.53,
+        "views": 56,
+        "mean": 3.73,
         "best": 8,
         "saves": 0,
         "reposts": 0,
@@ -1661,7 +1661,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-25T18:00:57.515400+03:00",
+      "as_of": "2026-12-25T18:30:54.904964+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1957,19 +1957,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 85,
-    "total_views": 307,
+    "measured_count": 86,
+    "total_views": 310,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.3,
+    "avg_engagement_rate": 1.29,
     "news_avg_views": 3,
     "amv_avg_views": 4,
     "news_avg_eng": 0.93,
-    "amv_avg_eng": 1.5
+    "amv_avg_eng": 1.48
   },
-  "queue_count": 9,
+  "queue_count": 10,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2140,10 +2140,18 @@
   ],
   "queue_preview": [
     {
+      "source": "Anime News Network",
+      "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
+      "age_minutes": 30,
+      "is_boosted": false,
+      "is_trending": true
+    },
+    {
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2151,7 +2159,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 350,
+      "age_minutes": 380,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2159,7 +2167,7 @@
       "source": "Anime! Anime!",
       "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
       "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 385,
+      "age_minutes": 415,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2167,7 +2175,7 @@
       "source": "Anime! Anime!",
       "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 686,
+      "age_minutes": 716,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2175,7 +2183,7 @@
       "source": "Anime! Anime!",
       "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】",
       "link": "https://animeanime.jp/article/2026/12/25/105956.html",
-      "age_minutes": 698,
+      "age_minutes": 728,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2183,7 +2191,7 @@
       "source": "Anime! Anime!",
       "title": "クリぼっちたちよ集まれ!!「巨人の星」星飛雄馬の“クリぼっち回”を含む3エピソードを無料配信【YouTube／12月25日21時配信】",
       "link": "https://animeanime.jp/article/2026/12/25/105954.html",
-      "age_minutes": 715,
+      "age_minutes": 745,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2191,7 +2199,7 @@
       "source": "Anime! Anime!",
       "title": "「Zガンダム」がROBOT魂に登場！ パーツの差し換えでウェイブライダーへの変形＆劇場版クライマックスシーンの再現も可能♪",
       "link": "https://animeanime.jp/article/2026/12/25/105950.html",
-      "age_minutes": 780,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2199,7 +2207,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「ちいかわ」1月5日より新エピソードが放送再開！ 初回は新年を彩る“甘酒／酒まんじゅう回”をお届け",
       "link": "https://animeanime.jp/article/2026/12/25/105948.html",
-      "age_minutes": 855,
+      "age_minutes": 885,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2207,7 +2215,7 @@
       "source": "Anime! Anime!",
       "title": "「カイジ 人生逆転ゲーム」の配信はどこで見れる？見放題のサブスクとレンタルを比較",
       "link": "https://animeanime.jp/article/2026/12/25/105947.html",
-      "age_minutes": 869,
+      "age_minutes": 899,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2305,14 +2313,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: PAIN",
       "metrics": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-25T09:30:53Z"
+        "updated_at": "2026-12-25T15:30:54Z"
       },
       "source": "PAIN 疼痛",
       "sort_ts": "2026-12-25T09:01:13Z"
@@ -4183,7 +4191,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-25T15:00:57.518925+00:00",
+    "as_of": "2026-12-25T15:30:54.908683+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4740,7 +4748,7 @@
           }
         },
         {
-          "at": "2026-12-25T15:00:57.518925+00:00",
+          "at": "2026-12-25T15:30:54.908683+00:00",
           "values": {
             "https://anilist.co/anime/180136": [
               1,
@@ -4809,7 +4817,7 @@
           }
         }
       ],
-      "baseline": "2026-12-25T08:31:01.970741+00:00",
+      "baseline": "2026-12-25T09:30:58.693987+00:00",
       "compared": 14,
       "rising": [
         {
@@ -4857,7 +4865,8 @@
       5,
       6,
       7,
-      8
+      8,
+      9
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -4983,11 +4992,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-25T14:30:50.664144+00:00",
+      "attempt_at": "2026-12-25T15:30:54.910547+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-25T14:30:50.664144+00:00",
+      "success_at": "2026-12-25T15:30:54.910547+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
