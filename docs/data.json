@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:30:56Z",
+  "updated_at": "2026-12-26T09:00:54Z",
   "today_utc": "2026-12-26",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-26T08:30:56.149911+00:00",
-      "queue_count": 11
+      "queue_count": 10
     },
     "amv": {
       "today": 1,
@@ -1017,7 +1017,21 @@
         "group": "calendar",
         "posted": "2026-12-26T08:30:56.149911+00:00",
         "style": "studio",
-        "card_copy": "calendar_named"
+        "card_copy": "calendar_named",
+        "early": {
+          "age_seconds": 1797.850089,
+          "views": 3,
+          "updated_at": "2026-12-26T09:00:54Z"
+        },
+        "metrics": {
+          "views": 3,
+          "updated_at": "2026-12-26T09:00:54Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1033,13 +1047,13 @@
     "frozen": false,
     "total": {
       "published": 43,
-      "measured": 42,
-      "views": 251,
-      "mean": 5.98,
+      "measured": 43,
+      "views": 254,
+      "mean": 5.91,
       "best": 57,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 42,
+      "rate_count": 43,
       "rate": 0.0,
       "day_count": 33,
       "day_mean": 3.21,
@@ -1048,13 +1062,13 @@
     "groups": {
       "calendar": {
         "published": 6,
-        "measured": 5,
-        "views": 28,
-        "mean": 5.6,
+        "measured": 6,
+        "views": 31,
+        "mean": 5.17,
         "best": 13,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 5,
+        "rate_count": 6,
         "rate": 0.0,
         "day_count": 3,
         "day_mean": 3.67
@@ -1735,6 +1749,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2136741537296101465": {
+          "checked_at": "2026-12-26T09:00:54.110151+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1755,16 +1775,16 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T08:30:56.152333+00:00",
+      "as_of": "2026-12-26T09:00:54.366922+00:00",
       "total": {
         "published": 19,
-        "measured": 18,
-        "views": 158,
-        "mean": 8.78,
+        "measured": 19,
+        "views": 161,
+        "mean": 8.47,
         "best": 57,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 18,
+        "rate_count": 19,
         "rate": 0.0,
         "day_count": 10,
         "day_mean": 4.9
@@ -1784,7 +1804,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T11:30:56.152333+03:00",
+      "as_of": "2026-12-26T12:00:54.366922+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1891,8 +1911,8 @@
           "reposts": 0,
           "rate_count": 3,
           "rate": 0.0,
-          "early_count": 1,
-          "early_mean": 0.0,
+          "early_count": 2,
+          "early_mean": 1.5,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -1995,8 +2015,8 @@
           "reposts": 0,
           "rate_count": 2,
           "rate": 0.0,
-          "early_count": 1,
-          "early_mean": 0.0,
+          "early_count": 2,
+          "early_mean": 1.5,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2084,19 +2104,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 89,
-    "total_views": 437,
+    "measured_count": 90,
+    "total_views": 440,
     "total_likes": 3,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 0.92,
+    "avg_engagement_rate": 0.91,
     "news_avg_views": 4,
     "amv_avg_views": 6,
-    "news_avg_eng": 0.67,
+    "news_avg_eng": 0.66,
     "amv_avg_eng": 1.04
   },
-  "queue_count": 11,
+  "queue_count": 10,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2248,7 +2268,7 @@
       "title": "Hotaru no Yomeiri 2nd Season",
       "romaji": "Hotaru no Yomeiri 2nd Season",
       "score": 0,
-      "popularity": 0,
+      "popularity": 3243,
       "trending": 48,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221606-xl8u6aowvC0d.jpg",
@@ -2270,7 +2290,7 @@
       "source": "Anime News Network",
       "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "age_minutes": 1050,
+      "age_minutes": 1080,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2278,7 +2298,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
       "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 300,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2286,7 +2306,7 @@
       "source": "Anime! Anime!",
       "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
       "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 315,
+      "age_minutes": 345,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2294,7 +2314,7 @@
       "source": "Anime! Anime!",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2302,7 +2322,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 510,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2310,7 +2330,7 @@
       "source": "Anime News Network",
       "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "age_minutes": 968,
+      "age_minutes": 998,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2318,7 +2338,7 @@
       "source": "Anime News Network",
       "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 987,
+      "age_minutes": 1017,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2326,7 +2346,7 @@
       "source": "Anime! Anime!",
       "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
       "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 990,
+      "age_minutes": 1020,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2334,7 +2354,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 1380,
+      "age_minutes": 1410,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2342,15 +2362,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 1400,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
-      "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 1435,
+      "age_minutes": 1430,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2411,6 +2423,16 @@
       "posted_at": "2026-12-26T08:30:56.149911+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-26T09:00:54Z"
+      },
       "sort_ts": "2026-12-26T08:30:56.149911+00:00"
     },
     {
@@ -4396,79 +4418,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T08:30:56.154764+00:00",
+    "as_of": "2026-12-26T09:00:54.369945+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-26T00:31:00.822353+00:00",
-          "values": {
-            "https://anilist.co/anime/205909": [
-              1,
-              338
-            ],
-            "https://anilist.co/anime/213805": [
-              2,
-              225
-            ],
-            "https://anilist.co/anime/180136": [
-              3,
-              221
-            ],
-            "https://anilist.co/anime/178083": [
-              4,
-              214
-            ],
-            "https://anilist.co/anime/221606": [
-              5,
-              160
-            ],
-            "https://anilist.co/anime/195516": [
-              6,
-              151
-            ],
-            "https://anilist.co/anime/21": [
-              7,
-              148
-            ],
-            "https://anilist.co/anime/207329": [
-              8,
-              123
-            ],
-            "https://anilist.co/anime/186742": [
-              9,
-              111
-            ],
-            "https://anilist.co/anime/213457": [
-              10,
-              109
-            ],
-            "https://anilist.co/anime/212888": [
-              11,
-              100
-            ],
-            "https://anilist.co/anime/97940": [
-              12,
-              82
-            ],
-            "https://anilist.co/anime/172192": [
-              13,
-              77
-            ],
-            "https://anilist.co/anime/212503": [
-              14,
-              74
-            ],
-            "https://anilist.co/anime/195604": [
-              15,
-              74
-            ],
-            "https://anilist.co/anime/269": [
-              16,
-              72
-            ]
-          }
-        },
         {
           "at": "2026-12-26T01:30:54.368872+00:00",
           "values": {
@@ -5020,11 +4973,87 @@
               47
             ]
           }
+        },
+        {
+          "at": "2026-12-26T09:00:54.369945+00:00",
+          "values": {
+            "https://anilist.co/anime/205909": [
+              1,
+              184
+            ],
+            "https://anilist.co/anime/213805": [
+              2,
+              151
+            ],
+            "https://anilist.co/anime/180136": [
+              3,
+              147
+            ],
+            "https://anilist.co/anime/21": [
+              4,
+              126
+            ],
+            "https://anilist.co/anime/178083": [
+              5,
+              122
+            ],
+            "https://anilist.co/anime/207329": [
+              6,
+              106
+            ],
+            "https://anilist.co/anime/212888": [
+              7,
+              84
+            ],
+            "https://anilist.co/anime/195516": [
+              8,
+              82
+            ],
+            "https://anilist.co/anime/186742": [
+              9,
+              68
+            ],
+            "https://anilist.co/anime/97940": [
+              10,
+              66
+            ],
+            "https://anilist.co/anime/195604": [
+              11,
+              61
+            ],
+            "https://anilist.co/anime/191656": [
+              12,
+              57
+            ],
+            "https://anilist.co/anime/213457": [
+              13,
+              54
+            ],
+            "https://anilist.co/anime/172192": [
+              14,
+              53
+            ],
+            "https://anilist.co/anime/221606": [
+              15,
+              48
+            ],
+            "https://anilist.co/anime/211778": [
+              16,
+              47
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-26T02:30:51.981587+00:00",
+      "baseline": "2026-12-26T03:30:52.016369+00:00",
       "compared": 15,
-      "rising": []
+      "rising": [
+        {
+          "url": "https://anilist.co/anime/21",
+          "gain": 1,
+          "delta": 2,
+          "rank": 4
+        }
+      ]
     },
     "reddit": {
       "status": "approval_required"
@@ -5046,8 +5075,7 @@
       6,
       7,
       8,
-      9,
-      10
+      9
     ],
     "rss_topics": {},
     "picks_trial": false,
