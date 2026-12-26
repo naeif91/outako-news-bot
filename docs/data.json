@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:00:56Z",
+  "updated_at": "2026-12-26T15:30:49Z",
   "today_utc": "2026-12-26",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -1094,7 +1094,7 @@
         },
         "metrics": {
           "views": 0,
-          "updated_at": "2026-12-26T09:30:46Z",
+          "updated_at": "2026-12-26T15:30:49Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1865,7 +1865,7 @@
           "withheld_sa": null
         },
         "2136749208170336388": {
-          "checked_at": "2026-12-26T09:30:46.131260+00:00",
+          "checked_at": "2026-12-26T15:30:49.437232+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1901,7 +1901,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T15:00:56.994803+00:00",
+      "as_of": "2026-12-26T15:30:49.776098+00:00",
       "total": {
         "published": 22,
         "measured": 22,
@@ -1930,7 +1930,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T18:00:56.994803+03:00",
+      "as_of": "2026-12-26T18:30:49.776098+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2419,7 +2419,7 @@
       "source": "MyAnimeList",
       "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
       "link": "https://myanimelist.net/news/75097208?_location=rss",
-      "age_minutes": 77,
+      "age_minutes": 107,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2427,7 +2427,7 @@
       "source": "Anime News Network",
       "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "age_minutes": 47,
+      "age_minutes": 77,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2435,7 +2435,7 @@
       "source": "Anime News Network",
       "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "age_minutes": 56,
+      "age_minutes": 85,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2443,7 +2443,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
       "link": "https://myanimelist.net/news/75097229?_location=rss",
-      "age_minutes": 59,
+      "age_minutes": 89,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2451,7 +2451,7 @@
       "source": "Anime News Network",
       "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
-      "age_minutes": 84,
+      "age_minutes": 114,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2459,7 +2459,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
       "link": "https://animeanime.jp/article/2026/12/26/105997.html",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2467,7 +2467,7 @@
       "source": "MyAnimeList",
       "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
       "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "age_minutes": 130,
+      "age_minutes": 160,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2475,7 +2475,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなTVアニメは？ 3位「まほいくrestart」、2位「MAO」、1位は少女たちの成長を描いたオリジナルアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/26/105993.html",
-      "age_minutes": 345,
+      "age_minutes": 375,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2483,7 +2483,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
       "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 690,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2491,7 +2491,7 @@
       "source": "Anime! Anime!",
       "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
       "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 705,
+      "age_minutes": 735,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2499,7 +2499,7 @@
       "source": "Anime! Anime!",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 810,
+      "age_minutes": 840,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2507,7 +2507,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 900,
+      "age_minutes": 930,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2515,7 +2515,7 @@
       "source": "Anime News Network",
       "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 1377,
+      "age_minutes": 1406,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2523,7 +2523,7 @@
       "source": "Anime! Anime!",
       "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
       "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 1380,
+      "age_minutes": 1410,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2602,7 +2602,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-26T09:30:46Z"
+        "updated_at": "2026-12-26T15:30:49Z"
       },
       "source": "TRAV",
       "sort_ts": "2026-12-26T09:01:24Z"
@@ -4595,7 +4595,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T15:00:56.999371+00:00",
+    "as_of": "2026-12-26T15:30:49.779789+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5152,7 +5152,7 @@
           }
         },
         {
-          "at": "2026-12-26T15:00:56.999371+00:00",
+          "at": "2026-12-26T15:30:49.779789+00:00",
           "values": {
             "https://anilist.co/anime/205909": [
               1,
