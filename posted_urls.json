@@ -1797,7 +1797,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T02:30:51Z"
+      "updated_at": "2026-12-26T08:30:55Z"
     },
     "day_one": {
       "views": 1,
@@ -1858,7 +1858,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T02:30:51Z"
+      "updated_at": "2026-12-26T08:30:55Z"
     }
   },
   {
@@ -2008,7 +2008,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T02:30:51Z"
+      "updated_at": "2026-12-26T08:30:55Z"
     },
     "day_one": {
       "views": 1,
@@ -2069,7 +2069,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T02:30:51Z"
+      "updated_at": "2026-12-26T08:30:55Z"
     }
   },
   {
@@ -2487,7 +2487,17 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T02:30:51Z"
+      "updated_at": "2026-12-26T08:30:55Z"
+    },
+    "day_one": {
+      "views": 5,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-26T08:30:55Z"
     }
   },
   {
@@ -2657,5 +2667,61 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-26T08:00:59Z"
     }
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "26/12/2026",
+    "rows": [
+      [
+        "235:1225",
+        "Detective Conan",
+        "اليوم  •  الحلقة 1225",
+        "12:00"
+      ],
+      [
+        "212799:12",
+        "The Seven Knights of the Marronnier Kingdom",
+        "اليوم  •  الحلقة 12",
+        "12:25"
+      ],
+      [
+        "195604:13",
+        "Black Clover Season 2",
+        "اليوم  •  الحلقة 13",
+        "17:00"
+      ],
+      [
+        "189123:12",
+        "Blue Box Season 2",
+        "غدًا  •  الحلقة 12",
+        "10:30"
+      ],
+      [
+        "213657:12",
+        "Mission: Yozakura Family Season 2 Part 2",
+        "غدًا  •  الحلقة 12",
+        "11:00"
+      ]
+    ],
+    "items": [
+      "235:1225",
+      "212799:12",
+      "195604:13",
+      "189123:12",
+      "213657:12"
+    ],
+    "card_key": "15dce751e95822c5b86549be",
+    "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Detective Conan | الحلقة 1225\nاليوم 12:25 · The Seven Knights of the Marronnier Kingdom | الحلقة 12\nغدًا 10:30 · Blue Box Season 2 | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-15dce751e95822c5b86549be",
+    "card_copy": "calendar_named",
+    "type": "news",
+    "tweet_id": "2136741537296101465",
+    "style": "studio",
+    "date": "2026-12-26",
+    "posted_at": "2026-12-26T08:30:56.149911+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
