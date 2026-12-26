@@ -2646,6 +2646,16 @@
     "experiment": "viewer-context-v3",
     "has_trailer_reply": false,
     "tweet": "Hotaru no Yomeiri Season 2\nالإعلان عن إنتاج الموسم الثاني لأنمي الرومانسية والتشويق عرض العرض التشويقي الأول والملصق الرسمي مع عودة طاقم العمل.",
-    "image_hash": "f7f999890d069333"
+    "image_hash": "f7f999890d069333",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-26T08:00:59Z"
+    }
   }
 ]
