@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25T23:30:56Z",
-  "today_utc": "2026-12-25",
-  "today_tweets": 4,
+  "updated_at": "2026-12-26T00:01:03Z",
+  "today_utc": "2026-12-26",
+  "today_tweets": 0,
   "max_tweets_per_day": 4,
-  "today_clips": 4,
+  "today_clips": 0,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 4,
+      "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-25T16:01:00.511616+00:00",
       "queue_count": 13
     },
     "amv": {
-      "today": 4,
+      "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-25T13:03:51Z",
       "last_title": "Jujutsu Kaisen",
@@ -1678,7 +1678,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-25T23:30:56.745564+00:00",
+      "as_of": "2026-12-26T00:01:03.981463+00:00",
       "total": {
         "published": 16,
         "measured": 16,
@@ -1707,7 +1707,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T02:30:56.745564+03:00",
+      "as_of": "2026-12-26T03:01:03.981463+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2190,7 +2190,7 @@
       "source": "MyAnimeList",
       "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
       "link": "https://myanimelist.net/news/75094328?_location=rss",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2198,15 +2198,23 @@
       "source": "Anime News Network",
       "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "age_minutes": 510,
+      "age_minutes": 541,
       "is_boosted": false,
       "is_trending": true
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
+      "link": "https://animeanime.jp/article/2026/12/26/105978.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
     },
     {
       "source": "Anime News Network",
       "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "age_minutes": 428,
+      "age_minutes": 458,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2214,7 +2222,7 @@
       "source": "Anime News Network",
       "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 447,
+      "age_minutes": 477,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2222,7 +2230,7 @@
       "source": "Anime! Anime!",
       "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
       "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 450,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2230,7 +2238,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 840,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2238,7 +2246,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 860,
+      "age_minutes": 890,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2246,7 +2254,7 @@
       "source": "Anime! Anime!",
       "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
       "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 895,
+      "age_minutes": 925,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2254,7 +2262,7 @@
       "source": "Anime! Anime!",
       "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 1196,
+      "age_minutes": 1226,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2262,7 +2270,7 @@
       "source": "Anime! Anime!",
       "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】",
       "link": "https://animeanime.jp/article/2026/12/25/105956.html",
-      "age_minutes": 1208,
+      "age_minutes": 1238,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2270,7 +2278,7 @@
       "source": "Anime! Anime!",
       "title": "クリぼっちたちよ集まれ!!「巨人の星」星飛雄馬の“クリぼっち回”を含む3エピソードを無料配信【YouTube／12月25日21時配信】",
       "link": "https://animeanime.jp/article/2026/12/25/105954.html",
-      "age_minutes": 1225,
+      "age_minutes": 1256,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2278,15 +2286,7 @@
       "source": "Anime! Anime!",
       "title": "「Zガンダム」がROBOT魂に登場！ パーツの差し換えでウェイブライダーへの変形＆劇場版クライマックスシーンの再現も可能♪",
       "link": "https://animeanime.jp/article/2026/12/25/105950.html",
-      "age_minutes": 1290,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "アニメ「ちいかわ」1月5日より新エピソードが放送再開！ 初回は新年を彩る“甘酒／酒まんじゅう回”をお届け",
-      "link": "https://animeanime.jp/article/2026/12/25/105948.html",
-      "age_minutes": 1365,
+      "age_minutes": 1320,
       "is_boosted": false,
       "is_trending": false
     }
@@ -4291,79 +4291,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-25T23:30:56.749963+00:00",
+    "as_of": "2026-12-26T00:01:03.986920+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-25T15:42:27.506871+00:00",
-          "values": {
-            "https://anilist.co/anime/180136": [
-              1,
-              220
-            ],
-            "https://anilist.co/anime/213805": [
-              2,
-              204
-            ],
-            "https://anilist.co/anime/21": [
-              3,
-              141
-            ],
-            "https://anilist.co/anime/195604": [
-              4,
-              96
-            ],
-            "https://anilist.co/anime/195516": [
-              5,
-              91
-            ],
-            "https://anilist.co/anime/207329": [
-              6,
-              88
-            ],
-            "https://anilist.co/anime/203275": [
-              7,
-              84
-            ],
-            "https://anilist.co/anime/205909": [
-              8,
-              79
-            ],
-            "https://anilist.co/anime/97940": [
-              9,
-              77
-            ],
-            "https://anilist.co/anime/172192": [
-              10,
-              74
-            ],
-            "https://anilist.co/anime/213457": [
-              11,
-              69
-            ],
-            "https://anilist.co/anime/212888": [
-              12,
-              68
-            ],
-            "https://anilist.co/anime/212503": [
-              13,
-              68
-            ],
-            "https://anilist.co/anime/178972": [
-              14,
-              67
-            ],
-            "https://anilist.co/anime/211778": [
-              15,
-              60
-            ],
-            "https://anilist.co/anime/269": [
-              16,
-              50
-            ]
-          }
-        },
         {
           "at": "2026-12-25T16:30:52.242871+00:00",
           "values": {
@@ -4915,27 +4846,108 @@
               72
             ]
           }
+        },
+        {
+          "at": "2026-12-26T00:01:03.986920+00:00",
+          "values": {
+            "https://anilist.co/anime/205909": [
+              1,
+              394
+            ],
+            "https://anilist.co/anime/213805": [
+              2,
+              260
+            ],
+            "https://anilist.co/anime/178083": [
+              3,
+              246
+            ],
+            "https://anilist.co/anime/180136": [
+              4,
+              211
+            ],
+            "https://anilist.co/anime/221606": [
+              5,
+              180
+            ],
+            "https://anilist.co/anime/21": [
+              6,
+              159
+            ],
+            "https://anilist.co/anime/195516": [
+              7,
+              132
+            ],
+            "https://anilist.co/anime/186742": [
+              8,
+              131
+            ],
+            "https://anilist.co/anime/207329": [
+              9,
+              125
+            ],
+            "https://anilist.co/anime/212888": [
+              10,
+              112
+            ],
+            "https://anilist.co/anime/97940": [
+              11,
+              102
+            ],
+            "https://anilist.co/anime/195604": [
+              12,
+              90
+            ],
+            "https://anilist.co/anime/178972": [
+              13,
+              89
+            ],
+            "https://anilist.co/anime/213457": [
+              14,
+              83
+            ],
+            "https://anilist.co/anime/191656": [
+              15,
+              74
+            ],
+            "https://anilist.co/anime/203275": [
+              16,
+              72
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-25T17:30:53.448770+00:00",
-      "compared": 13,
+      "baseline": "2026-12-25T18:30:52.458237+00:00",
+      "compared": 14,
       "rising": [
         {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 5,
+          "delta": 24,
+          "rank": 11
+        },
+        {
+          "url": "https://anilist.co/anime/178083",
+          "gain": 3,
+          "delta": 53,
+          "rank": 3
+        },
+        {
           "url": "https://anilist.co/anime/213805",
-          "gain": 2,
-          "delta": 7,
+          "gain": 1,
+          "delta": 4,
           "rank": 2
         },
         {
-          "url": "https://anilist.co/anime/212888",
-          "gain": 2,
-          "delta": 31,
-          "rank": 10
+          "url": "https://anilist.co/anime/195604",
+          "gain": 1,
+          "delta": 7,
+          "rank": 12
         },
         {
           "url": "https://anilist.co/anime/213457",
           "gain": 1,
-          "delta": 14,
+          "delta": 2,
           "rank": 14
         }
       ]
