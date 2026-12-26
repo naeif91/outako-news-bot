@@ -2632,5 +2632,20 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-26T05:00:59Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2136726479610298860",
+    "url": "https://myanimelist.net/news/75094328?_location=rss",
+    "date": "2026-12-26",
+    "posted_at": "2026-12-26T07:31:06Z",
+    "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Hotaru no Yomeiri Season 2\nالإعلان عن إنتاج الموسم الثاني لأنمي الرومانسية والتشويق عرض العرض التشويقي الأول والملصق الرسمي مع عودة طاقم العمل.",
+    "image_hash": "f7f999890d069333"
   }
 ]

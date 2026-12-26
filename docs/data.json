@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-26T07:16:05Z",
+  "updated_at": "2026-12-26T07:31:06Z",
   "today_utc": "2026-12-26",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-25T16:01:00.511616+00:00",
-      "queue_count": 12
+      "last_post_at": "2026-12-26T07:31:06Z",
+      "queue_count": 0
     },
     "amv": {
       "today": 1,
@@ -972,6 +972,12 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2136726479610298860": {
+        "group": "news",
+        "posted": "2026-12-26T07:31:06+00:00",
+        "style": "viral_hook",
+        "news_prompt": "title_v6"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -986,7 +992,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 41,
+      "published": 42,
       "measured": 41,
       "views": 251,
       "mean": 6.12,
@@ -1040,7 +1046,7 @@
         "day_mean": 4.0
       },
       "news": {
-        "published": 10,
+        "published": 11,
         "measured": 10,
         "views": 52,
         "mean": 5.2,
@@ -1703,9 +1709,9 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T07:16:05.478403+00:00",
+      "as_of": "2026-12-26T07:31:06.093285+00:00",
       "total": {
-        "published": 17,
+        "published": 18,
         "measured": 17,
         "views": 158,
         "mean": 9.29,
@@ -1718,7 +1724,7 @@
         "day_mean": 5.12
       },
       "window": {
-        "published": 17,
+        "published": 18,
         "day_count": 8,
         "day_mean": 5.12,
         "saves": 0,
@@ -1732,7 +1738,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T10:16:05.478403+03:00",
+      "as_of": "2026-12-26T10:31:06.093285+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1773,7 +1779,8 @@
         "2136417374802714658": 5511.0,
         "2136447826657784108": 7262.0,
         "2136492413908889994": 10629.511616,
-        "2136719293731451071": 54091.488384
+        "2136719293731451071": 54091.488384,
+        "2136726479610298860": 1714.0
       },
       "net_followers_day": 0,
       "groups": {
@@ -1791,7 +1798,7 @@
           "reposts_per_100": 0.0
         },
         "news": {
-          "published": 10,
+          "published": 11,
           "day_count": 8,
           "day_mean": 2.38,
           "saves": 0,
@@ -1804,7 +1811,7 @@
           "reposts_per_100": 0.0
         },
         "news/under_60m": {
-          "published": 9,
+          "published": 10,
           "day_count": 7,
           "day_mean": 2.29,
           "saves": 0,
@@ -1999,7 +2006,7 @@
           "reposts_per_100": null
         },
         "news/title_v6/viral_hook": {
-          "published": 1,
+          "published": 2,
           "day_count": 0,
           "day_mean": null,
           "saves": null,
@@ -2016,7 +2023,7 @@
   },
   "experiment": {
     "viral_hook": {
-      "published": 6,
+      "published": 7,
       "measured": 5,
       "mean_views": 2.4,
       "rate": 0.0
@@ -2042,7 +2049,7 @@
     "news_avg_eng": 0.67,
     "amv_avg_eng": 1.39
   },
-  "queue_count": 12,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2211,105 +2218,24 @@
       "url": "https://anilist.co/anime/221606"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "MyAnimeList",
-      "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
-      "link": "https://myanimelist.net/news/75094328?_location=rss",
-      "age_minutes": 945,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "age_minutes": 976,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
-      "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 226,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
-      "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 241,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
-      "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 346,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
-      "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 436,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
-      "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "age_minutes": 894,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 912,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
-      "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 916,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
-      "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 1306,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
-      "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 1326,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
-      "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 1360,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2136726479610298860",
+      "url": "https://myanimelist.net/news/75094328?_location=rss",
+      "date": "2026-12-26",
+      "posted_at": "2026-12-26T07:31:06Z",
+      "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
+      "source": "MyAnimeList",
+      "style": "viral_hook",
+      "news_prompt": "title_v6",
+      "experiment": "viewer-context-v3",
+      "has_trailer_reply": false,
+      "tweet": "Hotaru no Yomeiri Season 2\nالإعلان عن إنتاج الموسم الثاني لأنمي الرومانسية والتشويق عرض العرض التشويقي الأول والملصق الرسمي مع عودة طاقم العمل.",
+      "image_hash": "f7f999890d069333",
+      "sort_ts": "2026-12-26T07:31:06Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2136719293731451071",
@@ -4245,32 +4171,6 @@
       },
       "source": "Sayonara",
       "sort_ts": "2026-12-20T01:01:06Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2134424141990187470",
-      "youtube_id": "anTsfUY83K0",
-      "title": "Jujutsu Kaisen",
-      "video_title": "Yuta Okkotsu - LUZ ROJA [Edit/AMV] 4k!",
-      "channel": "Flimzy :)",
-      "duration": 63.0,
-      "upload_date": "20260507",
-      "date": "2026-12-19",
-      "posted_at": "2026-12-19T23:02:26Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: Flimzy :)",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-26T06:00:53Z"
-      },
-      "source": "Flimzy :)",
-      "sort_ts": "2026-12-19T23:02:26Z"
     }
   ],
   "config": {
@@ -4309,79 +4209,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T07:16:05.481557+00:00",
+    "as_of": "2026-12-26T07:31:06.095827+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-25T23:30:56.749963+00:00",
-          "values": {
-            "https://anilist.co/anime/205909": [
-              1,
-              394
-            ],
-            "https://anilist.co/anime/213805": [
-              2,
-              260
-            ],
-            "https://anilist.co/anime/178083": [
-              3,
-              246
-            ],
-            "https://anilist.co/anime/180136": [
-              4,
-              211
-            ],
-            "https://anilist.co/anime/221606": [
-              5,
-              180
-            ],
-            "https://anilist.co/anime/21": [
-              6,
-              159
-            ],
-            "https://anilist.co/anime/195516": [
-              7,
-              132
-            ],
-            "https://anilist.co/anime/186742": [
-              8,
-              131
-            ],
-            "https://anilist.co/anime/207329": [
-              9,
-              125
-            ],
-            "https://anilist.co/anime/212888": [
-              10,
-              112
-            ],
-            "https://anilist.co/anime/97940": [
-              11,
-              102
-            ],
-            "https://anilist.co/anime/195604": [
-              12,
-              90
-            ],
-            "https://anilist.co/anime/178972": [
-              13,
-              89
-            ],
-            "https://anilist.co/anime/213457": [
-              14,
-              83
-            ],
-            "https://anilist.co/anime/191656": [
-              15,
-              74
-            ],
-            "https://anilist.co/anime/203275": [
-              16,
-              72
-            ]
-          }
-        },
         {
           "at": "2026-12-26T00:31:00.822353+00:00",
           "values": {
@@ -4866,7 +4697,7 @@
           }
         },
         {
-          "at": "2026-12-26T07:16:05.481557+00:00",
+          "at": "2026-12-26T07:31:06.095827+00:00",
           "values": {
             "https://anilist.co/anime/205909": [
               1,
@@ -4949,20 +4780,7 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-    ],
+    "shortlist_preview_indexes": [],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
@@ -4994,7 +4812,7 @@
         "rate": 0.0
       },
       "news": {
-        "published": 10,
+        "published": 11,
         "day_count": 8,
         "day_mean": 2.38,
         "saves": 0,
@@ -5030,7 +4848,7 @@
         "rate": null
       },
       "viral_hook": {
-        "published": 6,
+        "published": 7,
         "day_count": 5,
         "day_mean": 2.4,
         "saves": 0,
