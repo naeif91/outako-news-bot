@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:01:05Z",
+  "updated_at": "2026-12-26T16:30:54Z",
   "today_utc": "2026-12-26",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-26T16:01:05.071477+00:00",
-      "queue_count": 15
+      "queue_count": 14
     },
     "amv": {
       "today": 3,
@@ -1144,7 +1144,21 @@
       "2136854820942467426": {
         "group": "ranking",
         "posted": "2026-12-26T16:01:05.071477+00:00",
-        "style": "studio"
+        "style": "studio",
+        "early": {
+          "age_seconds": 1788.928523,
+          "views": 0,
+          "updated_at": "2026-12-26T16:30:54Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-26T16:30:54Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1160,13 +1174,13 @@
     "frozen": false,
     "total": {
       "published": 47,
-      "measured": 46,
+      "measured": 47,
       "views": 268,
-      "mean": 5.83,
+      "mean": 5.7,
       "best": 61,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 46,
+      "rate_count": 47,
       "rate": 1.12,
       "day_count": 38,
       "day_mean": 5.13,
@@ -1201,13 +1215,13 @@
       },
       "ranking": {
         "published": 2,
-        "measured": 1,
+        "measured": 2,
         "views": 7,
-        "mean": 7.0,
+        "mean": 3.5,
         "best": 7,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 1,
+        "rate_count": 2,
         "rate": 0.0,
         "day_count": 1,
         "day_mean": 4.0
@@ -1886,6 +1900,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2136854820942467426": {
+          "checked_at": "2026-12-26T16:30:54.124118+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1906,16 +1926,16 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T16:01:05.074048+00:00",
+      "as_of": "2026-12-26T16:30:54.417759+00:00",
       "total": {
         "published": 23,
-        "measured": 22,
+        "measured": 23,
         "views": 175,
-        "mean": 7.95,
+        "mean": 7.61,
         "best": 61,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 22,
+        "rate_count": 23,
         "rate": 1.71,
         "day_count": 15,
         "day_mean": 9.2
@@ -1935,7 +1955,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T19:01:05.074048+03:00",
+      "as_of": "2026-12-26T19:30:54.417759+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2176,8 +2196,8 @@
           "reposts": 0,
           "rate_count": 1,
           "rate": 0.0,
-          "early_count": 0,
-          "early_mean": null,
+          "early_count": 1,
+          "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2189,8 +2209,8 @@
           "reposts": 0,
           "rate_count": 1,
           "rate": 0.0,
-          "early_count": 0,
-          "early_mean": null,
+          "early_count": 1,
+          "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2251,7 +2271,7 @@
     "news_avg_eng": 0.62,
     "amv_avg_eng": 2.05
   },
-  "queue_count": 15,
+  "queue_count": 14,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2425,7 +2445,7 @@
       "source": "MyAnimeList",
       "title": "'Black Clover' Final Season in Production",
       "link": "https://myanimelist.net/news/75097560?_location=rss",
-      "age_minutes": 19,
+      "age_minutes": 49,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2433,7 +2453,7 @@
       "source": "Anime News Network",
       "title": "Black Clover Anime Gets 'Final Season'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
-      "age_minutes": 46,
+      "age_minutes": 76,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2441,7 +2461,7 @@
       "source": "MyAnimeList",
       "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
       "link": "https://myanimelist.net/news/75097208?_location=rss",
-      "age_minutes": 137,
+      "age_minutes": 167,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2449,7 +2469,7 @@
       "source": "Anime News Network",
       "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "age_minutes": 107,
+      "age_minutes": 137,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2457,7 +2477,7 @@
       "source": "Anime News Network",
       "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "age_minutes": 116,
+      "age_minutes": 146,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2465,7 +2485,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
       "link": "https://myanimelist.net/news/75097229?_location=rss",
-      "age_minutes": 119,
+      "age_minutes": 149,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2473,7 +2493,7 @@
       "source": "Anime News Network",
       "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
-      "age_minutes": 145,
+      "age_minutes": 174,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2481,7 +2501,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
       "link": "https://animeanime.jp/article/2026/12/26/105997.html",
-      "age_minutes": 150,
+      "age_minutes": 180,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2489,7 +2509,7 @@
       "source": "MyAnimeList",
       "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
       "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "age_minutes": 190,
+      "age_minutes": 220,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2497,7 +2517,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなTVアニメは？ 3位「まほいくrestart」、2位「MAO」、1位は少女たちの成長を描いたオリジナルアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/26/105993.html",
-      "age_minutes": 405,
+      "age_minutes": 435,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2505,7 +2525,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
       "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 750,
+      "age_minutes": 780,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2513,7 +2533,7 @@
       "source": "Anime! Anime!",
       "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
       "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 765,
+      "age_minutes": 795,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2521,7 +2541,7 @@
       "source": "Anime! Anime!",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 870,
+      "age_minutes": 900,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2529,15 +2549,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 960,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 1437,
+      "age_minutes": 990,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2597,6 +2609,16 @@
       "posted_at": "2026-12-26T16:01:05.071477+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-26T16:30:54Z"
+      },
       "sort_ts": "2026-12-26T16:01:05.071477+00:00"
     },
     {
@@ -4639,7 +4661,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T16:01:05.076695+00:00",
+    "as_of": "2026-12-26T16:30:54.421609+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5196,7 +5218,7 @@
           }
         },
         {
-          "at": "2026-12-26T16:01:05.076695+00:00",
+          "at": "2026-12-26T16:30:54.421609+00:00",
           "values": {
             "https://anilist.co/anime/221654": [
               1,
@@ -5300,8 +5322,7 @@
       10,
       11,
       12,
-      13,
-      14
+      13
     ],
     "rss_topics": {},
     "picks_trial": false,
