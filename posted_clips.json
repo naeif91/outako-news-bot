@@ -1245,7 +1245,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T10:30:57Z"
+      "updated_at": "2026-12-26T17:30:48Z"
     }
   },
   {
@@ -1388,6 +1388,16 @@
     "date": "2026-12-26",
     "posted_at": "2026-12-26T17:02:18Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: ZEORUZ"
+    "tweet": "المونتاج من قناة: ZEORUZ",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-26T17:30:48Z"
+    }
   }
 ]
