@@ -1197,7 +1197,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T01:01:15Z"
+      "updated_at": "2026-12-26T07:16:05Z"
     }
   },
   {
@@ -1316,6 +1316,16 @@
     "date": "2026-12-26",
     "posted_at": "2026-12-26T07:02:32Z",
     "caption_style": "anime_en_credit_v4",
-    "tweet": "Bleach\nالمونتاج من قناة: ElCruncheroEditz"
+    "tweet": "Bleach\nالمونتاج من قناة: ElCruncheroEditz",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-26T07:16:05Z"
+    }
   }
 ]

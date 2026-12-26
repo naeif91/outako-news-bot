@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T07:00:58Z",
+  "updated_at": "2026-12-26T07:16:05Z",
   "today_utc": "2026-12-26",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
@@ -13,11 +13,11 @@
       "queue_count": 12
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-25T13:03:51Z",
-      "last_title": "Jujutsu Kaisen",
-      "total_tracked": 56
+      "last_post_at": "2026-12-26T07:02:32Z",
+      "last_title": "Bleach",
+      "total_tracked": 57
     }
   },
   "campaign": {
@@ -774,7 +774,7 @@
         "posted": "2026-12-24T17:01:17+00:00",
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-26T01:01:15Z",
+          "updated_at": "2026-12-26T07:16:05Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -953,6 +953,25 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2136719293731451071": {
+        "group": "amv",
+        "posted": "2026-12-26T07:02:32+00:00",
+        "caption_style": "anime_en_credit_v4",
+        "early": {
+          "age_seconds": 813.0,
+          "views": 0,
+          "updated_at": "2026-12-26T07:16:05Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-26T07:16:05Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -967,14 +986,14 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 40,
-      "measured": 40,
+      "published": 41,
+      "measured": 41,
       "views": 251,
-      "mean": 6.28,
+      "mean": 6.12,
       "best": 57,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 40,
+      "rate_count": 41,
       "rate": 0.4,
       "day_count": 31,
       "day_mean": 3.16,
@@ -1034,14 +1053,14 @@
         "day_mean": 2.38
       },
       "amv": {
-        "published": 20,
-        "measured": 20,
+        "published": 21,
+        "measured": 21,
         "views": 147,
-        "mean": 7.35,
+        "mean": 7.0,
         "best": 57,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 20,
+        "rate_count": 21,
         "rate": 0.68,
         "day_count": 16,
         "day_mean": 3.25
@@ -1606,7 +1625,7 @@
           "withheld_sa": null
         },
         "2136145198157619658": {
-          "checked_at": "2026-12-26T01:01:15.808035+00:00",
+          "checked_at": "2026-12-26T07:16:05.270637+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1658,6 +1677,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2136719293731451071": {
+          "checked_at": "2026-12-26T07:16:05.270637+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1678,22 +1703,22 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T07:00:58.083499+00:00",
+      "as_of": "2026-12-26T07:16:05.478403+00:00",
       "total": {
-        "published": 16,
-        "measured": 16,
+        "published": 17,
+        "measured": 17,
         "views": 158,
-        "mean": 9.88,
+        "mean": 9.29,
         "best": 57,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 16,
+        "rate_count": 17,
         "rate": 0.63,
         "day_count": 8,
         "day_mean": 5.12
       },
       "window": {
-        "published": 16,
+        "published": 17,
         "day_count": 8,
         "day_mean": 5.12,
         "saves": 0,
@@ -1707,7 +1732,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T10:00:58.083499+03:00",
+      "as_of": "2026-12-26T10:16:05.478403+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1747,19 +1772,20 @@
         "2136394259876192449": 1785.0,
         "2136417374802714658": 5511.0,
         "2136447826657784108": 7262.0,
-        "2136492413908889994": 10629.511616
+        "2136492413908889994": 10629.511616,
+        "2136719293731451071": 54091.488384
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
-          "published": 20,
+          "published": 21,
           "day_count": 16,
           "day_mean": 3.25,
           "saves": 0,
           "reposts": 0,
           "rate_count": 16,
           "rate": 0.0,
-          "early_count": 5,
+          "early_count": 6,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
@@ -1856,14 +1882,14 @@
           "reposts_per_100": 0.0
         },
         "amv/120m_plus": {
-          "published": 7,
+          "published": 8,
           "day_count": 5,
           "day_mean": 2.8,
           "saves": 0,
           "reposts": 0,
           "rate_count": 5,
           "rate": 0.0,
-          "early_count": 2,
+          "early_count": 3,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
@@ -2190,7 +2216,7 @@
       "source": "MyAnimeList",
       "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
       "link": "https://myanimelist.net/news/75094328?_location=rss",
-      "age_minutes": 930,
+      "age_minutes": 945,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2198,7 +2224,7 @@
       "source": "Anime News Network",
       "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "age_minutes": 960,
+      "age_minutes": 976,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2206,7 +2232,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
       "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 210,
+      "age_minutes": 226,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2214,7 +2240,7 @@
       "source": "Anime! Anime!",
       "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
       "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 225,
+      "age_minutes": 241,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2222,7 +2248,7 @@
       "source": "Anime! Anime!",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 330,
+      "age_minutes": 346,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2230,7 +2256,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 420,
+      "age_minutes": 436,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2238,7 +2264,7 @@
       "source": "Anime News Network",
       "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "age_minutes": 878,
+      "age_minutes": 894,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2246,7 +2272,7 @@
       "source": "Anime News Network",
       "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 897,
+      "age_minutes": 912,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2254,7 +2280,7 @@
       "source": "Anime! Anime!",
       "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
       "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 900,
+      "age_minutes": 916,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2262,7 +2288,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 1290,
+      "age_minutes": 1306,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2270,7 +2296,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 1310,
+      "age_minutes": 1326,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2278,12 +2304,38 @@
       "source": "Anime! Anime!",
       "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
       "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 1345,
+      "age_minutes": 1360,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2136719293731451071",
+      "youtube_id": "7uW1uj3GF3s",
+      "title": "Bleach",
+      "video_title": "Bleach Ichigo Bankai [EDIT/AMV] [ROYALTY FUNK] 🔥",
+      "channel": "ElCruncheroEditz",
+      "duration": 88.0,
+      "upload_date": "20260831",
+      "date": "2026-12-26",
+      "posted_at": "2026-12-26T07:02:32Z",
+      "caption_style": "anime_en_credit_v4",
+      "tweet": "Bleach\nالمونتاج من قناة: ElCruncheroEditz",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-26T07:16:05Z"
+      },
+      "source": "ElCruncheroEditz",
+      "sort_ts": "2026-12-26T07:02:32Z"
+    },
     {
       "category": "picks",
       "title": "ترشيحات قصيرة",
@@ -2581,7 +2633,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-26T01:01:15Z"
+        "updated_at": "2026-12-26T07:16:05Z"
       },
       "source": "Zept",
       "sort_ts": "2026-12-24T17:01:17Z"
@@ -4219,32 +4271,6 @@
       },
       "source": "Flimzy :)",
       "sort_ts": "2026-12-19T23:02:26Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2134394040628003197",
-      "youtube_id": "aBw3mkE1Cfg",
-      "title": "Original Animation / OC AMV",
-      "video_title": "Ride (twenty one pilots) || OC AMV || Ft. Silver",
-      "channel": "Someone Fishy",
-      "duration": 137.0,
-      "upload_date": "20260312",
-      "date": "2026-12-19",
-      "posted_at": "2026-12-19T21:02:49Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: Someone Fishy",
-      "metrics": {
-        "views": 2,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-26T06:00:53Z"
-      },
-      "source": "Someone Fishy",
-      "sort_ts": "2026-12-19T21:02:49Z"
     }
   ],
   "config": {
@@ -4283,7 +4309,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T07:00:58.088275+00:00",
+    "as_of": "2026-12-26T07:16:05.481557+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4840,7 +4866,7 @@
           }
         },
         {
-          "at": "2026-12-26T07:00:58.088275+00:00",
+          "at": "2026-12-26T07:16:05.481557+00:00",
           "values": {
             "https://anilist.co/anime/205909": [
               1,
@@ -4977,7 +5003,7 @@
         "rate": 0.0
       },
       "amv": {
-        "published": 20,
+        "published": 21,
         "day_count": 16,
         "day_mean": 3.25,
         "saves": 0,
