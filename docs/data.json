@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-26T09:00:54Z",
+  "updated_at": "2026-12-26T09:30:49Z",
   "today_utc": "2026-12-26",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
-  "today_clips": 1,
+  "today_clips": 2,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-26T08:30:56.149911+00:00",
-      "queue_count": 10
+      "queue_count": 1
     },
     "amv": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-26T07:02:32Z",
-      "last_title": "Bleach",
-      "total_tracked": 57
+      "last_post_at": "2026-12-26T09:01:24Z",
+      "last_title": "Dandadan",
+      "total_tracked": 58
     }
   },
   "campaign": {
@@ -1032,6 +1032,25 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2136749208170336388": {
+        "group": "amv",
+        "posted": "2026-12-26T09:01:24+00:00",
+        "caption_style": "anime_en_credit_v4",
+        "early": {
+          "age_seconds": 1762.0,
+          "views": 0,
+          "updated_at": "2026-12-26T09:30:46Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-26T09:30:46Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1046,14 +1065,14 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 43,
-      "measured": 43,
+      "published": 44,
+      "measured": 44,
       "views": 254,
-      "mean": 5.91,
+      "mean": 5.77,
       "best": 57,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 43,
+      "rate_count": 44,
       "rate": 0.0,
       "day_count": 33,
       "day_mean": 3.21,
@@ -1113,14 +1132,14 @@
         "day_mean": 2.67
       },
       "amv": {
-        "published": 21,
-        "measured": 21,
+        "published": 22,
+        "measured": 22,
         "views": 147,
-        "mean": 7.0,
+        "mean": 6.68,
         "best": 57,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 21,
+        "rate_count": 22,
         "rate": 0.0,
         "day_count": 17,
         "day_mean": 3.24
@@ -1755,6 +1774,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2136749208170336388": {
+          "checked_at": "2026-12-26T09:30:46.131260+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1775,22 +1800,22 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T09:00:54.366922+00:00",
+      "as_of": "2026-12-26T09:30:49.225227+00:00",
       "total": {
-        "published": 19,
-        "measured": 19,
+        "published": 20,
+        "measured": 20,
         "views": 161,
-        "mean": 8.47,
+        "mean": 8.05,
         "best": 57,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 19,
+        "rate_count": 20,
         "rate": 0.0,
         "day_count": 10,
         "day_mean": 4.9
       },
       "window": {
-        "published": 19,
+        "published": 20,
         "day_count": 10,
         "day_mean": 4.9,
         "saves": 0,
@@ -1804,7 +1829,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T12:00:54.366922+03:00",
+      "as_of": "2026-12-26T12:30:49.225227+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -1847,19 +1872,20 @@
         "2136492413908889994": 10629.511616,
         "2136719293731451071": 54091.488384,
         "2136726479610298860": 1714.0,
-        "2136741537296101465": 3590.149911
+        "2136741537296101465": 3590.149911,
+        "2136749208170336388": 1827.850089
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
-          "published": 21,
+          "published": 22,
           "day_count": 17,
           "day_mean": 3.24,
           "saves": 0,
           "reposts": 0,
           "rate_count": 17,
           "rate": 0.0,
-          "early_count": 6,
+          "early_count": 7,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
@@ -1930,14 +1956,14 @@
           "reposts_per_100": 0.0
         },
         "amv/under_60m": {
-          "published": 6,
+          "published": 7,
           "day_count": 5,
           "day_mean": 3.8,
           "saves": 0,
           "reposts": 0,
           "rate_count": 5,
           "rate": 0.0,
-          "early_count": 1,
+          "early_count": 2,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
@@ -2116,7 +2142,7 @@
     "news_avg_eng": 0.66,
     "amv_avg_eng": 1.04
   },
-  "queue_count": 10,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2128,7 +2154,7 @@
       "title": "Firefly Wedding",
       "romaji": "Hotaru no Yomeiri",
       "score": 77,
-      "popularity": 72505,
+      "popularity": 73249,
       "trending": 184,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
@@ -2137,8 +2163,8 @@
     {
       "title": "The Ramparts of Ice Season 2",
       "romaji": "Koori no Jouheki 2nd Season",
-      "score": 85,
-      "popularity": 49133,
+      "score": 86,
+      "popularity": 49647,
       "trending": 151,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
@@ -2147,8 +2173,8 @@
     {
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 68,
-      "popularity": 84345,
+      "score": 69,
+      "popularity": 84671,
       "trending": 147,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
@@ -2167,8 +2193,8 @@
     {
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "romaji": "Tokyo Revengers: Santen Sensou-hen",
-      "score": 78,
-      "popularity": 44712,
+      "score": 77,
+      "popularity": 44984,
       "trending": 122,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
@@ -2178,7 +2204,7 @@
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 74,
-      "popularity": 66550,
+      "popularity": 66931,
       "trending": 106,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
@@ -2188,7 +2214,7 @@
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
-      "popularity": 97517,
+      "popularity": 98017,
       "trending": 84,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
@@ -2198,7 +2224,7 @@
       "title": "The Apothecary Diaries Season 3",
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
-      "popularity": 128155,
+      "popularity": 128513,
       "trending": 82,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
@@ -2207,8 +2233,8 @@
     {
       "title": "A Certain Dark Item",
       "romaji": "Toaru Anbu no ITEM",
-      "score": 66,
-      "popularity": 20430,
+      "score": 70,
+      "popularity": 20681,
       "trending": 68,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
@@ -2228,7 +2254,7 @@
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
-      "popularity": 123727,
+      "popularity": 123997,
       "trending": 61,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
@@ -2238,7 +2264,7 @@
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
-      "popularity": 68347,
+      "popularity": 68632,
       "trending": 57,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
@@ -2248,7 +2274,7 @@
       "title": "Fool Night",
       "romaji": "Fool Night",
       "score": 82,
-      "popularity": 65036,
+      "popularity": 65619,
       "trending": 54,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
@@ -2258,7 +2284,7 @@
       "title": "A Returner's Magic Should be Special Season 2",
       "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
       "score": 70,
-      "popularity": 41196,
+      "popularity": 41416,
       "trending": 53,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
@@ -2278,7 +2304,7 @@
       "title": "The World's Strongest Witch",
       "romaji": "Sekai Saikyou no Majo, Hajimemashita",
       "score": 72,
-      "popularity": 29023,
+      "popularity": 29204,
       "trending": 47,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
@@ -2290,84 +2316,38 @@
       "source": "Anime News Network",
       "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "age_minutes": 1080,
+      "age_minutes": 1110,
       "is_boosted": false,
       "is_trending": true
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
-      "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 330,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
-      "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 345,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
-      "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 450,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
-      "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 540,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
-      "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "age_minutes": 998,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 1017,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
-      "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 1020,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
-      "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 1410,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
-      "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 1430,
-      "is_boosted": false,
-      "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2136749208170336388",
+      "youtube_id": "f2Jc5dWZ6ZE",
+      "title": "Dandadan",
+      "video_title": "I SPENT 50+ HOURS ON THIS DANDADAN EDIT 🔥♥ |AMV/EDIT|",
+      "channel": "TRAV",
+      "duration": 60.0,
+      "upload_date": "20261224",
+      "date": "2026-12-26",
+      "posted_at": "2026-12-26T09:01:24Z",
+      "caption_style": "anime_en_credit_v4",
+      "tweet": "Dandadan\nالمونتاج من قناة: TRAV",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-26T09:30:46Z"
+      },
+      "source": "TRAV",
+      "sort_ts": "2026-12-26T09:01:24Z"
+    },
     {
       "category": "calendar",
       "title": "مواعيد الحلقات",
@@ -4356,30 +4336,6 @@
         "updated_at": "2026-12-26T05:00:59Z"
       },
       "sort_ts": "2026-12-20T04:01:00Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2134491679407157642",
-      "url": "https://myanimelist.net/news/75072027?_location=rss",
-      "date": "2026-12-20",
-      "posted_at": "2026-12-20T03:30:48Z",
-      "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
-      "source": "MyAnimeList",
-      "style": "viral_hook",
-      "has_trailer_reply": false,
-      "tweet": "رسمياً | إعلان إنتاج مشروع أنمي جديد كلياً لسلسلة الأسطورة Katekyou Hitman Reborn للاحتفال بالذكرى السنوية العشرين! متحمسين له؟",
-      "image_hash": "ac2e64e464e6c8c2",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-26T05:00:59Z"
-      },
-      "sort_ts": "2026-12-20T03:30:48Z"
     }
   ],
   "config": {
@@ -4418,7 +4374,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T09:00:54.369945+00:00",
+    "as_of": "2026-12-26T09:30:49.227219+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4975,7 +4931,7 @@
           }
         },
         {
-          "at": "2026-12-26T09:00:54.369945+00:00",
+          "at": "2026-12-26T09:30:49.227219+00:00",
           "values": {
             "https://anilist.co/anime/205909": [
               1,
@@ -5066,16 +5022,7 @@
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
+      0
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -5117,7 +5064,7 @@
         "rate": 0.0
       },
       "amv": {
-        "published": 21,
+        "published": 22,
         "day_count": 17,
         "day_mean": 3.24,
         "saves": 0,
@@ -5201,11 +5148,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-26T08:00:59.317959+00:00",
+      "attempt_at": "2026-12-26T09:30:49.228253+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-26T08:00:59.317959+00:00",
+      "success_at": "2026-12-26T09:30:49.228253+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
