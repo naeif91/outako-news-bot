@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:30:52Z",
+  "updated_at": "2026-12-26T04:01:18Z",
   "today_utc": "2026-12-26",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-25T16:01:00.511616+00:00",
-      "queue_count": 13
+      "queue_count": 12
     },
     "amv": {
       "today": 0,
@@ -888,7 +888,7 @@
         },
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-25T22:00:57Z",
+          "updated_at": "2026-12-26T04:01:17Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1630,7 +1630,7 @@
           "withheld_sa": null
         },
         "2136386770950381889": {
-          "checked_at": "2026-12-25T22:00:57.516096+00:00",
+          "checked_at": "2026-12-26T04:01:17.786455+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1678,7 +1678,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T03:30:52.012084+00:00",
+      "as_of": "2026-12-26T04:01:18.079034+00:00",
       "total": {
         "published": 16,
         "measured": 16,
@@ -1707,7 +1707,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T06:30:52.012084+03:00",
+      "as_of": "2026-12-26T07:01:18.079034+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2016,7 +2016,7 @@
     "news_avg_eng": 0.67,
     "amv_avg_eng": 1.39
   },
-  "queue_count": 13,
+  "queue_count": 12,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2029,17 +2029,27 @@
       "romaji": "Hotaru no Yomeiri",
       "score": 77,
       "popularity": 72505,
-      "trending": 298,
+      "trending": 229,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 68,
+      "popularity": 84345,
+      "trending": 174,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
     },
     {
       "title": "The Ramparts of Ice Season 2",
       "romaji": "Koori no Jouheki 2nd Season",
       "score": 85,
       "popularity": 49133,
-      "trending": 203,
+      "trending": 168,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "url": "https://anilist.co/anime/213805"
@@ -2049,57 +2059,57 @@
       "romaji": "Tokyo Revengers: Santen Sensou-hen",
       "score": 78,
       "popularity": 44712,
-      "trending": 175,
+      "trending": 147,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
       "url": "https://anilist.co/anime/178083"
-    },
-    {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 68,
-      "popularity": 84345,
-      "trending": 162,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://anilist.co/anime/180136"
-    },
-    {
-      "title": "ONE PIECE",
-      "romaji": "ONE PIECE",
-      "score": 87,
-      "popularity": 780116,
-      "trending": 124,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-      "url": "https://anilist.co/anime/21"
     },
     {
       "title": "The Apothecary Diaries Season 3",
       "romaji": "Kusuriya no Hitorigoto 3rd Season",
       "score": 84,
       "popularity": 128155,
-      "trending": 116,
+      "trending": 126,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "ONE PIECE",
+      "romaji": "ONE PIECE",
+      "score": 87,
+      "popularity": 780116,
+      "trending": 119,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://anilist.co/anime/21"
     },
     {
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
       "score": 74,
       "popularity": 66550,
-      "trending": 109,
+      "trending": 108,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "url": "https://anilist.co/anime/207329"
+    },
+    {
+      "title": "Overgeared",
+      "romaji": "Tempal: Item no Chikara",
+      "score": 80,
+      "popularity": 97517,
+      "trending": 96,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
+      "url": "https://anilist.co/anime/212888"
     },
     {
       "title": "A Certain Dark Item",
       "romaji": "Toaru Anbu no ITEM",
       "score": 66,
       "popularity": 20430,
-      "trending": 99,
+      "trending": 81,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
       "url": "https://anilist.co/anime/186742"
@@ -2109,27 +2119,27 @@
       "romaji": "Hotaru no Yomeiri 2nd Season",
       "score": 0,
       "popularity": 0,
-      "trending": 97,
+      "trending": 78,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221606-xl8u6aowvC0d.jpg",
       "url": "https://anilist.co/anime/221606"
     },
     {
-      "title": "Overgeared",
-      "romaji": "Tempal: Item no Chikara",
-      "score": 80,
-      "popularity": 97517,
-      "trending": 97,
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 65036,
+      "trending": 71,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
-      "url": "https://anilist.co/anime/212888"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
       "popularity": 616295,
-      "trending": 83,
+      "trending": 71,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
       "url": "https://anilist.co/anime/97940"
@@ -2139,50 +2149,40 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 123727,
-      "trending": 74,
+      "trending": 69,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
-    },
-    {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 65036,
-      "trending": 69,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 75,
       "popularity": 68347,
-      "trending": 66,
+      "trending": 57,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Devils' Crest",
-      "romaji": "Demons' Crest",
-      "score": 52,
-      "popularity": 15843,
-      "trending": 61,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-      "url": "https://anilist.co/anime/203275"
     },
     {
       "title": "A Returner's Magic Should be Special Season 2",
       "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
       "score": 70,
       "popularity": 41196,
-      "trending": 58,
+      "trending": 57,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
       "url": "https://anilist.co/anime/172192"
+    },
+    {
+      "title": "The Iceblade Sorcerer Shall Rule the World II",
+      "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+      "score": 65,
+      "popularity": 27711,
+      "trending": 51,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
+      "url": "https://anilist.co/anime/212503"
     }
   ],
   "queue_preview": [
@@ -2190,7 +2190,7 @@
       "source": "MyAnimeList",
       "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
       "link": "https://myanimelist.net/news/75094328?_location=rss",
-      "age_minutes": 720,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2198,7 +2198,7 @@
       "source": "Anime News Network",
       "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "age_minutes": 750,
+      "age_minutes": 781,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2206,7 +2206,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
       "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 0,
+      "age_minutes": 31,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2214,7 +2214,7 @@
       "source": "Anime! Anime!",
       "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
       "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 15,
+      "age_minutes": 46,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2222,7 +2222,7 @@
       "source": "Anime! Anime!",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 120,
+      "age_minutes": 151,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2230,7 +2230,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 210,
+      "age_minutes": 241,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2238,7 +2238,7 @@
       "source": "Anime News Network",
       "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "age_minutes": 668,
+      "age_minutes": 699,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2246,7 +2246,7 @@
       "source": "Anime News Network",
       "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 687,
+      "age_minutes": 717,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2254,7 +2254,7 @@
       "source": "Anime! Anime!",
       "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
       "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 690,
+      "age_minutes": 721,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2262,7 +2262,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 1080,
+      "age_minutes": 1111,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2270,7 +2270,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 1100,
+      "age_minutes": 1131,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2278,15 +2278,7 @@
       "source": "Anime! Anime!",
       "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
       "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 1135,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
-      "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 1435,
+      "age_minutes": 1166,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2444,7 +2436,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-25T22:00:57Z"
+        "updated_at": "2026-12-26T04:01:17Z"
       },
       "source": "PAIN 疼痛",
       "sort_ts": "2026-12-25T09:01:13Z"
@@ -4291,7 +4283,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T03:30:52.016369+00:00",
+    "as_of": "2026-12-26T04:01:18.083323+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4846,10 +4838,79 @@
               58
             ]
           }
+        },
+        {
+          "at": "2026-12-26T04:01:18.083323+00:00",
+          "values": {
+            "https://anilist.co/anime/205909": [
+              1,
+              229
+            ],
+            "https://anilist.co/anime/180136": [
+              2,
+              174
+            ],
+            "https://anilist.co/anime/213805": [
+              3,
+              168
+            ],
+            "https://anilist.co/anime/178083": [
+              4,
+              147
+            ],
+            "https://anilist.co/anime/195516": [
+              5,
+              126
+            ],
+            "https://anilist.co/anime/21": [
+              6,
+              119
+            ],
+            "https://anilist.co/anime/207329": [
+              7,
+              108
+            ],
+            "https://anilist.co/anime/212888": [
+              8,
+              96
+            ],
+            "https://anilist.co/anime/186742": [
+              9,
+              81
+            ],
+            "https://anilist.co/anime/221606": [
+              10,
+              78
+            ],
+            "https://anilist.co/anime/213457": [
+              11,
+              71
+            ],
+            "https://anilist.co/anime/97940": [
+              12,
+              71
+            ],
+            "https://anilist.co/anime/195604": [
+              13,
+              69
+            ],
+            "https://anilist.co/anime/191656": [
+              14,
+              57
+            ],
+            "https://anilist.co/anime/172192": [
+              15,
+              57
+            ],
+            "https://anilist.co/anime/212503": [
+              16,
+              51
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-25T21:30:52.564293+00:00",
-      "compared": 13,
+      "baseline": "2026-12-25T22:30:53.259268+00:00",
+      "compared": 15,
       "rising": []
     },
     "reddit": {
@@ -4874,8 +4935,7 @@
       8,
       9,
       10,
-      11,
-      12
+      11
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -5001,11 +5061,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-26T03:00:58.295439+00:00",
+      "attempt_at": "2026-12-26T04:01:18.085719+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-26T03:00:58.295439+00:00",
+      "success_at": "2026-12-26T04:01:18.085719+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
