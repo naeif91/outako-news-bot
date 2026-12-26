@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:00:55Z",
+  "updated_at": "2026-12-26T13:30:49Z",
   "today_utc": "2026-12-26",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-26T10:01:00Z",
-      "queue_count": 8
+      "queue_count": 9
     },
     "amv": {
       "today": 3,
@@ -774,7 +774,7 @@
         "posted": "2026-12-24T17:01:17+00:00",
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-26T07:16:05Z",
+          "updated_at": "2026-12-26T13:30:48Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1024,8 +1024,8 @@
           "updated_at": "2026-12-26T07:16:05Z"
         },
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-26T07:16:05Z",
+          "views": 1,
+          "updated_at": "2026-12-26T13:30:48Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1146,8 +1146,8 @@
     "total": {
       "published": 46,
       "measured": 46,
-      "views": 262,
-      "mean": 5.7,
+      "views": 263,
+      "mean": 5.72,
       "best": 61,
       "saves": 0,
       "reposts": 0,
@@ -1213,8 +1213,8 @@
       "amv": {
         "published": 23,
         "measured": 23,
-        "views": 151,
-        "mean": 6.57,
+        "views": 152,
+        "mean": 6.61,
         "best": 61,
         "saves": 0,
         "reposts": 0,
@@ -1783,7 +1783,7 @@
           "withheld_sa": null
         },
         "2136145198157619658": {
-          "checked_at": "2026-12-26T07:16:05.270637+00:00",
+          "checked_at": "2026-12-26T13:30:48.815199+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1837,7 +1837,7 @@
           "withheld_sa": null
         },
         "2136719293731451071": {
-          "checked_at": "2026-12-26T07:16:05.270637+00:00",
+          "checked_at": "2026-12-26T13:30:48.815199+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1891,12 +1891,12 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T13:00:55.559303+00:00",
+      "as_of": "2026-12-26T13:30:49.117632+00:00",
       "total": {
         "published": 22,
         "measured": 22,
-        "views": 169,
-        "mean": 7.68,
+        "views": 170,
+        "mean": 7.73,
         "best": 61,
         "saves": 0,
         "reposts": 0,
@@ -1920,7 +1920,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T16:00:55.559303+03:00",
+      "as_of": "2026-12-26T16:30:49.117632+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2223,8 +2223,8 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 90,
-    "total_views": 448,
+    "measured_count": 91,
+    "total_views": 449,
     "total_likes": 5,
     "total_retweets": 1,
     "total_replies": 0,
@@ -2235,7 +2235,7 @@
     "news_avg_eng": 0.64,
     "amv_avg_eng": 1.71
   },
-  "queue_count": 8,
+  "queue_count": 9,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2406,10 +2406,18 @@
   ],
   "queue_preview": [
     {
+      "source": "Anime! Anime!",
+      "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
+      "link": "https://animeanime.jp/article/2026/12/26/105997.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "MyAnimeList",
       "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
       "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "age_minutes": 10,
+      "age_minutes": 40,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2417,7 +2425,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなTVアニメは？ 3位「まほいくrestart」、2位「MAO」、1位は少女たちの成長を描いたオリジナルアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/26/105993.html",
-      "age_minutes": 225,
+      "age_minutes": 255,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2425,7 +2433,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
       "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 570,
+      "age_minutes": 600,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2433,7 +2441,7 @@
       "source": "Anime! Anime!",
       "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
       "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 585,
+      "age_minutes": 615,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2441,7 +2449,7 @@
       "source": "Anime! Anime!",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 690,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2449,7 +2457,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 780,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2457,7 +2465,7 @@
       "source": "Anime News Network",
       "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 1257,
+      "age_minutes": 1286,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2465,7 +2473,7 @@
       "source": "Anime! Anime!",
       "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
       "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 1260,
+      "age_minutes": 1290,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2656,14 +2664,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Bleach\nالمونتاج من قناة: ElCruncheroEditz",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-26T07:16:05Z"
+        "updated_at": "2026-12-26T13:30:48Z"
       },
       "source": "ElCruncheroEditz",
       "sort_ts": "2026-12-26T07:02:32Z"
@@ -2985,7 +2993,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-26T07:16:05Z"
+        "updated_at": "2026-12-26T13:30:48Z"
       },
       "source": "Zept",
       "sort_ts": "2026-12-24T17:01:17Z"
@@ -4537,7 +4545,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T13:00:55.562994+00:00",
+    "as_of": "2026-12-26T13:30:49.120397+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5094,7 +5102,7 @@
           }
         },
         {
-          "at": "2026-12-26T13:00:55.562994+00:00",
+          "at": "2026-12-26T13:30:49.120397+00:00",
           "values": {
             "https://anilist.co/anime/205909": [
               1,
@@ -5163,26 +5171,14 @@
           }
         }
       ],
-      "baseline": "2026-12-26T06:30:53.545479+00:00",
+      "baseline": "2026-12-26T07:31:06.095827+00:00",
       "compared": 14,
       "rising": [
         {
-          "url": "https://anilist.co/anime/97940",
+          "url": "https://anilist.co/anime/221606",
           "gain": 2,
-          "delta": 18,
-          "rank": 12
-        },
-        {
-          "url": "https://anilist.co/anime/21",
-          "gain": 1,
-          "delta": 4,
-          "rank": 4
-        },
-        {
-          "url": "https://anilist.co/anime/213457",
-          "gain": 1,
-          "delta": 6,
-          "rank": 10
+          "delta": 10,
+          "rank": 14
         }
       ]
     },
@@ -5204,7 +5200,8 @@
       4,
       5,
       6,
-      7
+      7,
+      8
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -5330,11 +5327,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-26T12:00:55.798912+00:00",
+      "attempt_at": "2026-12-26T13:30:49.121681+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-26T12:00:55.798912+00:00",
+      "success_at": "2026-12-26T13:30:49.121681+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
