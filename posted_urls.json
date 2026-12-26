@@ -2291,7 +2291,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T03:30:51Z"
+      "updated_at": "2026-12-26T10:00:57Z"
     },
     "day_one": {
       "views": 5,
@@ -2556,14 +2556,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 10,
+      "views": 12,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T03:30:51Z"
+      "updated_at": "2026-12-26T10:00:57Z"
     }
   },
   {
@@ -2740,6 +2740,22 @@
     "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": "737b499f4bcc6c8c"
+    "image_hash": "737b499f4bcc6c8c",
+    "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2136764206896783515",
+    "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
+    "date": "2026-12-26",
+    "posted_at": "2026-12-26T10:01:00Z",
+    "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
+    "source": "Anime News Network",
+    "style": "viral_hook",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "A Certain Scientific Railgun Season 4\nالإعلان عن العنوان الرسمي للموسم الرابع ليكُون بعنوان A Certain Scientific Railgun F من إنتاج استوديو J.C. Staff.",
+    "image_hash": "10b0b2b2b2b2b230"
   }
 ]
