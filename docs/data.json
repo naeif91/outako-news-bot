@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:00:58Z",
+  "updated_at": "2026-12-26T03:30:52Z",
   "today_utc": "2026-12-26",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-25T16:01:00.511616+00:00",
-      "queue_count": 12
+      "queue_count": 13
     },
     "amv": {
       "today": 0,
@@ -605,7 +605,7 @@
         "style": "viral_hook",
         "metrics": {
           "views": 9,
-          "updated_at": "2026-12-25T21:00:59Z",
+          "updated_at": "2026-12-26T03:30:51Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -628,7 +628,7 @@
         "posted": "2026-12-24T07:01:42+00:00",
         "metrics": {
           "views": 5,
-          "updated_at": "2026-12-25T21:00:59Z",
+          "updated_at": "2026-12-26T03:30:51Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -848,8 +848,8 @@
           "updated_at": "2026-12-25T09:00:54Z"
         },
         "metrics": {
-          "views": 8,
-          "updated_at": "2026-12-25T21:00:59Z",
+          "views": 10,
+          "updated_at": "2026-12-26T03:30:51Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -969,8 +969,8 @@
     "total": {
       "published": 40,
       "measured": 40,
-      "views": 248,
-      "mean": 6.2,
+      "views": 250,
+      "mean": 6.25,
       "best": 56,
       "saves": 0,
       "reposts": 0,
@@ -984,8 +984,8 @@
       "calendar": {
         "published": 5,
         "measured": 5,
-        "views": 26,
-        "mean": 5.2,
+        "views": 28,
+        "mean": 5.6,
         "best": 13,
         "saves": 0,
         "reposts": 0,
@@ -1564,13 +1564,13 @@
           "withheld_sa": null
         },
         "2135994307916030269": {
-          "checked_at": "2026-12-25T21:00:59.088202+00:00",
+          "checked_at": "2026-12-26T03:30:51.680020+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2136001670534549841": {
-          "checked_at": "2026-12-25T21:00:59.088202+00:00",
+          "checked_at": "2026-12-26T03:30:51.680020+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1624,7 +1624,7 @@
           "withheld_sa": null
         },
         "2136379173904281691": {
-          "checked_at": "2026-12-25T21:00:59.088202+00:00",
+          "checked_at": "2026-12-26T03:30:51.680020+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1678,17 +1678,17 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T03:00:58.288751+00:00",
+      "as_of": "2026-12-26T03:30:52.012084+00:00",
       "total": {
         "published": 16,
         "measured": 16,
-        "views": 155,
-        "mean": 9.69,
+        "views": 157,
+        "mean": 9.81,
         "best": 56,
         "saves": 0,
         "reposts": 0,
         "rate_count": 16,
-        "rate": 0.65,
+        "rate": 0.64,
         "day_count": 8,
         "day_mean": 5.12
       },
@@ -1707,7 +1707,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T06:00:58.288751+03:00",
+      "as_of": "2026-12-26T06:30:52.012084+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2005,7 +2005,7 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 89,
-    "total_views": 434,
+    "total_views": 436,
     "total_likes": 4,
     "total_retweets": 1,
     "total_replies": 0,
@@ -2013,10 +2013,10 @@
     "avg_engagement_rate": 1.15,
     "news_avg_views": 4,
     "amv_avg_views": 6,
-    "news_avg_eng": 0.68,
+    "news_avg_eng": 0.67,
     "amv_avg_eng": 1.39
   },
-  "queue_count": 12,
+  "queue_count": 13,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2190,7 +2190,7 @@
       "source": "MyAnimeList",
       "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
       "link": "https://myanimelist.net/news/75094328?_location=rss",
-      "age_minutes": 690,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2198,15 +2198,31 @@
       "source": "Anime News Network",
       "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "age_minutes": 720,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": true
     },
     {
       "source": "Anime! Anime!",
+      "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
+      "link": "https://animeanime.jp/article/2026/12/26/105986.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
+      "link": "https://animeanime.jp/article/2026/12/26/105985.html",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2214,7 +2230,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 180,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2222,7 +2238,7 @@
       "source": "Anime News Network",
       "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "age_minutes": 638,
+      "age_minutes": 668,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2230,7 +2246,7 @@
       "source": "Anime News Network",
       "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 657,
+      "age_minutes": 687,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2238,7 +2254,7 @@
       "source": "Anime! Anime!",
       "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
       "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 660,
+      "age_minutes": 690,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2246,7 +2262,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 1050,
+      "age_minutes": 1080,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2254,7 +2270,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 1070,
+      "age_minutes": 1100,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2262,7 +2278,7 @@
       "source": "Anime! Anime!",
       "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
       "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 1105,
+      "age_minutes": 1135,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2270,15 +2286,7 @@
       "source": "Anime! Anime!",
       "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 1406,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】",
-      "link": "https://animeanime.jp/article/2026/12/25/105956.html",
-      "age_minutes": 1418,
+      "age_minutes": 1435,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2497,14 +2505,14 @@
       "source": "AniList",
       "image_hash": "",
       "metrics": {
-        "views": 8,
+        "views": 10,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-25T21:00:59Z"
+        "updated_at": "2026-12-26T03:30:51Z"
       },
       "sort_ts": "2026-12-25T08:31:01.966263+00:00"
     },
@@ -2814,7 +2822,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-25T21:00:59Z"
+        "updated_at": "2026-12-26T03:30:51Z"
       },
       "day_one": {
         "views": 5,
@@ -2849,7 +2857,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-25T21:00:59Z"
+        "updated_at": "2026-12-26T03:30:51Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-24T07:01:42Z"
@@ -4283,79 +4291,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T03:00:58.293087+00:00",
+    "as_of": "2026-12-26T03:30:52.016369+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-25T19:30:44.341180+00:00",
-          "values": {
-            "https://anilist.co/anime/205909": [
-              1,
-              459
-            ],
-            "https://anilist.co/anime/178083": [
-              2,
-              419
-            ],
-            "https://anilist.co/anime/221606": [
-              3,
-              294
-            ],
-            "https://anilist.co/anime/213805": [
-              4,
-              273
-            ],
-            "https://anilist.co/anime/180136": [
-              5,
-              234
-            ],
-            "https://anilist.co/anime/21": [
-              6,
-              159
-            ],
-            "https://anilist.co/anime/186742": [
-              7,
-              155
-            ],
-            "https://anilist.co/anime/195516": [
-              8,
-              132
-            ],
-            "https://anilist.co/anime/207329": [
-              9,
-              127
-            ],
-            "https://anilist.co/anime/212888": [
-              10,
-              96
-            ],
-            "https://anilist.co/anime/195604": [
-              11,
-              90
-            ],
-            "https://anilist.co/anime/172192": [
-              12,
-              89
-            ],
-            "https://anilist.co/anime/203275": [
-              13,
-              86
-            ],
-            "https://anilist.co/anime/213457": [
-              14,
-              85
-            ],
-            "https://anilist.co/anime/207191": [
-              15,
-              82
-            ],
-            "https://anilist.co/anime/212503": [
-              16,
-              80
-            ]
-          }
-        },
         {
           "at": "2026-12-25T20:52:55.013968+00:00",
           "values": {
@@ -4840,7 +4779,7 @@
           }
         },
         {
-          "at": "2026-12-26T03:00:58.293087+00:00",
+          "at": "2026-12-26T03:30:52.016369+00:00",
           "values": {
             "https://anilist.co/anime/205909": [
               1,
@@ -4909,16 +4848,9 @@
           }
         }
       ],
-      "baseline": "2026-12-25T20:52:55.013968+00:00",
-      "compared": 14,
-      "rising": [
-        {
-          "url": "https://anilist.co/anime/97940",
-          "gain": 2,
-          "delta": 2,
-          "rank": 11
-        }
-      ]
+      "baseline": "2026-12-25T21:30:52.564293+00:00",
+      "compared": 13,
+      "rising": []
     },
     "reddit": {
       "status": "approval_required"
@@ -4942,7 +4874,8 @@
       8,
       9,
       10,
-      11
+      11,
+      12
     ],
     "rss_topics": {},
     "picks_trial": false,
