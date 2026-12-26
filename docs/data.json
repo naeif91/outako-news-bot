@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:00:58Z",
+  "updated_at": "2026-12-26T21:30:50Z",
   "today_utc": "2026-12-26",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -1105,7 +1105,7 @@
         },
         "metrics": {
           "views": 0,
-          "updated_at": "2026-12-26T15:30:49Z",
+          "updated_at": "2026-12-26T21:30:50Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1914,7 +1914,7 @@
           "withheld_sa": null
         },
         "2136749208170336388": {
-          "checked_at": "2026-12-26T15:30:49.437232+00:00",
+          "checked_at": "2026-12-26T21:30:50.261418+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -1962,7 +1962,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T21:00:58.930702+00:00",
+      "as_of": "2026-12-26T21:30:50.545160+00:00",
       "total": {
         "published": 24,
         "measured": 24,
@@ -1991,7 +1991,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-27T00:00:58.930702+03:00",
+      "as_of": "2026-12-27T00:30:50.545160+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2482,7 +2482,7 @@
       "source": "MyAnimeList",
       "title": "'Black Clover' Final Season in Production",
       "link": "https://myanimelist.net/news/75097560?_location=rss",
-      "age_minutes": 319,
+      "age_minutes": 349,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2490,7 +2490,7 @@
       "source": "Anime News Network",
       "title": "Black Clover Anime Gets 'Final Season'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
-      "age_minutes": 346,
+      "age_minutes": 376,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2498,7 +2498,7 @@
       "source": "Anime News Network",
       "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "age_minutes": 407,
+      "age_minutes": 437,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2506,7 +2506,7 @@
       "source": "Anime News Network",
       "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "age_minutes": 416,
+      "age_minutes": 445,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2514,7 +2514,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
       "link": "https://myanimelist.net/news/75097229?_location=rss",
-      "age_minutes": 419,
+      "age_minutes": 449,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2522,7 +2522,7 @@
       "source": "MyAnimeList",
       "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
       "link": "https://myanimelist.net/news/75097208?_location=rss",
-      "age_minutes": 437,
+      "age_minutes": 467,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2530,7 +2530,7 @@
       "source": "Anime News Network",
       "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
-      "age_minutes": 444,
+      "age_minutes": 474,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2538,7 +2538,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
       "link": "https://animeanime.jp/article/2026/12/26/105997.html",
-      "age_minutes": 450,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2546,7 +2546,7 @@
       "source": "MyAnimeList",
       "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
       "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "age_minutes": 490,
+      "age_minutes": 520,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2554,7 +2554,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなTVアニメは？ 3位「まほいくrestart」、2位「MAO」、1位は少女たちの成長を描いたオリジナルアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/26/105993.html",
-      "age_minutes": 705,
+      "age_minutes": 735,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2562,7 +2562,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番“推せた”男性声優は？ 内山昂輝、宮野真守、石田彰…ひと声で恋に落ちたファンも！【最終結果発表】",
       "link": "https://animeanime.jp/article/2026/12/26/105986.html",
-      "age_minutes": 1050,
+      "age_minutes": 1080,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2570,7 +2570,7 @@
       "source": "Anime! Anime!",
       "title": "息遣いひとつで世界が変わる…2026年に観てよかった声優の熱演シーン【ライター3選①】「グロウアップショウ」「鎧真伝サムライトルーパー」「リゼロ」",
       "link": "https://animeanime.jp/article/2026/12/26/105985.html",
-      "age_minutes": 1065,
+      "age_minutes": 1095,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2578,7 +2578,7 @@
       "source": "Anime! Anime!",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "age_minutes": 1170,
+      "age_minutes": 1200,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2586,7 +2586,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 1260,
+      "age_minutes": 1290,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2757,7 +2757,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-26T15:30:49Z"
+        "updated_at": "2026-12-26T21:30:50Z"
       },
       "source": "TRAV",
       "sort_ts": "2026-12-26T09:01:24Z"
@@ -4700,79 +4700,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T21:00:58.935583+00:00",
+    "as_of": "2026-12-26T21:30:50.549055+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-26T13:30:49.120397+00:00",
-          "values": {
-            "https://anilist.co/anime/205909": [
-              1,
-              197
-            ],
-            "https://anilist.co/anime/213805": [
-              2,
-              146
-            ],
-            "https://anilist.co/anime/180136": [
-              3,
-              137
-            ],
-            "https://anilist.co/anime/21": [
-              4,
-              125
-            ],
-            "https://anilist.co/anime/178083": [
-              5,
-              123
-            ],
-            "https://anilist.co/anime/195571": [
-              6,
-              110
-            ],
-            "https://anilist.co/anime/207329": [
-              7,
-              91
-            ],
-            "https://anilist.co/anime/195516": [
-              8,
-              90
-            ],
-            "https://anilist.co/anime/195604": [
-              9,
-              86
-            ],
-            "https://anilist.co/anime/213457": [
-              10,
-              74
-            ],
-            "https://anilist.co/anime/212888": [
-              11,
-              73
-            ],
-            "https://anilist.co/anime/97940": [
-              12,
-              71
-            ],
-            "https://anilist.co/anime/172192": [
-              13,
-              69
-            ],
-            "https://anilist.co/anime/221606": [
-              14,
-              62
-            ],
-            "https://anilist.co/anime/191656": [
-              15,
-              53
-            ],
-            "https://anilist.co/anime/1735": [
-              16,
-              50
-            ]
-          }
-        },
         {
           "at": "2026-12-26T14:31:04.410033+00:00",
           "values": {
@@ -5257,7 +5188,7 @@
           }
         },
         {
-          "at": "2026-12-26T21:00:58.935583+00:00",
+          "at": "2026-12-26T21:30:50.549055+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
