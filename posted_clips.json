@@ -1245,7 +1245,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T17:00:55Z"
+      "updated_at": "2026-12-26T10:30:57Z"
     }
   },
   {
@@ -1375,5 +1375,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-26T11:30:57Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2136870233847509457",
+    "youtube_id": "4oUUwe8Wr-c",
+    "title": "Demon Slayer",
+    "video_title": "I Spent 100+ Hours on the Ultimate Zenitsu Edit ⚡ |  NO BATIDÃO 🎵",
+    "channel": "ZEORUZ",
+    "duration": 79.0,
+    "upload_date": "20260110",
+    "date": "2026-12-26",
+    "posted_at": "2026-12-26T17:02:18Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: ZEORUZ"
   }
 ]
