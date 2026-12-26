@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:01:15Z",
+  "updated_at": "2026-12-26T01:09:33Z",
   "today_utc": "2026-12-26",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -1678,7 +1678,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-26T01:01:15.990117+00:00",
+      "as_of": "2026-12-26T01:09:33.009516+00:00",
       "total": {
         "published": 16,
         "measured": 16,
@@ -1707,7 +1707,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-26T04:01:15.990117+03:00",
+      "as_of": "2026-12-26T04:09:33.009516+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2190,7 +2190,7 @@
       "source": "MyAnimeList",
       "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
       "link": "https://myanimelist.net/news/75094328?_location=rss",
-      "age_minutes": 570,
+      "age_minutes": 578,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2198,7 +2198,7 @@
       "source": "Anime News Network",
       "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "age_minutes": 601,
+      "age_minutes": 609,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2206,7 +2206,7 @@
       "source": "Anime! Anime!",
       "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
       "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "age_minutes": 61,
+      "age_minutes": 69,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2214,7 +2214,7 @@
       "source": "Anime News Network",
       "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "age_minutes": 519,
+      "age_minutes": 527,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2222,7 +2222,7 @@
       "source": "Anime News Network",
       "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
       "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "age_minutes": 537,
+      "age_minutes": 545,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2230,7 +2230,7 @@
       "source": "Anime! Anime!",
       "title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」",
       "link": "https://animeanime.jp/article/2026/12/26/105977.html",
-      "age_minutes": 541,
+      "age_minutes": 549,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2238,7 +2238,7 @@
       "source": "Anime! Anime!",
       "title": "クリスマスを一緒に過ごしたい“女性”キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」灰原哀、1位は…サンタコスも可愛いあのキャラが5連覇！＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/25/105968.html",
-      "age_minutes": 931,
+      "age_minutes": 939,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2246,7 +2246,7 @@
       "source": "Anime! Anime!",
       "title": "2026年ベストアニメは!? ハライチ・岩井が大賞受賞作を大予想！新MC・徳井青空＆上坂すみれにも全幅の信頼♪「心強いです」【日本アニメトレンド大賞インタビュー】",
       "link": "https://animeanime.jp/article/2026/12/25/105967.html",
-      "age_minutes": 951,
+      "age_minutes": 959,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2254,7 +2254,7 @@
       "source": "Anime! Anime!",
       "title": "Apple TVで見れるものは？アニメ作品と日本語吹き替えの有無を一覧で紹介",
       "link": "https://animeanime.jp/article/2026/12/25/105965.html",
-      "age_minutes": 986,
+      "age_minutes": 994,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2262,7 +2262,7 @@
       "source": "Anime! Anime!",
       "title": "「おそ松さん」アニメの配信はどこで見れる？1期～4期が見放題のサブスクと見る順番を調査",
       "link": "https://animeanime.jp/article/2026/12/25/105957.html",
-      "age_minutes": 1286,
+      "age_minutes": 1294,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2270,7 +2270,7 @@
       "source": "Anime! Anime!",
       "title": "「ちいかわ」島二郎、「コナン」哀ちゃん、「フリーレン」断頭台のアウラ、「花子くん」源光、「夏目」ニャンコ先生たちとメリークリスマス！ 【アニメ・マンガイラストまとめ】",
       "link": "https://animeanime.jp/article/2026/12/25/105956.html",
-      "age_minutes": 1298,
+      "age_minutes": 1306,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2278,7 +2278,7 @@
       "source": "Anime! Anime!",
       "title": "クリぼっちたちよ集まれ!!「巨人の星」星飛雄馬の“クリぼっち回”を含む3エピソードを無料配信【YouTube／12月25日21時配信】",
       "link": "https://animeanime.jp/article/2026/12/25/105954.html",
-      "age_minutes": 1316,
+      "age_minutes": 1324,
       "is_boosted": false,
       "is_trending": false
     }
@@ -4283,7 +4283,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-26T01:01:15.993302+00:00",
+    "as_of": "2026-12-26T01:09:33.013245+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -4840,7 +4840,7 @@
           }
         },
         {
-          "at": "2026-12-26T01:01:15.993302+00:00",
+          "at": "2026-12-26T01:09:33.013245+00:00",
           "values": {
             "https://anilist.co/anime/205909": [
               1,
