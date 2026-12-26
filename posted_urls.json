@@ -2291,7 +2291,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T10:00:57Z"
+      "updated_at": "2026-12-26T16:01:03Z"
     },
     "day_one": {
       "views": 5,
@@ -2556,14 +2556,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-26T10:00:57Z"
+      "updated_at": "2026-12-26T16:01:03Z"
     }
   },
   {
@@ -2777,5 +2777,60 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-26T10:30:57Z"
     }
+  },
+  {
+    "category": "ranking",
+    "title": "رادار الأنمي",
+    "subtitle": "الرائج بين مسلسلات الأنمي المعروضة حاليًا",
+    "stamp": "26/12/2026",
+    "rows": [
+      [
+        "21",
+        "ONE PIECE",
+        "أكشن • مغامرة • كوميديا",
+        "01"
+      ],
+      [
+        "206949",
+        "Nia Liston: The Merciless Maiden",
+        "أكشن • فانتازيا",
+        "02"
+      ],
+      [
+        "189123",
+        "Blue Box Season 2",
+        "رومانسي • حياة يومية • رياضي",
+        "03"
+      ],
+      [
+        "186541",
+        "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+        "أكشن • كوميديا • دراما",
+        "04"
+      ],
+      [
+        "205896",
+        "Full Clearing Another World under a Goddess with Zero Believers",
+        "مغامرة • فانتازيا",
+        "05"
+      ]
+    ],
+    "items": [
+      "21",
+      "206949",
+      "189123",
+      "186541",
+      "205896"
+    ],
+    "card_key": "32f57b73b8dd62f4bd8873c6",
+    "tweet": "متصدر قائمتنا اليوم ONE PIECE\nترتيب مختاراتنا حسب الرواج على AniList في 26/12/2026، وليس حسب التقييم. أي عمل يستحق مركزًا أعلى؟",
+    "url": "https://anilist.co/search/anime#outako-32f57b73b8dd62f4bd8873c6",
+    "type": "news",
+    "tweet_id": "2136854820942467426",
+    "style": "studio",
+    "date": "2026-12-26",
+    "posted_at": "2026-12-26T16:01:05.071477+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
