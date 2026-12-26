@@ -2756,6 +2756,16 @@
     "experiment": "viewer-context-v3",
     "has_trailer_reply": false,
     "tweet": "A Certain Scientific Railgun Season 4\nالإعلان عن العنوان الرسمي للموسم الرابع ليكُون بعنوان A Certain Scientific Railgun F من إنتاج استوديو J.C. Staff.",
-    "image_hash": "10b0b2b2b2b2b230"
+    "image_hash": "10b0b2b2b2b2b230",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-26T10:30:57Z"
+    }
   }
 ]
