@@ -2867,5 +2867,61 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-27T08:00:55Z"
     }
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "27/12/2026",
+    "rows": [
+      [
+        "118123:398",
+        "Holo no Graffiti",
+        "اليوم  •  الحلقة 398",
+        "12:00"
+      ],
+      [
+        "219548:1",
+        "Spirit Circle",
+        "اليوم  •  الحلقة 1",
+        "12:00"
+      ],
+      [
+        "186541:13",
+        "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+        "اليوم  •  الحلقة 13",
+        "15:30"
+      ],
+      [
+        "206814:12",
+        "Dragon Ball Super: Beerus",
+        "اليوم  •  الحلقة 12",
+        "17:15"
+      ],
+      [
+        "205896:12",
+        "Full Clearing Another World under a Goddess with Zero Believers",
+        "اليوم  •  الحلقة 12",
+        "17:30"
+      ]
+    ],
+    "items": [
+      "118123:398",
+      "219548:1",
+      "186541:13",
+      "206814:12",
+      "205896:12"
+    ],
+    "card_key": "a6443d81524859722cba5774",
+    "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Holo no Graffiti | الحلقة 398\nاليوم 12:00 · Spirit Circle | الحلقة 1\nاليوم 17:15 · Dragon Ball Super: Beerus | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-a6443d81524859722cba5774",
+    "card_copy": "calendar_named",
+    "type": "news",
+    "tweet_id": "2137103889262379437",
+    "style": "studio",
+    "date": "2026-12-27",
+    "posted_at": "2026-12-27T08:30:47.616855+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]

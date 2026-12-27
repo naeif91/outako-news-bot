@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27T08:00:55Z",
+  "updated_at": "2026-12-27T08:30:47Z",
   "today_utc": "2026-12-27",
-  "today_tweets": 1,
+  "today_tweets": 2,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-27T07:31:07Z",
+      "last_post_at": "2026-12-27T08:30:47.616855+00:00",
       "queue_count": 13
     },
     "amv": {
@@ -1238,6 +1238,12 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2137103889262379437": {
+        "group": "calendar",
+        "posted": "2026-12-27T08:30:47.616855+00:00",
+        "style": "studio",
+        "card_copy": "calendar_named"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1252,7 +1258,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 50,
+      "published": 51,
       "measured": 50,
       "views": 316,
       "mean": 6.32,
@@ -1267,7 +1273,7 @@
     },
     "groups": {
       "calendar": {
-        "published": 6,
+        "published": 7,
         "measured": 6,
         "views": 47,
         "mean": 7.83,
@@ -2023,9 +2029,9 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-27T08:00:55.436042+00:00",
+      "as_of": "2026-12-27T08:30:47.619195+00:00",
       "total": {
-        "published": 26,
+        "published": 27,
         "measured": 26,
         "views": 223,
         "mean": 8.58,
@@ -2038,7 +2044,7 @@
         "day_mean": 8.24
       },
       "window": {
-        "published": 26,
+        "published": 27,
         "day_count": 17,
         "day_mean": 8.24,
         "saves": 0,
@@ -2052,7 +2058,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-27T11:00:55.436042+03:00",
+      "as_of": "2026-12-27T11:30:47.619195+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2102,7 +2108,8 @@
         "2136854820942467426": 17888.071477,
         "2136870233847509457": 3672.928523,
         "2137081325412556981": 50328.0,
-        "2137088872014393502": 1801.0
+        "2137088872014393502": 1801.0,
+        "2137103889262379437": 3580.616855
       },
       "net_followers_day": 0,
       "groups": {
@@ -2159,7 +2166,7 @@
           "reposts_per_100": 0.0
         },
         "calendar": {
-          "published": 6,
+          "published": 7,
           "day_count": 4,
           "day_mean": 5.75,
           "saves": 0,
@@ -2263,7 +2270,7 @@
           "reposts_per_100": 0.0
         },
         "calendar/under_60m": {
-          "published": 4,
+          "published": 5,
           "day_count": 3,
           "day_mean": 7.0,
           "saves": 0,
@@ -2545,7 +2552,7 @@
       "source": "Anime News Network",
       "title": "Black Clover Anime Gets 'Final Season'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
-      "age_minutes": 1006,
+      "age_minutes": 1036,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2553,7 +2560,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/27/106004.html",
-      "age_minutes": 270,
+      "age_minutes": 300,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2561,7 +2568,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー」黒尾や研磨の表情もたまらない！ビスケットにアップリケ刺繍バッジが付いた食玩登場♪",
       "link": "https://animeanime.jp/article/2026/12/27/106001.html",
-      "age_minutes": 360,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2569,7 +2576,7 @@
       "source": "Anime! Anime!",
       "title": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/27/105999.html",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2577,7 +2584,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─  先行カット公開",
       "link": "https://animeanime.jp/article/2026/12/27/105998.html",
-      "age_minutes": 510,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2585,7 +2592,7 @@
       "source": "Anime News Network",
       "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "age_minutes": 1067,
+      "age_minutes": 1097,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2593,7 +2600,7 @@
       "source": "Anime News Network",
       "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "age_minutes": 1076,
+      "age_minutes": 1105,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2601,7 +2608,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
       "link": "https://myanimelist.net/news/75097229?_location=rss",
-      "age_minutes": 1079,
+      "age_minutes": 1109,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2609,7 +2616,7 @@
       "source": "MyAnimeList",
       "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
       "link": "https://myanimelist.net/news/75097208?_location=rss",
-      "age_minutes": 1097,
+      "age_minutes": 1127,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2617,7 +2624,7 @@
       "source": "Anime News Network",
       "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
-      "age_minutes": 1104,
+      "age_minutes": 1134,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2625,7 +2632,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
       "link": "https://animeanime.jp/article/2026/12/26/105997.html",
-      "age_minutes": 1110,
+      "age_minutes": 1140,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2633,7 +2640,7 @@
       "source": "MyAnimeList",
       "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
       "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "age_minutes": 1150,
+      "age_minutes": 1180,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2641,12 +2648,69 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなTVアニメは？ 3位「まほいくrestart」、2位「MAO」、1位は少女たちの成長を描いたオリジナルアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/26/105993.html",
-      "age_minutes": 1365,
+      "age_minutes": 1395,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "27/12/2026",
+      "rows": [
+        [
+          "118123:398",
+          "Holo no Graffiti",
+          "اليوم  •  الحلقة 398",
+          "12:00"
+        ],
+        [
+          "219548:1",
+          "Spirit Circle",
+          "اليوم  •  الحلقة 1",
+          "12:00"
+        ],
+        [
+          "186541:13",
+          "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+          "اليوم  •  الحلقة 13",
+          "15:30"
+        ],
+        [
+          "206814:12",
+          "Dragon Ball Super: Beerus",
+          "اليوم  •  الحلقة 12",
+          "17:15"
+        ],
+        [
+          "205896:12",
+          "Full Clearing Another World under a Goddess with Zero Believers",
+          "اليوم  •  الحلقة 12",
+          "17:30"
+        ]
+      ],
+      "items": [
+        "118123:398",
+        "219548:1",
+        "186541:13",
+        "206814:12",
+        "205896:12"
+      ],
+      "card_key": "a6443d81524859722cba5774",
+      "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Holo no Graffiti | الحلقة 398\nاليوم 12:00 · Spirit Circle | الحلقة 1\nاليوم 17:15 · Dragon Ball Super: Beerus | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-a6443d81524859722cba5774",
+      "card_copy": "calendar_named",
+      "type": "news",
+      "tweet_id": "2137103889262379437",
+      "style": "studio",
+      "date": "2026-12-27",
+      "posted_at": "2026-12-27T08:30:47.616855+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-27T08:30:47.616855+00:00"
+    },
     {
       "type": "news",
       "tweet_id": "2137088872014393502",
@@ -4695,30 +4759,6 @@
         "updated_at": "2026-12-27T06:30:44Z"
       },
       "sort_ts": "2026-12-20T09:00:59Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2134559679397101824",
-      "url": "https://myanimelist.net/news/75072040?_location=rss",
-      "date": "2026-12-20",
-      "posted_at": "2026-12-20T08:01:00Z",
-      "title": "'Haikyuu!! Bakemono-tachi no Iku Tokoro' Reveals Cast Pair, Teaser Promo",
-      "source": "MyAnimeList",
-      "style": "viral_hook",
-      "has_trailer_reply": false,
-      "tweet": "رسمياً | الكشف عن العرض التشويقي وطاقم المؤدين لأنمي هايكيو الجديد Haikyuu!! Bakemono-tachi no Iku Tokoro المقرر عرضه في عام 2027! متحمسين له؟",
-      "image_hash": "69616ccc8d2de5ca",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T06:30:44Z"
-      },
-      "sort_ts": "2026-12-20T08:01:00Z"
     }
   ],
   "config": {
@@ -4757,7 +4797,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-27T08:00:55.439830+00:00",
+    "as_of": "2026-12-27T08:30:47.621555+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5314,7 +5354,7 @@
           }
         },
         {
-          "at": "2026-12-27T08:00:55.439830+00:00",
+          "at": "2026-12-27T08:30:47.621555+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -5383,16 +5423,9 @@
           }
         }
       ],
-      "baseline": "2026-12-27T01:57:28.238919+00:00",
+      "baseline": "2026-12-27T02:30:52.036957+00:00",
       "compared": 15,
-      "rising": [
-        {
-          "url": "https://anilist.co/anime/212888",
-          "gain": 5,
-          "delta": 1,
-          "rank": 7
-        }
-      ]
+      "rising": []
     },
     "reddit": {
       "status": "approval_required"
@@ -5423,7 +5456,7 @@
     "picks_trial": false,
     "windows": {
       "calendar": {
-        "published": 6,
+        "published": 7,
         "day_count": 4,
         "day_mean": 5.75,
         "saves": 0,
@@ -5504,7 +5537,7 @@
         "rate": 0.0
       },
       "calendar_named": {
-        "published": 3,
+        "published": 4,
         "day_count": 2,
         "day_mean": 10.0,
         "saves": 0,
@@ -5552,9 +5585,9 @@
       "seen_24h": {}
     },
     "calendar_preview": {
-      "for_id": "2136741537296101465",
-      "date": "26/12/2026",
-      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Detective Conan | الحلقة 1225\nاليوم 12:25 · The Seven Knights of the Marronnier Kingdom | الحلقة 12\nغدًا 10:30 · Blue Box Season 2 | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
+      "for_id": "2137103889262379437",
+      "date": "27/12/2026",
+      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Holo no Graffiti | الحلقة 398\nاليوم 12:00 · Spirit Circle | الحلقة 1\nاليوم 17:15 · Dragon Ball Super: Beerus | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     }
   }
 }
