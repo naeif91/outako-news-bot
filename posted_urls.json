@@ -2969,14 +2969,56 @@
     "tweet": "Ao no Hako Season 3\nالإعلان رسمياً عن إنتاج الموسم الثالث من أنمي الرومانسية والرياضة الصندوق الأزرق Blue Box بالتزامن مع عرض الحلقة الأخيرة من الموسم الثاني، مع كشف العرض التشويقي والملصق وانضمام طاقم أصوات جديد.",
     "image_hash": "39e9f17869c9c96d",
     "metrics": {
-      "views": 1,
+      "views": 9,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-27T10:00:56Z"
+      "updated_at": "2026-12-27T16:01:00Z"
     }
+  },
+  {
+    "category": "picks",
+    "title": "ترشيحات قصيرة",
+    "subtitle": "مواسم اكتمل عرضها  •  عدد الحلقات",
+    "stamp": "27/12/2026",
+    "rows": [
+      [
+        "20447",
+        "Noragami",
+        "أكشن • مغامرة  |  24 دقيقة للحلقة",
+        "12"
+      ],
+      [
+        "98659",
+        "Classroom of the Elite",
+        "دراما • نفسي  |  24 دقيقة للحلقة",
+        "12"
+      ],
+      [
+        "97986",
+        "Made in Abyss",
+        "مغامرة • دراما  |  25 دقيقة للحلقة",
+        "13"
+      ]
+    ],
+    "items": [
+      "20447",
+      "98659",
+      "97986"
+    ],
+    "card_key": "6e15b8f63458cdf4104a239b",
+    "tweet": "كم تحتاج عشان تخلّص موسم؟ 🍿\nClassroom of the Elite — 4:48\nNoragami — 4:48\nMade in Abyss — 5:25\nالمدة التقريبية بالساعات والدقائق حسب AniList",
+    "url": "https://anilist.co/search/anime#outako-6e15b8f63458cdf4104a239b",
+    "card_copy": "picks_time",
+    "type": "news",
+    "tweet_id": "2137217194148991170",
+    "style": "studio",
+    "date": "2026-12-27",
+    "posted_at": "2026-12-27T16:01:01.560611+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
