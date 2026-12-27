@@ -2842,5 +2842,20 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-27T05:01:00Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2137088872014393502",
+    "url": "https://myanimelist.net/news/75097560?_location=rss",
+    "date": "2026-12-27",
+    "posted_at": "2026-12-27T07:31:07Z",
+    "title": "'Black Clover' Final Season in Production",
+    "source": "MyAnimeList",
+    "style": "clean_breaking",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Black Clover Final Season | الإعلان رسمياً عن بدء إنتاج الموسم الأخير من أنمي بلاك كلوفر Black Clover، مع كشف الملصق التشويقي الأول وانضمام طاقم أصوات جديد.",
+    "image_hash": "1ecdce9e6ce48787"
   }
 ]

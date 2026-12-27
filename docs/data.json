@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-27T07:00:57Z",
+  "updated_at": "2026-12-27T07:31:07Z",
   "today_utc": "2026-12-27",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 4,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-26T16:01:05.071477+00:00",
-      "queue_count": 14
+      "last_post_at": "2026-12-27T07:31:07Z",
+      "queue_count": 2
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-26T17:02:18Z",
-      "last_title": "Demon Slayer",
-      "total_tracked": 60
+      "last_post_at": "2026-12-27T07:01:06Z",
+      "last_title": "Hunter X Hunter",
+      "total_tracked": 61
     }
   },
   "campaign": {
@@ -1189,6 +1189,31 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2137088872014393502": {
+        "group": "news",
+        "posted": "2026-12-27T07:31:07+00:00",
+        "style": "clean_breaking",
+        "news_prompt": "title_v6"
+      },
+      "2137081325412556981": {
+        "group": "amv",
+        "posted": "2026-12-27T07:01:06+00:00",
+        "caption_style": "anime_en_credit_v4",
+        "early": {
+          "age_seconds": 1794.0,
+          "views": 3,
+          "updated_at": "2026-12-27T07:31:00Z"
+        },
+        "metrics": {
+          "views": 3,
+          "updated_at": "2026-12-27T07:31:00Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1203,15 +1228,15 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 48,
-      "measured": 48,
-      "views": 308,
-      "mean": 6.42,
+      "published": 50,
+      "measured": 49,
+      "views": 311,
+      "mean": 6.35,
       "best": 69,
       "saves": 0,
       "reposts": 0,
-      "rate_count": 48,
-      "rate": 1.62,
+      "rate_count": 49,
+      "rate": 1.61,
       "day_count": 39,
       "day_mean": 5.03,
       "followers": 0
@@ -1257,7 +1282,7 @@
         "day_mean": 4.0
       },
       "news": {
-        "published": 12,
+        "published": 13,
         "measured": 12,
         "views": 68,
         "mean": 5.67,
@@ -1270,15 +1295,15 @@
         "day_mean": 3.3
       },
       "amv": {
-        "published": 24,
-        "measured": 24,
-        "views": 163,
-        "mean": 6.79,
+        "published": 25,
+        "measured": 25,
+        "views": 166,
+        "mean": 6.64,
         "best": 69,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 24,
-        "rate": 1.84,
+        "rate_count": 25,
+        "rate": 1.81,
         "day_count": 20,
         "day_mean": 6.15
       }
@@ -1942,6 +1967,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2137081325412556981": {
+          "checked_at": "2026-12-27T07:31:00.313258+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -1962,22 +1993,22 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-27T07:00:57.305879+00:00",
+      "as_of": "2026-12-27T07:31:07.192746+00:00",
       "total": {
-        "published": 24,
-        "measured": 24,
-        "views": 215,
-        "mean": 8.96,
+        "published": 26,
+        "measured": 25,
+        "views": 218,
+        "mean": 8.72,
         "best": 69,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 24,
-        "rate": 2.33,
+        "rate_count": 25,
+        "rate": 2.29,
         "day_count": 16,
         "day_mean": 8.69
       },
       "window": {
-        "published": 24,
+        "published": 26,
         "day_count": 16,
         "day_mean": 8.69,
         "saves": 0,
@@ -1991,7 +2022,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-27T10:00:57.305879+03:00",
+      "as_of": "2026-12-27T10:31:07.192746+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2039,25 +2070,27 @@
         "2136764206896783515": 3576.0,
         "2136779795924926825": 3717.0,
         "2136854820942467426": 17888.071477,
-        "2136870233847509457": 3672.928523
+        "2136870233847509457": 3672.928523,
+        "2137081325412556981": 50328.0,
+        "2137088872014393502": 1801.0
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
-          "published": 24,
+          "published": 25,
           "day_count": 20,
           "day_mean": 6.15,
           "saves": 0,
           "reposts": 0,
           "rate_count": 20,
           "rate": 1.63,
-          "early_count": 9,
-          "early_mean": 0.0,
+          "early_count": 10,
+          "early_mean": 0.3,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
         "news": {
-          "published": 12,
+          "published": 13,
           "day_count": 10,
           "day_mean": 3.3,
           "saves": 0,
@@ -2070,7 +2103,7 @@
           "reposts_per_100": 0.0
         },
         "news/under_60m": {
-          "published": 11,
+          "published": 12,
           "day_count": 9,
           "day_mean": 3.33,
           "saves": 0,
@@ -2148,15 +2181,15 @@
           "reposts_per_100": 0.0
         },
         "amv/120m_plus": {
-          "published": 8,
+          "published": 9,
           "day_count": 7,
           "day_mean": 2.86,
           "saves": 0,
           "reposts": 0,
           "rate_count": 7,
           "rate": 0.0,
-          "early_count": 3,
-          "early_mean": 0.0,
+          "early_count": 4,
+          "early_mean": 0.75,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2252,7 +2285,7 @@
           "reposts_per_100": 0.0
         },
         "news/title_v6/clean_breaking": {
-          "published": 1,
+          "published": 2,
           "day_count": 1,
           "day_mean": 5.0,
           "saves": 0,
@@ -2288,7 +2321,7 @@
       "rate": 0.0
     },
     "clean_breaking": {
-      "published": 4,
+      "published": 5,
       "measured": 4,
       "mean_views": 3.0,
       "rate": 0.0
@@ -2296,19 +2329,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 95,
-    "total_views": 494,
+    "measured_count": 96,
+    "total_views": 497,
     "total_likes": 8,
     "total_retweets": 1,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.82,
+    "avg_engagement_rate": 1.81,
     "news_avg_views": 4,
     "amv_avg_views": 6,
     "news_avg_eng": 1.58,
-    "amv_avg_eng": 1.97
+    "amv_avg_eng": 1.95
   },
-  "queue_count": 14,
+  "queue_count": 2,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2479,81 +2512,9 @@
   ],
   "queue_preview": [
     {
-      "source": "MyAnimeList",
-      "title": "'Black Clover' Final Season in Production",
-      "link": "https://myanimelist.net/news/75097560?_location=rss",
-      "age_minutes": 919,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Black Clover Anime Gets 'Final Season'",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
-      "age_minutes": 946,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
-      "link": "https://animeanime.jp/article/2026/12/27/106004.html",
-      "age_minutes": 210,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ハイキュー」黒尾や研磨の表情もたまらない！ビスケットにアップリケ刺繍バッジが付いた食玩登場♪",
-      "link": "https://animeanime.jp/article/2026/12/27/106001.html",
-      "age_minutes": 300,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
-      "link": "https://animeanime.jp/article/2026/12/27/105999.html",
-      "age_minutes": 420,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─  先行カット公開",
-      "link": "https://animeanime.jp/article/2026/12/27/105998.html",
-      "age_minutes": 450,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
       "source": "Anime News Network",
       "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "age_minutes": 1007,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "age_minutes": 1016,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-      "link": "https://myanimelist.net/news/75097229?_location=rss",
-      "age_minutes": 1019,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
-      "link": "https://myanimelist.net/news/75097208?_location=rss",
       "age_minutes": 1037,
       "is_boosted": false,
       "is_trending": false
@@ -2562,36 +2523,54 @@
       "source": "Anime News Network",
       "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
-      "age_minutes": 1044,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
-      "link": "https://animeanime.jp/article/2026/12/26/105997.html",
-      "age_minutes": 1050,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
-      "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "age_minutes": 1090,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年一番好きなTVアニメは？ 3位「まほいくrestart」、2位「MAO」、1位は少女たちの成長を描いたオリジナルアニメ！【2026年アニメ！アニメ！総選挙】",
-      "link": "https://animeanime.jp/article/2026/12/26/105993.html",
-      "age_minutes": 1305,
+      "age_minutes": 1074,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2137088872014393502",
+      "url": "https://myanimelist.net/news/75097560?_location=rss",
+      "date": "2026-12-27",
+      "posted_at": "2026-12-27T07:31:07Z",
+      "title": "'Black Clover' Final Season in Production",
+      "source": "MyAnimeList",
+      "style": "clean_breaking",
+      "news_prompt": "title_v6",
+      "experiment": "viewer-context-v3",
+      "has_trailer_reply": false,
+      "tweet": "Black Clover Final Season | الإعلان رسمياً عن بدء إنتاج الموسم الأخير من أنمي بلاك كلوفر Black Clover، مع كشف الملصق التشويقي الأول وانضمام طاقم أصوات جديد.",
+      "image_hash": "1ecdce9e6ce48787",
+      "sort_ts": "2026-12-27T07:31:07Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2137081325412556981",
+      "youtube_id": "ZG8_V-ggMhQ",
+      "title": "Hunter X Hunter",
+      "video_title": "[ Heaven and Back - Hunter X Hunter | EDIT/AMV ]",
+      "channel": "Klzuwu",
+      "duration": 22.0,
+      "upload_date": "20261221",
+      "date": "2026-12-27",
+      "posted_at": "2026-12-27T07:01:06Z",
+      "caption_style": "anime_en_credit_v4",
+      "tweet": "Hunter x Hunter\nالمونتاج من قناة: Klzuwu",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-27T07:31:00Z"
+      },
+      "source": "Klzuwu",
+      "sort_ts": "2026-12-27T07:01:06Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2136870233847509457",
@@ -4612,56 +4591,6 @@
         "updated_at": "2026-12-27T06:30:44Z"
       },
       "sort_ts": "2026-12-20T08:01:00Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2134552175376318929",
-      "url": "https://animeanime.jp/article/2026/12/19/105778.html",
-      "date": "2026-12-20",
-      "posted_at": "2026-12-20T07:31:11Z",
-      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
-      "source": "Anime! Anime!",
-      "style": "viral_hook",
-      "has_trailer_reply": false,
-      "tweet": "رسمياً | الإعلان عن بدء بث حلقات الموسم الثاني من أنمي الأكشن SAKAMOTO Days عبر منصة ABEMA مجاناً بالتزامن مع عرضه بدءاً من 18 يناير 2027، مع توفير الموسم الأول مجاناً بالكامل! متحمسون له؟",
-      "image_hash": "42cadadacbdbab6b",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T06:30:44Z"
-      },
-      "sort_ts": "2026-12-20T07:31:11Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2134544957750845901",
-      "youtube_id": "lynJABr10N4",
-      "title": "Jujutsu Kaisen",
-      "video_title": "Toji - Fragment 「AMV/EDIT」4k!",
-      "channel": "Noctryxae",
-      "duration": 91.0,
-      "upload_date": "20260316",
-      "date": "2026-12-20",
-      "posted_at": "2026-12-20T07:02:30Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: Noctryxae",
-      "metrics": {
-        "views": 2,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T06:30:44Z"
-      },
-      "source": "Noctryxae",
-      "sort_ts": "2026-12-20T07:02:30Z"
     }
   ],
   "config": {
@@ -4700,79 +4629,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-27T07:00:57.310862+00:00",
+    "as_of": "2026-12-27T07:31:07.195428+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-26T23:30:56.382640+00:00",
-          "values": {
-            "https://anilist.co/anime/195604": [
-              1,
-              729
-            ],
-            "https://anilist.co/anime/191656": [
-              2,
-              512
-            ],
-            "https://anilist.co/anime/221654": [
-              3,
-              332
-            ],
-            "https://anilist.co/anime/205909": [
-              4,
-              227
-            ],
-            "https://anilist.co/anime/213805": [
-              5,
-              206
-            ],
-            "https://anilist.co/anime/195516": [
-              6,
-              159
-            ],
-            "https://anilist.co/anime/180136": [
-              7,
-              159
-            ],
-            "https://anilist.co/anime/21": [
-              8,
-              151
-            ],
-            "https://anilist.co/anime/178083": [
-              9,
-              130
-            ],
-            "https://anilist.co/anime/207329": [
-              10,
-              120
-            ],
-            "https://anilist.co/anime/199007": [
-              11,
-              114
-            ],
-            "https://anilist.co/anime/212888": [
-              12,
-              111
-            ],
-            "https://anilist.co/anime/195571": [
-              13,
-              103
-            ],
-            "https://anilist.co/anime/213457": [
-              14,
-              98
-            ],
-            "https://anilist.co/anime/97940": [
-              15,
-              91
-            ],
-            "https://anilist.co/anime/269": [
-              16,
-              72
-            ]
-          }
-        },
         {
           "at": "2026-12-27T00:31:07.960068+00:00",
           "values": {
@@ -5257,7 +5117,7 @@
           }
         },
         {
-          "at": "2026-12-27T07:00:57.310862+00:00",
+          "at": "2026-12-27T07:31:07.195428+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -5326,9 +5186,16 @@
           }
         }
       ],
-      "baseline": "2026-12-27T00:31:07.960068+00:00",
-      "compared": 14,
-      "rising": []
+      "baseline": "2026-12-27T01:57:28.238919+00:00",
+      "compared": 15,
+      "rising": [
+        {
+          "url": "https://anilist.co/anime/21",
+          "gain": 3,
+          "delta": 6,
+          "rank": 4
+        }
+      ]
     },
     "reddit": {
       "status": "approval_required"
@@ -5342,19 +5209,7 @@
     "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
       0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
+      1
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -5387,7 +5242,7 @@
         "rate": 0.0
       },
       "news": {
-        "published": 12,
+        "published": 13,
         "day_count": 10,
         "day_mean": 3.3,
         "saves": 0,
@@ -5396,7 +5251,7 @@
         "rate": 0.0
       },
       "amv": {
-        "published": 24,
+        "published": 25,
         "day_count": 20,
         "day_mean": 6.15,
         "saves": 0,
@@ -5432,7 +5287,7 @@
         "rate": 0.0
       },
       "clean_breaking": {
-        "published": 4,
+        "published": 5,
         "day_count": 4,
         "day_mean": 3.0,
         "saves": 0,
@@ -5480,11 +5335,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-27T06:30:44.764265+00:00",
+      "attempt_at": "2026-12-27T07:31:07.196771+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-27T06:30:44.764265+00:00",
+      "success_at": "2026-12-27T07:31:07.196771+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
