@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:00:57Z",
+  "updated_at": "2026-12-27T18:30:49Z",
   "today_utc": "2026-12-27",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -929,7 +929,7 @@
         },
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-27T12:01:04Z",
+          "updated_at": "2026-12-27T18:30:49Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1251,14 +1251,24 @@
           "updated_at": "2026-12-26T17:30:48Z"
         },
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-27T12:01:04Z",
+          "views": 1,
+          "updated_at": "2026-12-27T18:30:49Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 1,
+          "updated_at": "2026-12-27T18:30:49Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 1
       },
       "2137088872014393502": {
         "group": "news",
@@ -1431,15 +1441,15 @@
     "total": {
       "published": 56,
       "measured": 56,
-      "views": 430,
-      "mean": 7.68,
+      "views": 431,
+      "mean": 7.7,
       "best": 71,
       "saves": 0,
       "reposts": 1,
       "rate_count": 56,
-      "rate": 1.63,
-      "day_count": 46,
-      "day_mean": 5.2,
+      "rate": 1.62,
+      "day_count": 47,
+      "day_mean": 5.11,
       "followers": 0
     },
     "groups": {
@@ -1498,15 +1508,15 @@
       "amv": {
         "published": 28,
         "measured": 28,
-        "views": 201,
-        "mean": 7.18,
+        "views": 202,
+        "mean": 7.21,
         "best": 71,
         "saves": 0,
         "reposts": 0,
         "rate_count": 28,
         "rate": 1.49,
-        "day_count": 23,
-        "day_mean": 5.57
+        "day_count": 24,
+        "day_mean": 5.38
       }
     },
     "missing_metrics_at": {
@@ -2092,7 +2102,7 @@
           "withheld_sa": null
         },
         "2136386770950381889": {
-          "checked_at": "2026-12-27T12:01:04.733747+00:00",
+          "checked_at": "2026-12-27T18:30:49.150865+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2164,7 +2174,7 @@
           "withheld_sa": null
         },
         "2136870233847509457": {
-          "checked_at": "2026-12-27T12:01:04.733747+00:00",
+          "checked_at": "2026-12-27T18:30:49.150865+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2236,28 +2246,28 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-27T18:00:57.167583+00:00",
+      "as_of": "2026-12-27T18:30:49.445534+00:00",
       "total": {
         "published": 32,
         "measured": 32,
-        "views": 337,
-        "mean": 10.53,
+        "views": 338,
+        "mean": 10.56,
         "best": 71,
         "saves": 0,
         "reposts": 1,
         "rate_count": 32,
-        "rate": 2.08,
-        "day_count": 23,
-        "day_mean": 7.91
+        "rate": 2.07,
+        "day_count": 24,
+        "day_mean": 7.62
       },
       "window": {
         "published": 32,
-        "day_count": 23,
-        "day_mean": 7.91,
+        "day_count": 24,
+        "day_mean": 7.62,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 23,
-        "rate": 2.2
+        "rate_count": 24,
+        "rate": 2.19
       },
       "baseline": 0,
       "audience_day": "2026-12-27",
@@ -2265,7 +2275,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-27T21:00:57.167583+03:00",
+      "as_of": "2026-12-27T21:30:49.445534+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2327,12 +2337,12 @@
       "groups": {
         "amv": {
           "published": 28,
-          "day_count": 23,
-          "day_mean": 5.57,
+          "day_count": 24,
+          "day_mean": 5.38,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 23,
-          "rate": 1.56,
+          "rate_count": 24,
+          "rate": 1.55,
           "early_count": 13,
           "early_mean": 0.62,
           "saves_per_100": 0.0,
@@ -2418,12 +2428,12 @@
         },
         "amv/60_to_119m": {
           "published": 10,
-          "day_count": 7,
-          "day_mean": 11.86,
+          "day_count": 8,
+          "day_mean": 10.5,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 7,
-          "rate": 2.41,
+          "rate_count": 8,
+          "rate": 2.38,
           "early_count": 6,
           "early_mean": 0.83,
           "saves_per_100": 0.0,
@@ -2578,13 +2588,13 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 103,
-    "total_views": 616,
+    "measured_count": 104,
+    "total_views": 617,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.79,
+    "avg_engagement_rate": 1.78,
     "news_avg_views": 6,
     "amv_avg_views": 6,
     "news_avg_eng": 1.82,
@@ -2764,7 +2774,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 45,
+      "age_minutes": 75,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2772,7 +2782,7 @@
       "source": "Anime News Network",
       "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
-      "age_minutes": 56,
+      "age_minutes": 86,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2780,7 +2790,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast for 'Spirit Circle' Announced",
       "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "age_minutes": 339,
+      "age_minutes": 369,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2788,7 +2798,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 66,
+      "age_minutes": 96,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2796,7 +2806,7 @@
       "source": "MyAnimeList",
       "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
       "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "age_minutes": 513,
+      "age_minutes": 543,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2804,7 +2814,7 @@
       "source": "Anime! Anime!",
       "title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/27/106012.html",
-      "age_minutes": 525,
+      "age_minutes": 555,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2812,7 +2822,7 @@
       "source": "Anime News Network",
       "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "age_minutes": 539,
+      "age_minutes": 569,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2820,7 +2830,7 @@
       "source": "Anime! Anime!",
       "title": "永瀬アンナの落語、ファイルーズあいの「お師様！」、高橋伸也の“心の声”…2026年、声優の演技に震えたアニメ名シーン【ライター3選②】「あかね噺」「リゼロ」「ヤニすう」",
       "link": "https://animeanime.jp/article/2026/12/27/106011.html",
-      "age_minutes": 540,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2828,7 +2838,7 @@
       "source": "Anime News Network",
       "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
-      "age_minutes": 550,
+      "age_minutes": 580,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2836,7 +2846,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/27/106004.html",
-      "age_minutes": 870,
+      "age_minutes": 900,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2844,7 +2854,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー」黒尾や研磨の表情もたまらない！ビスケットにアップリケ刺繍バッジが付いた食玩登場♪",
       "link": "https://animeanime.jp/article/2026/12/27/106001.html",
-      "age_minutes": 960,
+      "age_minutes": 990,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2852,7 +2862,7 @@
       "source": "Anime! Anime!",
       "title": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/27/105999.html",
-      "age_minutes": 1080,
+      "age_minutes": 1110,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2860,7 +2870,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─  先行カット公開",
       "link": "https://animeanime.jp/article/2026/12/27/105998.html",
-      "age_minutes": 1110,
+      "age_minutes": 1140,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3156,14 +3166,14 @@
       "caption_style": "credit_only",
       "tweet": "المونتاج من قناة: ZEORUZ",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T12:01:04Z"
+        "updated_at": "2026-12-27T18:30:49Z"
       },
       "source": "ZEORUZ",
       "sort_ts": "2026-12-26T17:02:18Z"
@@ -3613,7 +3623,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T12:01:04Z"
+        "updated_at": "2026-12-27T18:30:49Z"
       },
       "source": "PAIN 疼痛",
       "sort_ts": "2026-12-25T09:01:13Z"
@@ -5070,7 +5080,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-27T18:00:57.170395+00:00",
+    "as_of": "2026-12-27T18:30:49.448082+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5627,7 +5637,7 @@
           }
         },
         {
-          "at": "2026-12-27T18:00:57.170395+00:00",
+          "at": "2026-12-27T18:30:49.448082+00:00",
           "values": {
             "https://anilist.co/anime/189123": [
               1,
@@ -5696,25 +5706,19 @@
           }
         }
       ],
-      "baseline": "2026-12-27T11:31:02.840647+00:00",
+      "baseline": "2026-12-27T12:31:04.284834+00:00",
       "compared": 13,
       "rising": [
         {
           "url": "https://anilist.co/anime/219548",
-          "gain": 5,
-          "delta": 124,
+          "gain": 8,
+          "delta": 123,
           "rank": 8
-        },
-        {
-          "url": "https://anilist.co/anime/195516",
-          "gain": 3,
-          "delta": 81,
-          "rank": 13
         },
         {
           "url": "https://anilist.co/anime/189123",
           "gain": 1,
-          "delta": 93,
+          "delta": 107,
           "rank": 1
         }
       ]
@@ -5785,12 +5789,12 @@
       },
       "amv": {
         "published": 28,
-        "day_count": 23,
-        "day_mean": 5.57,
+        "day_count": 24,
+        "day_mean": 5.38,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 23,
-        "rate": 1.56
+        "rate_count": 24,
+        "rate": 1.55
       },
       "saudi": {
         "published": 0,
