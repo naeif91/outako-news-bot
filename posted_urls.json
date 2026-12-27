@@ -2668,14 +2668,24 @@
     "tweet": "Hotaru no Yomeiri Season 2\nالإعلان عن إنتاج الموسم الثاني لأنمي الرومانسية والتشويق عرض العرض التشويقي الأول والملصق الرسمي مع عودة طاقم العمل.",
     "image_hash": "f7f999890d069333",
     "metrics": {
-      "views": 11,
+      "views": 20,
       "likes": 2,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 18.18,
-      "updated_at": "2026-12-27T02:30:51Z"
+      "engagement_rate": 10.0,
+      "updated_at": "2026-12-27T08:47:57Z"
+    },
+    "day_one": {
+      "views": 20,
+      "likes": 2,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 10.0,
+      "updated_at": "2026-12-27T08:47:57Z"
     }
   },
   {
@@ -2922,6 +2932,16 @@
     "date": "2026-12-27",
     "posted_at": "2026-12-27T08:30:47.616855+00:00",
     "source": "AniList",
-    "image_hash": ""
+    "image_hash": "",
+    "metrics": {
+      "views": 8,
+      "likes": 1,
+      "retweets": 1,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 25.0,
+      "updated_at": "2026-12-27T08:47:57Z"
+    }
   }
 ]
