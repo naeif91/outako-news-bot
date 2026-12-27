@@ -1797,7 +1797,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-27T03:00:58Z"
+      "updated_at": "2026-12-27T09:30:50Z"
     },
     "day_one": {
       "views": 1,
@@ -1858,7 +1858,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-27T03:00:58Z"
+      "updated_at": "2026-12-27T09:30:50Z"
     }
   },
   {
@@ -2008,7 +2008,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-27T03:00:58Z"
+      "updated_at": "2026-12-27T09:30:50Z"
     },
     "day_one": {
       "views": 1,
@@ -2069,7 +2069,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-27T03:00:58Z"
+      "updated_at": "2026-12-27T09:30:50Z"
     }
   },
   {
@@ -2480,14 +2480,14 @@
     "tweet": "Otaku Vampire's Love Bite | الكشف عن انضمام المؤدية Kana Ichinose لأداء دور البطلة Hina Arukado في أنمي الفانتازيا والكوميديا المنتظر.",
     "image_hash": "b1f9743636051d99",
     "metrics": {
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-27T03:00:58Z"
+      "updated_at": "2026-12-27T09:30:50Z"
     },
     "day_one": {
       "views": 5,
@@ -2744,14 +2744,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 9,
+      "views": 12,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-27T03:00:58Z"
+      "updated_at": "2026-12-27T09:30:50Z"
     }
   },
   {
@@ -2943,5 +2943,20 @@
       "engagement_rate": 25.0,
       "updated_at": "2026-12-27T08:47:57Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2137119022579622275",
+    "url": "https://myanimelist.net/news/75100974?_location=rss",
+    "date": "2026-12-27",
+    "posted_at": "2026-12-27T09:30:55Z",
+    "title": "'Ao no Hako' Season 3 Announced",
+    "source": "MyAnimeList",
+    "style": "clean_breaking",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Ao no Hako Season 3\nالإعلان رسمياً عن إنتاج الموسم الثالث من أنمي الرومانسية والرياضة الصندوق الأزرق Blue Box بالتزامن مع عرض الحلقة الأخيرة من الموسم الثاني، مع كشف العرض التشويقي والملصق وانضمام طاقم أصوات جديد.",
+    "image_hash": "39e9f17869c9c96d"
   }
 ]
