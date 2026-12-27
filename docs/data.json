@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:00:55Z",
+  "updated_at": "2026-12-27T04:30:52Z",
   "today_utc": "2026-12-27",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -1962,7 +1962,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-27T04:00:55.945770+00:00",
+      "as_of": "2026-12-27T04:30:52.497206+00:00",
       "total": {
         "published": 24,
         "measured": 24,
@@ -1991,7 +1991,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-27T07:00:55.945770+03:00",
+      "as_of": "2026-12-27T07:30:52.497206+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2482,7 +2482,7 @@
       "source": "MyAnimeList",
       "title": "'Black Clover' Final Season in Production",
       "link": "https://myanimelist.net/news/75097560?_location=rss",
-      "age_minutes": 739,
+      "age_minutes": 769,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2490,7 +2490,7 @@
       "source": "Anime News Network",
       "title": "Black Clover Anime Gets 'Final Season'",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
-      "age_minutes": 766,
+      "age_minutes": 796,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2498,7 +2498,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/27/106004.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2506,7 +2506,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー」黒尾や研磨の表情もたまらない！ビスケットにアップリケ刺繍バッジが付いた食玩登場♪",
       "link": "https://animeanime.jp/article/2026/12/27/106001.html",
-      "age_minutes": 120,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2514,7 +2514,7 @@
       "source": "Anime! Anime!",
       "title": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/27/105999.html",
-      "age_minutes": 240,
+      "age_minutes": 270,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2522,7 +2522,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─  先行カット公開",
       "link": "https://animeanime.jp/article/2026/12/27/105998.html",
-      "age_minutes": 270,
+      "age_minutes": 300,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2530,7 +2530,7 @@
       "source": "Anime News Network",
       "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "age_minutes": 827,
+      "age_minutes": 857,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2538,7 +2538,7 @@
       "source": "Anime News Network",
       "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "age_minutes": 836,
+      "age_minutes": 865,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2546,7 +2546,7 @@
       "source": "MyAnimeList",
       "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
       "link": "https://myanimelist.net/news/75097229?_location=rss",
-      "age_minutes": 839,
+      "age_minutes": 869,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2554,7 +2554,7 @@
       "source": "MyAnimeList",
       "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
       "link": "https://myanimelist.net/news/75097208?_location=rss",
-      "age_minutes": 857,
+      "age_minutes": 887,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2562,7 +2562,7 @@
       "source": "Anime News Network",
       "title": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
       "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
-      "age_minutes": 864,
+      "age_minutes": 894,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2570,7 +2570,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
       "link": "https://animeanime.jp/article/2026/12/26/105997.html",
-      "age_minutes": 870,
+      "age_minutes": 900,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2578,7 +2578,7 @@
       "source": "MyAnimeList",
       "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
       "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "age_minutes": 910,
+      "age_minutes": 940,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2586,7 +2586,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなTVアニメは？ 3位「まほいくrestart」、2位「MAO」、1位は少女たちの成長を描いたオリジナルアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/26/105993.html",
-      "age_minutes": 1125,
+      "age_minutes": 1155,
       "is_boosted": false,
       "is_trending": false
     }
@@ -4700,79 +4700,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-27T04:00:55.949634+00:00",
+    "as_of": "2026-12-27T04:30:52.501938+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-26T20:30:50.231656+00:00",
-          "values": {
-            "https://anilist.co/anime/195604": [
-              1,
-              993
-            ],
-            "https://anilist.co/anime/191656": [
-              2,
-              615
-            ],
-            "https://anilist.co/anime/221654": [
-              3,
-              455
-            ],
-            "https://anilist.co/anime/205909": [
-              4,
-              235
-            ],
-            "https://anilist.co/anime/213805": [
-              5,
-              187
-            ],
-            "https://anilist.co/anime/21": [
-              6,
-              171
-            ],
-            "https://anilist.co/anime/178083": [
-              7,
-              166
-            ],
-            "https://anilist.co/anime/180136": [
-              8,
-              165
-            ],
-            "https://anilist.co/anime/195516": [
-              9,
-              148
-            ],
-            "https://anilist.co/anime/207329": [
-              10,
-              133
-            ],
-            "https://anilist.co/anime/195571": [
-              11,
-              127
-            ],
-            "https://anilist.co/anime/212888": [
-              12,
-              125
-            ],
-            "https://anilist.co/anime/199007": [
-              13,
-              110
-            ],
-            "https://anilist.co/anime/221653": [
-              14,
-              100
-            ],
-            "https://anilist.co/anime/213457": [
-              15,
-              95
-            ],
-            "https://anilist.co/anime/221651": [
-              16,
-              93
-            ]
-          }
-        },
         {
           "at": "2026-12-26T21:30:50.549055+00:00",
           "values": {
@@ -5257,7 +5188,7 @@
           }
         },
         {
-          "at": "2026-12-27T04:00:55.949634+00:00",
+          "at": "2026-12-27T04:30:52.501938+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -5326,13 +5257,13 @@
           }
         }
       ],
-      "baseline": "2026-12-26T21:30:50.549055+00:00",
+      "baseline": "2026-12-26T22:46:47.554812+00:00",
       "compared": 15,
       "rising": [
         {
           "url": "https://anilist.co/anime/97940",
           "gain": 5,
-          "delta": 4,
+          "delta": 6,
           "rank": 10
         }
       ]
