@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:01:01Z",
+  "updated_at": "2026-12-27T19:30:56Z",
   "today_utc": "2026-12-27",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -1397,8 +1397,8 @@
           "updated_at": "2026-12-27T13:30:51Z"
         },
         "metrics": {
-          "views": 4,
-          "updated_at": "2026-12-27T13:30:51Z",
+          "views": 10,
+          "updated_at": "2026-12-27T19:30:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1441,13 +1441,13 @@
     "total": {
       "published": 56,
       "measured": 56,
-      "views": 435,
-      "mean": 7.77,
+      "views": 441,
+      "mean": 7.88,
       "best": 73,
       "saves": 0,
       "reposts": 1,
       "rate_count": 56,
-      "rate": 1.61,
+      "rate": 1.59,
       "day_count": 47,
       "day_mean": 5.11,
       "followers": 0
@@ -1508,13 +1508,13 @@
       "amv": {
         "published": 28,
         "measured": 28,
-        "views": 205,
-        "mean": 7.32,
+        "views": 211,
+        "mean": 7.54,
         "best": 73,
         "saves": 0,
         "reposts": 0,
         "rate_count": 28,
-        "rate": 1.46,
+        "rate": 1.42,
         "day_count": 24,
         "day_mean": 5.38
       }
@@ -2216,7 +2216,7 @@
           "withheld_sa": null
         },
         "2137172326332465396": {
-          "checked_at": "2026-12-27T13:30:51.505379+00:00",
+          "checked_at": "2026-12-27T19:30:56.537306+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2246,17 +2246,17 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-27T19:01:01.439355+00:00",
+      "as_of": "2026-12-27T19:30:56.809081+00:00",
       "total": {
         "published": 32,
         "measured": 32,
-        "views": 342,
-        "mean": 10.69,
+        "views": 348,
+        "mean": 10.88,
         "best": 73,
         "saves": 0,
         "reposts": 1,
         "rate_count": 32,
-        "rate": 2.05,
+        "rate": 2.01,
         "day_count": 24,
         "day_mean": 7.62
       },
@@ -2275,7 +2275,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-27T22:01:01.439355+03:00",
+      "as_of": "2026-12-27T22:30:56.809081+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2589,16 +2589,16 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 104,
-    "total_views": 621,
+    "total_views": 627,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.77,
+    "avg_engagement_rate": 1.75,
     "news_avg_views": 6,
     "amv_avg_views": 6,
     "news_avg_eng": 1.82,
-    "amv_avg_eng": 1.73
+    "amv_avg_eng": 1.7
   },
   "queue_count": 13,
   "sources": [
@@ -2774,7 +2774,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 105,
+      "age_minutes": 135,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2782,7 +2782,7 @@
       "source": "Anime News Network",
       "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
-      "age_minutes": 116,
+      "age_minutes": 146,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2790,7 +2790,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast for 'Spirit Circle' Announced",
       "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "age_minutes": 399,
+      "age_minutes": 429,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2798,7 +2798,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 127,
+      "age_minutes": 156,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2806,7 +2806,7 @@
       "source": "MyAnimeList",
       "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
       "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "age_minutes": 573,
+      "age_minutes": 603,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2814,7 +2814,7 @@
       "source": "Anime! Anime!",
       "title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/27/106012.html",
-      "age_minutes": 585,
+      "age_minutes": 615,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2822,7 +2822,7 @@
       "source": "Anime News Network",
       "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "age_minutes": 599,
+      "age_minutes": 629,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2830,7 +2830,7 @@
       "source": "Anime! Anime!",
       "title": "永瀬アンナの落語、ファイルーズあいの「お師様！」、高橋伸也の“心の声”…2026年、声優の演技に震えたアニメ名シーン【ライター3選②】「あかね噺」「リゼロ」「ヤニすう」",
       "link": "https://animeanime.jp/article/2026/12/27/106011.html",
-      "age_minutes": 600,
+      "age_minutes": 630,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2838,7 +2838,7 @@
       "source": "Anime News Network",
       "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
-      "age_minutes": 610,
+      "age_minutes": 640,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2846,7 +2846,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/27/106004.html",
-      "age_minutes": 930,
+      "age_minutes": 960,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2854,7 +2854,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー」黒尾や研磨の表情もたまらない！ビスケットにアップリケ刺繍バッジが付いた食玩登場♪",
       "link": "https://animeanime.jp/article/2026/12/27/106001.html",
-      "age_minutes": 1020,
+      "age_minutes": 1050,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2862,7 +2862,7 @@
       "source": "Anime! Anime!",
       "title": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
       "link": "https://animeanime.jp/article/2026/12/27/105999.html",
-      "age_minutes": 1140,
+      "age_minutes": 1170,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2870,7 +2870,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─  先行カット公開",
       "link": "https://animeanime.jp/article/2026/12/27/105998.html",
-      "age_minutes": 1170,
+      "age_minutes": 1200,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2943,14 +2943,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Solo Leveling\nالمونتاج من قناة: Kuroroox",
       "metrics": {
-        "views": 4,
+        "views": 10,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T13:30:51Z"
+        "updated_at": "2026-12-27T19:30:56Z"
       },
       "source": "Kuroroox",
       "sort_ts": "2026-12-27T13:02:43Z"
@@ -5080,7 +5080,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-27T19:01:01.443054+00:00",
+    "as_of": "2026-12-27T19:30:56.813591+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5637,7 +5637,7 @@
           }
         },
         {
-          "at": "2026-12-27T19:01:01.443054+00:00",
+          "at": "2026-12-27T19:30:56.813591+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
