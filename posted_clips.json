@@ -885,7 +885,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -909,7 +909,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -933,7 +933,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -1029,7 +1029,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -1053,7 +1053,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -1101,7 +1101,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -1149,7 +1149,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -1270,14 +1270,14 @@
     "caption_style": "credit_only",
     "tweet": "المونتاج من قناة: Auola Edits",
     "metrics": {
-      "views": 77,
+      "views": 85,
       "likes": 2,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 2.6,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "engagement_rate": 2.35,
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -1373,7 +1373,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T01:01:04Z"
+      "updated_at": "2026-12-28T07:30:47Z"
     }
   },
   {
@@ -1508,6 +1508,16 @@
     "date": "2026-12-28",
     "posted_at": "2026-12-28T07:03:20Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: Dr1zzy"
+    "tweet": "المونتاج من قناة: Dr1zzy",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-28T07:30:47Z"
+    }
   }
 ]
