@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:30:55Z",
+  "updated_at": "2026-12-28T09:00:56Z",
   "today_utc": "2026-12-28",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -775,8 +775,8 @@
         "group": "amv",
         "posted": "2026-12-24T17:01:17+00:00",
         "metrics": {
-          "views": 4,
-          "updated_at": "2026-12-28T02:30:55Z",
+          "views": 5,
+          "updated_at": "2026-12-28T09:00:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1046,8 +1046,8 @@
           "updated_at": "2026-12-26T07:16:05Z"
         },
         "metrics": {
-          "views": 2,
-          "updated_at": "2026-12-28T02:30:55Z",
+          "views": 3,
+          "updated_at": "2026-12-28T09:00:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1283,13 +1283,23 @@
         },
         "metrics": {
           "views": 23,
-          "updated_at": "2026-12-28T02:30:55Z",
+          "updated_at": "2026-12-28T09:00:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 23,
+          "updated_at": "2026-12-28T09:00:56Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 23
       },
       "2137081325412556981": {
         "group": "amv",
@@ -1302,13 +1312,23 @@
         },
         "metrics": {
           "views": 23,
-          "updated_at": "2026-12-28T02:30:55Z",
+          "updated_at": "2026-12-28T09:00:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 23,
+          "updated_at": "2026-12-28T09:00:56Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 23
       },
       "2137103889262379437": {
         "group": "calendar",
@@ -1470,7 +1490,21 @@
         "group": "calendar",
         "posted": "2026-12-28T08:30:55.032897+00:00",
         "style": "studio",
-        "card_copy": "calendar_named"
+        "card_copy": "calendar_named",
+        "early": {
+          "age_seconds": 1800.967103,
+          "views": 0,
+          "updated_at": "2026-12-28T09:00:56Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-28T09:00:56Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1486,28 +1520,28 @@
     "frozen": false,
     "total": {
       "published": 59,
-      "measured": 58,
-      "views": 530,
-      "mean": 9.14,
+      "measured": 59,
+      "views": 532,
+      "mean": 9.02,
       "best": 85,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 58,
-      "rate": 1.51,
-      "day_count": 47,
-      "day_mean": 5.11,
+      "rate_count": 59,
+      "rate": 1.5,
+      "day_count": 49,
+      "day_mean": 5.84,
       "followers": 0
     },
     "groups": {
       "calendar": {
         "published": 8,
-        "measured": 7,
+        "measured": 8,
         "views": 87,
-        "mean": 12.43,
+        "mean": 10.88,
         "best": 28,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 7,
+        "rate_count": 8,
         "rate": 2.3,
         "day_count": 5,
         "day_mean": 7.0
@@ -1548,21 +1582,21 @@
         "reposts": 0,
         "rate_count": 15,
         "rate": 1.78,
-        "day_count": 12,
-        "day_mean": 4.58
+        "day_count": 13,
+        "day_mean": 6.0
       },
       "amv": {
         "published": 29,
         "measured": 29,
-        "views": 233,
-        "mean": 8.03,
+        "views": 235,
+        "mean": 8.1,
         "best": 85,
         "saves": 0,
         "reposts": 0,
         "rate_count": 29,
-        "rate": 1.29,
-        "day_count": 24,
-        "day_mean": 5.38
+        "rate": 1.28,
+        "day_count": 25,
+        "day_mean": 6.08
       }
     },
     "missing_metrics_at": {
@@ -2124,7 +2158,7 @@
           "withheld_sa": null
         },
         "2136145198157619658": {
-          "checked_at": "2026-12-28T02:30:55.492987+00:00",
+          "checked_at": "2026-12-28T09:00:56.407680+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2178,7 +2212,7 @@
           "withheld_sa": null
         },
         "2136719293731451071": {
-          "checked_at": "2026-12-28T02:30:55.492987+00:00",
+          "checked_at": "2026-12-28T09:00:56.407680+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2226,13 +2260,13 @@
           "withheld_sa": null
         },
         "2137081325412556981": {
-          "checked_at": "2026-12-28T02:30:55.492987+00:00",
+          "checked_at": "2026-12-28T09:00:56.407680+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2137088872014393502": {
-          "checked_at": "2026-12-28T02:30:55.492987+00:00",
+          "checked_at": "2026-12-28T09:00:56.407680+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2284,6 +2318,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2137466308283314483": {
+          "checked_at": "2026-12-28T09:00:56.407680+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2304,28 +2344,28 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T08:30:55.036277+00:00",
+      "as_of": "2026-12-28T09:00:56.691853+00:00",
       "total": {
         "published": 35,
-        "measured": 34,
-        "views": 437,
-        "mean": 12.85,
+        "measured": 35,
+        "views": 439,
+        "mean": 12.54,
         "best": 85,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 34,
-        "rate": 1.83,
-        "day_count": 24,
-        "day_mean": 7.62
+        "rate_count": 35,
+        "rate": 1.82,
+        "day_count": 26,
+        "day_mean": 8.81
       },
       "window": {
         "published": 35,
-        "day_count": 24,
-        "day_mean": 7.62,
+        "day_count": 26,
+        "day_mean": 8.81,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 24,
-        "rate": 2.19
+        "rate_count": 26,
+        "rate": 1.75
       },
       "baseline": 0,
       "audience_day": "2026-12-28",
@@ -2333,7 +2373,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T11:30:55.036277+03:00",
+      "as_of": "2026-12-28T12:00:56.691853+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2398,12 +2438,12 @@
       "groups": {
         "amv": {
           "published": 29,
-          "day_count": 24,
-          "day_mean": 5.38,
+          "day_count": 25,
+          "day_mean": 6.08,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 24,
-          "rate": 1.55,
+          "rate_count": 25,
+          "rate": 1.32,
           "early_count": 14,
           "early_mean": 0.57,
           "saves_per_100": 0.0,
@@ -2411,12 +2451,12 @@
         },
         "news": {
           "published": 15,
-          "day_count": 12,
-          "day_mean": 4.58,
+          "day_count": 13,
+          "day_mean": 6.0,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 12,
-          "rate": 3.64,
+          "rate_count": 13,
+          "rate": 2.56,
           "early_count": 7,
           "early_mean": 1.14,
           "saves_per_100": 0.0,
@@ -2424,12 +2464,12 @@
         },
         "news/under_60m": {
           "published": 14,
-          "day_count": 11,
-          "day_mean": 4.73,
+          "day_count": 12,
+          "day_mean": 6.25,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 11,
-          "rate": 3.85,
+          "rate_count": 12,
+          "rate": 2.67,
           "early_count": 7,
           "early_mean": 1.14,
           "saves_per_100": 0.0,
@@ -2456,8 +2496,8 @@
           "reposts": 0,
           "rate_count": 5,
           "rate": 0.0,
-          "early_count": 3,
-          "early_mean": 3.67,
+          "early_count": 4,
+          "early_mean": 2.75,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2502,11 +2542,11 @@
         },
         "amv/120m_plus": {
           "published": 10,
-          "day_count": 8,
-          "day_mean": 2.62,
+          "day_count": 9,
+          "day_mean": 4.89,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 8,
+          "rate_count": 9,
           "rate": 0.0,
           "early_count": 5,
           "early_mean": 0.6,
@@ -2560,8 +2600,8 @@
           "reposts": 0,
           "rate_count": 4,
           "rate": 0.0,
-          "early_count": 3,
-          "early_mean": 3.67,
+          "early_count": 4,
+          "early_mean": 2.75,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2606,11 +2646,11 @@
         },
         "news/title_v6/clean_breaking": {
           "published": 3,
-          "day_count": 1,
-          "day_mean": 5.0,
+          "day_count": 2,
+          "day_mean": 14.0,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 1,
+          "rate_count": 2,
           "rate": 0.0,
           "early_count": 3,
           "early_mean": 2.0,
@@ -2642,20 +2682,20 @@
     },
     "clean_breaking": {
       "published": 6,
-      "measured": 4,
-      "mean_views": 3.0,
+      "measured": 5,
+      "mean_views": 7.0,
       "rate": 0.0
     }
   },
   "analytics": {
     "total_quotes": 0,
     "measured_count": 106,
-    "total_views": 716,
+    "total_views": 718,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 1,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.68,
+    "avg_engagement_rate": 1.67,
     "news_avg_views": 7,
     "amv_avg_views": 7,
     "news_avg_eng": 1.75,
@@ -2732,8 +2772,8 @@
     {
       "title": "Spirit Circle",
       "romaji": "Spirit Circle",
-      "score": 0,
-      "popularity": 9401,
+      "score": 73,
+      "popularity": 10746,
       "trending": 88,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
@@ -2823,7 +2863,7 @@
       "title": "Ao no Hako Season 3",
       "romaji": "Ao no Hako Season 3",
       "score": 0,
-      "popularity": 418,
+      "popularity": 5192,
       "trending": 59,
       "status": "NOT_YET_RELEASED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221678-E2yk4agloJud.jpg",
@@ -2835,7 +2875,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 915,
+      "age_minutes": 945,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2843,15 +2883,23 @@
       "source": "MyAnimeList",
       "title": "Additional Cast for 'Spirit Circle' Announced",
       "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "age_minutes": 1209,
+      "age_minutes": 1239,
       "is_boosted": false,
       "is_trending": true
     },
     {
       "source": "Anime! Anime!",
+      "title": "2026年最も輝いたアニメは「呪術廻戦」！「日本アニメトレンド大賞2026」全8部門が発表",
+      "link": "https://animeanime.jp/article/2026/12/28/106030.html",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "【2026年秋アニメ】完走の先にあった景色とは？ ライターが「見届けた！」3作品「ダンデヴァイン」「バーテックスフォース」「ルルットリリィ」",
       "link": "https://animeanime.jp/article/2026/12/28/106029.html",
-      "age_minutes": 0,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2859,7 +2907,7 @@
       "source": "Anime! Anime!",
       "title": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
       "link": "https://animeanime.jp/article/2026/12/28/106021.html",
-      "age_minutes": 315,
+      "age_minutes": 345,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2867,7 +2915,7 @@
       "source": "Anime! Anime!",
       "title": "「発表！今年イチバン聴いた歌  ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
       "link": "https://animeanime.jp/article/2026/12/28/106020.html",
-      "age_minutes": 319,
+      "age_minutes": 349,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2875,7 +2923,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
       "link": "https://animeanime.jp/article/2026/12/28/106019.html",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2883,7 +2931,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 936,
+      "age_minutes": 966,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2891,7 +2939,7 @@
       "source": "MyAnimeList",
       "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
       "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "age_minutes": 1383,
+      "age_minutes": 1413,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2899,7 +2947,7 @@
       "source": "Anime! Anime!",
       "title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/27/106012.html",
-      "age_minutes": 1395,
+      "age_minutes": 1425,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2907,15 +2955,7 @@
       "source": "Anime News Network",
       "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "age_minutes": 1409,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "永瀬アンナの落語、ファイルーズあいの「お師様！」、高橋伸也の“心の声”…2026年、声優の演技に震えたアニメ名シーン【ライター3選②】「あかね噺」「リゼロ」「ヤニすう」",
-      "link": "https://animeanime.jp/article/2026/12/27/106011.html",
-      "age_minutes": 1410,
+      "age_minutes": 1439,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2955,6 +2995,16 @@
       "posted_at": "2026-12-28T08:30:55.032897+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-28T09:00:56Z"
+      },
       "sort_ts": "2026-12-28T08:30:55.032897+00:00"
     },
     {
@@ -3255,7 +3305,17 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T02:30:55Z"
+        "updated_at": "2026-12-28T09:00:56Z"
+      },
+      "day_one": {
+        "views": 23,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-28T09:00:56Z"
       },
       "sort_ts": "2026-12-27T07:31:07Z"
     },
@@ -3280,7 +3340,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T02:30:55Z"
+        "updated_at": "2026-12-28T09:00:56Z"
       },
       "source": "Klzuwu",
       "sort_ts": "2026-12-27T07:01:06Z"
@@ -3582,14 +3642,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Bleach\nالمونتاج من قناة: ElCruncheroEditz",
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T02:30:55Z"
+        "updated_at": "2026-12-28T09:00:56Z"
       },
       "source": "ElCruncheroEditz",
       "sort_ts": "2026-12-26T07:02:32Z"
@@ -3904,14 +3964,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Jujutsu Kaisen\nالمونتاج من قناة: Zept",
       "metrics": {
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T02:30:55Z"
+        "updated_at": "2026-12-28T09:00:56Z"
       },
       "source": "Zept",
       "sort_ts": "2026-12-24T17:01:17Z"
@@ -5137,7 +5197,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T08:30:55.040006+00:00",
+    "as_of": "2026-12-28T09:00:56.694400+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5692,15 +5752,84 @@
               59
             ]
           }
+        },
+        {
+          "at": "2026-12-28T09:00:56.694400+00:00",
+          "values": {
+            "https://anilist.co/anime/195604": [
+              1,
+              199
+            ],
+            "https://anilist.co/anime/186541": [
+              2,
+              192
+            ],
+            "https://anilist.co/anime/189123": [
+              3,
+              167
+            ],
+            "https://anilist.co/anime/205896": [
+              4,
+              161
+            ],
+            "https://anilist.co/anime/191656": [
+              5,
+              158
+            ],
+            "https://anilist.co/anime/21": [
+              6,
+              135
+            ],
+            "https://anilist.co/anime/219548": [
+              7,
+              88
+            ],
+            "https://anilist.co/anime/206814": [
+              8,
+              88
+            ],
+            "https://anilist.co/anime/212888": [
+              9,
+              87
+            ],
+            "https://anilist.co/anime/205909": [
+              10,
+              87
+            ],
+            "https://anilist.co/anime/97940": [
+              11,
+              81
+            ],
+            "https://anilist.co/anime/207329": [
+              12,
+              74
+            ],
+            "https://anilist.co/anime/213457": [
+              13,
+              71
+            ],
+            "https://anilist.co/anime/180136": [
+              14,
+              71
+            ],
+            "https://anilist.co/anime/213805": [
+              15,
+              67
+            ],
+            "https://anilist.co/anime/221678": [
+              16,
+              59
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-28T02:30:55.765798+00:00",
+      "baseline": "2026-12-28T03:30:51.362931+00:00",
       "compared": 15,
       "rising": [
         {
           "url": "https://anilist.co/anime/21",
           "gain": 2,
-          "delta": 5,
+          "delta": 7,
           "rank": 6
         }
       ]
@@ -5760,21 +5889,21 @@
       },
       "news": {
         "published": 15,
-        "day_count": 12,
-        "day_mean": 4.58,
+        "day_count": 13,
+        "day_mean": 6.0,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 12,
-        "rate": 3.64
+        "rate_count": 13,
+        "rate": 2.56
       },
       "amv": {
         "published": 29,
-        "day_count": 24,
-        "day_mean": 5.38,
+        "day_count": 25,
+        "day_mean": 6.08,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 24,
-        "rate": 1.55
+        "rate_count": 25,
+        "rate": 1.32
       },
       "saudi": {
         "published": 0,
@@ -5805,11 +5934,11 @@
       },
       "clean_breaking": {
         "published": 6,
-        "day_count": 4,
-        "day_mean": 3.0,
+        "day_count": 5,
+        "day_mean": 7.0,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 4,
+        "rate_count": 5,
         "rate": 0.0
       },
       "calendar_named": {
@@ -5852,11 +5981,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-28T07:30:58.725042+00:00",
+      "attempt_at": "2026-12-28T09:00:56.695843+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-28T07:30:58.725042+00:00",
+      "success_at": "2026-12-28T09:00:56.695843+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },

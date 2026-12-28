@@ -2885,7 +2885,17 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T02:30:55Z"
+      "updated_at": "2026-12-28T09:00:56Z"
+    },
+    "day_one": {
+      "views": 23,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-28T09:00:56Z"
     }
   },
   {
@@ -3098,6 +3108,16 @@
     "date": "2026-12-28",
     "posted_at": "2026-12-28T08:30:55.032897+00:00",
     "source": "AniList",
-    "image_hash": ""
+    "image_hash": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-28T09:00:56Z"
+    }
   }
 ]
