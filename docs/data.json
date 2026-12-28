@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:01:04Z",
+  "updated_at": "2026-12-28T15:30:50Z",
   "today_utc": "2026-12-28",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -2469,7 +2469,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T15:01:04.944750+00:00",
+      "as_of": "2026-12-28T15:30:50.282732+00:00",
       "total": {
         "published": 38,
         "measured": 38,
@@ -2498,7 +2498,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T18:01:04.944750+03:00",
+      "as_of": "2026-12-28T18:30:50.282732+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3003,7 +3003,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 1305,
+      "age_minutes": 1335,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3011,7 +3011,7 @@
       "source": "MyAnimeList",
       "title": "New 'Gridman' Anime Project Announced",
       "link": "https://myanimelist.net/news/75105563?_location=rss",
-      "age_minutes": 29,
+      "age_minutes": 59,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3019,7 +3019,7 @@
       "source": "Anime! Anime!",
       "title": "グリッドマンの新企画「NEXT GRIDMAN PROJECT」制作決定！ 雨宮哲監督の応援コメントも「視聴者としてグリッドマンが楽しみ」",
       "link": "https://animeanime.jp/article/2026/12/28/106044.html",
-      "age_minutes": 150,
+      "age_minutes": 180,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3027,7 +3027,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「カリスマ」放送当日に声優全員集合!! メインPVやYouTube生配信情報お披露目☆",
       "link": "https://animeanime.jp/article/2026/12/28/106035.html",
-      "age_minutes": 315,
+      "age_minutes": 345,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3035,7 +3035,7 @@
       "source": "Anime! Anime!",
       "title": "TVアニメ「アオのハコ」Season3制作決定！小林裕介、小原好美が新キャストに「部活の熱が、恋愛の甘酸っぱさがどう変わっていくのか、ぜひ楽しみにしていてください」",
       "link": "https://animeanime.jp/article/2026/12/28/106034.html",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3043,7 +3043,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番活躍したと思う男性声優は？ 内山昂輝、宮野真守、杉田智和… “推せた”編との意外な共通点も！",
       "link": "https://animeanime.jp/article/2026/12/28/106032.html",
-      "age_minutes": 355,
+      "age_minutes": 385,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3051,7 +3051,7 @@
       "source": "Anime! Anime!",
       "title": "2026年最も輝いたアニメは「呪術廻戦」！「日本アニメトレンド大賞2026」全8部門が発表",
       "link": "https://animeanime.jp/article/2026/12/28/106030.html",
-      "age_minutes": 375,
+      "age_minutes": 405,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3059,7 +3059,7 @@
       "source": "Anime! Anime!",
       "title": "【2026年秋アニメ】完走の先にあった景色とは？ ライターが「見届けた！」3作品「ダンデヴァイン」「バーテックスフォース」「ルルットリリィ」",
       "link": "https://animeanime.jp/article/2026/12/28/106029.html",
-      "age_minutes": 390,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3067,7 +3067,7 @@
       "source": "Anime! Anime!",
       "title": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
       "link": "https://animeanime.jp/article/2026/12/28/106021.html",
-      "age_minutes": 705,
+      "age_minutes": 735,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3075,7 +3075,7 @@
       "source": "Anime! Anime!",
       "title": "「発表！今年イチバン聴いた歌  ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
       "link": "https://animeanime.jp/article/2026/12/28/106020.html",
-      "age_minutes": 709,
+      "age_minutes": 739,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3083,7 +3083,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
       "link": "https://animeanime.jp/article/2026/12/28/106019.html",
-      "age_minutes": 720,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3091,7 +3091,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 1327,
+      "age_minutes": 1356,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5334,7 +5334,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T15:01:04.949032+00:00",
+    "as_of": "2026-12-28T15:30:50.285673+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5891,7 +5891,7 @@
           }
         },
         {
-          "at": "2026-12-28T15:01:04.949032+00:00",
+          "at": "2026-12-28T15:30:50.285673+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
