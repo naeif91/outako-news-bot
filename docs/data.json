@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:01:20Z",
+  "updated_at": "2026-12-28T16:30:53Z",
   "today_utc": "2026-12-28",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-28T16:01:20.186708+00:00",
-      "queue_count": 12
+      "queue_count": 13
     },
     "amv": {
       "today": 3,
@@ -1136,7 +1136,7 @@
         },
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-28T10:30:53Z",
+          "updated_at": "2026-12-28T16:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1371,8 +1371,8 @@
           "updated_at": "2026-12-27T10:00:56Z"
         },
         "metrics": {
-          "views": 12,
-          "updated_at": "2026-12-28T10:30:53Z",
+          "views": 14,
+          "updated_at": "2026-12-28T16:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1488,14 +1488,24 @@
           "updated_at": "2026-12-27T16:08:47Z"
         },
         "metrics": {
-          "views": 9,
-          "updated_at": "2026-12-28T10:30:53Z",
+          "views": 10,
+          "updated_at": "2026-12-28T16:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 10,
+          "updated_at": "2026-12-28T16:30:53Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 10
       },
       "2137451223129198597": {
         "group": "news",
@@ -1618,7 +1628,21 @@
         "group": "picks",
         "posted": "2026-12-28T16:01:20.186708+00:00",
         "style": "studio",
-        "card_copy": "picks_time"
+        "card_copy": "picks_time",
+        "early": {
+          "age_seconds": 1772.813292,
+          "views": 0,
+          "updated_at": "2026-12-28T16:30:53Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-28T16:30:53Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1634,16 +1658,16 @@
     "frozen": false,
     "total": {
       "published": 63,
-      "measured": 62,
-      "views": 590,
-      "mean": 9.52,
+      "measured": 63,
+      "views": 593,
+      "mean": 9.41,
       "best": 89,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 62,
-      "rate": 1.36,
-      "day_count": 54,
-      "day_mean": 6.56,
+      "rate_count": 63,
+      "rate": 1.35,
+      "day_count": 55,
+      "day_mean": 6.62,
       "followers": 0
     },
     "groups": {
@@ -1662,16 +1686,16 @@
       },
       "picks": {
         "published": 6,
-        "measured": 5,
-        "views": 31,
-        "mean": 6.2,
-        "best": 9,
+        "measured": 6,
+        "views": 32,
+        "mean": 5.33,
+        "best": 10,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 5,
+        "rate_count": 6,
         "rate": 0.0,
-        "day_count": 4,
-        "day_mean": 3.25
+        "day_count": 5,
+        "day_mean": 4.6
       },
       "ranking": {
         "published": 2,
@@ -1689,13 +1713,13 @@
       "news": {
         "published": 16,
         "measured": 16,
-        "views": 198,
-        "mean": 12.38,
+        "views": 200,
+        "mean": 12.5,
         "best": 80,
         "saves": 0,
         "reposts": 0,
         "rate_count": 16,
-        "rate": 1.52,
+        "rate": 1.5,
         "day_count": 14,
         "day_mean": 6.43
       },
@@ -2343,7 +2367,7 @@
           "withheld_sa": null
         },
         "2136749208170336388": {
-          "checked_at": "2026-12-28T10:30:53.497011+00:00",
+          "checked_at": "2026-12-28T16:30:53.507719+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2397,7 +2421,7 @@
           "withheld_sa": null
         },
         "2137119022579622275": {
-          "checked_at": "2026-12-28T10:30:53.497011+00:00",
+          "checked_at": "2026-12-28T16:30:53.507719+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2415,7 +2439,7 @@
           "withheld_sa": null
         },
         "2137217194148991170": {
-          "checked_at": "2026-12-28T10:30:53.497011+00:00",
+          "checked_at": "2026-12-28T16:30:53.507719+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2455,6 +2479,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2137579660146073927": {
+          "checked_at": "2026-12-28T16:30:53.507719+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2475,28 +2505,28 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T16:01:20.189558+00:00",
+      "as_of": "2026-12-28T16:30:53.816797+00:00",
       "total": {
         "published": 39,
-        "measured": 38,
-        "views": 497,
-        "mean": 13.08,
+        "measured": 39,
+        "views": 500,
+        "mean": 12.82,
         "best": 89,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 38,
-        "rate": 1.61,
-        "day_count": 31,
-        "day_mean": 9.58
+        "rate_count": 39,
+        "rate": 1.6,
+        "day_count": 32,
+        "day_mean": 9.59
       },
       "window": {
         "published": 39,
-        "day_count": 31,
-        "day_mean": 9.58,
+        "day_count": 32,
+        "day_mean": 9.59,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 31,
-        "rate": 2.02
+        "rate_count": 32,
+        "rate": 1.95
       },
       "baseline": 0,
       "audience_day": "2026-12-28",
@@ -2504,7 +2534,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T19:01:20.189558+03:00",
+      "as_of": "2026-12-28T19:30:53.816797+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2690,26 +2720,26 @@
         },
         "picks": {
           "published": 6,
-          "day_count": 4,
-          "day_mean": 3.25,
+          "day_count": 5,
+          "day_mean": 4.6,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 4,
+          "rate_count": 5,
           "rate": 0.0,
-          "early_count": 2,
+          "early_count": 3,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
         "picks/120m_plus": {
           "published": 6,
-          "day_count": 4,
-          "day_mean": 3.25,
+          "day_count": 5,
+          "day_mean": 4.6,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 4,
+          "rate_count": 5,
           "rate": 0.0,
-          "early_count": 2,
+          "early_count": 3,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
@@ -2825,18 +2855,18 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 109,
-    "total_views": 776,
+    "total_views": 779,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 1,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.55,
+    "avg_engagement_rate": 1.54,
     "news_avg_views": 7,
     "amv_avg_views": 7,
-    "news_avg_eng": 1.57,
+    "news_avg_eng": 1.56,
     "amv_avg_eng": 1.52
   },
-  "queue_count": 12,
+  "queue_count": 13,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3007,10 +3037,18 @@
   ],
   "queue_preview": [
     {
+      "source": "MyAnimeList",
+      "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
+      "link": "https://myanimelist.net/news/75105820?_location=rss",
+      "age_minutes": 27,
+      "is_boosted": false,
+      "is_trending": true
+    },
+    {
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 1365,
+      "age_minutes": 1395,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3018,7 +3056,7 @@
       "source": "MyAnimeList",
       "title": "New 'Gridman' Anime Project Announced",
       "link": "https://myanimelist.net/news/75105563?_location=rss",
-      "age_minutes": 90,
+      "age_minutes": 119,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3026,7 +3064,7 @@
       "source": "Anime! Anime!",
       "title": "グリッドマンの新企画「NEXT GRIDMAN PROJECT」制作決定！ 雨宮哲監督の応援コメントも「視聴者としてグリッドマンが楽しみ」",
       "link": "https://animeanime.jp/article/2026/12/28/106044.html",
-      "age_minutes": 211,
+      "age_minutes": 240,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3034,7 +3072,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「カリスマ」放送当日に声優全員集合!! メインPVやYouTube生配信情報お披露目☆",
       "link": "https://animeanime.jp/article/2026/12/28/106035.html",
-      "age_minutes": 376,
+      "age_minutes": 405,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3042,7 +3080,7 @@
       "source": "Anime! Anime!",
       "title": "TVアニメ「アオのハコ」Season3制作決定！小林裕介、小原好美が新キャストに「部活の熱が、恋愛の甘酸っぱさがどう変わっていくのか、ぜひ楽しみにしていてください」",
       "link": "https://animeanime.jp/article/2026/12/28/106034.html",
-      "age_minutes": 391,
+      "age_minutes": 420,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3050,7 +3088,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番活躍したと思う男性声優は？ 内山昂輝、宮野真守、杉田智和… “推せた”編との意外な共通点も！",
       "link": "https://animeanime.jp/article/2026/12/28/106032.html",
-      "age_minutes": 416,
+      "age_minutes": 445,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3058,7 +3096,7 @@
       "source": "Anime! Anime!",
       "title": "2026年最も輝いたアニメは「呪術廻戦」！「日本アニメトレンド大賞2026」全8部門が発表",
       "link": "https://animeanime.jp/article/2026/12/28/106030.html",
-      "age_minutes": 436,
+      "age_minutes": 465,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3066,7 +3104,7 @@
       "source": "Anime! Anime!",
       "title": "【2026年秋アニメ】完走の先にあった景色とは？ ライターが「見届けた！」3作品「ダンデヴァイン」「バーテックスフォース」「ルルットリリィ」",
       "link": "https://animeanime.jp/article/2026/12/28/106029.html",
-      "age_minutes": 451,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3074,7 +3112,7 @@
       "source": "Anime! Anime!",
       "title": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
       "link": "https://animeanime.jp/article/2026/12/28/106021.html",
-      "age_minutes": 766,
+      "age_minutes": 795,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3082,7 +3120,7 @@
       "source": "Anime! Anime!",
       "title": "「発表！今年イチバン聴いた歌  ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
       "link": "https://animeanime.jp/article/2026/12/28/106020.html",
-      "age_minutes": 769,
+      "age_minutes": 799,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3090,7 +3128,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
       "link": "https://animeanime.jp/article/2026/12/28/106019.html",
-      "age_minutes": 781,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3098,7 +3136,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 1387,
+      "age_minutes": 1416,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3145,6 +3183,16 @@
       "posted_at": "2026-12-28T16:01:20.186708+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-28T16:30:53Z"
+      },
       "sort_ts": "2026-12-28T16:01:20.186708+00:00"
     },
     {
@@ -3365,14 +3413,14 @@
       "source": "AniList",
       "image_hash": "",
       "metrics": {
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T10:30:53Z"
+        "updated_at": "2026-12-28T16:30:53Z"
       },
       "sort_ts": "2026-12-27T16:01:01.560611+00:00"
     },
@@ -3443,14 +3491,14 @@
       "tweet": "Ao no Hako Season 3\nالإعلان رسمياً عن إنتاج الموسم الثالث من أنمي الرومانسية والرياضة الصندوق الأزرق Blue Box بالتزامن مع عرض الحلقة الأخيرة من الموسم الثاني، مع كشف العرض التشويقي والملصق وانضمام طاقم أصوات جديد.",
       "image_hash": "39e9f17869c9c96d",
       "metrics": {
-        "views": 12,
+        "views": 14,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T10:30:53Z"
+        "updated_at": "2026-12-28T16:30:53Z"
       },
       "day_one": {
         "views": 12,
@@ -3794,7 +3842,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T10:30:53Z"
+        "updated_at": "2026-12-28T16:30:53Z"
       },
       "source": "TRAV",
       "sort_ts": "2026-12-26T09:01:24Z"
@@ -5318,7 +5366,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T16:01:20.192696+00:00",
+    "as_of": "2026-12-28T16:30:53.820087+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5875,7 +5923,7 @@
           }
         },
         {
-          "at": "2026-12-28T16:01:20.192696+00:00",
+          "at": "2026-12-28T16:30:53.820087+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -5990,8 +6038,8 @@
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
-      0,
       1,
+      0,
       2,
       3,
       4,
@@ -6001,7 +6049,8 @@
       8,
       9,
       10,
-      11
+      11,
+      12
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -6026,11 +6075,11 @@
       },
       "picks": {
         "published": 6,
-        "day_count": 4,
-        "day_mean": 3.25,
+        "day_count": 5,
+        "day_mean": 4.6,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 4,
+        "rate_count": 5,
         "rate": 0.0
       },
       "news": {
@@ -6107,11 +6156,11 @@
       },
       "picks_time": {
         "published": 4,
-        "day_count": 2,
-        "day_mean": 4.0,
+        "day_count": 3,
+        "day_mean": 6.0,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 2,
+        "rate_count": 3,
         "rate": 0.0
       },
       "picks_standard": {
