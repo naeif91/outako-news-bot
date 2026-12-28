@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:17:12Z",
+  "updated_at": "2026-12-28T00:30:50Z",
   "today_utc": "2026-12-28",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -930,7 +930,7 @@
         },
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-27T18:30:49Z",
+          "updated_at": "2026-12-28T00:30:50Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1253,7 +1253,7 @@
         },
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-27T18:30:49Z",
+          "updated_at": "2026-12-28T00:30:50Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -2103,7 +2103,7 @@
           "withheld_sa": null
         },
         "2136386770950381889": {
-          "checked_at": "2026-12-27T18:30:49.150865+00:00",
+          "checked_at": "2026-12-28T00:30:50.020897+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2175,7 +2175,7 @@
           "withheld_sa": null
         },
         "2136870233847509457": {
-          "checked_at": "2026-12-27T18:30:49.150865+00:00",
+          "checked_at": "2026-12-28T00:30:50.020897+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2247,7 +2247,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T00:17:12.526951+00:00",
+      "as_of": "2026-12-28T00:30:50.346179+00:00",
       "total": {
         "published": 32,
         "measured": 32,
@@ -2276,7 +2276,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T03:17:12.526951+03:00",
+      "as_of": "2026-12-28T03:30:50.346179+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2775,7 +2775,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 421,
+      "age_minutes": 435,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2783,7 +2783,7 @@
       "source": "Anime News Network",
       "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
-      "age_minutes": 432,
+      "age_minutes": 446,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2791,7 +2791,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast for 'Spirit Circle' Announced",
       "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "age_minutes": 715,
+      "age_minutes": 729,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2799,7 +2799,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 443,
+      "age_minutes": 456,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2807,7 +2807,7 @@
       "source": "MyAnimeList",
       "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
       "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "age_minutes": 889,
+      "age_minutes": 903,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2815,7 +2815,7 @@
       "source": "Anime! Anime!",
       "title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/27/106012.html",
-      "age_minutes": 902,
+      "age_minutes": 915,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2823,7 +2823,7 @@
       "source": "Anime News Network",
       "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "age_minutes": 915,
+      "age_minutes": 929,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2831,7 +2831,7 @@
       "source": "Anime! Anime!",
       "title": "永瀬アンナの落語、ファイルーズあいの「お師様！」、高橋伸也の“心の声”…2026年、声優の演技に震えたアニメ名シーン【ライター3選②】「あかね噺」「リゼロ」「ヤニすう」",
       "link": "https://animeanime.jp/article/2026/12/27/106011.html",
-      "age_minutes": 917,
+      "age_minutes": 930,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2839,7 +2839,7 @@
       "source": "Anime News Network",
       "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
-      "age_minutes": 927,
+      "age_minutes": 940,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2847,7 +2847,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/27/106004.html",
-      "age_minutes": 1247,
+      "age_minutes": 1260,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2855,7 +2855,7 @@
       "source": "Anime! Anime!",
       "title": "「ハイキュー」黒尾や研磨の表情もたまらない！ビスケットにアップリケ刺繍バッジが付いた食玩登場♪",
       "link": "https://animeanime.jp/article/2026/12/27/106001.html",
-      "age_minutes": 1337,
+      "age_minutes": 1350,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3158,7 +3158,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T18:30:49Z"
+        "updated_at": "2026-12-28T00:30:50Z"
       },
       "source": "ZEORUZ",
       "sort_ts": "2026-12-26T17:02:18Z"
@@ -3608,7 +3608,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T18:30:49Z"
+        "updated_at": "2026-12-28T00:30:50Z"
       },
       "source": "PAIN 疼痛",
       "sort_ts": "2026-12-25T09:01:13Z"
@@ -5065,7 +5065,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T00:17:12.529837+00:00",
+    "as_of": "2026-12-28T00:30:50.348708+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5622,7 +5622,7 @@
           }
         },
         {
-          "at": "2026-12-28T00:17:12.529837+00:00",
+          "at": "2026-12-28T00:30:50.348708+00:00",
           "values": {
             "https://anilist.co/anime/189123": [
               1,
