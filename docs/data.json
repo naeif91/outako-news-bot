@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:00:59Z",
+  "updated_at": "2026-12-28T10:30:55Z",
   "today_utc": "2026-12-28",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-28T08:30:55.032897+00:00",
-      "queue_count": 0
+      "queue_count": 1
     },
     "amv": {
       "today": 2,
@@ -1136,7 +1136,7 @@
         },
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-28T04:30:52Z",
+          "updated_at": "2026-12-28T10:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1372,13 +1372,23 @@
         },
         "metrics": {
           "views": 12,
-          "updated_at": "2026-12-28T04:30:52Z",
+          "updated_at": "2026-12-28T10:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 12,
+          "updated_at": "2026-12-28T10:30:53Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 12
       },
       "2137111942892335433": {
         "group": "amv",
@@ -1458,8 +1468,8 @@
           "updated_at": "2026-12-27T16:08:47Z"
         },
         "metrics": {
-          "views": 7,
-          "updated_at": "2026-12-28T04:30:52Z",
+          "views": 9,
+          "updated_at": "2026-12-28T10:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1560,15 +1570,15 @@
     "total": {
       "published": 60,
       "measured": 60,
-      "views": 546,
-      "mean": 9.1,
+      "views": 548,
+      "mean": 9.13,
       "best": 85,
       "saves": 0,
       "reposts": 1,
       "rate_count": 60,
-      "rate": 1.47,
-      "day_count": 51,
-      "day_mean": 6.24,
+      "rate": 1.46,
+      "day_count": 52,
+      "day_mean": 6.35,
       "followers": 0
     },
     "groups": {
@@ -1588,8 +1598,8 @@
       "picks": {
         "published": 5,
         "measured": 5,
-        "views": 28,
-        "mean": 5.6,
+        "views": 30,
+        "mean": 6.0,
         "best": 9,
         "saves": 0,
         "reposts": 0,
@@ -1621,8 +1631,8 @@
         "reposts": 0,
         "rate_count": 15,
         "rate": 1.68,
-        "day_count": 13,
-        "day_mean": 6.0
+        "day_count": 14,
+        "day_mean": 6.43
       },
       "amv": {
         "published": 30,
@@ -2269,7 +2279,7 @@
           "withheld_sa": null
         },
         "2136749208170336388": {
-          "checked_at": "2026-12-28T04:30:52.357187+00:00",
+          "checked_at": "2026-12-28T10:30:53.497011+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2323,7 +2333,7 @@
           "withheld_sa": null
         },
         "2137119022579622275": {
-          "checked_at": "2026-12-28T04:30:52.357187+00:00",
+          "checked_at": "2026-12-28T10:30:53.497011+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2341,7 +2351,7 @@
           "withheld_sa": null
         },
         "2137217194148991170": {
-          "checked_at": "2026-12-28T04:30:52.357187+00:00",
+          "checked_at": "2026-12-28T10:30:53.497011+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2389,28 +2399,28 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T10:00:59.602204+00:00",
+      "as_of": "2026-12-28T10:30:55.445936+00:00",
       "total": {
         "published": 36,
         "measured": 36,
-        "views": 453,
-        "mean": 12.58,
+        "views": 455,
+        "mean": 12.64,
         "best": 85,
         "saves": 0,
         "reposts": 1,
         "rate_count": 36,
-        "rate": 1.77,
-        "day_count": 28,
-        "day_mean": 9.32
+        "rate": 1.76,
+        "day_count": 29,
+        "day_mean": 9.41
       },
       "window": {
         "published": 36,
-        "day_count": 28,
-        "day_mean": 9.32,
+        "day_count": 29,
+        "day_mean": 9.41,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 28,
-        "rate": 2.3
+        "rate_count": 29,
+        "rate": 2.2
       },
       "baseline": 0,
       "audience_day": "2026-12-28",
@@ -2418,7 +2428,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T13:00:59.602204+03:00",
+      "as_of": "2026-12-28T13:30:55.445936+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2497,12 +2507,12 @@
         },
         "news": {
           "published": 15,
-          "day_count": 13,
-          "day_mean": 6.0,
+          "day_count": 14,
+          "day_mean": 6.43,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 13,
-          "rate": 2.56,
+          "rate_count": 14,
+          "rate": 2.22,
           "early_count": 7,
           "early_mean": 1.14,
           "saves_per_100": 0.0,
@@ -2510,12 +2520,12 @@
         },
         "news/under_60m": {
           "published": 14,
-          "day_count": 12,
-          "day_mean": 6.25,
+          "day_count": 13,
+          "day_mean": 6.69,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 12,
-          "rate": 2.67,
+          "rate_count": 13,
+          "rate": 2.3,
           "early_count": 7,
           "early_mean": 1.14,
           "saves_per_100": 0.0,
@@ -2692,11 +2702,11 @@
         },
         "news/title_v6/clean_breaking": {
           "published": 3,
-          "day_count": 2,
-          "day_mean": 14.0,
+          "day_count": 3,
+          "day_mean": 13.33,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 2,
+          "rate_count": 3,
           "rate": 0.0,
           "early_count": 3,
           "early_mean": 2.0,
@@ -2728,26 +2738,26 @@
     },
     "clean_breaking": {
       "published": 6,
-      "measured": 5,
-      "mean_views": 7.0,
+      "measured": 6,
+      "mean_views": 7.8,
       "rate": 0.0
     }
   },
   "analytics": {
     "total_quotes": 0,
     "measured_count": 106,
-    "total_views": 732,
+    "total_views": 734,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 1,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.64,
+    "avg_engagement_rate": 1.63,
     "news_avg_views": 7,
     "amv_avg_views": 7,
-    "news_avg_eng": 1.69,
+    "news_avg_eng": 1.68,
     "amv_avg_eng": 1.59
   },
-  "queue_count": 0,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2916,7 +2926,16 @@
       "url": "https://anilist.co/anime/178083"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年一番好きな男性キャラは？ 3位「BLEACH」黒崎一護、2位「鬼滅の刃」矢琶羽、1位は…【2026年アニメ！アニメ！総選挙】",
+      "link": "https://animeanime.jp/article/2026/12/28/106037.html",
+      "age_minutes": 25,
+      "is_boosted": true,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "type": "amv",
@@ -3084,14 +3103,14 @@
       "source": "AniList",
       "image_hash": "",
       "metrics": {
-        "views": 7,
+        "views": 9,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T04:30:52Z"
+        "updated_at": "2026-12-28T10:30:53Z"
       },
       "sort_ts": "2026-12-27T16:01:01.560611+00:00"
     },
@@ -3169,7 +3188,17 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T04:30:52Z"
+        "updated_at": "2026-12-28T10:30:53Z"
+      },
+      "day_one": {
+        "views": 12,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-28T10:30:53Z"
       },
       "sort_ts": "2026-12-27T09:30:55Z"
     },
@@ -3503,7 +3532,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T04:30:52Z"
+        "updated_at": "2026-12-28T10:30:53Z"
       },
       "source": "TRAV",
       "sort_ts": "2026-12-26T09:01:24Z"
@@ -5154,7 +5183,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T10:00:59.606873+00:00",
+    "as_of": "2026-12-28T10:30:55.449881+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5711,7 +5740,7 @@
           }
         },
         {
-          "at": "2026-12-28T10:00:59.606873+00:00",
+          "at": "2026-12-28T10:30:55.449881+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -5794,7 +5823,9 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [],
+    "shortlist_preview_indexes": [
+      0
+    ],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
@@ -5827,12 +5858,12 @@
       },
       "news": {
         "published": 15,
-        "day_count": 13,
-        "day_mean": 6.0,
+        "day_count": 14,
+        "day_mean": 6.43,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 13,
-        "rate": 2.56
+        "rate_count": 14,
+        "rate": 2.22
       },
       "amv": {
         "published": 30,
@@ -5872,11 +5903,11 @@
       },
       "clean_breaking": {
         "published": 6,
-        "day_count": 5,
-        "day_mean": 7.0,
+        "day_count": 6,
+        "day_mean": 7.83,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 5,
+        "rate_count": 6,
         "rate": 0.0
       },
       "calendar_named": {

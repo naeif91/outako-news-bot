@@ -2986,7 +2986,17 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T04:30:52Z"
+      "updated_at": "2026-12-28T10:30:53Z"
+    },
+    "day_one": {
+      "views": 12,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-28T10:30:53Z"
     }
   },
   {
@@ -3031,14 +3041,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 7,
+      "views": 9,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T04:30:52Z"
+      "updated_at": "2026-12-28T10:30:53Z"
     }
   },
   {
@@ -3119,5 +3129,13 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-28T09:00:56Z"
     }
+  },
+  {
+    "url": "https://animeanime.jp/article/2026/12/28/106037.html",
+    "date": "",
+    "title": "2026年一番好きな男性キャラは？ 3位「BLEACH」黒崎一護、2位「鬼滅の刃」矢琶羽、1位は…【2026年アニメ！アニメ！総選挙】",
+    "source": "Anime! Anime!",
+    "tweet": "",
+    "image_hash": "183ab1132a2d8fae"
   }
 ]
