@@ -3037,7 +3037,8 @@
     "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": "edc9c195f1f03868"
+    "image_hash": "edc9c195f1f03868",
+    "type": "news"
   },
   {
     "type": "news",
@@ -3052,6 +3053,16 @@
     "experiment": "viewer-context-v3",
     "has_trailer_reply": true,
     "tweet": "Spirit Circle | الإعلان عن انضمام طاقم أصوات إضافي لأنمي الفانتازيا والتشويق، مع الكشف عن مؤدية شارة النهاية Anna Nagase.\nالمؤدية تؤدي شارة النهاية بعنوان Koko ga Donna Sekai demo، ويُعد العمل آخر أعمال المخرج الراحل Tatsuo Sato.",
-    "image_hash": "344c4d0c49414c47"
+    "image_hash": "344c4d0c49414c47",
+    "metrics": {
+      "views": 1,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 1,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 100.0,
+      "updated_at": "2026-12-28T08:01:10Z"
+    }
   }
 ]
