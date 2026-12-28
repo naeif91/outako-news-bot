@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:00:56Z",
+  "updated_at": "2026-12-28T02:30:55Z",
   "today_utc": "2026-12-28",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -776,7 +776,7 @@
         "posted": "2026-12-24T17:01:17+00:00",
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-27T20:00:58Z",
+          "updated_at": "2026-12-28T02:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1046,8 +1046,8 @@
           "updated_at": "2026-12-26T07:16:05Z"
         },
         "metrics": {
-          "views": 1,
-          "updated_at": "2026-12-27T20:00:58Z",
+          "views": 2,
+          "updated_at": "2026-12-28T02:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1282,8 +1282,8 @@
           "updated_at": "2026-12-27T08:00:55Z"
         },
         "metrics": {
-          "views": 20,
-          "updated_at": "2026-12-27T20:00:58Z",
+          "views": 23,
+          "updated_at": "2026-12-28T02:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1301,8 +1301,8 @@
           "updated_at": "2026-12-27T07:31:00Z"
         },
         "metrics": {
-          "views": 22,
-          "updated_at": "2026-12-27T20:00:58Z",
+          "views": 23,
+          "updated_at": "2026-12-28T02:30:55Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1442,13 +1442,13 @@
     "total": {
       "published": 56,
       "measured": 56,
-      "views": 487,
-      "mean": 8.7,
+      "views": 492,
+      "mean": 8.79,
       "best": 77,
       "saves": 0,
       "reposts": 1,
       "rate_count": 56,
-      "rate": 1.44,
+      "rate": 1.42,
       "day_count": 47,
       "day_mean": 5.11,
       "followers": 0
@@ -1496,26 +1496,26 @@
       "news": {
         "published": 14,
         "measured": 14,
-        "views": 144,
-        "mean": 10.29,
+        "views": 147,
+        "mean": 10.5,
         "best": 48,
         "saves": 0,
         "reposts": 0,
         "rate_count": 14,
-        "rate": 1.39,
+        "rate": 1.36,
         "day_count": 12,
         "day_mean": 4.58
       },
       "amv": {
         "published": 28,
         "measured": 28,
-        "views": 221,
-        "mean": 7.89,
+        "views": 223,
+        "mean": 7.96,
         "best": 77,
         "saves": 0,
         "reposts": 0,
         "rate_count": 28,
-        "rate": 1.36,
+        "rate": 1.35,
         "day_count": 24,
         "day_mean": 5.38
       }
@@ -2079,7 +2079,7 @@
           "withheld_sa": null
         },
         "2136145198157619658": {
-          "checked_at": "2026-12-27T20:00:58.901159+00:00",
+          "checked_at": "2026-12-28T02:30:55.492987+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2133,7 +2133,7 @@
           "withheld_sa": null
         },
         "2136719293731451071": {
-          "checked_at": "2026-12-27T20:00:58.901159+00:00",
+          "checked_at": "2026-12-28T02:30:55.492987+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2181,13 +2181,13 @@
           "withheld_sa": null
         },
         "2137081325412556981": {
-          "checked_at": "2026-12-27T20:00:58.901159+00:00",
+          "checked_at": "2026-12-28T02:30:55.492987+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2137088872014393502": {
-          "checked_at": "2026-12-27T20:00:58.901159+00:00",
+          "checked_at": "2026-12-28T02:30:55.492987+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2247,17 +2247,17 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T02:00:56.374451+00:00",
+      "as_of": "2026-12-28T02:30:55.761789+00:00",
       "total": {
         "published": 32,
         "measured": 32,
-        "views": 394,
-        "mean": 12.31,
+        "views": 399,
+        "mean": 12.47,
         "best": 77,
         "saves": 0,
         "reposts": 1,
         "rate_count": 32,
-        "rate": 1.78,
+        "rate": 1.75,
         "day_count": 24,
         "day_mean": 7.62
       },
@@ -2276,7 +2276,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T05:00:56.374451+03:00",
+      "as_of": "2026-12-28T05:30:55.761789+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2590,16 +2590,16 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 105,
-    "total_views": 673,
+    "total_views": 678,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.63,
+    "avg_engagement_rate": 1.62,
     "news_avg_views": 6,
     "amv_avg_views": 6,
-    "news_avg_eng": 1.61,
-    "amv_avg_eng": 1.66
+    "news_avg_eng": 1.59,
+    "amv_avg_eng": 1.65
   },
   "queue_count": 10,
   "sources": [
@@ -2775,7 +2775,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 525,
+      "age_minutes": 555,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2783,7 +2783,7 @@
       "source": "Anime News Network",
       "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
-      "age_minutes": 536,
+      "age_minutes": 566,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2791,7 +2791,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast for 'Spirit Circle' Announced",
       "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "age_minutes": 819,
+      "age_minutes": 849,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2799,7 +2799,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 546,
+      "age_minutes": 576,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2807,7 +2807,7 @@
       "source": "MyAnimeList",
       "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
       "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "age_minutes": 993,
+      "age_minutes": 1023,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2815,7 +2815,7 @@
       "source": "Anime! Anime!",
       "title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/27/106012.html",
-      "age_minutes": 1005,
+      "age_minutes": 1035,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2823,7 +2823,7 @@
       "source": "Anime News Network",
       "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "age_minutes": 1019,
+      "age_minutes": 1049,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2831,7 +2831,7 @@
       "source": "Anime! Anime!",
       "title": "永瀬アンナの落語、ファイルーズあいの「お師様！」、高橋伸也の“心の声”…2026年、声優の演技に震えたアニメ名シーン【ライター3選②】「あかね噺」「リゼロ」「ヤニすう」",
       "link": "https://animeanime.jp/article/2026/12/27/106011.html",
-      "age_minutes": 1020,
+      "age_minutes": 1050,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2839,7 +2839,7 @@
       "source": "Anime News Network",
       "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
-      "age_minutes": 1030,
+      "age_minutes": 1060,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2847,7 +2847,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/27/106004.html",
-      "age_minutes": 1350,
+      "age_minutes": 1380,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3092,14 +3092,14 @@
       "tweet": "Black Clover Final Season | الإعلان رسمياً عن بدء إنتاج الموسم الأخير من أنمي بلاك كلوفر Black Clover، مع كشف الملصق التشويقي الأول وانضمام طاقم أصوات جديد.",
       "image_hash": "1ecdce9e6ce48787",
       "metrics": {
-        "views": 20,
+        "views": 23,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T20:00:58Z"
+        "updated_at": "2026-12-28T02:30:55Z"
       },
       "sort_ts": "2026-12-27T07:31:07Z"
     },
@@ -3117,14 +3117,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Hunter x Hunter\nالمونتاج من قناة: Klzuwu",
       "metrics": {
-        "views": 22,
+        "views": 23,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T20:00:58Z"
+        "updated_at": "2026-12-28T02:30:55Z"
       },
       "source": "Klzuwu",
       "sort_ts": "2026-12-27T07:01:06Z"
@@ -3426,14 +3426,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Bleach\nالمونتاج من قناة: ElCruncheroEditz",
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T20:00:58Z"
+        "updated_at": "2026-12-28T02:30:55Z"
       },
       "source": "ElCruncheroEditz",
       "sort_ts": "2026-12-26T07:02:32Z"
@@ -3755,7 +3755,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T20:00:58Z"
+        "updated_at": "2026-12-28T02:30:55Z"
       },
       "source": "Zept",
       "sort_ts": "2026-12-24T17:01:17Z"
@@ -5057,79 +5057,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T02:00:56.376682+00:00",
+    "as_of": "2026-12-28T02:30:55.765798+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-27T18:30:49.448082+00:00",
-          "values": {
-            "https://anilist.co/anime/189123": [
-              1,
-              484
-            ],
-            "https://anilist.co/anime/186541": [
-              2,
-              475
-            ],
-            "https://anilist.co/anime/205896": [
-              3,
-              435
-            ],
-            "https://anilist.co/anime/195604": [
-              4,
-              430
-            ],
-            "https://anilist.co/anime/206814": [
-              5,
-              336
-            ],
-            "https://anilist.co/anime/191656": [
-              6,
-              312
-            ],
-            "https://anilist.co/anime/221678": [
-              7,
-              234
-            ],
-            "https://anilist.co/anime/219548": [
-              8,
-              201
-            ],
-            "https://anilist.co/anime/205909": [
-              9,
-              189
-            ],
-            "https://anilist.co/anime/21": [
-              10,
-              172
-            ],
-            "https://anilist.co/anime/213805": [
-              11,
-              153
-            ],
-            "https://anilist.co/anime/180136": [
-              12,
-              151
-            ],
-            "https://anilist.co/anime/195516": [
-              13,
-              150
-            ],
-            "https://anilist.co/anime/221654": [
-              14,
-              139
-            ],
-            "https://anilist.co/anime/213657": [
-              15,
-              130
-            ],
-            "https://anilist.co/anime/207329": [
-              16,
-              121
-            ]
-          }
-        },
         {
           "at": "2026-12-27T19:30:56.813591+00:00",
           "values": {
@@ -5614,7 +5545,7 @@
           }
         },
         {
-          "at": "2026-12-28T02:00:56.376682+00:00",
+          "at": "2026-12-28T02:30:55.765798+00:00",
           "values": {
             "https://anilist.co/anime/189123": [
               1,
@@ -5683,8 +5614,8 @@
           }
         }
       ],
-      "baseline": "2026-12-27T19:30:56.813591+00:00",
-      "compared": 14,
+      "baseline": "2026-12-27T20:39:53.320977+00:00",
+      "compared": 15,
       "rising": []
     },
     "reddit": {
@@ -5833,11 +5764,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-28T01:30:54.167318+00:00",
+      "attempt_at": "2026-12-28T02:30:55.768302+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-28T01:30:54.167318+00:00",
+      "success_at": "2026-12-28T02:30:55.768302+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
