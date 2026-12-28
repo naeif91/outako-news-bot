@@ -3064,5 +3064,40 @@
       "engagement_rate": 100.0,
       "updated_at": "2026-12-28T08:01:10Z"
     }
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "28/12/2026",
+    "rows": [
+      [
+        "218938:12",
+        "Hotaru no Yomeiri: Choitashi",
+        "اليوم  •  الحلقة 12",
+        "12:00"
+      ],
+      [
+        "204011:10",
+        "PSYREN",
+        "اليوم  •  الحلقة 10",
+        "17:00"
+      ]
+    ],
+    "items": [
+      "218938:12",
+      "204011:10"
+    ],
+    "card_key": "6bd6908302a5af3aa6a094cf",
+    "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Hotaru no Yomeiri: Choitashi | الحلقة 12\nاليوم 17:00 · PSYREN | الحلقة 10\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-6bd6908302a5af3aa6a094cf",
+    "card_copy": "calendar_named",
+    "type": "news",
+    "tweet_id": "2137466308283314483",
+    "style": "studio",
+    "date": "2026-12-28",
+    "posted_at": "2026-12-28T08:30:55.032897+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]

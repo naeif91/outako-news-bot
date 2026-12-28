@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-28T08:01:10Z",
+  "updated_at": "2026-12-28T08:30:55Z",
   "today_utc": "2026-12-28",
-  "today_tweets": 1,
+  "today_tweets": 2,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-28T07:30:58Z",
-      "queue_count": 10
+      "last_post_at": "2026-12-28T08:30:55.032897+00:00",
+      "queue_count": 11
     },
     "amv": {
       "today": 1,
@@ -1465,6 +1465,12 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2137466308283314483": {
+        "group": "calendar",
+        "posted": "2026-12-28T08:30:55.032897+00:00",
+        "style": "studio",
+        "card_copy": "calendar_named"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1479,7 +1485,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 58,
+      "published": 59,
       "measured": 58,
       "views": 530,
       "mean": 9.14,
@@ -1494,7 +1500,7 @@
     },
     "groups": {
       "calendar": {
-        "published": 7,
+        "published": 8,
         "measured": 7,
         "views": 87,
         "mean": 12.43,
@@ -2298,9 +2304,9 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T08:01:10.565999+00:00",
+      "as_of": "2026-12-28T08:30:55.036277+00:00",
       "total": {
-        "published": 34,
+        "published": 35,
         "measured": 34,
         "views": 437,
         "mean": 12.85,
@@ -2313,7 +2319,7 @@
         "day_mean": 7.62
       },
       "window": {
-        "published": 34,
+        "published": 35,
         "day_count": 24,
         "day_mean": 7.62,
         "saves": 0,
@@ -2327,7 +2333,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T11:01:10.565999+03:00",
+      "as_of": "2026-12-28T11:30:55.036277+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2385,7 +2391,8 @@
         "2137172326332465396": 7136.0,
         "2137217194148991170": 10698.560611,
         "2137444277101748702": 54138.439389,
-        "2137451223129198597": 1658.0
+        "2137451223129198597": 1658.0,
+        "2137466308283314483": 3597.032897
       },
       "net_followers_day": 0,
       "groups": {
@@ -2442,7 +2449,7 @@
           "reposts_per_100": 0.0
         },
         "calendar": {
-          "published": 7,
+          "published": 8,
           "day_count": 5,
           "day_mean": 7.0,
           "saves": 0,
@@ -2546,7 +2553,7 @@
           "reposts_per_100": 0.0
         },
         "calendar/under_60m": {
-          "published": 5,
+          "published": 6,
           "day_count": 4,
           "day_mean": 8.25,
           "saves": 0,
@@ -2654,7 +2661,7 @@
     "news_avg_eng": 1.75,
     "amv_avg_eng": 1.6
   },
-  "queue_count": 10,
+  "queue_count": 11,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2828,7 +2835,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 885,
+      "age_minutes": 915,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2836,15 +2843,23 @@
       "source": "MyAnimeList",
       "title": "Additional Cast for 'Spirit Circle' Announced",
       "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "age_minutes": 1179,
+      "age_minutes": 1209,
       "is_boosted": false,
       "is_trending": true
     },
     {
       "source": "Anime! Anime!",
+      "title": "【2026年秋アニメ】完走の先にあった景色とは？ ライターが「見届けた！」3作品「ダンデヴァイン」「バーテックスフォース」「ルルットリリィ」",
+      "link": "https://animeanime.jp/article/2026/12/28/106029.html",
+      "age_minutes": 0,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
       "link": "https://animeanime.jp/article/2026/12/28/106021.html",
-      "age_minutes": 286,
+      "age_minutes": 315,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2852,7 +2867,7 @@
       "source": "Anime! Anime!",
       "title": "「発表！今年イチバン聴いた歌  ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
       "link": "https://animeanime.jp/article/2026/12/28/106020.html",
-      "age_minutes": 289,
+      "age_minutes": 319,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2860,7 +2875,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
       "link": "https://animeanime.jp/article/2026/12/28/106019.html",
-      "age_minutes": 301,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2868,7 +2883,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 907,
+      "age_minutes": 936,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2876,7 +2891,7 @@
       "source": "MyAnimeList",
       "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
       "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "age_minutes": 1353,
+      "age_minutes": 1383,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2884,7 +2899,7 @@
       "source": "Anime! Anime!",
       "title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/27/106012.html",
-      "age_minutes": 1366,
+      "age_minutes": 1395,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2892,7 +2907,7 @@
       "source": "Anime News Network",
       "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "age_minutes": 1379,
+      "age_minutes": 1409,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2900,12 +2915,48 @@
       "source": "Anime! Anime!",
       "title": "永瀬アンナの落語、ファイルーズあいの「お師様！」、高橋伸也の“心の声”…2026年、声優の演技に震えたアニメ名シーン【ライター3選②】「あかね噺」「リゼロ」「ヤニすう」",
       "link": "https://animeanime.jp/article/2026/12/27/106011.html",
-      "age_minutes": 1381,
+      "age_minutes": 1410,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "28/12/2026",
+      "rows": [
+        [
+          "218938:12",
+          "Hotaru no Yomeiri: Choitashi",
+          "اليوم  •  الحلقة 12",
+          "12:00"
+        ],
+        [
+          "204011:10",
+          "PSYREN",
+          "اليوم  •  الحلقة 10",
+          "17:00"
+        ]
+      ],
+      "items": [
+        "218938:12",
+        "204011:10"
+      ],
+      "card_key": "6bd6908302a5af3aa6a094cf",
+      "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Hotaru no Yomeiri: Choitashi | الحلقة 12\nاليوم 17:00 · PSYREN | الحلقة 10\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-6bd6908302a5af3aa6a094cf",
+      "card_copy": "calendar_named",
+      "type": "news",
+      "tweet_id": "2137466308283314483",
+      "style": "studio",
+      "date": "2026-12-28",
+      "posted_at": "2026-12-28T08:30:55.032897+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-28T08:30:55.032897+00:00"
+    },
     {
       "type": "news",
       "tweet_id": "2137451223129198597",
@@ -5048,30 +5099,6 @@
       },
       "source": "Feyzer",
       "sort_ts": "2026-12-20T19:00:54Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2134703218374672745",
-      "url": "https://myanimelist.net/news/75073792?_location=rss",
-      "date": "2026-12-20",
-      "posted_at": "2026-12-20T17:31:23Z",
-      "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
-      "source": "MyAnimeList",
-      "style": "viral_hook",
-      "has_trailer_reply": false,
-      "tweet": "رسمياً | الكشف عن العرض التشويقي الأول وطاقم العمل لفيلم ون بيس الجديد One Piece Film: God Valley والمقرر عرضه في 6 أغسطس 2027! متحمسين له؟",
-      "image_hash": "9e96c7e7b6507373",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T12:31:04Z"
-      },
-      "sort_ts": "2026-12-20T17:31:23Z"
     }
   ],
   "config": {
@@ -5110,79 +5137,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T08:01:10.568810+00:00",
+    "as_of": "2026-12-28T08:30:55.040006+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-28T00:30:50.348708+00:00",
-          "values": {
-            "https://anilist.co/anime/189123": [
-              1,
-              363
-            ],
-            "https://anilist.co/anime/195604": [
-              2,
-              335
-            ],
-            "https://anilist.co/anime/186541": [
-              3,
-              303
-            ],
-            "https://anilist.co/anime/205896": [
-              4,
-              264
-            ],
-            "https://anilist.co/anime/191656": [
-              5,
-              259
-            ],
-            "https://anilist.co/anime/206814": [
-              6,
-              222
-            ],
-            "https://anilist.co/anime/21": [
-              7,
-              180
-            ],
-            "https://anilist.co/anime/219548": [
-              8,
-              155
-            ],
-            "https://anilist.co/anime/213805": [
-              9,
-              144
-            ],
-            "https://anilist.co/anime/205909": [
-              10,
-              143
-            ],
-            "https://anilist.co/anime/221678": [
-              11,
-              135
-            ],
-            "https://anilist.co/anime/180136": [
-              12,
-              135
-            ],
-            "https://anilist.co/anime/195516": [
-              13,
-              132
-            ],
-            "https://anilist.co/anime/212888": [
-              14,
-              115
-            ],
-            "https://anilist.co/anime/207329": [
-              15,
-              101
-            ],
-            "https://anilist.co/anime/97940": [
-              16,
-              100
-            ]
-          }
-        },
         {
           "at": "2026-12-28T01:30:54.165778+00:00",
           "values": {
@@ -5667,7 +5625,7 @@
           }
         },
         {
-          "at": "2026-12-28T08:01:10.568810+00:00",
+          "at": "2026-12-28T08:30:55.040006+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -5767,13 +5725,14 @@
       6,
       7,
       8,
-      9
+      9,
+      10
     ],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
       "calendar": {
-        "published": 7,
+        "published": 8,
         "day_count": 5,
         "day_mean": 7.0,
         "saves": 0,
@@ -5854,7 +5813,7 @@
         "rate": 0.0
       },
       "calendar_named": {
-        "published": 4,
+        "published": 5,
         "day_count": 3,
         "day_mean": 10.67,
         "saves": 0,
@@ -5902,9 +5861,9 @@
       "seen_24h": {}
     },
     "calendar_preview": {
-      "for_id": "2137103889262379437",
-      "date": "27/12/2026",
-      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Holo no Graffiti | الحلقة 398\nاليوم 12:00 · Spirit Circle | الحلقة 1\nاليوم 17:15 · Dragon Ball Super: Beerus | الحلقة 12\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
+      "for_id": "2137466308283314483",
+      "date": "28/12/2026",
+      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Hotaru no Yomeiri: Choitashi | الحلقة 12\nاليوم 17:00 · PSYREN | الحلقة 10\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     }
   }
 }
