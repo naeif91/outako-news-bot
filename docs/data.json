@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:01:04Z",
+  "updated_at": "2026-12-28T23:31:07Z",
   "today_utc": "2026-12-28",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -1617,7 +1617,7 @@
         },
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-28T17:30:54Z",
+          "updated_at": "2026-12-28T23:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1655,8 +1655,8 @@
           "updated_at": "2026-12-28T17:30:54Z"
         },
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-28T17:30:54Z",
+          "views": 1,
+          "updated_at": "2026-12-28T23:31:06Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1679,8 +1679,8 @@
     "total": {
       "published": 64,
       "measured": 64,
-      "views": 638,
-      "mean": 9.97,
+      "views": 639,
+      "mean": 9.98,
       "best": 93,
       "saves": 0,
       "reposts": 1,
@@ -1746,13 +1746,13 @@
       "amv": {
         "published": 32,
         "measured": 32,
-        "views": 266,
-        "mean": 8.31,
+        "views": 267,
+        "mean": 8.34,
         "best": 93,
         "saves": 0,
         "reposts": 0,
         "rate_count": 32,
-        "rate": 1.13,
+        "rate": 1.12,
         "day_count": 28,
         "day_mean": 6.36
       }
@@ -2489,7 +2489,7 @@
           "withheld_sa": null
         },
         "2137504778158551159": {
-          "checked_at": "2026-12-28T17:30:54.890746+00:00",
+          "checked_at": "2026-12-28T23:31:06.971110+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2507,7 +2507,7 @@
           "withheld_sa": null
         },
         "2137595043900711318": {
-          "checked_at": "2026-12-28T17:30:54.890746+00:00",
+          "checked_at": "2026-12-28T23:31:06.971110+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2531,12 +2531,12 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T23:01:04.648741+00:00",
+      "as_of": "2026-12-28T23:31:07.153641+00:00",
       "total": {
         "published": 40,
         "measured": 40,
-        "views": 545,
-        "mean": 13.62,
+        "views": 546,
+        "mean": 13.65,
         "best": 93,
         "saves": 0,
         "reposts": 1,
@@ -2560,7 +2560,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-29T02:01:04.648741+03:00",
+      "as_of": "2026-12-29T02:31:07.153641+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2881,13 +2881,13 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 112,
-    "total_views": 824,
+    "measured_count": 113,
+    "total_views": 825,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 1,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.46,
+    "avg_engagement_rate": 1.45,
     "news_avg_views": 8,
     "amv_avg_views": 7,
     "news_avg_eng": 1.44,
@@ -3067,7 +3067,7 @@
       "source": "Anime News Network",
       "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
-      "age_minutes": 347,
+      "age_minutes": 377,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3075,7 +3075,7 @@
       "source": "MyAnimeList",
       "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
       "link": "https://myanimelist.net/news/75105820?_location=rss",
-      "age_minutes": 417,
+      "age_minutes": 447,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3083,7 +3083,7 @@
       "source": "Anime News Network",
       "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-      "age_minutes": 61,
+      "age_minutes": 91,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3091,7 +3091,7 @@
       "source": "Anime News Network",
       "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
-      "age_minutes": 91,
+      "age_minutes": 121,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3099,7 +3099,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-      "age_minutes": 116,
+      "age_minutes": 147,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3107,7 +3107,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Tsugumi Project Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-      "age_minutes": 226,
+      "age_minutes": 256,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3115,7 +3115,7 @@
       "source": "Anime News Network",
       "title": "OceanVeil Streams Flip Flappers Anime From January 1",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
-      "age_minutes": 241,
+      "age_minutes": 271,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3123,7 +3123,7 @@
       "source": "Anime News Network",
       "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-      "age_minutes": 271,
+      "age_minutes": 301,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3131,7 +3131,7 @@
       "source": "Anime News Network",
       "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187",
-      "age_minutes": 301,
+      "age_minutes": 331,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3139,7 +3139,7 @@
       "source": "MyAnimeList",
       "title": "'Gals!' Creator Mihona Fujii Begins New Manga in January 2027",
       "link": "https://myanimelist.net/news/75106068?_location=rss",
-      "age_minutes": 306,
+      "age_minutes": 336,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3147,7 +3147,7 @@
       "source": "Anime News Network",
       "title": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296",
-      "age_minutes": 329,
+      "age_minutes": 359,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3155,7 +3155,7 @@
       "source": "Anime News Network",
       "title": "Gridman Universe Announces 'Next Gridman Project' Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/gridman-universe-announces-next-gridman-project-anime/.245299",
-      "age_minutes": 415,
+      "age_minutes": 445,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3163,7 +3163,7 @@
       "source": "MyAnimeList",
       "title": "New 'Gridman' Anime Project Announced",
       "link": "https://myanimelist.net/news/75105563?_location=rss",
-      "age_minutes": 509,
+      "age_minutes": 539,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3171,7 +3171,7 @@
       "source": "Anime! Anime!",
       "title": "グリッドマンの新企画「NEXT GRIDMAN PROJECT」制作決定！ 雨宮哲監督の応援コメントも「視聴者としてグリッドマンが楽しみ」",
       "link": "https://animeanime.jp/article/2026/12/28/106044.html",
-      "age_minutes": 630,
+      "age_minutes": 661,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3179,7 +3179,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「カリスマ」放送当日に声優全員集合!! メインPVやYouTube生配信情報お披露目☆",
       "link": "https://animeanime.jp/article/2026/12/28/106035.html",
-      "age_minutes": 795,
+      "age_minutes": 826,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3199,14 +3199,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Blue Lock\nالمونتاج من قناة: ZuroFX",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T17:30:54Z"
+        "updated_at": "2026-12-28T23:31:06Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-28T17:02:28Z"
@@ -3311,7 +3311,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T17:30:54Z"
+        "updated_at": "2026-12-28T23:31:06Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-28T11:03:46Z"
@@ -5409,79 +5409,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T23:01:04.652392+00:00",
+    "as_of": "2026-12-28T23:31:07.156758+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-28T15:30:50.285673+00:00",
-          "values": {
-            "https://anilist.co/anime/195604": [
-              1,
-              241
-            ],
-            "https://anilist.co/anime/205896": [
-              2,
-              170
-            ],
-            "https://anilist.co/anime/21": [
-              3,
-              165
-            ],
-            "https://anilist.co/anime/189123": [
-              4,
-              158
-            ],
-            "https://anilist.co/anime/186541": [
-              5,
-              147
-            ],
-            "https://anilist.co/anime/191656": [
-              6,
-              145
-            ],
-            "https://anilist.co/anime/219548": [
-              7,
-              121
-            ],
-            "https://anilist.co/anime/97940": [
-              8,
-              102
-            ],
-            "https://anilist.co/anime/205909": [
-              9,
-              101
-            ],
-            "https://anilist.co/anime/221728": [
-              10,
-              95
-            ],
-            "https://anilist.co/anime/213805": [
-              11,
-              89
-            ],
-            "https://anilist.co/anime/195516": [
-              12,
-              85
-            ],
-            "https://anilist.co/anime/180136": [
-              13,
-              85
-            ],
-            "https://anilist.co/anime/212888": [
-              14,
-              76
-            ],
-            "https://anilist.co/anime/206814": [
-              15,
-              76
-            ],
-            "https://anilist.co/anime/213457": [
-              16,
-              72
-            ]
-          }
-        },
         {
           "at": "2026-12-28T16:30:53.820087+00:00",
           "values": {
@@ -5966,7 +5897,7 @@
           }
         },
         {
-          "at": "2026-12-28T23:01:04.652392+00:00",
+          "at": "2026-12-28T23:31:07.156758+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -6035,38 +5966,38 @@
           }
         }
       ],
-      "baseline": "2026-12-28T16:30:53.820087+00:00",
-      "compared": 13,
+      "baseline": "2026-12-28T17:45:15.628086+00:00",
+      "compared": 14,
       "rising": [
         {
+          "url": "https://anilist.co/anime/191656",
+          "gain": 4,
+          "delta": 8,
+          "rank": 4
+        },
+        {
           "url": "https://anilist.co/anime/21",
-          "gain": 2,
-          "delta": 39,
+          "gain": 3,
+          "delta": 35,
           "rank": 2
         },
         {
-          "url": "https://anilist.co/anime/186541",
-          "gain": 2,
-          "delta": 21,
-          "rank": 5
+          "url": "https://anilist.co/anime/189123",
+          "gain": 3,
+          "delta": 27,
+          "rank": 3
         },
         {
           "url": "https://anilist.co/anime/213805",
-          "gain": 2,
-          "delta": 21,
+          "gain": 3,
+          "delta": 15,
           "rank": 9
         },
         {
-          "url": "https://anilist.co/anime/219548",
+          "url": "https://anilist.co/anime/205909",
           "gain": 2,
-          "delta": 18,
-          "rank": 11
-        },
-        {
-          "url": "https://anilist.co/anime/207329",
-          "gain": 2,
-          "delta": 11,
-          "rank": 14
+          "delta": 12,
+          "rank": 8
         }
       ]
     },
@@ -6221,11 +6152,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-28T22:31:00.109838+00:00",
+      "attempt_at": "2026-12-28T23:31:07.158642+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-28T22:31:00.109838+00:00",
+      "success_at": "2026-12-28T23:31:07.158642+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
