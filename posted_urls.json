@@ -2008,7 +2008,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T10:00:58Z"
+      "updated_at": "2026-12-28T16:01:18Z"
     },
     "day_one": {
       "views": 1,
@@ -2069,7 +2069,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T10:00:58Z"
+      "updated_at": "2026-12-28T16:01:18Z"
     }
   },
   {
@@ -2487,7 +2487,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T10:00:58Z"
+      "updated_at": "2026-12-28T16:01:18Z"
     },
     "day_one": {
       "views": 5,
@@ -2668,14 +2668,14 @@
     "tweet": "Hotaru no Yomeiri Season 2\nالإعلان عن إنتاج الموسم الثاني لأنمي الرومانسية والتشويق عرض العرض التشويقي الأول والملصق الرسمي مع عودة طاقم العمل.",
     "image_hash": "f7f999890d069333",
     "metrics": {
-      "views": 74,
+      "views": 80,
       "likes": 2,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 2.7,
-      "updated_at": "2026-12-28T10:00:58Z"
+      "engagement_rate": 2.5,
+      "updated_at": "2026-12-28T16:01:18Z"
     },
     "day_one": {
       "views": 20,
@@ -2751,7 +2751,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T10:00:58Z"
+      "updated_at": "2026-12-28T16:01:18Z"
     }
   },
   {
@@ -2954,14 +2954,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 30,
+      "views": 31,
       "likes": 1,
       "retweets": 1,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 6.67,
-      "updated_at": "2026-12-28T10:00:58Z"
+      "engagement_rate": 6.45,
+      "updated_at": "2026-12-28T16:01:18Z"
     }
   },
   {
@@ -3163,5 +3163,47 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-28T12:01:00Z"
     }
+  },
+  {
+    "category": "picks",
+    "title": "ترشيحات قصيرة",
+    "subtitle": "مواسم اكتمل عرضها  •  عدد الحلقات",
+    "stamp": "28/12/2026",
+    "rows": [
+      [
+        "151807",
+        "Solo Leveling",
+        "أكشن • مغامرة  |  24 دقيقة للحلقة",
+        "12"
+      ],
+      [
+        "15809",
+        "The Devil is a Part-Timer!",
+        "كوميديا • فانتازيا  |  24 دقيقة للحلقة",
+        "13"
+      ],
+      [
+        "9989",
+        "Anohana: The Flower We Saw That Day",
+        "دراما • رومانسي  |  22 دقيقة للحلقة",
+        "11"
+      ]
+    ],
+    "items": [
+      "151807",
+      "15809",
+      "9989"
+    ],
+    "card_key": "15453eb244ea30a5e903d3f2",
+    "tweet": "كم تحتاج عشان تخلّص موسم؟ 🍿\nAnohana: The Flower We Saw That Day — 4:02\nSolo Leveling — 4:48\nThe Devil is a Part-Timer! — 5:12\nالمدة التقريبية بالساعات والدقائق حسب AniList",
+    "url": "https://anilist.co/search/anime#outako-15453eb244ea30a5e903d3f2",
+    "card_copy": "picks_time",
+    "type": "news",
+    "tweet_id": "2137579660146073927",
+    "style": "studio",
+    "date": "2026-12-28",
+    "posted_at": "2026-12-28T16:01:20.186708+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
