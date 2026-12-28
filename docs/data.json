@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:00:59Z",
+  "updated_at": "2026-12-28T14:30:56Z",
   "today_utc": "2026-12-28",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -1458,14 +1458,24 @@
           "updated_at": "2026-12-27T13:30:51Z"
         },
         "metrics": {
-          "views": 11,
-          "updated_at": "2026-12-28T08:01:10Z",
+          "views": 12,
+          "updated_at": "2026-12-28T14:30:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 12,
+          "updated_at": "2026-12-28T14:30:56Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 12
       },
       "2137217194148991170": {
         "group": "picks",
@@ -1498,8 +1508,8 @@
           "updated_at": "2026-12-28T08:01:10Z"
         },
         "metrics": {
-          "views": 1,
-          "updated_at": "2026-12-28T08:01:10Z",
+          "views": 10,
+          "updated_at": "2026-12-28T14:30:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1619,15 +1629,15 @@
     "total": {
       "published": 62,
       "measured": 62,
-      "views": 561,
-      "mean": 9.05,
+      "views": 571,
+      "mean": 9.21,
       "best": 89,
       "saves": 0,
       "reposts": 1,
       "rate_count": 62,
-      "rate": 1.43,
-      "day_count": 53,
-      "day_mean": 6.45,
+      "rate": 1.4,
+      "day_count": 54,
+      "day_mean": 6.56,
       "followers": 0
     },
     "groups": {
@@ -1673,28 +1683,28 @@
       "news": {
         "published": 16,
         "measured": 16,
-        "views": 182,
-        "mean": 11.38,
+        "views": 191,
+        "mean": 11.94,
         "best": 74,
         "saves": 0,
         "reposts": 0,
         "rate_count": 16,
-        "rate": 1.65,
+        "rate": 1.57,
         "day_count": 14,
         "day_mean": 6.43
       },
       "amv": {
         "published": 31,
         "measured": 31,
-        "views": 243,
-        "mean": 7.84,
+        "views": 244,
+        "mean": 7.87,
         "best": 89,
         "saves": 0,
         "reposts": 0,
         "rate_count": 31,
         "rate": 1.23,
-        "day_count": 27,
-        "day_mean": 6.15
+        "day_count": 28,
+        "day_mean": 6.36
       }
     },
     "missing_metrics_at": {
@@ -2393,7 +2403,7 @@
           "withheld_sa": null
         },
         "2137172326332465396": {
-          "checked_at": "2026-12-28T08:01:10.342574+00:00",
+          "checked_at": "2026-12-28T14:30:56.187591+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2411,7 +2421,7 @@
           "withheld_sa": null
         },
         "2137451223129198597": {
-          "checked_at": "2026-12-28T08:01:10.342574+00:00",
+          "checked_at": "2026-12-28T14:30:56.187591+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2459,28 +2469,28 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T14:00:59.676174+00:00",
+      "as_of": "2026-12-28T14:30:56.448271+00:00",
       "total": {
         "published": 38,
         "measured": 38,
-        "views": 468,
-        "mean": 12.32,
+        "views": 478,
+        "mean": 12.58,
         "best": 89,
         "saves": 0,
         "reposts": 1,
         "rate_count": 38,
-        "rate": 1.71,
-        "day_count": 30,
-        "day_mean": 9.5
+        "rate": 1.67,
+        "day_count": 31,
+        "day_mean": 9.58
       },
       "window": {
         "published": 38,
-        "day_count": 30,
-        "day_mean": 9.5,
+        "day_count": 31,
+        "day_mean": 9.58,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 30,
-        "rate": 2.11
+        "rate_count": 31,
+        "rate": 2.02
       },
       "baseline": 0,
       "audience_day": "2026-12-28",
@@ -2488,7 +2498,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T17:00:59.676174+03:00",
+      "as_of": "2026-12-28T17:30:56.448271+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2556,12 +2566,12 @@
       "groups": {
         "amv": {
           "published": 31,
-          "day_count": 27,
-          "day_mean": 6.15,
+          "day_count": 28,
+          "day_mean": 6.36,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 27,
-          "rate": 1.2,
+          "rate_count": 28,
+          "rate": 1.12,
           "early_count": 16,
           "early_mean": 0.5,
           "saves_per_100": 0.0,
@@ -2647,12 +2657,12 @@
         },
         "amv/60_to_119m": {
           "published": 10,
-          "day_count": 9,
-          "day_mean": 10.67,
+          "day_count": 10,
+          "day_mean": 10.8,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 9,
-          "rate": 2.08,
+          "rate_count": 10,
+          "rate": 1.85,
           "early_count": 6,
           "early_mean": 0.83,
           "saves_per_100": 0.0,
@@ -2808,15 +2818,15 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 107,
-    "total_views": 747,
+    "total_views": 757,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 1,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.61,
+    "avg_engagement_rate": 1.59,
     "news_avg_views": 7,
     "amv_avg_views": 7,
-    "news_avg_eng": 1.65,
+    "news_avg_eng": 1.61,
     "amv_avg_eng": 1.56
   },
   "queue_count": 11,
@@ -2993,7 +3003,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 1245,
+      "age_minutes": 1275,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3001,7 +3011,7 @@
       "source": "Anime! Anime!",
       "title": "グリッドマンの新企画「NEXT GRIDMAN PROJECT」制作決定！ 雨宮哲監督の応援コメントも「視聴者としてグリッドマンが楽しみ」",
       "link": "https://animeanime.jp/article/2026/12/28/106044.html",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3009,7 +3019,7 @@
       "source": "Anime! Anime!",
       "title": "アニメ「カリスマ」放送当日に声優全員集合!! メインPVやYouTube生配信情報お披露目☆",
       "link": "https://animeanime.jp/article/2026/12/28/106035.html",
-      "age_minutes": 255,
+      "age_minutes": 285,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3017,7 +3027,7 @@
       "source": "Anime! Anime!",
       "title": "TVアニメ「アオのハコ」Season3制作決定！小林裕介、小原好美が新キャストに「部活の熱が、恋愛の甘酸っぱさがどう変わっていくのか、ぜひ楽しみにしていてください」",
       "link": "https://animeanime.jp/article/2026/12/28/106034.html",
-      "age_minutes": 270,
+      "age_minutes": 300,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3025,7 +3035,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番活躍したと思う男性声優は？ 内山昂輝、宮野真守、杉田智和… “推せた”編との意外な共通点も！",
       "link": "https://animeanime.jp/article/2026/12/28/106032.html",
-      "age_minutes": 295,
+      "age_minutes": 325,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3033,7 +3043,7 @@
       "source": "Anime! Anime!",
       "title": "2026年最も輝いたアニメは「呪術廻戦」！「日本アニメトレンド大賞2026」全8部門が発表",
       "link": "https://animeanime.jp/article/2026/12/28/106030.html",
-      "age_minutes": 315,
+      "age_minutes": 345,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3041,7 +3051,7 @@
       "source": "Anime! Anime!",
       "title": "【2026年秋アニメ】完走の先にあった景色とは？ ライターが「見届けた！」3作品「ダンデヴァイン」「バーテックスフォース」「ルルットリリィ」",
       "link": "https://animeanime.jp/article/2026/12/28/106029.html",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3049,7 +3059,7 @@
       "source": "Anime! Anime!",
       "title": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
       "link": "https://animeanime.jp/article/2026/12/28/106021.html",
-      "age_minutes": 645,
+      "age_minutes": 675,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3057,7 +3067,7 @@
       "source": "Anime! Anime!",
       "title": "「発表！今年イチバン聴いた歌  ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
       "link": "https://animeanime.jp/article/2026/12/28/106020.html",
-      "age_minutes": 649,
+      "age_minutes": 679,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3065,7 +3075,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
       "link": "https://animeanime.jp/article/2026/12/28/106019.html",
-      "age_minutes": 660,
+      "age_minutes": 690,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3073,7 +3083,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 1266,
+      "age_minutes": 1296,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3218,14 +3228,14 @@
       "tweet": "Spirit Circle | الإعلان عن انضمام طاقم أصوات إضافي لأنمي الفانتازيا والتشويق، مع الكشف عن مؤدية شارة النهاية Anna Nagase.\nالمؤدية تؤدي شارة النهاية بعنوان Koko ga Donna Sekai demo، ويُعد العمل آخر أعمال المخرج الراحل Tatsuo Sato.",
       "image_hash": "344c4d0c49414c47",
       "metrics": {
-        "views": 1,
+        "views": 10,
         "likes": 0,
         "retweets": 0,
         "replies": 1,
         "bookmarks": 0,
         "quotes": 0,
-        "engagement_rate": 100.0,
-        "updated_at": "2026-12-28T08:01:10Z"
+        "engagement_rate": 10.0,
+        "updated_at": "2026-12-28T14:30:56Z"
       },
       "sort_ts": "2026-12-28T07:30:58Z"
     },
@@ -3322,14 +3332,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Solo Leveling\nالمونتاج من قناة: Kuroroox",
       "metrics": {
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T08:01:10Z"
+        "updated_at": "2026-12-28T14:30:56Z"
       },
       "source": "Kuroroox",
       "sort_ts": "2026-12-27T13:02:43Z"
@@ -5316,7 +5326,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T14:00:59.680338+00:00",
+    "as_of": "2026-12-28T14:30:56.452836+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5873,7 +5883,7 @@
           }
         },
         {
-          "at": "2026-12-28T14:00:59.680338+00:00",
+          "at": "2026-12-28T14:30:56.452836+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -6029,12 +6039,12 @@
       },
       "amv": {
         "published": 31,
-        "day_count": 27,
-        "day_mean": 6.15,
+        "day_count": 28,
+        "day_mean": 6.36,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 27,
-        "rate": 1.2
+        "rate_count": 28,
+        "rate": 1.12
       },
       "saudi": {
         "published": 0,
@@ -6112,11 +6122,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-28T13:01:01.159597+00:00",
+      "attempt_at": "2026-12-28T14:30:56.455359+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-28T13:01:01.159597+00:00",
+      "success_at": "2026-12-28T14:30:56.455359+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
