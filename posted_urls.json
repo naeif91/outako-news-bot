@@ -3136,6 +3136,22 @@
     "title": "2026年一番好きな男性キャラは？ 3位「BLEACH」黒崎一護、2位「鬼滅の刃」矢琶羽、1位は…【2026年アニメ！アニメ！総選挙】",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "183ab1132a2d8fae"
+    "image_hash": "183ab1132a2d8fae",
+    "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2137511611128500653",
+    "url": "https://myanimelist.net/news/75105070?_location=rss",
+    "date": "2026-12-28",
+    "posted_at": "2026-12-28T11:30:56Z",
+    "title": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere",
+    "source": "MyAnimeList",
+    "style": "viral_hook",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Ruri Dragon\nالإعلان عن أنمي الكوميديا والخوارق روري دراغون قادم في خريف 2027 من إنتاج استوديو Kyoto Animation مع كشف العرض التشويقي وطاقم العمل.",
+    "image_hash": "0896b08cacacacc3"
   }
 ]
