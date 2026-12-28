@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T04:00:57Z",
+  "updated_at": "2026-12-28T04:30:52Z",
   "today_utc": "2026-12-28",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -1136,7 +1136,7 @@
         },
         "metrics": {
           "views": 1,
-          "updated_at": "2026-12-27T22:01:05Z",
+          "updated_at": "2026-12-28T04:30:52Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1341,8 +1341,8 @@
           "updated_at": "2026-12-27T10:00:56Z"
         },
         "metrics": {
-          "views": 9,
-          "updated_at": "2026-12-27T22:01:05Z",
+          "views": 12,
+          "updated_at": "2026-12-28T04:30:52Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1418,8 +1418,8 @@
           "updated_at": "2026-12-27T16:08:47Z"
         },
         "metrics": {
-          "views": 4,
-          "updated_at": "2026-12-27T22:30:51Z",
+          "views": 7,
+          "updated_at": "2026-12-28T04:30:52Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1442,13 +1442,13 @@
     "total": {
       "published": 56,
       "measured": 56,
-      "views": 510,
-      "mean": 9.11,
+      "views": 516,
+      "mean": 9.21,
       "best": 77,
       "saves": 0,
       "reposts": 1,
       "rate_count": 56,
-      "rate": 1.37,
+      "rate": 1.36,
       "day_count": 47,
       "day_mean": 5.11,
       "followers": 0
@@ -1470,8 +1470,8 @@
       "picks": {
         "published": 5,
         "measured": 5,
-        "views": 24,
-        "mean": 4.8,
+        "views": 27,
+        "mean": 5.4,
         "best": 9,
         "saves": 0,
         "reposts": 0,
@@ -1496,13 +1496,13 @@
       "news": {
         "published": 14,
         "measured": 14,
-        "views": 164,
-        "mean": 11.71,
+        "views": 167,
+        "mean": 11.93,
         "best": 64,
         "saves": 0,
         "reposts": 0,
         "rate_count": 14,
-        "rate": 1.22,
+        "rate": 1.2,
         "day_count": 12,
         "day_mean": 4.58
       },
@@ -2151,7 +2151,7 @@
           "withheld_sa": null
         },
         "2136749208170336388": {
-          "checked_at": "2026-12-27T22:01:05.064877+00:00",
+          "checked_at": "2026-12-28T04:30:52.357187+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2205,7 +2205,7 @@
           "withheld_sa": null
         },
         "2137119022579622275": {
-          "checked_at": "2026-12-27T22:01:05.064877+00:00",
+          "checked_at": "2026-12-28T04:30:52.357187+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2223,7 +2223,7 @@
           "withheld_sa": null
         },
         "2137217194148991170": {
-          "checked_at": "2026-12-27T22:30:51.376609+00:00",
+          "checked_at": "2026-12-28T04:30:52.357187+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2247,17 +2247,17 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T04:00:57.841104+00:00",
+      "as_of": "2026-12-28T04:30:52.692700+00:00",
       "total": {
         "published": 32,
         "measured": 32,
-        "views": 417,
-        "mean": 13.03,
+        "views": 423,
+        "mean": 13.22,
         "best": 77,
         "saves": 0,
         "reposts": 1,
         "rate_count": 32,
-        "rate": 1.68,
+        "rate": 1.65,
         "day_count": 24,
         "day_mean": 7.62
       },
@@ -2276,7 +2276,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T07:00:57.841104+03:00",
+      "as_of": "2026-12-28T07:30:52.692700+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2590,15 +2590,15 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 105,
-    "total_views": 696,
+    "total_views": 702,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 0,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.58,
+    "avg_engagement_rate": 1.57,
     "news_avg_views": 7,
     "amv_avg_views": 6,
-    "news_avg_eng": 1.51,
+    "news_avg_eng": 1.48,
     "amv_avg_eng": 1.65
   },
   "queue_count": 12,
@@ -2775,7 +2775,7 @@
       "source": "Anime News Network",
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 645,
+      "age_minutes": 675,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2783,7 +2783,7 @@
       "source": "Anime News Network",
       "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
-      "age_minutes": 656,
+      "age_minutes": 686,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2791,7 +2791,7 @@
       "source": "MyAnimeList",
       "title": "Additional Cast for 'Spirit Circle' Announced",
       "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "age_minutes": 939,
+      "age_minutes": 969,
       "is_boosted": false,
       "is_trending": true
     },
@@ -2799,7 +2799,7 @@
       "source": "Anime! Anime!",
       "title": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
       "link": "https://animeanime.jp/article/2026/12/28/106021.html",
-      "age_minutes": 45,
+      "age_minutes": 75,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2807,7 +2807,7 @@
       "source": "Anime! Anime!",
       "title": "「発表！今年イチバン聴いた歌  ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
       "link": "https://animeanime.jp/article/2026/12/28/106020.html",
-      "age_minutes": 49,
+      "age_minutes": 79,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2815,7 +2815,7 @@
       "source": "Anime! Anime!",
       "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
       "link": "https://animeanime.jp/article/2026/12/28/106019.html",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2823,7 +2823,7 @@
       "source": "Anime News Network",
       "title": "Charisma TV Anime Streams Main Promotional Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 666,
+      "age_minutes": 696,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2831,7 +2831,7 @@
       "source": "MyAnimeList",
       "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
       "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "age_minutes": 1113,
+      "age_minutes": 1143,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2839,7 +2839,7 @@
       "source": "Anime! Anime!",
       "title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】",
       "link": "https://animeanime.jp/article/2026/12/27/106012.html",
-      "age_minutes": 1125,
+      "age_minutes": 1155,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2847,7 +2847,7 @@
       "source": "Anime News Network",
       "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "age_minutes": 1139,
+      "age_minutes": 1169,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2855,7 +2855,7 @@
       "source": "Anime! Anime!",
       "title": "永瀬アンナの落語、ファイルーズあいの「お師様！」、高橋伸也の“心の声”…2026年、声優の演技に震えたアニメ名シーン【ライター3選②】「あかね噺」「リゼロ」「ヤニすう」",
       "link": "https://animeanime.jp/article/2026/12/27/106011.html",
-      "age_minutes": 1140,
+      "age_minutes": 1170,
       "is_boosted": false,
       "is_trending": false
     },
@@ -2863,7 +2863,7 @@
       "source": "Anime News Network",
       "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
       "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
-      "age_minutes": 1150,
+      "age_minutes": 1180,
       "is_boosted": false,
       "is_trending": false
     }
@@ -2911,14 +2911,14 @@
       "source": "AniList",
       "image_hash": "",
       "metrics": {
-        "views": 4,
+        "views": 7,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T22:30:51Z"
+        "updated_at": "2026-12-28T04:30:52Z"
       },
       "sort_ts": "2026-12-27T16:01:01.560611+00:00"
     },
@@ -2989,14 +2989,14 @@
       "tweet": "Ao no Hako Season 3\nالإعلان رسمياً عن إنتاج الموسم الثالث من أنمي الرومانسية والرياضة الصندوق الأزرق Blue Box بالتزامن مع عرض الحلقة الأخيرة من الموسم الثاني، مع كشف العرض التشويقي والملصق وانضمام طاقم أصوات جديد.",
       "image_hash": "39e9f17869c9c96d",
       "metrics": {
-        "views": 9,
+        "views": 12,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T22:01:05Z"
+        "updated_at": "2026-12-28T04:30:52Z"
       },
       "sort_ts": "2026-12-27T09:30:55Z"
     },
@@ -3320,7 +3320,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T22:01:05Z"
+        "updated_at": "2026-12-28T04:30:52Z"
       },
       "source": "TRAV",
       "sort_ts": "2026-12-26T09:01:24Z"
@@ -5073,7 +5073,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T04:00:57.843595+00:00",
+    "as_of": "2026-12-28T04:30:52.697447+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5630,7 +5630,7 @@
           }
         },
         {
-          "at": "2026-12-28T04:00:57.843595+00:00",
+          "at": "2026-12-28T04:30:52.697447+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
