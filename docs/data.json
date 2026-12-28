@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-28T09:00:56Z",
+  "updated_at": "2026-12-28T09:30:53Z",
   "today_utc": "2026-12-28",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
-  "today_clips": 1,
+  "today_clips": 2,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-28T08:30:55.032897+00:00",
-      "queue_count": 11
+      "queue_count": 0
     },
     "amv": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-28T07:03:20Z",
-      "last_title": "Jujutsu Kaisen",
-      "total_tracked": 65
+      "last_post_at": "2026-12-28T09:01:10Z",
+      "last_title": "Frieren: Beyond Journey's End",
+      "total_tracked": 66
     }
   },
   "campaign": {
@@ -776,7 +776,7 @@
         "posted": "2026-12-24T17:01:17+00:00",
         "metrics": {
           "views": 5,
-          "updated_at": "2026-12-28T09:00:56Z",
+          "updated_at": "2026-12-28T09:30:51Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1046,8 +1046,8 @@
           "updated_at": "2026-12-26T07:16:05Z"
         },
         "metrics": {
-          "views": 3,
-          "updated_at": "2026-12-28T09:00:56Z",
+          "views": 4,
+          "updated_at": "2026-12-28T09:30:51Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1312,7 +1312,7 @@
         },
         "metrics": {
           "views": 23,
-          "updated_at": "2026-12-28T09:00:56Z",
+          "updated_at": "2026-12-28T09:30:51Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1505,6 +1505,25 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2137473928775839794": {
+        "group": "amv",
+        "posted": "2026-12-28T09:01:10+00:00",
+        "caption_style": "credit_only",
+        "early": {
+          "age_seconds": 1781.0,
+          "views": 0,
+          "updated_at": "2026-12-28T09:30:51Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-28T09:30:51Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1519,14 +1538,14 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 59,
-      "measured": 59,
-      "views": 532,
-      "mean": 9.02,
+      "published": 60,
+      "measured": 60,
+      "views": 533,
+      "mean": 8.88,
       "best": 85,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 59,
+      "rate_count": 60,
       "rate": 1.5,
       "day_count": 49,
       "day_mean": 5.84,
@@ -1586,15 +1605,15 @@
         "day_mean": 6.0
       },
       "amv": {
-        "published": 29,
-        "measured": 29,
-        "views": 235,
-        "mean": 8.1,
+        "published": 30,
+        "measured": 30,
+        "views": 236,
+        "mean": 7.87,
         "best": 85,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 29,
-        "rate": 1.28,
+        "rate_count": 30,
+        "rate": 1.27,
         "day_count": 25,
         "day_mean": 6.08
       }
@@ -2158,7 +2177,7 @@
           "withheld_sa": null
         },
         "2136145198157619658": {
-          "checked_at": "2026-12-28T09:00:56.407680+00:00",
+          "checked_at": "2026-12-28T09:30:51.799887+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2212,7 +2231,7 @@
           "withheld_sa": null
         },
         "2136719293731451071": {
-          "checked_at": "2026-12-28T09:00:56.407680+00:00",
+          "checked_at": "2026-12-28T09:30:51.799887+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2260,7 +2279,7 @@
           "withheld_sa": null
         },
         "2137081325412556981": {
-          "checked_at": "2026-12-28T09:00:56.407680+00:00",
+          "checked_at": "2026-12-28T09:30:51.799887+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2324,6 +2343,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2137473928775839794": {
+          "checked_at": "2026-12-28T09:30:51.799887+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2344,22 +2369,22 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-28T09:00:56.691853+00:00",
+      "as_of": "2026-12-28T09:30:53.900026+00:00",
       "total": {
-        "published": 35,
-        "measured": 35,
-        "views": 439,
-        "mean": 12.54,
+        "published": 36,
+        "measured": 36,
+        "views": 440,
+        "mean": 12.22,
         "best": 85,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 35,
+        "rate_count": 36,
         "rate": 1.82,
         "day_count": 26,
         "day_mean": 8.81
       },
       "window": {
-        "published": 35,
+        "published": 36,
         "day_count": 26,
         "day_mean": 8.81,
         "saves": 0,
@@ -2373,7 +2398,7 @@
       "net_followers": 0
     },
     "v6": {
-      "as_of": "2026-12-28T12:00:56.691853+03:00",
+      "as_of": "2026-12-28T12:30:53.900026+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2432,20 +2457,21 @@
         "2137217194148991170": 10698.560611,
         "2137444277101748702": 54138.439389,
         "2137451223129198597": 1658.0,
-        "2137466308283314483": 3597.032897
+        "2137466308283314483": 3597.032897,
+        "2137473928775839794": 1814.967103
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
-          "published": 29,
+          "published": 30,
           "day_count": 25,
           "day_mean": 6.08,
           "saves": 0,
           "reposts": 0,
           "rate_count": 25,
           "rate": 1.32,
-          "early_count": 14,
-          "early_mean": 0.57,
+          "early_count": 15,
+          "early_mean": 0.53,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2515,14 +2541,14 @@
           "reposts_per_100": 0.0
         },
         "amv/under_60m": {
-          "published": 8,
+          "published": 9,
           "day_count": 7,
           "day_mean": 3.29,
           "saves": 0,
           "reposts": 0,
           "rate_count": 7,
           "rate": 0.0,
-          "early_count": 3,
+          "early_count": 4,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
@@ -2690,7 +2716,7 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 106,
-    "total_views": 718,
+    "total_views": 719,
     "total_likes": 9,
     "total_retweets": 2,
     "total_replies": 1,
@@ -2699,9 +2725,9 @@
     "news_avg_views": 7,
     "amv_avg_views": 7,
     "news_avg_eng": 1.75,
-    "amv_avg_eng": 1.6
+    "amv_avg_eng": 1.59
   },
-  "queue_count": 11,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -2870,97 +2896,34 @@
       "url": "https://anilist.co/anime/221678"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime News Network",
-      "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "age_minutes": 945,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "Additional Cast for 'Spirit Circle' Announced",
-      "link": "https://myanimelist.net/news/75101386?_location=rss",
-      "age_minutes": 1239,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年最も輝いたアニメは「呪術廻戦」！「日本アニメトレンド大賞2026」全8部門が発表",
-      "link": "https://animeanime.jp/article/2026/12/28/106030.html",
-      "age_minutes": 15,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "【2026年秋アニメ】完走の先にあった景色とは？ ライターが「見届けた！」3作品「ダンデヴァイン」「バーテックスフォース」「ルルットリリィ」",
-      "link": "https://animeanime.jp/article/2026/12/28/106029.html",
-      "age_minutes": 30,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
-      "link": "https://animeanime.jp/article/2026/12/28/106021.html",
-      "age_minutes": 345,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「発表！今年イチバン聴いた歌  ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
-      "link": "https://animeanime.jp/article/2026/12/28/106020.html",
-      "age_minutes": 349,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
-      "link": "https://animeanime.jp/article/2026/12/28/106019.html",
-      "age_minutes": 360,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Charisma TV Anime Streams Main Promotional Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-      "age_minutes": 966,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
-      "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "age_minutes": 1413,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】",
-      "link": "https://animeanime.jp/article/2026/12/27/106012.html",
-      "age_minutes": 1425,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-      "age_minutes": 1439,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2137473928775839794",
+      "youtube_id": "cOSNjVV1tYU",
+      "title": "Frieren: Beyond Journey's End",
+      "video_title": "Frieren Edit | Fever | Remake | 4k Edit/AMV",
+      "channel": "Fuwa",
+      "duration": 21.0,
+      "upload_date": "20261223",
+      "date": "2026-12-28",
+      "posted_at": "2026-12-28T09:01:10Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: Fuwa",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-28T09:30:51Z"
+      },
+      "source": "Fuwa",
+      "sort_ts": "2026-12-28T09:01:10Z"
+    },
     {
       "category": "calendar",
       "title": "مواعيد الحلقات",
@@ -3340,7 +3303,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T09:00:56Z"
+        "updated_at": "2026-12-28T09:30:51Z"
       },
       "source": "Klzuwu",
       "sort_ts": "2026-12-27T07:01:06Z"
@@ -3642,14 +3605,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Bleach\nالمونتاج من قناة: ElCruncheroEditz",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T09:00:56Z"
+        "updated_at": "2026-12-28T09:30:51Z"
       },
       "source": "ElCruncheroEditz",
       "sort_ts": "2026-12-26T07:02:32Z"
@@ -3971,7 +3934,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T09:00:56Z"
+        "updated_at": "2026-12-28T09:30:51Z"
       },
       "source": "Zept",
       "sort_ts": "2026-12-24T17:01:17Z"
@@ -5133,32 +5096,6 @@
       },
       "source": "LUMINA ☯︎",
       "sort_ts": "2026-12-21T07:01:30Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2134725746450927806",
-      "youtube_id": "9dxm6Z6ziLw",
-      "title": "Hunter x Hunter",
-      "video_title": "Espresso - Hunter x Hunter [AMV/Edit]",
-      "channel": "Feyzer",
-      "duration": 19.0,
-      "upload_date": "20261218",
-      "date": "2026-12-20",
-      "posted_at": "2026-12-20T19:00:54Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: Feyzer",
-      "metrics": {
-        "views": 4,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-27T15:30:51Z"
-      },
-      "source": "Feyzer",
-      "sort_ts": "2026-12-20T19:00:54Z"
     }
   ],
   "config": {
@@ -5197,7 +5134,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-28T09:00:56.694400+00:00",
+    "as_of": "2026-12-28T09:30:53.905043+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5754,7 +5691,7 @@
           }
         },
         {
-          "at": "2026-12-28T09:00:56.694400+00:00",
+          "at": "2026-12-28T09:30:53.905043+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -5844,19 +5781,7 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-    ],
+    "shortlist_preview_indexes": [],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
@@ -5897,7 +5822,7 @@
         "rate": 2.56
       },
       "amv": {
-        "published": 29,
+        "published": 30,
         "day_count": 25,
         "day_mean": 6.08,
         "saves": 0,
