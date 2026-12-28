@@ -1190,14 +1190,14 @@
     "caption_style": "anime_en_credit_v4",
     "tweet": "Jujutsu Kaisen\nالمونتاج من قناة: Zept",
     "metrics": {
-      "views": 5,
+      "views": 4,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T09:00:56Z"
+      "updated_at": "2026-12-28T02:30:55Z"
     }
   },
   {
@@ -1318,14 +1318,14 @@
     "caption_style": "anime_en_credit_v4",
     "tweet": "Bleach\nالمونتاج من قناة: ElCruncheroEditz",
     "metrics": {
-      "views": 3,
+      "views": 2,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T09:00:56Z"
+      "updated_at": "2026-12-28T02:30:55Z"
     }
   },
   {
@@ -1421,7 +1421,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-28T09:00:56Z"
+      "updated_at": "2026-12-28T02:30:55Z"
     }
   },
   {
@@ -1519,5 +1519,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-28T07:30:47Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2137473928775839794",
+    "youtube_id": "cOSNjVV1tYU",
+    "title": "Frieren: Beyond Journey's End",
+    "video_title": "Frieren Edit | Fever | Remake | 4k Edit/AMV",
+    "channel": "Fuwa",
+    "duration": 21.0,
+    "upload_date": "20261223",
+    "date": "2026-12-28",
+    "posted_at": "2026-12-28T09:01:10Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: Fuwa"
   }
 ]
