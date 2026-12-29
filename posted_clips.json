@@ -1029,7 +1029,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T09:01:12Z"
+      "updated_at": "2026-12-29T02:30:53Z"
     }
   },
   {
@@ -1053,7 +1053,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T09:01:12Z"
+      "updated_at": "2026-12-29T02:30:53Z"
     }
   },
   {
@@ -1101,7 +1101,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T09:01:12Z"
+      "updated_at": "2026-12-29T02:30:53Z"
     }
   },
   {
@@ -1149,7 +1149,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T09:01:12Z"
+      "updated_at": "2026-12-29T02:30:53Z"
     }
   },
   {
@@ -1270,14 +1270,14 @@
     "caption_style": "credit_only",
     "tweet": "المونتاج من قناة: Auola Edits",
     "metrics": {
-      "views": 98,
+      "views": 93,
       "likes": 2,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 2.04,
-      "updated_at": "2026-12-29T09:01:12Z"
+      "engagement_rate": 2.15,
+      "updated_at": "2026-12-29T02:30:53Z"
     }
   },
   {
@@ -1373,7 +1373,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T09:01:12Z"
+      "updated_at": "2026-12-29T02:30:53Z"
     }
   },
   {
@@ -1517,7 +1517,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T09:01:12Z"
+      "updated_at": "2026-12-29T02:30:53Z"
     }
   },
   {
@@ -1615,5 +1615,19 @@
       "engagement_rate": 50.0,
       "updated_at": "2026-12-29T07:30:49Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2137836673287291018",
+    "youtube_id": "FQZZzkRbRCU",
+    "title": "One Piece",
+    "video_title": "SOLTA JUMPSTYLE (SLOWED + REVERB) | ''Garp the Hero'' One Piece Edit",
+    "channel": "Felax",
+    "duration": 74.0,
+    "upload_date": "20261222",
+    "date": "2026-12-29",
+    "posted_at": "2026-12-29T09:02:35Z",
+    "caption_style": "anime_en_credit_v4",
+    "tweet": "One Piece\nالمونتاج من قناة: Felax"
   }
 ]
