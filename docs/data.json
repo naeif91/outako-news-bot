@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:00:59Z",
+  "updated_at": "2026-12-29T10:30:53Z",
   "today_utc": "2026-12-29",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 3,
       "limit": 4,
       "last_post_at": "2026-12-29T10:00:59Z",
-      "queue_count": 3
+      "queue_count": 20
     },
     "amv": {
       "today": 2,
@@ -1776,7 +1776,21 @@
         "group": "news",
         "posted": "2026-12-29T10:00:59+00:00",
         "style": "clean_breaking",
-        "news_prompt": "title_v6"
+        "news_prompt": "title_v6",
+        "early": {
+          "age_seconds": 1794.0,
+          "views": 0,
+          "updated_at": "2026-12-29T10:30:53Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-29T10:30:53Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1792,13 +1806,13 @@
     "frozen": false,
     "total": {
       "published": 69,
-      "measured": 68,
+      "measured": 69,
       "views": 659,
-      "mean": 9.69,
+      "mean": 9.55,
       "best": 98,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 68,
+      "rate_count": 69,
       "rate": 1.82,
       "day_count": 58,
       "day_mean": 6.55,
@@ -1846,13 +1860,13 @@
       },
       "news": {
         "published": 18,
-        "measured": 17,
+        "measured": 18,
         "views": 231,
-        "mean": 13.59,
+        "mean": 12.83,
         "best": 96,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 17,
+        "rate_count": 18,
         "rate": 1.3,
         "day_count": 15,
         "day_mean": 6.73
@@ -2649,6 +2663,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2137851365762142310": {
+          "checked_at": "2026-12-29T10:30:53.141762+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2669,16 +2689,16 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-29T10:00:59.827909+00:00",
+      "as_of": "2026-12-29T10:30:53.366854+00:00",
       "total": {
         "published": 45,
-        "measured": 44,
+        "measured": 45,
         "views": 566,
-        "mean": 12.86,
+        "mean": 12.58,
         "best": 98,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 44,
+        "rate_count": 45,
         "rate": 2.12,
         "day_count": 35,
         "day_mean": 9.23
@@ -2698,7 +2718,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-29T13:00:59.827909+03:00",
+      "as_of": "2026-12-29T13:30:53.366854+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2792,8 +2812,8 @@
           "reposts": 0,
           "rate_count": 15,
           "rate": 2.97,
-          "early_count": 9,
-          "early_mean": 1.11,
+          "early_count": 10,
+          "early_mean": 1.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2805,8 +2825,8 @@
           "reposts": 0,
           "rate_count": 14,
           "rate": 3.06,
-          "early_count": 9,
-          "early_mean": 1.11,
+          "early_count": 10,
+          "early_mean": 1.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2987,8 +3007,8 @@
           "reposts": 0,
           "rate_count": 3,
           "rate": 0.0,
-          "early_count": 4,
-          "early_mean": 1.5,
+          "early_count": 5,
+          "early_mean": 1.2,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -3036,7 +3056,7 @@
     "news_avg_eng": 1.4,
     "amv_avg_eng": 2.4
   },
-  "queue_count": 3,
+  "queue_count": 20,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3118,7 +3138,7 @@
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
-      "popularity": 616857,
+      "popularity": 617559,
       "trending": 75,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
@@ -3207,10 +3227,18 @@
   ],
   "queue_preview": [
     {
+      "source": "MyAnimeList",
+      "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
+      "link": "https://myanimelist.net/news/75105820?_location=rss",
+      "age_minutes": 1107,
+      "is_boosted": false,
+      "is_trending": true
+    },
+    {
       "source": "Anime News Network",
-      "title": "HIDIVE to Stream Tsugumi Project Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-      "age_minutes": 885,
+      "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
+      "age_minutes": 19,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3218,7 +3246,79 @@
       "source": "MyAnimeList",
       "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
       "link": "https://myanimelist.net/news/75108513?_location=rss",
-      "age_minutes": 16,
+      "age_minutes": 46,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年一番活躍したと思う女性声優は？ 早見沙織、花澤香菜、悠木碧…「あの役もこの役も同じ声優さん!?」",
+      "link": "https://animeanime.jp/article/2026/12/29/106061.html",
+      "age_minutes": 60,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年一番好きな女性キャラは？ 3位「グロウアップショウ」麻利亜、2位「コナン」毛利蘭、1位は…【2026年アニメ！アニメ！総選挙】",
+      "link": "https://animeanime.jp/article/2026/12/29/106060.html",
+      "age_minutes": 75,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "The Happiest In The World! Manga Ends in Next Chapter",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
+      "age_minutes": 390,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "劇場は“何度も通う場所”に　「映画ちいかわ」「超かぐや姫！」に見た2026年アニメ映画",
+      "link": "https://animeanime.jp/article/2026/12/29/106050.html",
+      "age_minutes": 445,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ガンダムSEED FREEDOM」本日12月29日11時47分～地上波で初放送！ フジ全国ネットで本編ノーカット",
+      "link": "https://animeanime.jp/article/2026/12/29/106048.html",
+      "age_minutes": 510,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
+      "age_minutes": 510,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Hollywood Actor Lance Henriksen Dies at 86",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
+      "age_minutes": 630,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
+      "age_minutes": 750,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
+      "age_minutes": 780,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3226,7 +3326,23 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-      "age_minutes": 776,
+      "age_minutes": 806,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "HIDIVE to Stream Tsugumi Project Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
+      "age_minutes": 915,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "OceanVeil Streams Flip Flappers Anime From January 1",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
+      "age_minutes": 930,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3246,6 +3362,16 @@
       "has_trailer_reply": false,
       "tweet": "Gridman Universe: الإعلان عن مشروع أنمي جديد بعنوان Next Gridman Project من إنتاج استوديو TriF Studio وإخراج Okamoto، مع كشف العرض التشويقي وطاقم العمل.",
       "image_hash": "18f8f87ab8b8f071",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-29T10:30:53Z"
+      },
       "sort_ts": "2026-12-29T10:00:59Z"
     },
     {
@@ -5462,7 +5588,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-29T10:00:59.830672+00:00",
+    "as_of": "2026-12-29T10:30:53.371667+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6019,7 +6145,7 @@
           }
         },
         {
-          "at": "2026-12-29T10:00:59.830672+00:00",
+          "at": "2026-12-29T10:30:53.371667+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -6112,7 +6238,19 @@
     "shortlist_preview_indexes": [
       0,
       1,
-      2
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -6238,11 +6376,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-29T09:01:12.435057+00:00",
+      "attempt_at": "2026-12-29T10:30:53.374514+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-29T09:01:12.435057+00:00",
+      "success_at": "2026-12-29T10:30:53.374514+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
