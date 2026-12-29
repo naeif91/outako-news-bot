@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:01:05Z",
+  "updated_at": "2026-12-29T05:30:49Z",
   "today_utc": "2026-12-29",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -2531,7 +2531,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-29T05:01:05.555261+00:00",
+      "as_of": "2026-12-29T05:30:49.095893+00:00",
       "total": {
         "published": 40,
         "measured": 40,
@@ -2560,7 +2560,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-29T08:01:05.555261+03:00",
+      "as_of": "2026-12-29T08:30:49.095893+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3067,7 +3067,7 @@
       "source": "Anime News Network",
       "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
-      "age_minutes": 707,
+      "age_minutes": 736,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3075,7 +3075,7 @@
       "source": "MyAnimeList",
       "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
       "link": "https://myanimelist.net/news/75105820?_location=rss",
-      "age_minutes": 777,
+      "age_minutes": 807,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3083,7 +3083,7 @@
       "source": "Anime News Network",
       "title": "The Happiest In The World! Manga Ends in Next Chapter",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "age_minutes": 61,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3091,7 +3091,7 @@
       "source": "Anime! Anime!",
       "title": "劇場は“何度も通う場所”に　「映画ちいかわ」「超かぐや姫！」に見た2026年アニメ映画",
       "link": "https://animeanime.jp/article/2026/12/29/106050.html",
-      "age_minutes": 116,
+      "age_minutes": 145,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3099,7 +3099,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダムSEED FREEDOM」本日12月29日11時47分～地上波で初放送！ フジ全国ネットで本編ノーカット",
       "link": "https://animeanime.jp/article/2026/12/29/106048.html",
-      "age_minutes": 181,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3107,7 +3107,7 @@
       "source": "Anime News Network",
       "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-      "age_minutes": 181,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3115,7 +3115,7 @@
       "source": "Anime News Network",
       "title": "Hollywood Actor Lance Henriksen Dies at 86",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-      "age_minutes": 301,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3123,7 +3123,7 @@
       "source": "Anime News Network",
       "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-      "age_minutes": 421,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3131,7 +3131,7 @@
       "source": "Anime News Network",
       "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
-      "age_minutes": 451,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3139,7 +3139,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-      "age_minutes": 476,
+      "age_minutes": 506,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3147,7 +3147,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Tsugumi Project Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-      "age_minutes": 586,
+      "age_minutes": 615,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3155,7 +3155,7 @@
       "source": "Anime News Network",
       "title": "OceanVeil Streams Flip Flappers Anime From January 1",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
-      "age_minutes": 601,
+      "age_minutes": 630,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3163,7 +3163,7 @@
       "source": "Anime News Network",
       "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-      "age_minutes": 631,
+      "age_minutes": 660,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3171,7 +3171,7 @@
       "source": "Anime News Network",
       "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187",
-      "age_minutes": 661,
+      "age_minutes": 690,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3179,7 +3179,7 @@
       "source": "MyAnimeList",
       "title": "'Gals!' Creator Mihona Fujii Begins New Manga in January 2027",
       "link": "https://myanimelist.net/news/75106068?_location=rss",
-      "age_minutes": 666,
+      "age_minutes": 696,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5409,7 +5409,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-29T05:01:05.558457+00:00",
+    "as_of": "2026-12-29T05:30:49.098560+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5966,7 +5966,7 @@
           }
         },
         {
-          "at": "2026-12-29T05:01:05.558457+00:00",
+          "at": "2026-12-29T05:30:49.098560+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
