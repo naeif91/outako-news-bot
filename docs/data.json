@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-29T08:00:58Z",
+  "updated_at": "2026-12-29T08:24:31Z",
   "today_utc": "2026-12-29",
-  "today_tweets": 1,
+  "today_tweets": 2,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 1,
+      "today": 2,
       "limit": 4,
-      "last_post_at": "2026-12-29T07:30:56Z",
+      "last_post_at": "2026-12-29T08:24:31.393328+00:00",
       "queue_count": 23
     },
     "amv": {
@@ -1702,6 +1702,12 @@
           "bookmarks": 0,
           "replies": 1
         }
+      },
+      "2137827087117340908": {
+        "group": "calendar",
+        "posted": "2026-12-29T08:24:31.393328+00:00",
+        "style": "studio",
+        "card_copy": "calendar_named"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1716,7 +1722,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 66,
+      "published": 67,
       "measured": 66,
       "views": 650,
       "mean": 9.85,
@@ -1731,7 +1737,7 @@
     },
     "groups": {
       "calendar": {
-        "published": 8,
+        "published": 9,
         "measured": 8,
         "views": 102,
         "mean": 12.75,
@@ -2582,9 +2588,9 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-29T08:00:58.040224+00:00",
+      "as_of": "2026-12-29T08:24:31.396923+00:00",
       "total": {
-        "published": 42,
+        "published": 43,
         "measured": 42,
         "views": 557,
         "mean": 13.26,
@@ -2597,7 +2603,7 @@
         "day_mean": 9.59
       },
       "window": {
-        "published": 42,
+        "published": 43,
         "day_count": 32,
         "day_mean": 9.59,
         "saves": 0,
@@ -2611,7 +2617,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-29T11:00:58.040224+03:00",
+      "as_of": "2026-12-29T11:24:31.396923+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2677,7 +2683,8 @@
         "2137579660146073927": 16224.186708,
         "2137595043900711318": 3667.813292,
         "2137806298557067571": 50366.0,
-        "2137813601993757039": 1742.0
+        "2137813601993757039": 1742.0,
+        "2137827087117340908": 3215.393328
       },
       "net_followers_day": 1,
       "groups": {
@@ -2734,7 +2741,7 @@
           "reposts_per_100": 0.0
         },
         "calendar": {
-          "published": 8,
+          "published": 9,
           "day_count": 6,
           "day_mean": 10.83,
           "saves": 0,
@@ -2838,7 +2845,7 @@
           "reposts_per_100": 0.0
         },
         "calendar/under_60m": {
-          "published": 6,
+          "published": 7,
           "day_count": 5,
           "day_mean": 12.6,
           "saves": 0,
@@ -3120,7 +3127,7 @@
       "source": "MyAnimeList",
       "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
       "link": "https://myanimelist.net/news/75105820?_location=rss",
-      "age_minutes": 957,
+      "age_minutes": 980,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3128,7 +3135,7 @@
       "source": "Anime News Network",
       "title": "The Happiest In The World! Manga Ends in Next Chapter",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "age_minutes": 240,
+      "age_minutes": 264,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3136,7 +3143,7 @@
       "source": "Anime! Anime!",
       "title": "劇場は“何度も通う場所”に　「映画ちいかわ」「超かぐや姫！」に見た2026年アニメ映画",
       "link": "https://animeanime.jp/article/2026/12/29/106050.html",
-      "age_minutes": 295,
+      "age_minutes": 319,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3144,7 +3151,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダムSEED FREEDOM」本日12月29日11時47分～地上波で初放送！ フジ全国ネットで本編ノーカット",
       "link": "https://animeanime.jp/article/2026/12/29/106048.html",
-      "age_minutes": 360,
+      "age_minutes": 384,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3152,7 +3159,7 @@
       "source": "Anime News Network",
       "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-      "age_minutes": 360,
+      "age_minutes": 384,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3160,7 +3167,7 @@
       "source": "Anime News Network",
       "title": "Hollywood Actor Lance Henriksen Dies at 86",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-      "age_minutes": 480,
+      "age_minutes": 504,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3168,7 +3175,7 @@
       "source": "Anime News Network",
       "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-      "age_minutes": 600,
+      "age_minutes": 624,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3176,7 +3183,7 @@
       "source": "Anime News Network",
       "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
-      "age_minutes": 630,
+      "age_minutes": 654,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3184,7 +3191,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-      "age_minutes": 656,
+      "age_minutes": 680,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3192,7 +3199,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Tsugumi Project Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-      "age_minutes": 765,
+      "age_minutes": 789,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3200,7 +3207,7 @@
       "source": "Anime News Network",
       "title": "OceanVeil Streams Flip Flappers Anime From January 1",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
-      "age_minutes": 780,
+      "age_minutes": 804,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3208,7 +3215,7 @@
       "source": "Anime News Network",
       "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-      "age_minutes": 810,
+      "age_minutes": 834,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3216,7 +3223,7 @@
       "source": "Anime News Network",
       "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187",
-      "age_minutes": 840,
+      "age_minutes": 864,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3224,7 +3231,7 @@
       "source": "MyAnimeList",
       "title": "'Gals!' Creator Mihona Fujii Begins New Manga in January 2027",
       "link": "https://myanimelist.net/news/75106068?_location=rss",
-      "age_minutes": 846,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3232,12 +3239,69 @@
       "source": "Anime News Network",
       "title": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296",
-      "age_minutes": 869,
+      "age_minutes": 892,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "29/12/2026",
+      "rows": [
+        [
+          "187990:12",
+          "Battle Spirits [Re] Zekkai No Ku",
+          "اليوم  •  الحلقة 12",
+          "17:00"
+        ],
+        [
+          "202282:2",
+          "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+          "اليوم  •  الحلقة 2",
+          "18:00"
+        ],
+        [
+          "204656:53",
+          "mofusand",
+          "غدًا  •  الحلقة 53",
+          "02:00"
+        ],
+        [
+          "199409:26",
+          "Yi Nian Yongheng 4",
+          "غدًا  •  الحلقة 26",
+          "05:00"
+        ],
+        [
+          "214974:29",
+          "The Guardian of Daxia",
+          "غدًا  •  الحلقة 29",
+          "05:00"
+        ]
+      ],
+      "items": [
+        "187990:12",
+        "202282:2",
+        "204656:53",
+        "199409:26",
+        "214974:29"
+      ],
+      "card_key": "cf7374711845911043df9410",
+      "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 17:00 · Battle Spirits [Re] Zekkai No Ku | الحلقة 12\nغدًا 02:00 · mofusand | الحلقة 53\nغدًا 05:00 · Yi Nian Yongheng 4 | الحلقة 26\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-cf7374711845911043df9410",
+      "card_copy": "calendar_named",
+      "type": "news",
+      "tweet_id": "2137827087117340908",
+      "style": "studio",
+      "date": "2026-12-29",
+      "posted_at": "2026-12-29T08:24:31.393328+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-29T08:24:31.393328+00:00"
+    },
     {
       "type": "news",
       "tweet_id": "2137813601993757039",
@@ -5389,32 +5453,6 @@
         "updated_at": "2026-12-28T10:00:58Z"
       },
       "sort_ts": "2026-12-21T16:01:03.995382+00:00"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2134998403738222675",
-      "youtube_id": "294UfldU-qU",
-      "title": "Jujutsu Kaisen",
-      "video_title": "[AMV] WE ON GO - Jujutsu Kaisen",
-      "channel": "velozera",
-      "duration": 79.0,
-      "upload_date": "20251230",
-      "date": "2026-12-21",
-      "posted_at": "2026-12-21T13:04:20Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: velozera",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T07:30:47Z"
-      },
-      "source": "velozera",
-      "sort_ts": "2026-12-21T13:04:20Z"
     }
   ],
   "config": {
@@ -5453,7 +5491,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-29T08:00:58.044392+00:00",
+    "as_of": "2026-12-29T08:24:31.401141+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6010,7 +6048,7 @@
           }
         },
         {
-          "at": "2026-12-29T08:00:58.044392+00:00",
+          "at": "2026-12-29T08:24:31.401141+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -6079,8 +6117,8 @@
           }
         }
       ],
-      "baseline": "2026-12-29T01:31:05.842769+00:00",
-      "compared": 15,
+      "baseline": "2026-12-29T02:30:54.146474+00:00",
+      "compared": 16,
       "rising": []
     },
     "reddit": {
@@ -6114,7 +6152,7 @@
     "picks_trial": false,
     "windows": {
       "calendar": {
-        "published": 8,
+        "published": 9,
         "day_count": 6,
         "day_mean": 10.83,
         "saves": 0,
@@ -6195,7 +6233,7 @@
         "rate": 0.0
       },
       "calendar_named": {
-        "published": 5,
+        "published": 6,
         "day_count": 4,
         "day_mean": 15.5,
         "saves": 0,
@@ -6243,9 +6281,9 @@
       "seen_24h": {}
     },
     "calendar_preview": {
-      "for_id": "2137466308283314483",
-      "date": "28/12/2026",
-      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 12:00 · Hotaru no Yomeiri: Choitashi | الحلقة 12\nاليوم 17:00 · PSYREN | الحلقة 10\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
+      "for_id": "2137827087117340908",
+      "date": "29/12/2026",
+      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 17:00 · Battle Spirits [Re] Zekkai No Ku | الحلقة 12\nغدًا 02:00 · mofusand | الحلقة 53\nغدًا 05:00 · Yi Nian Yongheng 4 | الحلقة 26\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     }
   }
 }

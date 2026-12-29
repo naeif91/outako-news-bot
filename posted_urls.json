@@ -3240,5 +3240,61 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-29T08:00:57Z"
     }
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "29/12/2026",
+    "rows": [
+      [
+        "187990:12",
+        "Battle Spirits [Re] Zekkai No Ku",
+        "اليوم  •  الحلقة 12",
+        "17:00"
+      ],
+      [
+        "202282:2",
+        "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+        "اليوم  •  الحلقة 2",
+        "18:00"
+      ],
+      [
+        "204656:53",
+        "mofusand",
+        "غدًا  •  الحلقة 53",
+        "02:00"
+      ],
+      [
+        "199409:26",
+        "Yi Nian Yongheng 4",
+        "غدًا  •  الحلقة 26",
+        "05:00"
+      ],
+      [
+        "214974:29",
+        "The Guardian of Daxia",
+        "غدًا  •  الحلقة 29",
+        "05:00"
+      ]
+    ],
+    "items": [
+      "187990:12",
+      "202282:2",
+      "204656:53",
+      "199409:26",
+      "214974:29"
+    ],
+    "card_key": "cf7374711845911043df9410",
+    "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 17:00 · Battle Spirits [Re] Zekkai No Ku | الحلقة 12\nغدًا 02:00 · mofusand | الحلقة 53\nغدًا 05:00 · Yi Nian Yongheng 4 | الحلقة 26\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-cf7374711845911043df9410",
+    "card_copy": "calendar_named",
+    "type": "news",
+    "tweet_id": "2137827087117340908",
+    "style": "studio",
+    "date": "2026-12-29",
+    "posted_at": "2026-12-29T08:24:31.393328+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
