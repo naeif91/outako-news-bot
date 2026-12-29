@@ -3369,5 +3369,20 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-29T16:30:57Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2138002418160054514",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
+    "date": "2026-12-29",
+    "posted_at": "2026-12-29T20:01:13Z",
+    "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
+    "source": "Anime News Network",
+    "style": "viral_hook",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Nia Liston: The Merciless Maiden يكشف عن عرض جديد للشطر الثاني.\nانضمام ريوتا أوساكا وجون كاساما ومارييا إيسه ودايسوكي هيراكاوا لطاقم العمل، مع الكشف عن شارة البداية الجديدة من أداء شيراكامي فوبوكي",
+    "image_hash": "6574f4ec6c383878"
   }
 ]
