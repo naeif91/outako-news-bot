@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:01:00Z",
+  "updated_at": "2026-12-29T21:30:56Z",
   "today_utc": "2026-12-29",
   "today_tweets": 4,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 4,
       "limit": 4,
       "last_post_at": "2026-12-29T20:01:13Z",
-      "queue_count": 15
+      "queue_count": 13
     },
     "amv": {
       "today": 4,
@@ -2813,7 +2813,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-29T21:01:00.279360+00:00",
+      "as_of": "2026-12-29T21:30:56.161691+00:00",
       "total": {
         "published": 48,
         "measured": 48,
@@ -2842,7 +2842,7 @@
       "net_followers": null
     },
     "v6": {
-      "as_of": "2026-12-30T00:01:00.279360+03:00",
+      "as_of": "2026-12-30T00:30:56.161691+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3183,7 +3183,7 @@
     "news_avg_eng": 1.33,
     "amv_avg_eng": 2.34
   },
-  "queue_count": 15,
+  "queue_count": 13,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3357,7 +3357,7 @@
       "source": "Anime News Network",
       "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-      "age_minutes": 120,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3365,7 +3365,7 @@
       "source": "Anime News Network",
       "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-      "age_minutes": 180,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3373,7 +3373,7 @@
       "source": "Anime News Network",
       "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "age_minutes": 300,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3381,7 +3381,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師」明日12月30日に初放送！ 珠玉の「軍師」セレクションは12月31日に一挙お届け",
       "link": "https://animeanime.jp/article/2026/12/29/106066.html",
-      "age_minutes": 540,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3389,7 +3389,7 @@
       "source": "MyAnimeList",
       "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
       "link": "https://myanimelist.net/news/75108513?_location=rss",
-      "age_minutes": 676,
+      "age_minutes": 706,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3397,7 +3397,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番活躍したと思う女性声優は？ 早見沙織、花澤香菜、悠木碧…「あの役もこの役も同じ声優さん!?」",
       "link": "https://animeanime.jp/article/2026/12/29/106061.html",
-      "age_minutes": 690,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3405,7 +3405,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな女性キャラは？ 3位「グロウアップショウ」麻利亜、2位「コナン」毛利蘭、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/29/106060.html",
-      "age_minutes": 705,
+      "age_minutes": 735,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3413,7 +3413,7 @@
       "source": "Anime News Network",
       "title": "The Happiest In The World! Manga Ends in Next Chapter",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "age_minutes": 1020,
+      "age_minutes": 1050,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3421,7 +3421,7 @@
       "source": "Anime! Anime!",
       "title": "劇場は“何度も通う場所”に　「映画ちいかわ」「超かぐや姫！」に見た2026年アニメ映画",
       "link": "https://animeanime.jp/article/2026/12/29/106050.html",
-      "age_minutes": 1075,
+      "age_minutes": 1105,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3429,7 +3429,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダムSEED FREEDOM」本日12月29日11時47分～地上波で初放送！ フジ全国ネットで本編ノーカット",
       "link": "https://animeanime.jp/article/2026/12/29/106048.html",
-      "age_minutes": 1140,
+      "age_minutes": 1170,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3437,7 +3437,7 @@
       "source": "Anime News Network",
       "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-      "age_minutes": 1140,
+      "age_minutes": 1170,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3445,7 +3445,7 @@
       "source": "Anime News Network",
       "title": "Hollywood Actor Lance Henriksen Dies at 86",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-      "age_minutes": 1260,
+      "age_minutes": 1290,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3453,23 +3453,7 @@
       "source": "Anime News Network",
       "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-      "age_minutes": 1380,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
       "age_minutes": 1410,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-      "age_minutes": 1436,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5676,7 +5660,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-29T21:01:00.284366+00:00",
+    "as_of": "2026-12-29T21:30:56.166574+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6233,7 +6217,7 @@
           }
         },
         {
-          "at": "2026-12-29T21:01:00.284366+00:00",
+          "at": "2026-12-29T21:30:56.166574+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -6354,9 +6338,7 @@
       9,
       10,
       11,
-      12,
-      13,
-      14
+      12
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -6482,11 +6464,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-29T20:01:13.524205+00:00",
+      "attempt_at": "2026-12-29T21:30:56.169064+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-29T20:01:13.524205+00:00",
+      "success_at": "2026-12-29T21:30:56.169064+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
