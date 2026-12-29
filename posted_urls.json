@@ -2878,14 +2878,14 @@
     "tweet": "Black Clover Final Season | الإعلان رسمياً عن بدء إنتاج الموسم الأخير من أنمي بلاك كلوفر Black Clover، مع كشف الملصق التشويقي الأول وانضمام طاقم أصوات جديد.",
     "image_hash": "1ecdce9e6ce48787",
     "metrics": {
-      "views": 24,
+      "views": 25,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T03:30:57Z"
+      "updated_at": "2026-12-29T10:00:53Z"
     },
     "day_one": {
       "views": 23,
@@ -3082,7 +3082,17 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 9.09,
-      "updated_at": "2026-12-29T03:30:57Z"
+      "updated_at": "2026-12-29T10:00:53Z"
+    },
+    "day_one": {
+      "views": 11,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 1,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 9.09,
+      "updated_at": "2026-12-29T10:00:53Z"
     }
   },
   {
@@ -3127,7 +3137,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T03:30:57Z"
+      "updated_at": "2026-12-29T10:00:53Z"
     }
   },
   {
@@ -3313,7 +3323,8 @@
     "title": "【2026年秋アニメ】その出会いで、世界は一変する　閉ざされた運命をぶち破った3選「ホタルの嫁入り」「フールナイト」「氷の城壁」",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "0f0b1f0f0f0edc9c"
+    "image_hash": "0f0b1f0f0f0edc9c",
+    "type": "news"
   },
   {
     "url": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
@@ -3321,6 +3332,22 @@
     "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": "d3e6d999b138ad95"
+    "image_hash": "d3e6d999b138ad95",
+    "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2137851365762142310",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-28/gridman-universe-announces-next-gridman-project-anime/.245299",
+    "date": "2026-12-29",
+    "posted_at": "2026-12-29T10:00:59Z",
+    "title": "Gridman Universe Announces 'Next Gridman Project' Anime",
+    "source": "Anime News Network",
+    "style": "clean_breaking",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Gridman Universe: الإعلان عن مشروع أنمي جديد بعنوان Next Gridman Project من إنتاج استوديو TriF Studio وإخراج Okamoto، مع كشف العرض التشويقي وطاقم العمل.",
+    "image_hash": "18f8f87ab8b8f071"
   }
 ]
