@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:24:31Z",
+  "updated_at": "2026-12-29T08:30:47Z",
   "today_utc": "2026-12-29",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 2,
       "limit": 4,
       "last_post_at": "2026-12-29T08:24:31.393328+00:00",
-      "queue_count": 23
+      "queue_count": 22
     },
     "amv": {
       "today": 1,
@@ -1707,7 +1707,21 @@
         "group": "calendar",
         "posted": "2026-12-29T08:24:31.393328+00:00",
         "style": "studio",
-        "card_copy": "calendar_named"
+        "card_copy": "calendar_named",
+        "early": {
+          "age_seconds": 375.606672,
+          "views": 0,
+          "updated_at": "2026-12-29T08:30:47Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-29T08:30:47Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1723,13 +1737,13 @@
     "frozen": false,
     "total": {
       "published": 67,
-      "measured": 66,
+      "measured": 67,
       "views": 650,
-      "mean": 9.85,
+      "mean": 9.7,
       "best": 96,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 66,
+      "rate_count": 67,
       "rate": 1.69,
       "day_count": 55,
       "day_mean": 6.62,
@@ -1738,13 +1752,13 @@
     "groups": {
       "calendar": {
         "published": 9,
-        "measured": 8,
+        "measured": 9,
         "views": 102,
-        "mean": 12.75,
+        "mean": 11.33,
         "best": 31,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 8,
+        "rate_count": 9,
         "rate": 1.96,
         "day_count": 6,
         "day_mean": 10.83
@@ -2568,6 +2582,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2137827087117340908": {
+          "checked_at": "2026-12-29T08:30:47.159631+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2588,16 +2608,16 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-29T08:24:31.396923+00:00",
+      "as_of": "2026-12-29T08:30:47.357825+00:00",
       "total": {
         "published": 43,
-        "measured": 42,
+        "measured": 43,
         "views": 557,
-        "mean": 13.26,
+        "mean": 12.95,
         "best": 96,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 42,
+        "rate_count": 43,
         "rate": 1.97,
         "day_count": 32,
         "day_mean": 9.59
@@ -2617,7 +2637,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-29T11:24:31.396923+03:00",
+      "as_of": "2026-12-29T11:30:47.357825+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2748,8 +2768,8 @@
           "reposts": 1,
           "rate_count": 6,
           "rate": 3.08,
-          "early_count": 4,
-          "early_mean": 2.75,
+          "early_count": 5,
+          "early_mean": 2.2,
           "saves_per_100": 0.0,
           "reposts_per_100": 1.54
         },
@@ -2852,8 +2872,8 @@
           "reposts": 1,
           "rate_count": 5,
           "rate": 3.17,
-          "early_count": 4,
-          "early_mean": 2.75,
+          "early_count": 5,
+          "early_mean": 2.2,
           "saves_per_100": 0.0,
           "reposts_per_100": 1.59
         },
@@ -2953,7 +2973,7 @@
     "news_avg_eng": 1.41,
     "amv_avg_eng": 2.2
   },
-  "queue_count": 23,
+  "queue_count": 22,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3127,7 +3147,7 @@
       "source": "MyAnimeList",
       "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
       "link": "https://myanimelist.net/news/75105820?_location=rss",
-      "age_minutes": 980,
+      "age_minutes": 987,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3135,7 +3155,7 @@
       "source": "Anime News Network",
       "title": "The Happiest In The World! Manga Ends in Next Chapter",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "age_minutes": 264,
+      "age_minutes": 270,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3143,7 +3163,7 @@
       "source": "Anime! Anime!",
       "title": "劇場は“何度も通う場所”に　「映画ちいかわ」「超かぐや姫！」に見た2026年アニメ映画",
       "link": "https://animeanime.jp/article/2026/12/29/106050.html",
-      "age_minutes": 319,
+      "age_minutes": 325,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3151,7 +3171,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダムSEED FREEDOM」本日12月29日11時47分～地上波で初放送！ フジ全国ネットで本編ノーカット",
       "link": "https://animeanime.jp/article/2026/12/29/106048.html",
-      "age_minutes": 384,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3159,7 +3179,7 @@
       "source": "Anime News Network",
       "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-      "age_minutes": 384,
+      "age_minutes": 390,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3167,7 +3187,7 @@
       "source": "Anime News Network",
       "title": "Hollywood Actor Lance Henriksen Dies at 86",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-      "age_minutes": 504,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3175,7 +3195,7 @@
       "source": "Anime News Network",
       "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-      "age_minutes": 624,
+      "age_minutes": 630,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3183,7 +3203,7 @@
       "source": "Anime News Network",
       "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
-      "age_minutes": 654,
+      "age_minutes": 660,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3191,7 +3211,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-      "age_minutes": 680,
+      "age_minutes": 686,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3199,7 +3219,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Tsugumi Project Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-      "age_minutes": 789,
+      "age_minutes": 795,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3207,7 +3227,7 @@
       "source": "Anime News Network",
       "title": "OceanVeil Streams Flip Flappers Anime From January 1",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
-      "age_minutes": 804,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3215,7 +3235,7 @@
       "source": "Anime News Network",
       "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-      "age_minutes": 834,
+      "age_minutes": 840,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3223,7 +3243,7 @@
       "source": "Anime News Network",
       "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187",
-      "age_minutes": 864,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3231,7 +3251,7 @@
       "source": "MyAnimeList",
       "title": "'Gals!' Creator Mihona Fujii Begins New Manga in January 2027",
       "link": "https://myanimelist.net/news/75106068?_location=rss",
-      "age_minutes": 870,
+      "age_minutes": 876,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3239,7 +3259,7 @@
       "source": "Anime News Network",
       "title": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296",
-      "age_minutes": 892,
+      "age_minutes": 899,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3300,6 +3320,16 @@
       "posted_at": "2026-12-29T08:24:31.393328+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-29T08:30:47Z"
+      },
       "sort_ts": "2026-12-29T08:24:31.393328+00:00"
     },
     {
@@ -5491,7 +5521,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-29T08:24:31.401141+00:00",
+    "as_of": "2026-12-29T08:30:47.360309+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6048,7 +6078,7 @@
           }
         },
         {
-          "at": "2026-12-29T08:24:31.401141+00:00",
+          "at": "2026-12-29T08:30:47.360309+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
