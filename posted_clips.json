@@ -1125,7 +1125,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T07:00:52Z"
+      "updated_at": "2026-12-29T00:30:56Z"
     }
   },
   {
@@ -1469,7 +1469,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T07:00:52Z"
+      "updated_at": "2026-12-29T00:30:56Z"
     }
   },
   {
@@ -1591,5 +1591,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-29T06:01:07Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2137806298557067571",
+    "youtube_id": "t7-8oUYjrdI",
+    "title": "Jujutsu Kaisen",
+    "video_title": "Naoya x Plants vs Zombies 🌻🔥 [EDIT] 4K!",
+    "channel": "sanchezae",
+    "duration": 28.0,
+    "upload_date": "20260327",
+    "date": "2026-12-29",
+    "posted_at": "2026-12-29T07:01:54Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: sanchezae"
   }
 ]
