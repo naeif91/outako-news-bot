@@ -1125,7 +1125,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T00:30:56Z"
+      "updated_at": "2026-12-29T07:30:49Z"
     }
   },
   {
@@ -1245,7 +1245,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T01:01:01Z"
+      "updated_at": "2026-12-29T07:30:49Z"
     }
   },
   {
@@ -1397,7 +1397,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T01:01:01Z"
+      "updated_at": "2026-12-29T07:30:49Z"
     }
   },
   {
@@ -1469,7 +1469,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T00:30:56Z"
+      "updated_at": "2026-12-29T07:30:49Z"
     }
   },
   {
@@ -1604,6 +1604,16 @@
     "date": "2026-12-29",
     "posted_at": "2026-12-29T07:01:54Z",
     "caption_style": "credit_only",
-    "tweet": "المونتاج من قناة: sanchezae"
+    "tweet": "المونتاج من قناة: sanchezae",
+    "metrics": {
+      "views": 2,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 1,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 50.0,
+      "updated_at": "2026-12-29T07:30:49Z"
+    }
   }
 ]

@@ -3215,5 +3215,20 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-29T05:01:05Z"
     }
+  },
+  {
+    "type": "news",
+    "tweet_id": "2137813601993757039",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
+    "date": "2026-12-29",
+    "posted_at": "2026-12-29T07:30:56Z",
+    "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
+    "source": "Anime News Network",
+    "style": "clean_breaking",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Psyren | تأجيل الحلقات من 11 إلى 13 من أنمي Psyren إلى 28 مارس لعرضها معاً ضمن آرك إنقاذ كاجيتورا، مع الكشف عن انضمام 4 مؤدي أصوات جدد طاقم العمل.",
+    "image_hash": "0bb8b0505c5c5c56"
   }
 ]

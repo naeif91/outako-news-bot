@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-29T07:00:52Z",
+  "updated_at": "2026-12-29T07:30:56Z",
   "today_utc": "2026-12-29",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 4,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-28T16:01:20.186708+00:00",
-      "queue_count": 24
+      "last_post_at": "2026-12-29T07:30:56Z",
+      "queue_count": 0
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-28T17:02:28Z",
-      "last_title": "Blue Lock",
-      "total_tracked": 68
+      "last_post_at": "2026-12-29T07:01:54Z",
+      "last_title": "Jujutsu Kaisen",
+      "total_tracked": 69
     }
   },
   "campaign": {
@@ -631,7 +631,7 @@
         "posted": "2026-12-24T07:01:42+00:00",
         "metrics": {
           "views": 6,
-          "updated_at": "2026-12-29T07:00:52Z",
+          "updated_at": "2026-12-29T07:30:49Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -931,7 +931,7 @@
         },
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-29T01:01:01Z",
+          "updated_at": "2026-12-29T07:30:49Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1254,7 +1254,7 @@
         },
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-29T01:01:01Z",
+          "updated_at": "2026-12-29T07:30:49Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1431,7 +1431,7 @@
         },
         "metrics": {
           "views": 13,
-          "updated_at": "2026-12-29T07:00:52Z",
+          "updated_at": "2026-12-29T07:30:49Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1663,6 +1663,31 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2137813601993757039": {
+        "group": "news",
+        "posted": "2026-12-29T07:30:56+00:00",
+        "style": "clean_breaking",
+        "news_prompt": "title_v6"
+      },
+      "2137806298557067571": {
+        "group": "amv",
+        "posted": "2026-12-29T07:01:54+00:00",
+        "caption_style": "credit_only",
+        "early": {
+          "age_seconds": 1735.0,
+          "views": 2,
+          "updated_at": "2026-12-29T07:30:49Z"
+        },
+        "metrics": {
+          "views": 2,
+          "updated_at": "2026-12-29T07:30:49Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 1
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1677,15 +1702,15 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 64,
-      "measured": 64,
-      "views": 648,
-      "mean": 10.12,
+      "published": 66,
+      "measured": 65,
+      "views": 650,
+      "mean": 10.0,
       "best": 96,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 64,
-      "rate": 1.54,
+      "rate_count": 65,
+      "rate": 1.69,
       "day_count": 55,
       "day_mean": 6.62,
       "followers": 1
@@ -1731,7 +1756,7 @@
         "day_mean": 4.0
       },
       "news": {
-        "published": 16,
+        "published": 17,
         "measured": 16,
         "views": 230,
         "mean": 14.38,
@@ -1744,15 +1769,15 @@
         "day_mean": 6.43
       },
       "amv": {
-        "published": 32,
-        "measured": 32,
-        "views": 267,
-        "mean": 8.34,
+        "published": 33,
+        "measured": 33,
+        "views": 269,
+        "mean": 8.15,
         "best": 93,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 32,
-        "rate": 1.87,
+        "rate_count": 33,
+        "rate": 2.23,
         "day_count": 28,
         "day_mean": 6.36
       }
@@ -2273,7 +2298,7 @@
           "withheld_sa": null
         },
         "2135994307916030269": {
-          "checked_at": "2026-12-29T07:00:52.231512+00:00",
+          "checked_at": "2026-12-29T07:30:49.209451+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2339,7 +2364,7 @@
           "withheld_sa": null
         },
         "2136386770950381889": {
-          "checked_at": "2026-12-29T01:01:01.778290+00:00",
+          "checked_at": "2026-12-29T07:30:49.209451+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2411,7 +2436,7 @@
           "withheld_sa": null
         },
         "2136870233847509457": {
-          "checked_at": "2026-12-29T01:01:01.778290+00:00",
+          "checked_at": "2026-12-29T07:30:49.209451+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2447,7 +2472,7 @@
           "withheld_sa": null
         },
         "2137142390913728732": {
-          "checked_at": "2026-12-29T07:00:52.231512+00:00",
+          "checked_at": "2026-12-29T07:30:49.209451+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2511,6 +2536,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2137806298557067571": {
+          "checked_at": "2026-12-29T07:30:49.209451+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2531,22 +2562,22 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-29T07:00:52.518526+00:00",
+      "as_of": "2026-12-29T07:30:56.228841+00:00",
       "total": {
-        "published": 40,
-        "measured": 40,
-        "views": 555,
-        "mean": 13.88,
+        "published": 42,
+        "measured": 41,
+        "views": 557,
+        "mean": 13.59,
         "best": 96,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 40,
-        "rate": 1.8,
+        "rate_count": 41,
+        "rate": 1.97,
         "day_count": 32,
         "day_mean": 9.59
       },
       "window": {
-        "published": 40,
+        "published": 42,
         "day_count": 32,
         "day_mean": 9.59,
         "saves": 0,
@@ -2560,7 +2591,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-29T10:00:52.518526+03:00",
+      "as_of": "2026-12-29T10:30:56.228841+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2624,25 +2655,27 @@
         "2137504778158551159": 7356.0,
         "2137511611128500653": 1630.0,
         "2137579660146073927": 16224.186708,
-        "2137595043900711318": 3667.813292
+        "2137595043900711318": 3667.813292,
+        "2137806298557067571": 50366.0,
+        "2137813601993757039": 1742.0
       },
       "net_followers_day": 1,
       "groups": {
         "amv": {
-          "published": 32,
+          "published": 33,
           "day_count": 28,
           "day_mean": 6.36,
           "saves": 0,
           "reposts": 0,
           "rate_count": 28,
           "rate": 1.12,
-          "early_count": 17,
-          "early_mean": 0.47,
+          "early_count": 18,
+          "early_mean": 0.56,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
         "news": {
-          "published": 16,
+          "published": 17,
           "day_count": 14,
           "day_mean": 6.43,
           "saves": 0,
@@ -2655,7 +2688,7 @@
           "reposts_per_100": 0.0
         },
         "news/under_60m": {
-          "published": 15,
+          "published": 16,
           "day_count": 13,
           "day_mean": 6.69,
           "saves": 0,
@@ -2733,15 +2766,15 @@
           "reposts_per_100": 0.0
         },
         "amv/120m_plus": {
-          "published": 11,
+          "published": 12,
           "day_count": 9,
           "day_mean": 4.89,
           "saves": 0,
           "reposts": 0,
           "rate_count": 9,
           "rate": 0.0,
-          "early_count": 6,
-          "early_mean": 0.5,
+          "early_count": 7,
+          "early_mean": 0.71,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -2837,7 +2870,7 @@
           "reposts_per_100": 0.0
         },
         "news/title_v6/clean_breaking": {
-          "published": 3,
+          "published": 4,
           "day_count": 3,
           "day_mean": 13.33,
           "saves": 0,
@@ -2873,7 +2906,7 @@
       "rate": 4.65
     },
     "clean_breaking": {
-      "published": 6,
+      "published": 7,
       "measured": 6,
       "mean_views": 7.8,
       "rate": 0.0
@@ -2881,19 +2914,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 113,
-    "total_views": 834,
+    "measured_count": 114,
+    "total_views": 836,
     "total_likes": 11,
     "total_retweets": 2,
-    "total_replies": 1,
+    "total_replies": 2,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.68,
+    "avg_engagement_rate": 1.79,
     "news_avg_views": 8,
     "amv_avg_views": 7,
     "news_avg_eng": 1.41,
-    "amv_avg_eng": 1.96
+    "amv_avg_eng": 2.2
   },
-  "queue_count": 24,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3062,129 +3095,50 @@
       "url": "https://anilist.co/anime/213457"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime News Network",
-      "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
-      "age_minutes": 826,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
-      "link": "https://myanimelist.net/news/75105820?_location=rss",
-      "age_minutes": 897,
-      "is_boosted": false,
-      "is_trending": true
-    },
-    {
-      "source": "Anime News Network",
-      "title": "The Happiest In The World! Manga Ends in Next Chapter",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "age_minutes": 180,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "劇場は“何度も通う場所”に　「映画ちいかわ」「超かぐや姫！」に見た2026年アニメ映画",
-      "link": "https://animeanime.jp/article/2026/12/29/106050.html",
-      "age_minutes": 235,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ガンダムSEED FREEDOM」本日12月29日11時47分～地上波で初放送！ フジ全国ネットで本編ノーカット",
-      "link": "https://animeanime.jp/article/2026/12/29/106048.html",
-      "age_minutes": 300,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-      "age_minutes": 300,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Hollywood Actor Lance Henriksen Dies at 86",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-      "age_minutes": 420,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-      "age_minutes": 540,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
-      "age_minutes": 570,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-      "age_minutes": 596,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "HIDIVE to Stream Tsugumi Project Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-      "age_minutes": 705,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "OceanVeil Streams Flip Flappers Anime From January 1",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
-      "age_minutes": 720,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-      "age_minutes": 750,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187",
-      "age_minutes": 780,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Gals!' Creator Mihona Fujii Begins New Manga in January 2027",
-      "link": "https://myanimelist.net/news/75106068?_location=rss",
-      "age_minutes": 786,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "news",
+      "tweet_id": "2137813601993757039",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
+      "date": "2026-12-29",
+      "posted_at": "2026-12-29T07:30:56Z",
+      "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
+      "source": "Anime News Network",
+      "style": "clean_breaking",
+      "news_prompt": "title_v6",
+      "experiment": "viewer-context-v3",
+      "has_trailer_reply": false,
+      "tweet": "Psyren | تأجيل الحلقات من 11 إلى 13 من أنمي Psyren إلى 28 مارس لعرضها معاً ضمن آرك إنقاذ كاجيتورا، مع الكشف عن انضمام 4 مؤدي أصوات جدد طاقم العمل.",
+      "image_hash": "0bb8b0505c5c5c56",
+      "sort_ts": "2026-12-29T07:30:56Z"
+    },
+    {
+      "type": "amv",
+      "tweet_id": "2137806298557067571",
+      "youtube_id": "t7-8oUYjrdI",
+      "title": "Jujutsu Kaisen",
+      "video_title": "Naoya x Plants vs Zombies 🌻🔥 [EDIT] 4K!",
+      "channel": "sanchezae",
+      "duration": 28.0,
+      "upload_date": "20260327",
+      "date": "2026-12-29",
+      "posted_at": "2026-12-29T07:01:54Z",
+      "caption_style": "credit_only",
+      "tweet": "المونتاج من قناة: sanchezae",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 50.0,
+        "updated_at": "2026-12-29T07:30:49Z"
+      },
+      "source": "sanchezae",
+      "sort_ts": "2026-12-29T07:01:54Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2137595043900711318",
@@ -3540,7 +3494,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-29T07:00:52Z"
+        "updated_at": "2026-12-29T07:30:49Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-27T11:03:47Z"
@@ -3757,7 +3711,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-29T01:01:01Z"
+        "updated_at": "2026-12-29T07:30:49Z"
       },
       "source": "ZEORUZ",
       "sort_ts": "2026-12-26T17:02:18Z"
@@ -4207,7 +4161,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-29T01:01:01Z"
+        "updated_at": "2026-12-29T07:30:49Z"
       },
       "source": "PAIN 疼痛",
       "sort_ts": "2026-12-25T09:01:13Z"
@@ -4630,7 +4584,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-29T07:00:52Z"
+        "updated_at": "2026-12-29T07:30:49Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-24T07:01:42Z"
@@ -5310,67 +5264,6 @@
       },
       "source": "velozera",
       "sort_ts": "2026-12-21T13:04:20Z"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2134967502178238627",
-      "youtube_id": "6Y7r-0Zlz54",
-      "title": "Chainsaw Man",
-      "video_title": "THE DIARY OF JANE - CHAINSAW MAN AMV",
-      "channel": "Pushplar",
-      "duration": 119.0,
-      "upload_date": "20261216",
-      "date": "2026-12-21",
-      "posted_at": "2026-12-21T11:01:33Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: Pushplar",
-      "metrics": {
-        "views": 5,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T07:30:47Z"
-      },
-      "source": "Pushplar",
-      "sort_ts": "2026-12-21T11:01:33Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2134952307116667324",
-      "url": "https://animeanime.jp/article/2026/12/21/105820.html",
-      "date": "2026-12-21",
-      "posted_at": "2026-12-21T10:01:10Z",
-      "title": "「悪祓士のキヨシくん」主人公・キヨシ役は波多野翔！制作はマッドハウス！初のアニメ映像も公開【28年放送】",
-      "source": "Anime! Anime!",
-      "style": "clean_breaking",
-      "experiment": "viewer-context-v3",
-      "has_trailer_reply": false,
-      "tweet": "الإعلان عن إنتاج أنمي الأكشن Exorcist no Kiyoshi-kun من استوديو Madhouse والمقرر عرضه في عام 2028، مع كشف العرض التشويقي الأول وانضمام Shou Hatano لأداء دور البطل Kiyoshi.",
-      "image_hash": "b3339b9f8d8d8db4",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-28T10:00:58Z"
-      },
-      "day_one": {
-        "views": 1,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-22T11:01:03Z"
-      },
-      "sort_ts": "2026-12-21T10:01:10Z"
     }
   ],
   "config": {
@@ -5409,7 +5302,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-29T07:00:52.521730+00:00",
+    "as_of": "2026-12-29T07:30:56.231693+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -5966,7 +5859,7 @@
           }
         },
         {
-          "at": "2026-12-29T07:00:52.521730+00:00",
+          "at": "2026-12-29T07:30:56.231693+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
@@ -6035,8 +5928,8 @@
           }
         }
       ],
-      "baseline": "2026-12-29T00:30:56.694214+00:00",
-      "compared": 16,
+      "baseline": "2026-12-29T01:31:05.842769+00:00",
+      "compared": 15,
       "rising": []
     },
     "reddit": {
@@ -6049,23 +5942,7 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
-    ],
+    "shortlist_preview_indexes": [],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
@@ -6097,7 +5974,7 @@
         "rate": 0.0
       },
       "news": {
-        "published": 16,
+        "published": 17,
         "day_count": 14,
         "day_mean": 6.43,
         "saves": 0,
@@ -6106,7 +5983,7 @@
         "rate": 2.22
       },
       "amv": {
-        "published": 32,
+        "published": 33,
         "day_count": 28,
         "day_mean": 6.36,
         "saves": 0,
@@ -6142,7 +6019,7 @@
         "rate": 4.65
       },
       "clean_breaking": {
-        "published": 6,
+        "published": 7,
         "day_count": 6,
         "day_mean": 7.83,
         "saves": 0,
@@ -6190,11 +6067,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-29T06:01:07.719903+00:00",
+      "attempt_at": "2026-12-29T07:30:56.232699+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-29T06:01:07.719903+00:00",
+      "success_at": "2026-12-29T07:30:56.232699+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
