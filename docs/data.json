@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:01:06Z",
+  "updated_at": "2026-12-29T14:30:56Z",
   "today_utc": "2026-12-29",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -1774,8 +1774,8 @@
           "updated_at": "2026-12-29T08:30:47Z"
         },
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-29T08:30:47Z",
+          "views": 3,
+          "updated_at": "2026-12-29T14:30:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1875,13 +1875,13 @@
     "total": {
       "published": 71,
       "measured": 71,
-      "views": 671,
-      "mean": 9.45,
+      "views": 674,
+      "mean": 9.49,
       "best": 100,
       "saves": 0,
       "reposts": 1,
       "rate_count": 71,
-      "rate": 1.79,
+      "rate": 1.78,
       "day_count": 61,
       "day_mean": 6.57,
       "followers": 1
@@ -1890,13 +1890,13 @@
       "calendar": {
         "published": 9,
         "measured": 9,
-        "views": 103,
-        "mean": 11.44,
+        "views": 106,
+        "mean": 11.78,
         "best": 31,
         "saves": 0,
         "reposts": 1,
         "rate_count": 9,
-        "rate": 1.94,
+        "rate": 1.89,
         "day_count": 7,
         "day_mean": 9.86
       },
@@ -2721,7 +2721,7 @@
           "withheld_sa": null
         },
         "2137827087117340908": {
-          "checked_at": "2026-12-29T08:30:47.159631+00:00",
+          "checked_at": "2026-12-29T14:30:56.552790+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2769,17 +2769,17 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-29T14:01:06.716128+00:00",
+      "as_of": "2026-12-29T14:30:56.758998+00:00",
       "total": {
         "published": 47,
         "measured": 47,
-        "views": 578,
-        "mean": 12.3,
+        "views": 581,
+        "mean": 12.36,
         "best": 100,
         "saves": 0,
         "reposts": 1,
         "rate_count": 47,
-        "rate": 2.08,
+        "rate": 2.07,
         "day_count": 38,
         "day_mean": 9.05
       },
@@ -2798,7 +2798,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-29T17:01:06.716128+03:00",
+      "as_of": "2026-12-29T17:30:56.758998+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3126,16 +3126,16 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 116,
-    "total_views": 857,
+    "measured_count": 117,
+    "total_views": 860,
     "total_likes": 12,
     "total_retweets": 2,
     "total_replies": 2,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.87,
+    "avg_engagement_rate": 1.86,
     "news_avg_views": 8,
     "amv_avg_views": 7,
-    "news_avg_eng": 1.37,
+    "news_avg_eng": 1.36,
     "amv_avg_eng": 2.38
   },
   "queue_count": 20,
@@ -3312,7 +3312,7 @@
       "source": "MyAnimeList",
       "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
       "link": "https://myanimelist.net/news/75105820?_location=rss",
-      "age_minutes": 1317,
+      "age_minutes": 1347,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3320,7 +3320,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師」明日12月30日に初放送！ 珠玉の「軍師」セレクションは12月31日に一挙お届け",
       "link": "https://animeanime.jp/article/2026/12/29/106066.html",
-      "age_minutes": 121,
+      "age_minutes": 150,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3328,7 +3328,7 @@
       "source": "Anime News Network",
       "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-      "age_minutes": 230,
+      "age_minutes": 260,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3336,7 +3336,7 @@
       "source": "MyAnimeList",
       "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
       "link": "https://myanimelist.net/news/75108513?_location=rss",
-      "age_minutes": 256,
+      "age_minutes": 286,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3344,7 +3344,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番活躍したと思う女性声優は？ 早見沙織、花澤香菜、悠木碧…「あの役もこの役も同じ声優さん!?」",
       "link": "https://animeanime.jp/article/2026/12/29/106061.html",
-      "age_minutes": 271,
+      "age_minutes": 300,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3352,7 +3352,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな女性キャラは？ 3位「グロウアップショウ」麻利亜、2位「コナン」毛利蘭、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/29/106060.html",
-      "age_minutes": 286,
+      "age_minutes": 315,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3360,7 +3360,7 @@
       "source": "Anime News Network",
       "title": "The Happiest In The World! Manga Ends in Next Chapter",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "age_minutes": 601,
+      "age_minutes": 630,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3368,7 +3368,7 @@
       "source": "Anime! Anime!",
       "title": "劇場は“何度も通う場所”に　「映画ちいかわ」「超かぐや姫！」に見た2026年アニメ映画",
       "link": "https://animeanime.jp/article/2026/12/29/106050.html",
-      "age_minutes": 656,
+      "age_minutes": 685,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3376,7 +3376,7 @@
       "source": "Anime! Anime!",
       "title": "「ガンダムSEED FREEDOM」本日12月29日11時47分～地上波で初放送！ フジ全国ネットで本編ノーカット",
       "link": "https://animeanime.jp/article/2026/12/29/106048.html",
-      "age_minutes": 721,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3384,7 +3384,7 @@
       "source": "Anime News Network",
       "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-      "age_minutes": 721,
+      "age_minutes": 750,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3392,7 +3392,7 @@
       "source": "Anime News Network",
       "title": "Hollywood Actor Lance Henriksen Dies at 86",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-      "age_minutes": 841,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3400,7 +3400,7 @@
       "source": "Anime News Network",
       "title": "The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-      "age_minutes": 961,
+      "age_minutes": 990,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3408,7 +3408,7 @@
       "source": "Anime News Network",
       "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
-      "age_minutes": 991,
+      "age_minutes": 1020,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3416,7 +3416,7 @@
       "source": "Anime News Network",
       "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-      "age_minutes": 1017,
+      "age_minutes": 1046,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3424,7 +3424,7 @@
       "source": "Anime News Network",
       "title": "HIDIVE to Stream Tsugumi Project Anime",
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-      "age_minutes": 1126,
+      "age_minutes": 1155,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3590,14 +3590,14 @@
       "source": "AniList",
       "image_hash": "",
       "metrics": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-29T08:30:47Z"
+        "updated_at": "2026-12-29T14:30:56Z"
       },
       "sort_ts": "2026-12-29T08:24:31.393328+00:00"
     },
@@ -5631,79 +5631,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-29T14:01:06.719401+00:00",
+    "as_of": "2026-12-29T14:30:56.763757+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-29T06:30:52.248651+00:00",
-          "values": {
-            "https://anilist.co/anime/195604": [
-              1,
-              173
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              132
-            ],
-            "https://anilist.co/anime/205896": [
-              3,
-              131
-            ],
-            "https://anilist.co/anime/191656": [
-              4,
-              125
-            ],
-            "https://anilist.co/anime/186541": [
-              5,
-              122
-            ],
-            "https://anilist.co/anime/189123": [
-              6,
-              108
-            ],
-            "https://anilist.co/anime/212888": [
-              7,
-              104
-            ],
-            "https://anilist.co/anime/195516": [
-              8,
-              98
-            ],
-            "https://anilist.co/anime/219548": [
-              9,
-              86
-            ],
-            "https://anilist.co/anime/213805": [
-              10,
-              85
-            ],
-            "https://anilist.co/anime/213457": [
-              11,
-              83
-            ],
-            "https://anilist.co/anime/207329": [
-              12,
-              83
-            ],
-            "https://anilist.co/anime/180136": [
-              13,
-              82
-            ],
-            "https://anilist.co/anime/97940": [
-              14,
-              74
-            ],
-            "https://anilist.co/anime/204011": [
-              15,
-              72
-            ],
-            "https://anilist.co/anime/205909": [
-              16,
-              69
-            ]
-          }
-        },
         {
           "at": "2026-12-29T07:30:56.231693+00:00",
           "values": {
@@ -6188,7 +6119,7 @@
           }
         },
         {
-          "at": "2026-12-29T14:01:06.719401+00:00",
+          "at": "2026-12-29T14:30:56.763757+00:00",
           "values": {
             "https://anilist.co/anime/195604": [
               1,
