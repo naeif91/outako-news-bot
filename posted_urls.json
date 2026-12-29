@@ -3229,6 +3229,16 @@
     "experiment": "viewer-context-v3",
     "has_trailer_reply": false,
     "tweet": "Psyren | تأجيل الحلقات من 11 إلى 13 من أنمي Psyren إلى 28 مارس لعرضها معاً ضمن آرك إنقاذ كاجيتورا، مع الكشف عن انضمام 4 مؤدي أصوات جدد طاقم العمل.",
-    "image_hash": "0bb8b0505c5c5c56"
+    "image_hash": "0bb8b0505c5c5c56",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-29T08:00:57Z"
+    }
   }
 ]
