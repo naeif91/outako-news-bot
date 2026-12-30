@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:01:02Z",
+  "updated_at": "2026-12-30T12:30:58Z",
   "today_utc": "2026-12-30",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
@@ -2965,7 +2965,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-30T12:01:02.107476+00:00",
+      "as_of": "2026-12-30T12:30:58.366725+00:00",
       "total": {
         "published": 52,
         "measured": 52,
@@ -2994,7 +2994,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-30T15:01:02.107476+03:00",
+      "as_of": "2026-12-30T15:30:58.366725+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -5737,79 +5737,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T12:01:02.112564+00:00",
+    "as_of": "2026-12-30T12:30:58.373659+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-30T04:30:57.018969+00:00",
-          "values": {
-            "https://anilist.co/anime/21": [
-              1,
-              131
-            ],
-            "https://anilist.co/anime/195604": [
-              2,
-              126
-            ],
-            "https://anilist.co/anime/191656": [
-              3,
-              118
-            ],
-            "https://anilist.co/anime/189123": [
-              4,
-              100
-            ],
-            "https://anilist.co/anime/186541": [
-              5,
-              99
-            ],
-            "https://anilist.co/anime/195516": [
-              6,
-              97
-            ],
-            "https://anilist.co/anime/212888": [
-              7,
-              90
-            ],
-            "https://anilist.co/anime/213805": [
-              8,
-              89
-            ],
-            "https://anilist.co/anime/207329": [
-              9,
-              87
-            ],
-            "https://anilist.co/anime/205896": [
-              10,
-              83
-            ],
-            "https://anilist.co/anime/97940": [
-              11,
-              81
-            ],
-            "https://anilist.co/anime/269": [
-              12,
-              80
-            ],
-            "https://anilist.co/anime/213457": [
-              13,
-              76
-            ],
-            "https://anilist.co/anime/180136": [
-              14,
-              75
-            ],
-            "https://anilist.co/anime/205909": [
-              15,
-              68
-            ],
-            "https://anilist.co/anime/219548": [
-              16,
-              62
-            ]
-          }
-        },
         {
           "at": "2026-12-30T05:30:54.866194+00:00",
           "values": {
@@ -6294,7 +6225,7 @@
           }
         },
         {
-          "at": "2026-12-30T12:01:02.112564+00:00",
+          "at": "2026-12-30T12:30:58.373659+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
