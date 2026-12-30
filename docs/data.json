@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:00:59Z",
+  "updated_at": "2026-12-30T22:30:52Z",
   "today_utc": "2026-12-30",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -2031,8 +2031,8 @@
           "updated_at": "2026-12-30T09:30:55Z"
         },
         "metrics": {
-          "views": 17,
-          "updated_at": "2026-12-30T16:01:00Z",
+          "views": 19,
+          "updated_at": "2026-12-30T22:30:51Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -2112,8 +2112,8 @@
     "total": {
       "published": 78,
       "measured": 78,
-      "views": 808,
-      "mean": 10.36,
+      "views": 810,
+      "mean": 10.38,
       "best": 123,
       "saves": 0,
       "reposts": 1,
@@ -2179,13 +2179,13 @@
       "amv": {
         "published": 40,
         "measured": 40,
-        "views": 336,
-        "mean": 8.4,
+        "views": 338,
+        "mean": 8.45,
         "best": 114,
         "saves": 0,
         "reposts": 0,
         "rate_count": 40,
-        "rate": 2.68,
+        "rate": 2.66,
         "day_count": 36,
         "day_mean": 5.47
       }
@@ -2974,7 +2974,7 @@
           "withheld_sa": null
         },
         "2138199024406585425": {
-          "checked_at": "2026-12-30T16:01:00.933376+00:00",
+          "checked_at": "2026-12-30T22:30:51.548087+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -3045,7 +3045,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T01:00:59.666467+03:00",
+      "as_of": "2026-12-31T01:30:52.599224+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3381,7 +3381,7 @@
   "analytics": {
     "total_quotes": 0,
     "measured_count": 124,
-    "total_views": 994,
+    "total_views": 996,
     "total_likes": 14,
     "total_retweets": 2,
     "total_replies": 2,
@@ -3390,7 +3390,7 @@
     "news_avg_views": 9,
     "amv_avg_views": 7,
     "news_avg_eng": 1.16,
-    "amv_avg_eng": 2.52
+    "amv_avg_eng": 2.51
   },
   "queue_count": 0,
   "sources": [
@@ -3695,14 +3695,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Solo Leveling\nالمونتاج من قناة: UrbanOtaku",
       "metrics": {
-        "views": 17,
+        "views": 19,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T16:01:00Z"
+        "updated_at": "2026-12-30T22:30:51Z"
       },
       "source": "UrbanOtaku",
       "sort_ts": "2026-12-30T09:02:27Z"
@@ -5831,7 +5831,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T22:00:59.671242+00:00",
+    "as_of": "2026-12-30T22:30:52.603240+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6388,7 +6388,7 @@
           }
         },
         {
-          "at": "2026-12-30T22:00:59.671242+00:00",
+          "at": "2026-12-30T22:30:52.603240+00:00",
           "values": {
             "https://anilist.co/anime/202503": [
               1,
@@ -6627,11 +6627,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-30T21:01:13.177510+00:00",
+      "attempt_at": "2026-12-30T22:30:52.604377+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-30T21:01:13.177510+00:00",
+      "success_at": "2026-12-30T22:30:52.604377+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
