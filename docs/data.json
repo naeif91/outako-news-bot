@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:01:00Z",
+  "updated_at": "2026-12-30T13:30:58Z",
   "today_utc": "2026-12-30",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 1,
       "limit": 4,
       "last_post_at": "2026-12-30T08:01:12.389075+00:00",
-      "queue_count": 10
+      "queue_count": 0
     },
     "amv": {
       "today": 3,
@@ -1971,8 +1971,8 @@
           "updated_at": "2026-12-30T07:30:52Z"
         },
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-30T07:30:52Z",
+          "views": 1,
+          "updated_at": "2026-12-30T13:30:56Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -2053,8 +2053,8 @@
     "total": {
       "published": 76,
       "measured": 76,
-      "views": 749,
-      "mean": 9.86,
+      "views": 750,
+      "mean": 9.87,
       "best": 117,
       "saves": 0,
       "reposts": 1,
@@ -2120,13 +2120,13 @@
       "amv": {
         "published": 39,
         "measured": 39,
-        "views": 313,
-        "mean": 8.03,
+        "views": 314,
+        "mean": 8.05,
         "best": 112,
         "saves": 0,
         "reposts": 0,
         "rate_count": 39,
-        "rate": 2.88,
+        "rate": 2.87,
         "day_count": 35,
         "day_mean": 5.57
       }
@@ -2933,7 +2933,7 @@
           "withheld_sa": null
         },
         "2138169159309516954": {
-          "checked_at": "2026-12-30T07:30:52.986761+00:00",
+          "checked_at": "2026-12-30T13:30:56.848058+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2975,12 +2975,12 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-30T13:01:00.979255+00:00",
+      "as_of": "2026-12-30T13:30:58.238785+00:00",
       "total": {
         "published": 52,
         "measured": 52,
-        "views": 656,
-        "mean": 12.62,
+        "views": 657,
+        "mean": 12.63,
         "best": 117,
         "saves": 0,
         "reposts": 1,
@@ -3004,7 +3004,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-30T16:01:00.979255+03:00",
+      "as_of": "2026-12-30T16:30:58.238785+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3337,19 +3337,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 121,
-    "total_views": 935,
+    "measured_count": 122,
+    "total_views": 936,
     "total_likes": 14,
     "total_retweets": 2,
     "total_replies": 2,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.93,
+    "avg_engagement_rate": 1.92,
     "news_avg_views": 8,
     "amv_avg_views": 7,
     "news_avg_eng": 1.25,
     "amv_avg_eng": 2.64
   },
-  "queue_count": 10,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3518,88 +3518,7 @@
       "url": "https://anilist.co/anime/213457"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
-      "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 225,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
-      "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 240,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
-      "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 360,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
-      "link": "https://animeanime.jp/article/2026/12/30/106073.html",
-      "age_minutes": 590,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
-      "link": "https://animeanime.jp/article/2026/12/30/106071.html",
-      "age_minutes": 630,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Before You Go Extinct Manga Duo Launch New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "age_minutes": 720,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-      "age_minutes": 840,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-      "age_minutes": 1080,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-      "age_minutes": 1140,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "age_minutes": 1260,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
     {
       "type": "amv",
@@ -3734,14 +3653,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "My Hero Academia\nالمونتاج من قناة: Yoriichi",
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T07:30:52Z"
+        "updated_at": "2026-12-30T13:30:56Z"
       },
       "source": "Yoriichi",
       "sort_ts": "2026-12-30T07:03:47Z"
@@ -5828,79 +5747,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T13:01:00.983780+00:00",
+    "as_of": "2026-12-30T13:30:58.243844+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-30T05:30:54.866194+00:00",
-          "values": {
-            "https://anilist.co/anime/21": [
-              1,
-              165
-            ],
-            "https://anilist.co/anime/195604": [
-              2,
-              135
-            ],
-            "https://anilist.co/anime/191656": [
-              3,
-              122
-            ],
-            "https://anilist.co/anime/186541": [
-              4,
-              89
-            ],
-            "https://anilist.co/anime/195516": [
-              5,
-              88
-            ],
-            "https://anilist.co/anime/97940": [
-              6,
-              88
-            ],
-            "https://anilist.co/anime/205896": [
-              7,
-              87
-            ],
-            "https://anilist.co/anime/212888": [
-              8,
-              82
-            ],
-            "https://anilist.co/anime/189123": [
-              9,
-              82
-            ],
-            "https://anilist.co/anime/269": [
-              10,
-              78
-            ],
-            "https://anilist.co/anime/213457": [
-              11,
-              73
-            ],
-            "https://anilist.co/anime/213805": [
-              12,
-              72
-            ],
-            "https://anilist.co/anime/207329": [
-              13,
-              67
-            ],
-            "https://anilist.co/anime/205909": [
-              14,
-              63
-            ],
-            "https://anilist.co/anime/219548": [
-              15,
-              62
-            ],
-            "https://anilist.co/anime/180136": [
-              16,
-              59
-            ]
-          }
-        },
         {
           "at": "2026-12-30T06:31:09.246343+00:00",
           "values": {
@@ -6385,7 +6235,7 @@
           }
         },
         {
-          "at": "2026-12-30T13:01:00.983780+00:00",
+          "at": "2026-12-30T13:30:58.243844+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -6454,9 +6304,40 @@
           }
         }
       ],
-      "baseline": "2026-12-30T06:31:09.246343+00:00",
+      "baseline": "2026-12-30T07:30:55.449503+00:00",
       "compared": 16,
-      "rising": []
+      "rising": [
+        {
+          "url": "https://anilist.co/anime/213805",
+          "gain": 6,
+          "delta": 6,
+          "rank": 7
+        },
+        {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 5,
+          "delta": 12,
+          "rank": 6
+        },
+        {
+          "url": "https://anilist.co/anime/189123",
+          "gain": 4,
+          "delta": 6,
+          "rank": 5
+        },
+        {
+          "url": "https://anilist.co/anime/205909",
+          "gain": 3,
+          "delta": 6,
+          "rank": 11
+        },
+        {
+          "url": "https://anilist.co/anime/180136",
+          "gain": 3,
+          "delta": 2,
+          "rank": 13
+        }
+      ]
     },
     "reddit": {
       "status": "approval_required"
@@ -6468,18 +6349,7 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-    ],
+    "shortlist_preview_indexes": [],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
@@ -6604,11 +6474,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-30T12:01:02.114038+00:00",
+      "attempt_at": "2026-12-30T13:30:58.245296+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-30T12:01:02.114038+00:00",
+      "success_at": "2026-12-30T13:30:58.245296+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
