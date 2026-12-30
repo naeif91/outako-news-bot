@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:01:19Z",
+  "updated_at": "2026-12-30T14:31:02Z",
   "today_utc": "2026-12-30",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
@@ -609,7 +609,7 @@
         "style": "viral_hook",
         "metrics": {
           "views": 17,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -632,7 +632,7 @@
         "posted": "2026-12-24T07:01:42+00:00",
         "metrics": {
           "views": 6,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -873,7 +873,7 @@
         },
         "metrics": {
           "views": 20,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -932,7 +932,7 @@
         },
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1168,7 +1168,7 @@
         },
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1226,7 +1226,7 @@
         },
         "metrics": {
           "views": 7,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1255,7 +1255,7 @@
         },
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 1,
           "retweets": 0,
           "quotes": 0,
@@ -1431,8 +1431,8 @@
           "updated_at": "2026-12-27T11:31:02Z"
         },
         "metrics": {
-          "views": 14,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "views": 15,
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1639,7 +1639,7 @@
         },
         "metrics": {
           "views": 12,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1668,7 +1668,7 @@
         },
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1726,8 +1726,8 @@
           "updated_at": "2026-12-28T17:30:54Z"
         },
         "metrics": {
-          "views": 3,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "views": 4,
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 1,
           "retweets": 0,
           "quotes": 0,
@@ -1786,7 +1786,7 @@
         },
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1933,13 +1933,23 @@
         },
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-30T08:01:11Z",
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 0
-        }
+        },
+        "first_window": {
+          "views": 2,
+          "updated_at": "2026-12-30T14:31:01Z",
+          "likes": 0,
+          "replies": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 2
       },
       "2138002418160054514": {
         "group": "news",
@@ -1991,8 +2001,8 @@
           "updated_at": "2026-12-30T08:30:53Z"
         },
         "metrics": {
-          "views": 0,
-          "updated_at": "2026-12-30T08:30:53Z",
+          "views": 15,
+          "updated_at": "2026-12-30T14:31:01Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -2053,28 +2063,28 @@
     "total": {
       "published": 76,
       "measured": 76,
-      "views": 750,
-      "mean": 9.87,
+      "views": 767,
+      "mean": 10.09,
       "best": 117,
       "saves": 0,
       "reposts": 1,
       "rate_count": 76,
-      "rate": 1.87,
-      "day_count": 69,
-      "day_mean": 6.01,
+      "rate": 1.83,
+      "day_count": 70,
+      "day_mean": 5.96,
       "followers": 1
     },
     "groups": {
       "calendar": {
         "published": 10,
         "measured": 10,
-        "views": 110,
-        "mean": 11.0,
+        "views": 125,
+        "mean": 12.5,
         "best": 31,
         "saves": 0,
         "reposts": 1,
         "rate_count": 10,
-        "rate": 1.82,
+        "rate": 1.6,
         "day_count": 8,
         "day_mean": 9.12
       },
@@ -2120,15 +2130,15 @@
       "amv": {
         "published": 39,
         "measured": 39,
-        "views": 314,
-        "mean": 8.05,
+        "views": 316,
+        "mean": 8.1,
         "best": 112,
         "saves": 0,
         "reposts": 0,
         "rate_count": 39,
-        "rate": 2.87,
-        "day_count": 35,
-        "day_mean": 5.57
+        "rate": 2.85,
+        "day_count": 36,
+        "day_mean": 5.47
       }
     },
     "missing_metrics_at": {},
@@ -2278,12 +2288,6 @@
           "possibly_sensitive": null,
           "withheld_sa": null
         },
-        "2133289640635269592": {
-          "checked_at": "2026-12-23T13:31:00.641267+00:00",
-          "lookup": "resource-not-found",
-          "possibly_sensitive": null,
-          "withheld_sa": null
-        },
         "2133293000222470526": {
           "checked_at": "2026-12-23T20:01:02.816347+00:00",
           "lookup": "resource-not-found",
@@ -2316,24 +2320,6 @@
         },
         "2134967502178238627": {
           "checked_at": "2026-12-28T07:30:47.762216+00:00",
-          "lookup": "returned",
-          "possibly_sensitive": false,
-          "withheld_sa": null
-        },
-        "2133283839862546507": {
-          "checked_at": "2026-12-23T14:30:53.000172+00:00",
-          "lookup": "returned",
-          "possibly_sensitive": false,
-          "withheld_sa": null
-        },
-        "2133286180145844504": {
-          "checked_at": "2026-12-23T14:30:53.000172+00:00",
-          "lookup": "returned",
-          "possibly_sensitive": false,
-          "withheld_sa": null
-        },
-        "2133295782077886534": {
-          "checked_at": "2026-12-23T14:30:53.000172+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2645,13 +2631,13 @@
           "withheld_sa": null
         },
         "2135994307916030269": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2136001670534549841": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2705,13 +2691,13 @@
           "withheld_sa": null
         },
         "2136379173904281691": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2136386770950381889": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2765,7 +2751,7 @@
           "withheld_sa": null
         },
         "2136764206896783515": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2777,13 +2763,13 @@
           "withheld_sa": null
         },
         "2136854820942467426": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2136870233847509457": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2819,7 +2805,7 @@
           "withheld_sa": null
         },
         "2137142390913728732": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2861,13 +2847,13 @@
           "withheld_sa": null
         },
         "2137504778158551159": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2137511611128500653": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2879,13 +2865,13 @@
           "withheld_sa": null
         },
         "2137595043900711318": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2137806298557067571": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2921,7 +2907,7 @@
           "withheld_sa": null
         },
         "2137896983918506030": {
-          "checked_at": "2026-12-30T08:01:11.106209+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2939,7 +2925,7 @@
           "withheld_sa": null
         },
         "2138183607193874902": {
-          "checked_at": "2026-12-30T08:30:53.475558+00:00",
+          "checked_at": "2026-12-30T14:31:01.656366+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2975,28 +2961,28 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-30T14:01:19.458737+00:00",
+      "as_of": "2026-12-30T14:31:02.599712+00:00",
       "total": {
         "published": 52,
         "measured": 52,
-        "views": 657,
-        "mean": 12.63,
+        "views": 674,
+        "mean": 12.96,
         "best": 117,
         "saves": 0,
         "reposts": 1,
         "rate_count": 52,
-        "rate": 2.13,
-        "day_count": 46,
-        "day_mean": 7.78
+        "rate": 2.08,
+        "day_count": 47,
+        "day_mean": 7.66
       },
       "window": {
         "published": 52,
-        "day_count": 46,
-        "day_mean": 7.78,
+        "day_count": 47,
+        "day_mean": 7.66,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 46,
-        "rate": 2.79
+        "rate_count": 47,
+        "rate": 2.78
       },
       "baseline": 0,
       "audience_day": "2026-12-30",
@@ -3004,7 +2990,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-30T17:01:19.458737+03:00",
+      "as_of": "2026-12-30T17:31:02.599712+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3086,12 +3072,12 @@
       "groups": {
         "amv": {
           "published": 39,
-          "day_count": 35,
-          "day_mean": 5.57,
+          "day_count": 36,
+          "day_mean": 5.47,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 35,
-          "rate": 2.56,
+          "rate_count": 36,
+          "rate": 2.54,
           "early_count": 24,
           "early_mean": 0.54,
           "saves_per_100": 0.0,
@@ -3177,12 +3163,12 @@
         },
         "amv/60_to_119m": {
           "published": 15,
-          "day_count": 12,
-          "day_mean": 9.33,
+          "day_count": 13,
+          "day_mean": 8.77,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 12,
-          "rate": 1.79,
+          "rate_count": 13,
+          "rate": 1.75,
           "early_count": 11,
           "early_mean": 0.73,
           "saves_per_100": 0.0,
@@ -3337,17 +3323,17 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 122,
-    "total_views": 936,
+    "measured_count": 123,
+    "total_views": 953,
     "total_likes": 14,
     "total_retweets": 2,
     "total_replies": 2,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.92,
-    "news_avg_views": 8,
+    "avg_engagement_rate": 1.89,
+    "news_avg_views": 9,
     "amv_avg_views": 7,
-    "news_avg_eng": 1.25,
-    "amv_avg_eng": 2.64
+    "news_avg_eng": 1.21,
+    "amv_avg_eng": 2.63
   },
   "queue_count": 0,
   "sources": [
@@ -3628,14 +3614,14 @@
       "source": "AniList",
       "image_hash": "",
       "metrics": {
-        "views": 0,
+        "views": 15,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:30:53Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "sort_ts": "2026-12-30T08:01:12.389075+00:00"
     },
@@ -3712,7 +3698,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-29T13:02:16Z"
@@ -3929,7 +3915,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 33.33,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "source": "sanchezae",
       "sort_ts": "2026-12-29T07:01:54Z"
@@ -3948,14 +3934,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Blue Lock\nالمونتاج من قناة: ZuroFX",
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 1,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
-        "engagement_rate": 33.33,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "engagement_rate": 25.0,
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-28T17:02:28Z"
@@ -4035,7 +4021,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "day_one": {
         "views": 12,
@@ -4070,7 +4056,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-28T11:03:46Z"
@@ -4302,14 +4288,14 @@
       "caption_style": "anime_en_credit_v4",
       "tweet": "Blue Lock\nالمونتاج من قناة: ZuroFX",
       "metrics": {
-        "views": 14,
+        "views": 15,
         "likes": 0,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-27T11:03:47Z"
@@ -4526,7 +4512,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 50.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "source": "ZEORUZ",
       "sort_ts": "2026-12-26T17:02:18Z"
@@ -4593,7 +4579,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "sort_ts": "2026-12-26T16:01:05.071477+00:00"
     },
@@ -4645,7 +4631,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "day_one": {
         "views": 2,
@@ -4976,7 +4962,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "source": "PAIN 疼痛",
       "sort_ts": "2026-12-25T09:01:13Z"
@@ -5044,7 +5030,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "sort_ts": "2026-12-25T08:31:01.966263+00:00"
     },
@@ -5364,7 +5350,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "day_one": {
         "views": 5,
@@ -5399,7 +5385,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T08:01:11Z"
+        "updated_at": "2026-12-30T14:31:01Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-24T07:01:42Z"
@@ -5747,7 +5733,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T14:01:19.462641+00:00",
+    "as_of": "2026-12-30T14:31:02.605167+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6304,7 +6290,7 @@
           }
         },
         {
-          "at": "2026-12-30T14:01:19.462641+00:00",
+          "at": "2026-12-30T14:31:02.605167+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -6460,12 +6446,12 @@
       },
       "amv": {
         "published": 39,
-        "day_count": 35,
-        "day_mean": 5.57,
+        "day_count": 36,
+        "day_mean": 5.47,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 35,
-        "rate": 2.56
+        "rate_count": 36,
+        "rate": 2.54
       },
       "saudi": {
         "published": 0,
@@ -6543,11 +6529,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-30T13:30:58.245296+00:00",
+      "attempt_at": "2026-12-30T14:31:02.606682+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-30T13:30:58.245296+00:00",
+      "success_at": "2026-12-30T14:31:02.606682+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
