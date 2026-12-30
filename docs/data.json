@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:01:08Z",
+  "updated_at": "2026-12-30T15:30:59Z",
   "today_utc": "2026-12-30",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 1,
       "limit": 4,
       "last_post_at": "2026-12-30T08:01:12.389075+00:00",
-      "queue_count": 10
+      "queue_count": 0
     },
     "amv": {
       "today": 3,
@@ -2961,7 +2961,7 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-30T15:01:08.624720+00:00",
+      "as_of": "2026-12-30T15:30:59.454036+00:00",
       "total": {
         "published": 52,
         "measured": 52,
@@ -2990,7 +2990,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-30T18:01:08.624720+03:00",
+      "as_of": "2026-12-30T18:30:59.454036+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3335,7 +3335,7 @@
     "news_avg_eng": 1.21,
     "amv_avg_eng": 2.63
   },
-  "queue_count": 10,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3504,88 +3504,7 @@
       "url": "https://anilist.co/anime/207329"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
-      "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 346,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
-      "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 361,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
-      "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 481,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
-      "link": "https://animeanime.jp/article/2026/12/30/106073.html",
-      "age_minutes": 711,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
-      "link": "https://animeanime.jp/article/2026/12/30/106071.html",
-      "age_minutes": 751,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Before You Go Extinct Manga Duo Launch New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "age_minutes": 841,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-      "age_minutes": 961,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-      "age_minutes": 1201,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-      "age_minutes": 1261,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "age_minutes": 1381,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
     {
       "type": "amv",
@@ -5814,79 +5733,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T15:01:08.628042+00:00",
+    "as_of": "2026-12-30T15:30:59.458785+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-30T07:30:55.449503+00:00",
-          "values": {
-            "https://anilist.co/anime/21": [
-              1,
-              124
-            ],
-            "https://anilist.co/anime/186541": [
-              2,
-              111
-            ],
-            "https://anilist.co/anime/191656": [
-              3,
-              108
-            ],
-            "https://anilist.co/anime/195604": [
-              4,
-              96
-            ],
-            "https://anilist.co/anime/212888": [
-              5,
-              91
-            ],
-            "https://anilist.co/anime/205896": [
-              6,
-              91
-            ],
-            "https://anilist.co/anime/195516": [
-              7,
-              84
-            ],
-            "https://anilist.co/anime/207329": [
-              8,
-              74
-            ],
-            "https://anilist.co/anime/189123": [
-              9,
-              71
-            ],
-            "https://anilist.co/anime/219548": [
-              10,
-              67
-            ],
-            "https://anilist.co/anime/97940": [
-              11,
-              65
-            ],
-            "https://anilist.co/anime/269": [
-              12,
-              65
-            ],
-            "https://anilist.co/anime/213805": [
-              13,
-              59
-            ],
-            "https://anilist.co/anime/205909": [
-              14,
-              57
-            ],
-            "https://anilist.co/anime/213457": [
-              15,
-              56
-            ],
-            "https://anilist.co/anime/180136": [
-              16,
-              56
-            ]
-          }
-        },
         {
           "at": "2026-12-30T08:30:53.752839+00:00",
           "values": {
@@ -6371,7 +6221,7 @@
           }
         },
         {
-          "at": "2026-12-30T15:01:08.628042+00:00",
+          "at": "2026-12-30T15:30:59.458785+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -6479,18 +6329,7 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-    ],
+    "shortlist_preview_indexes": [],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
