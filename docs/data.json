@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-30T07:01:00Z",
+  "updated_at": "2026-12-30T07:30:55Z",
   "today_utc": "2026-12-30",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-29T20:01:13Z",
-      "queue_count": 13
+      "queue_count": 1
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-29T13:02:16Z",
-      "last_title": "Chainsaw Man",
-      "total_tracked": 72
+      "last_post_at": "2026-12-30T07:03:47Z",
+      "last_title": "My Hero Academia",
+      "total_tracked": 73
     }
   },
   "campaign": {
@@ -1900,6 +1900,25 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2138169159309516954": {
+        "group": "amv",
+        "posted": "2026-12-30T07:03:47+00:00",
+        "caption_style": "anime_en_credit_v4",
+        "early": {
+          "age_seconds": 1625.0,
+          "views": 0,
+          "updated_at": "2026-12-30T07:30:52Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-30T07:30:52Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1914,14 +1933,14 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 72,
-      "measured": 72,
+      "published": 73,
+      "measured": 73,
       "views": 740,
-      "mean": 10.28,
+      "mean": 10.14,
       "best": 117,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 72,
+      "rate_count": 73,
       "rate": 1.76,
       "day_count": 63,
       "day_mean": 6.4,
@@ -1981,14 +2000,14 @@
         "day_mean": 7.06
       },
       "amv": {
-        "published": 36,
-        "measured": 36,
+        "published": 37,
+        "measured": 37,
         "views": 310,
-        "mean": 8.61,
+        "mean": 8.38,
         "best": 112,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 36,
+        "rate_count": 37,
         "rate": 2.58,
         "day_count": 32,
         "day_mean": 5.91
@@ -2794,6 +2813,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2138169159309516954": {
+          "checked_at": "2026-12-30T07:30:52.986761+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2814,22 +2839,22 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-30T07:01:00.082669+00:00",
+      "as_of": "2026-12-30T07:30:55.444975+00:00",
       "total": {
-        "published": 48,
-        "measured": 48,
+        "published": 49,
+        "measured": 49,
         "views": 647,
-        "mean": 13.48,
+        "mean": 13.2,
         "best": 117,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 48,
+        "rate_count": 49,
         "rate": 2.01,
         "day_count": 40,
         "day_mean": 8.65
       },
       "window": {
-        "published": 48,
+        "published": 49,
         "day_count": 40,
         "day_mean": 8.65,
         "saves": 0,
@@ -2843,7 +2868,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-30T10:01:00.082669+03:00",
+      "as_of": "2026-12-30T10:30:55.444975+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2915,20 +2940,21 @@
         "2137851365762142310": 3504.0,
         "2137866902043050440": 3703.0,
         "2137896983918506030": 7174.0,
-        "2138002418160054514": 25137.0
+        "2138002418160054514": 25137.0,
+        "2138169159309516954": 39754.0
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
-          "published": 36,
+          "published": 37,
           "day_count": 32,
           "day_mean": 5.91,
           "saves": 0,
           "reposts": 0,
           "rate_count": 32,
           "rate": 2.12,
-          "early_count": 21,
-          "early_mean": 0.52,
+          "early_count": 22,
+          "early_mean": 0.5,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -3024,15 +3050,15 @@
           "reposts_per_100": 0.0
         },
         "amv/120m_plus": {
-          "published": 12,
+          "published": 13,
           "day_count": 11,
           "day_mean": 4.27,
           "saves": 0,
           "reposts": 0,
           "rate_count": 11,
           "rate": 0.0,
-          "early_count": 7,
-          "early_mean": 0.71,
+          "early_count": 8,
+          "early_mean": 0.62,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -3184,7 +3210,7 @@
     "news_avg_eng": 1.26,
     "amv_avg_eng": 2.44
   },
-  "queue_count": 13,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3356,110 +3382,40 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
-      "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 0,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
       "title": "2026年秋アニメで一番良かった作品は？ 3位「氷の城壁」、2位「薬屋のひとりごと」、1位は…10年ぶりの続編に「毎話目が離せなかった！」",
       "link": "https://animeanime.jp/article/2026/12/30/106074.html",
-      "age_minutes": 225,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
-      "link": "https://animeanime.jp/article/2026/12/30/106073.html",
-      "age_minutes": 230,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
-      "link": "https://animeanime.jp/article/2026/12/30/106071.html",
-      "age_minutes": 270,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Before You Go Extinct Manga Duo Launch New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "age_minutes": 360,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-      "age_minutes": 480,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-      "age_minutes": 720,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-      "age_minutes": 780,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "age_minutes": 900,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師」明日12月30日に初放送！ 珠玉の「軍師」セレクションは12月31日に一挙お届け",
-      "link": "https://animeanime.jp/article/2026/12/29/106066.html",
-      "age_minutes": 1140,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "MyAnimeList",
-      "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
-      "link": "https://myanimelist.net/news/75108513?_location=rss",
-      "age_minutes": 1276,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年一番活躍したと思う女性声優は？ 早見沙織、花澤香菜、悠木碧…「あの役もこの役も同じ声優さん!?」",
-      "link": "https://animeanime.jp/article/2026/12/29/106061.html",
-      "age_minutes": 1290,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年一番好きな女性キャラは？ 3位「グロウアップショウ」麻利亜、2位「コナン」毛利蘭、1位は…【2026年アニメ！アニメ！総選挙】",
-      "link": "https://animeanime.jp/article/2026/12/29/106060.html",
-      "age_minutes": 1305,
+      "age_minutes": 255,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2138169159309516954",
+      "youtube_id": "OxFqOUiki1c",
+      "title": "My Hero Academia",
+      "video_title": "SHOCK THE WORLD FUNK (SLOWED + REVERB) | \"Izuku Midoriya\" Edit | My Hero Academia",
+      "channel": "Yoriichi",
+      "duration": 87.0,
+      "upload_date": "20260206",
+      "date": "2026-12-30",
+      "posted_at": "2026-12-30T07:03:47Z",
+      "caption_style": "anime_en_credit_v4",
+      "tweet": "My Hero Academia\nالمونتاج من قناة: Yoriichi",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-30T07:30:52Z"
+      },
+      "source": "Yoriichi",
+      "sort_ts": "2026-12-30T07:03:47Z"
+    },
     {
       "type": "news",
       "tweet_id": "2138002418160054514",
@@ -5588,41 +5544,6 @@
       },
       "source": "Manda editz",
       "sort_ts": "2026-12-22T11:02:10Z"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2135307117309362187",
-      "url": "https://animeanime.jp/article/2026/12/22/105861.html",
-      "date": "2026-12-22",
-      "posted_at": "2026-12-22T09:31:03Z",
-      "title": "韓国発ロマンスファンタジー「よくある令嬢転生だと思ったのに」TVアニメ化！ お祝いイラストも公開",
-      "source": "Anime! Anime!",
-      "style": "viral_hook",
-      "experiment": "viewer-context-v3",
-      "has_trailer_reply": false,
-      "tweet": "إعلان رسمي عن تحويل مانهوا الرومانسي والفانتازيا الشهيرة I Thought It's a Common Isekai Tale إلى مسلسل أنمي قادم.\nالكشف عن الملصق الرسمي الأول للعمل المقرر عرضه عبر شبكة TV Asahi اليابانية.",
-      "image_hash": "31072b492a3e1341",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-29T05:01:05Z"
-      },
-      "day_one": {
-        "views": 1,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-23T11:01:10Z"
-      },
-      "sort_ts": "2026-12-22T09:31:03Z"
     }
   ],
   "config": {
@@ -5661,7 +5582,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T07:01:00.087125+00:00",
+    "as_of": "2026-12-30T07:30:55.449503+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6218,7 +6139,7 @@
           }
         },
         {
-          "at": "2026-12-30T07:01:00.087125+00:00",
+          "at": "2026-12-30T07:30:55.449503+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -6309,19 +6230,7 @@
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
+      0
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -6363,7 +6272,7 @@
         "rate": 2.65
       },
       "amv": {
-        "published": 36,
+        "published": 37,
         "day_count": 32,
         "day_mean": 5.91,
         "saves": 0,
