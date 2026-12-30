@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:01:02Z",
+  "updated_at": "2026-12-30T16:30:52Z",
   "today_utc": "2026-12-30",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -2051,7 +2051,21 @@
       "2138304361272885297": {
         "group": "ranking",
         "posted": "2026-12-30T16:01:02.438106+00:00",
-        "style": "studio"
+        "style": "studio",
+        "early": {
+          "age_seconds": 1789.561894,
+          "views": 0,
+          "updated_at": "2026-12-30T16:30:52Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-30T16:30:52Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -2067,13 +2081,13 @@
     "frozen": false,
     "total": {
       "published": 77,
-      "measured": 76,
+      "measured": 77,
       "views": 785,
-      "mean": 10.33,
+      "mean": 10.19,
       "best": 117,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 76,
+      "rate_count": 77,
       "rate": 1.78,
       "day_count": 70,
       "day_mean": 5.96,
@@ -2108,13 +2122,13 @@
       },
       "ranking": {
         "published": 3,
-        "measured": 2,
+        "measured": 3,
         "views": 14,
-        "mean": 7.0,
+        "mean": 4.67,
         "best": 7,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 2,
+        "rate_count": 3,
         "rate": 0.0,
         "day_count": 2,
         "day_mean": 4.0
@@ -2946,6 +2960,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2138304361272885297": {
+          "checked_at": "2026-12-30T16:30:52.529414+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2966,16 +2986,16 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-30T16:01:02.441556+00:00",
+      "as_of": "2026-12-30T16:30:52.808309+00:00",
       "total": {
         "published": 53,
-        "measured": 52,
+        "measured": 53,
         "views": 692,
-        "mean": 13.31,
+        "mean": 13.06,
         "best": 117,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 52,
+        "rate_count": 53,
         "rate": 2.02,
         "day_count": 47,
         "day_mean": 7.66
@@ -2995,7 +3015,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-30T19:01:02.441556+03:00",
+      "as_of": "2026-12-30T19:30:52.808309+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3266,7 +3286,7 @@
           "reposts": 0,
           "rate_count": 2,
           "rate": 0.0,
-          "early_count": 1,
+          "early_count": 2,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
@@ -3279,7 +3299,7 @@
           "reposts": 0,
           "rate_count": 2,
           "rate": 0.0,
-          "early_count": 1,
+          "early_count": 2,
           "early_mean": 0.0,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
@@ -3515,7 +3535,7 @@
       "source": "Anime! Anime!",
       "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 405,
+      "age_minutes": 435,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3523,7 +3543,7 @@
       "source": "Anime! Anime!",
       "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
       "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3531,7 +3551,7 @@
       "source": "Anime! Anime!",
       "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 540,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3539,7 +3559,7 @@
       "source": "Anime! Anime!",
       "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
       "link": "https://animeanime.jp/article/2026/12/30/106073.html",
-      "age_minutes": 770,
+      "age_minutes": 800,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3547,7 +3567,7 @@
       "source": "Anime! Anime!",
       "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
       "link": "https://animeanime.jp/article/2026/12/30/106071.html",
-      "age_minutes": 810,
+      "age_minutes": 840,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3555,7 +3575,7 @@
       "source": "Anime News Network",
       "title": "Before You Go Extinct Manga Duo Launch New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "age_minutes": 900,
+      "age_minutes": 930,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3563,7 +3583,7 @@
       "source": "Anime News Network",
       "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-      "age_minutes": 1020,
+      "age_minutes": 1050,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3571,7 +3591,7 @@
       "source": "Anime News Network",
       "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-      "age_minutes": 1260,
+      "age_minutes": 1290,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3579,7 +3599,7 @@
       "source": "Anime News Network",
       "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-      "age_minutes": 1320,
+      "age_minutes": 1350,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3639,6 +3659,16 @@
       "posted_at": "2026-12-30T16:01:02.438106+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-30T16:30:52Z"
+      },
       "sort_ts": "2026-12-30T16:01:02.438106+00:00"
     },
     {
@@ -5833,7 +5863,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T16:01:02.445233+00:00",
+    "as_of": "2026-12-30T16:30:52.811279+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6390,7 +6420,7 @@
           }
         },
         {
-          "at": "2026-12-30T16:01:02.445233+00:00",
+          "at": "2026-12-30T16:30:52.811279+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -6459,26 +6489,38 @@
           }
         }
       ],
-      "baseline": "2026-12-30T09:30:56.644464+00:00",
-      "compared": 15,
+      "baseline": "2026-12-30T10:41:19.527930+00:00",
+      "compared": 14,
       "rising": [
         {
-          "url": "https://anilist.co/anime/205896",
-          "gain": 4,
-          "delta": 30,
-          "rank": 7
+          "url": "https://anilist.co/anime/269",
+          "gain": 5,
+          "delta": 36,
+          "rank": 11
         },
         {
           "url": "https://anilist.co/anime/195516",
           "gain": 3,
-          "delta": 36,
+          "delta": 42,
           "rank": 4
         },
         {
-          "url": "https://anilist.co/anime/97940",
+          "url": "https://anilist.co/anime/189123",
+          "gain": 3,
+          "delta": 30,
+          "rank": 10
+        },
+        {
+          "url": "https://anilist.co/anime/213805",
           "gain": 2,
+          "delta": 21,
+          "rank": 12
+        },
+        {
+          "url": "https://anilist.co/anime/205896",
+          "gain": 1,
           "delta": 25,
-          "rank": 6
+          "rank": 7
         }
       ]
     },
