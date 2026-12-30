@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:01:00Z",
+  "updated_at": "2026-12-30T23:30:49Z",
   "today_utc": "2026-12-30",
   "today_tweets": 2,
   "max_tweets_per_day": 4,
@@ -3045,7 +3045,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T02:01:00.576155+03:00",
+      "as_of": "2026-12-31T02:30:49.538943+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3566,7 +3566,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 27-January 2",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3574,7 +3574,7 @@
       "source": "Anime News Network",
       "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "age_minutes": 90,
+      "age_minutes": 120,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3582,7 +3582,7 @@
       "source": "Anime! Anime!",
       "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 825,
+      "age_minutes": 855,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3590,7 +3590,7 @@
       "source": "Anime! Anime!",
       "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
       "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 840,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3598,7 +3598,7 @@
       "source": "Anime! Anime!",
       "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 960,
+      "age_minutes": 990,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3606,7 +3606,7 @@
       "source": "Anime! Anime!",
       "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
       "link": "https://animeanime.jp/article/2026/12/30/106073.html",
-      "age_minutes": 1190,
+      "age_minutes": 1220,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3614,7 +3614,7 @@
       "source": "Anime! Anime!",
       "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
       "link": "https://animeanime.jp/article/2026/12/30/106071.html",
-      "age_minutes": 1230,
+      "age_minutes": 1260,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3622,7 +3622,7 @@
       "source": "Anime News Network",
       "title": "Before You Go Extinct Manga Duo Launch New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "age_minutes": 1320,
+      "age_minutes": 1350,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5896,7 +5896,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T23:01:00.578938+00:00",
+    "as_of": "2026-12-30T23:30:49.541895+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6453,7 +6453,7 @@
           }
         },
         {
-          "at": "2026-12-30T23:01:00.578938+00:00",
+          "at": "2026-12-30T23:30:49.541895+00:00",
           "values": {
             "https://anilist.co/anime/202503": [
               1,
