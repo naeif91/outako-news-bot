@@ -1125,7 +1125,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T19:31:08Z"
+      "updated_at": "2026-12-30T02:01:08Z"
     }
   },
   {
@@ -1245,7 +1245,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T19:31:08Z"
+      "updated_at": "2026-12-30T02:01:08Z"
     }
   },
   {
@@ -1391,13 +1391,13 @@
     "tweet": "المونتاج من قناة: ZEORUZ",
     "metrics": {
       "views": 2,
-      "likes": 0,
+      "likes": 1,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T19:31:08Z"
+      "engagement_rate": 50.0,
+      "updated_at": "2026-12-30T02:01:08Z"
     }
   },
   {
@@ -1462,14 +1462,14 @@
     "caption_style": "anime_en_credit_v4",
     "tweet": "Blue Lock\nالمونتاج من قناة: ZuroFX",
     "metrics": {
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T19:31:08Z"
+      "updated_at": "2026-12-30T02:01:08Z"
     }
   },
   {
@@ -1613,7 +1613,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 33.33,
-      "updated_at": "2026-12-29T19:31:08Z"
+      "updated_at": "2026-12-30T02:01:08Z"
     }
   },
   {
@@ -1678,14 +1678,14 @@
     "caption_style": "anime_en_credit_v4",
     "tweet": "Chainsaw Man\nالمونتاج من قناة: MuyoXplosion",
     "metrics": {
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-29T19:31:08Z"
+      "updated_at": "2026-12-30T02:01:08Z"
     }
   }
 ]
