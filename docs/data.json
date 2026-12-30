@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-30T07:30:55Z",
+  "updated_at": "2026-12-30T08:01:12Z",
   "today_utc": "2026-12-30",
-  "today_tweets": 0,
+  "today_tweets": 1,
   "max_tweets_per_day": 4,
   "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-29T20:01:13Z",
-      "queue_count": 1
+      "last_post_at": "2026-12-30T08:01:12.389075+00:00",
+      "queue_count": 12
     },
     "amv": {
       "today": 1,
@@ -609,7 +609,7 @@
         "style": "viral_hook",
         "metrics": {
           "views": 17,
-          "updated_at": "2026-12-30T01:31:00Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -632,7 +632,7 @@
         "posted": "2026-12-24T07:01:42+00:00",
         "metrics": {
           "views": 6,
-          "updated_at": "2026-12-30T02:01:08Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -873,7 +873,7 @@
         },
         "metrics": {
           "views": 20,
-          "updated_at": "2026-12-30T01:31:00Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -932,7 +932,7 @@
         },
         "metrics": {
           "views": 4,
-          "updated_at": "2026-12-30T02:01:08Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1168,7 +1168,7 @@
         },
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-30T01:31:00Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1226,7 +1226,7 @@
         },
         "metrics": {
           "views": 7,
-          "updated_at": "2026-12-30T01:31:00Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1255,7 +1255,7 @@
         },
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-30T02:01:08Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 1,
           "retweets": 0,
           "quotes": 0,
@@ -1432,7 +1432,7 @@
         },
         "metrics": {
           "views": 14,
-          "updated_at": "2026-12-30T02:01:08Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1639,7 +1639,7 @@
         },
         "metrics": {
           "views": 12,
-          "updated_at": "2026-12-30T01:31:00Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1668,7 +1668,7 @@
         },
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-30T01:31:00Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1727,8 +1727,8 @@
         },
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-30T01:31:00Z",
-          "likes": 0,
+          "updated_at": "2026-12-30T08:01:11Z",
+          "likes": 1,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
@@ -1776,13 +1776,23 @@
         },
         "metrics": {
           "views": 3,
-          "updated_at": "2026-12-30T02:01:08Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
           "bookmarks": 0,
           "replies": 1
-        }
+        },
+        "first_window": {
+          "views": 3,
+          "updated_at": "2026-12-30T08:01:11Z",
+          "likes": 0,
+          "replies": 1,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0
+        },
+        "day_one": 3
       },
       "2137827087117340908": {
         "group": "calendar",
@@ -1873,7 +1883,7 @@
         },
         "metrics": {
           "views": 2,
-          "updated_at": "2026-12-30T02:01:08Z",
+          "updated_at": "2026-12-30T08:01:11Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1919,6 +1929,12 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2138183607193874902": {
+        "group": "calendar",
+        "posted": "2026-12-30T08:01:12.389075+00:00",
+        "style": "studio",
+        "card_copy": "calendar_named"
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1933,7 +1949,7 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 73,
+      "published": 74,
       "measured": 73,
       "views": 740,
       "mean": 10.14,
@@ -1941,14 +1957,14 @@
       "saves": 0,
       "reposts": 1,
       "rate_count": 73,
-      "rate": 1.76,
-      "day_count": 63,
-      "day_mean": 6.4,
+      "rate": 1.89,
+      "day_count": 64,
+      "day_mean": 6.34,
       "followers": 1
     },
     "groups": {
       "calendar": {
-        "published": 9,
+        "published": 10,
         "measured": 9,
         "views": 108,
         "mean": 12.0,
@@ -2008,9 +2024,9 @@
         "saves": 0,
         "reposts": 0,
         "rate_count": 37,
-        "rate": 2.58,
-        "day_count": 32,
-        "day_mean": 5.91
+        "rate": 2.9,
+        "day_count": 33,
+        "day_mean": 5.82
       }
     },
     "missing_metrics_at": {},
@@ -2527,13 +2543,13 @@
           "withheld_sa": null
         },
         "2135994307916030269": {
-          "checked_at": "2026-12-30T02:01:08.687339+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2136001670534549841": {
-          "checked_at": "2026-12-30T01:31:00.931396+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2587,13 +2603,13 @@
           "withheld_sa": null
         },
         "2136379173904281691": {
-          "checked_at": "2026-12-30T01:31:00.931396+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2136386770950381889": {
-          "checked_at": "2026-12-30T02:01:08.687339+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2647,7 +2663,7 @@
           "withheld_sa": null
         },
         "2136764206896783515": {
-          "checked_at": "2026-12-30T01:31:00.931396+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2659,13 +2675,13 @@
           "withheld_sa": null
         },
         "2136854820942467426": {
-          "checked_at": "2026-12-30T01:31:00.931396+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2136870233847509457": {
-          "checked_at": "2026-12-30T02:01:08.687339+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2701,7 +2717,7 @@
           "withheld_sa": null
         },
         "2137142390913728732": {
-          "checked_at": "2026-12-30T02:01:08.687339+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2743,13 +2759,13 @@
           "withheld_sa": null
         },
         "2137504778158551159": {
-          "checked_at": "2026-12-30T01:31:00.931396+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2137511611128500653": {
-          "checked_at": "2026-12-30T01:31:00.931396+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2761,13 +2777,13 @@
           "withheld_sa": null
         },
         "2137595043900711318": {
-          "checked_at": "2026-12-30T01:31:00.931396+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2137806298557067571": {
-          "checked_at": "2026-12-30T02:01:08.687339+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2803,7 +2819,7 @@
           "withheld_sa": null
         },
         "2137896983918506030": {
-          "checked_at": "2026-12-30T02:01:08.687339+00:00",
+          "checked_at": "2026-12-30T08:01:11.106209+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2839,9 +2855,9 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-30T07:30:55.444975+00:00",
+      "as_of": "2026-12-30T08:01:12.392102+00:00",
       "total": {
-        "published": 49,
+        "published": 50,
         "measured": 49,
         "views": 647,
         "mean": 13.2,
@@ -2849,18 +2865,18 @@
         "saves": 0,
         "reposts": 1,
         "rate_count": 49,
-        "rate": 2.01,
-        "day_count": 40,
-        "day_mean": 8.65
+        "rate": 2.16,
+        "day_count": 41,
+        "day_mean": 8.51
       },
       "window": {
-        "published": 49,
-        "day_count": 40,
-        "day_mean": 8.65,
+        "published": 50,
+        "day_count": 41,
+        "day_mean": 8.51,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 40,
-        "rate": 2.6
+        "rate_count": 41,
+        "rate": 2.87
       },
       "baseline": 0,
       "audience_day": "2026-12-30",
@@ -2868,7 +2884,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-30T10:30:55.444975+03:00",
+      "as_of": "2026-12-30T11:01:12.392102+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -2941,18 +2957,19 @@
         "2137866902043050440": 3703.0,
         "2137896983918506030": 7174.0,
         "2138002418160054514": 25137.0,
-        "2138169159309516954": 39754.0
+        "2138169159309516954": 39754.0,
+        "2138183607193874902": 3445.389075
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
           "published": 37,
-          "day_count": 32,
-          "day_mean": 5.91,
+          "day_count": 33,
+          "day_mean": 5.82,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 32,
-          "rate": 2.12,
+          "rate_count": 33,
+          "rate": 2.6,
           "early_count": 22,
           "early_mean": 0.5,
           "saves_per_100": 0.0,
@@ -2998,7 +3015,7 @@
           "reposts_per_100": 0.0
         },
         "calendar": {
-          "published": 9,
+          "published": 10,
           "day_count": 7,
           "day_mean": 9.86,
           "saves": 0,
@@ -3051,12 +3068,12 @@
         },
         "amv/120m_plus": {
           "published": 13,
-          "day_count": 11,
-          "day_mean": 4.27,
+          "day_count": 12,
+          "day_mean": 4.17,
           "saves": 0,
           "reposts": 0,
-          "rate_count": 11,
-          "rate": 0.0,
+          "rate_count": 12,
+          "rate": 2.0,
           "early_count": 8,
           "early_mean": 0.62,
           "saves_per_100": 0.0,
@@ -3102,7 +3119,7 @@
           "reposts_per_100": 0.0
         },
         "calendar/under_60m": {
-          "published": 7,
+          "published": 8,
           "day_count": 6,
           "day_mean": 11.17,
           "saves": 0,
@@ -3200,17 +3217,17 @@
     "total_quotes": 0,
     "measured_count": 120,
     "total_views": 926,
-    "total_likes": 13,
+    "total_likes": 14,
     "total_retweets": 2,
     "total_replies": 2,
     "total_bookmarks": 0,
-    "avg_engagement_rate": 1.84,
+    "avg_engagement_rate": 1.94,
     "news_avg_views": 8,
     "amv_avg_views": 7,
     "news_avg_eng": 1.26,
-    "amv_avg_eng": 2.44
+    "amv_avg_eng": 2.66
   },
-  "queue_count": 1,
+  "queue_count": 12,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3223,130 +3240,150 @@
       "romaji": "ONE PIECE",
       "score": 86,
       "popularity": 781153,
-      "trending": 124,
+      "trending": 123,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
-    },
-    {
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-      "score": 69,
-      "popularity": 39172,
-      "trending": 111,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://anilist.co/anime/186541"
-    },
-    {
-      "title": "Even the Student Council Has Its Holes!",
-      "romaji": "Seitokai ni mo Ana wa Aru!",
-      "score": 78,
-      "popularity": 70817,
-      "trending": 108,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
-      "url": "https://anilist.co/anime/191656"
     },
     {
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 125730,
-      "trending": 96,
+      "trending": 121,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
+    },
+    {
+      "title": "Even the Student Council Has Its Holes!",
+      "romaji": "Seitokai ni mo Ana wa Aru!",
+      "score": 78,
+      "popularity": 70817,
+      "trending": 100,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
+      "url": "https://anilist.co/anime/191656"
     },
     {
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 99869,
-      "trending": 91,
+      "trending": 94,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
     },
     {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "score": 66,
-      "popularity": 33794,
-      "trending": 91,
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+      "score": 69,
+      "popularity": 39172,
+      "trending": 82,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-      "url": "https://anilist.co/anime/205896"
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 84,
-      "popularity": 129767,
-      "trending": 84,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
-    },
-    {
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-      "score": 74,
-      "popularity": 68026,
-      "trending": 74,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-      "url": "https://anilist.co/anime/207329"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://anilist.co/anime/186541"
     },
     {
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 60685,
-      "trending": 71,
+      "trending": 78,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
     },
     {
-      "title": "Spirit Circle",
-      "romaji": "Spirit Circle",
-      "score": 75,
-      "popularity": 11813,
-      "trending": 67,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
-      "url": "https://anilist.co/anime/219548"
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "score": 84,
+      "popularity": 129767,
+      "trending": 77,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
     },
     {
       "title": "Black Clover",
       "romaji": "Black Clover",
       "score": 79,
       "popularity": 617559,
-      "trending": 65,
+      "trending": 72,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
       "url": "https://anilist.co/anime/97940"
-    },
-    {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 547291,
-      "trending": 65,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
     },
     {
       "title": "The Ramparts of Ice Season 2",
       "romaji": "Koori no Jouheki 2nd Season",
       "score": 86,
       "popularity": 50958,
-      "trending": 59,
+      "trending": 70,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "url": "https://anilist.co/anime/213805"
+    },
+    {
+      "title": "Bleach",
+      "romaji": "BLEACH",
+      "score": 79,
+      "popularity": 547291,
+      "trending": 66,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
+      "url": "https://anilist.co/anime/269"
+    },
+    {
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "score": 66,
+      "popularity": 33794,
+      "trending": 64,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+      "url": "https://anilist.co/anime/205896"
+    },
+    {
+      "title": "Spirit Circle",
+      "romaji": "Spirit Circle",
+      "score": 75,
+      "popularity": 11813,
+      "trending": 62,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
+      "url": "https://anilist.co/anime/219548"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 69,
+      "popularity": 85450,
+      "trending": 61,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
+    },
+    {
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "score": 74,
+      "popularity": 68026,
+      "trending": 59,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+      "url": "https://anilist.co/anime/207329"
+    },
+    {
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 67656,
+      "trending": 57,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "Firefly Wedding",
@@ -3357,39 +3394,164 @@
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "url": "https://anilist.co/anime/205909"
-    },
-    {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 67656,
-      "trending": 56,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
-    },
-    {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 69,
-      "popularity": 85450,
-      "trending": 56,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://anilist.co/anime/180136"
     }
   ],
   "queue_preview": [
     {
       "source": "Anime! Anime!",
-      "title": "2026年秋アニメで一番良かった作品は？ 3位「氷の城壁」、2位「薬屋のひとりごと」、1位は…10年ぶりの続編に「毎話目が離せなかった！」",
-      "link": "https://animeanime.jp/article/2026/12/30/106074.html",
-      "age_minutes": 255,
+      "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
+      "link": "https://animeanime.jp/article/2026/12/30/106078.html",
+      "age_minutes": 61,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
+      "link": "https://animeanime.jp/article/2026/12/30/106073.html",
+      "age_minutes": 291,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
+      "link": "https://animeanime.jp/article/2026/12/30/106071.html",
+      "age_minutes": 331,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Before You Go Extinct Manga Duo Launch New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+      "age_minutes": 421,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
+      "age_minutes": 541,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+      "age_minutes": 781,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+      "age_minutes": 841,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
+      "age_minutes": 961,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師」明日12月30日に初放送！ 珠玉の「軍師」セレクションは12月31日に一挙お届け",
+      "link": "https://animeanime.jp/article/2026/12/29/106066.html",
+      "age_minutes": 1201,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "MyAnimeList",
+      "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
+      "link": "https://myanimelist.net/news/75108513?_location=rss",
+      "age_minutes": 1336,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年一番活躍したと思う女性声優は？ 早見沙織、花澤香菜、悠木碧…「あの役もこの役も同じ声優さん!?」",
+      "link": "https://animeanime.jp/article/2026/12/29/106061.html",
+      "age_minutes": 1351,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年一番好きな女性キャラは？ 3位「グロウアップショウ」麻利亜、2位「コナン」毛利蘭、1位は…【2026年アニメ！アニメ！総選挙】",
+      "link": "https://animeanime.jp/article/2026/12/29/106060.html",
+      "age_minutes": 1366,
       "is_boosted": false,
       "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "category": "calendar",
+      "title": "مواعيد الحلقات",
+      "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+      "stamp": "30/12/2026",
+      "rows": [
+        [
+          "152677:13",
+          "The Detective Is Already Dead Season 2",
+          "اليوم  •  الحلقة 13",
+          "15:30"
+        ],
+        [
+          "214974:30",
+          "The Guardian of Daxia",
+          "غدًا  •  الحلقة 30",
+          "05:00"
+        ],
+        [
+          "168102:1",
+          "Star Gate",
+          "غدًا  •  الحلقة 1",
+          "05:00"
+        ],
+        [
+          "122510:6",
+          "Warriors Brisk in Snow",
+          "غدًا  •  الحلقة 6",
+          "05:00"
+        ],
+        [
+          "206283:3",
+          "The First Order 2",
+          "غدًا  •  الحلقة 3",
+          "06:00"
+        ]
+      ],
+      "items": [
+        "152677:13",
+        "214974:30",
+        "168102:1",
+        "122510:6",
+        "206283:3"
+      ],
+      "card_key": "96e442dadb401d8e85c7763a",
+      "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 15:30 · The Detective Is Already Dead Season 2 | الحلقة 13\nغدًا 05:00 · The Guardian of Daxia | الحلقة 30\nغدًا 05:00 · Star Gate | الحلقة 1\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+      "url": "https://anilist.co/search/anime#outako-96e442dadb401d8e85c7763a",
+      "card_copy": "calendar_named",
+      "type": "news",
+      "tweet_id": "2138183607193874902",
+      "style": "studio",
+      "date": "2026-12-30",
+      "posted_at": "2026-12-30T08:01:12.389075+00:00",
+      "source": "AniList",
+      "image_hash": "",
+      "sort_ts": "2026-12-30T08:01:12.389075+00:00"
+    },
     {
       "type": "amv",
       "tweet_id": "2138169159309516954",
@@ -3463,7 +3625,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T02:01:08Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-29T13:02:16Z"
@@ -3660,7 +3822,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 33.33,
-        "updated_at": "2026-12-30T02:01:08Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "source": "sanchezae",
       "sort_ts": "2026-12-29T07:01:54Z"
@@ -3680,13 +3842,13 @@
       "tweet": "Blue Lock\nالمونتاج من قناة: ZuroFX",
       "metrics": {
         "views": 3,
-        "likes": 0,
+        "likes": 1,
         "retweets": 0,
         "replies": 0,
         "bookmarks": 0,
         "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T01:31:00Z"
+        "engagement_rate": 33.33,
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-28T17:02:28Z"
@@ -3766,7 +3928,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T01:31:00Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "day_one": {
         "views": 12,
@@ -3801,7 +3963,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T01:31:00Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-28T11:03:46Z"
@@ -4040,7 +4202,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T02:01:08Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "source": "ZuroFX",
       "sort_ts": "2026-12-27T11:03:47Z"
@@ -4257,7 +4419,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 50.0,
-        "updated_at": "2026-12-30T02:01:08Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "source": "ZEORUZ",
       "sort_ts": "2026-12-26T17:02:18Z"
@@ -4324,7 +4486,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T01:31:00Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "sort_ts": "2026-12-26T16:01:05.071477+00:00"
     },
@@ -4376,7 +4538,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T01:31:00Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "day_one": {
         "views": 2,
@@ -4707,7 +4869,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T02:01:08Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "source": "PAIN 疼痛",
       "sort_ts": "2026-12-25T09:01:13Z"
@@ -4775,7 +4937,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T01:31:00Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "sort_ts": "2026-12-25T08:31:01.966263+00:00"
     },
@@ -5095,7 +5257,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T01:31:00Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "day_one": {
         "views": 5,
@@ -5130,7 +5292,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T02:01:08Z"
+        "updated_at": "2026-12-30T08:01:11Z"
       },
       "source": "MuyoXplosion",
       "sort_ts": "2026-12-24T07:01:42Z"
@@ -5518,32 +5680,6 @@
         "updated_at": "2026-12-29T11:30:53Z"
       },
       "sort_ts": "2026-12-22T16:01:01.917442+00:00"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2135330047187681535",
-      "youtube_id": "aq7tDiTWnzM",
-      "title": "Chainsaw Man",
-      "video_title": "Mata Rato do Casarão 1.0 (Speed Up) | Denji Edit | Chainsaw man |",
-      "channel": "Manda editz",
-      "duration": 130.0,
-      "upload_date": "20261213",
-      "date": "2026-12-22",
-      "posted_at": "2026-12-22T11:02:10Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: Manda editz",
-      "metrics": {
-        "views": 5,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-29T05:01:05Z"
-      },
-      "source": "Manda editz",
-      "sort_ts": "2026-12-22T11:02:10Z"
     }
   ],
   "config": {
@@ -5582,79 +5718,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T07:30:55.449503+00:00",
+    "as_of": "2026-12-30T08:01:12.395377+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-29T23:30:55.986401+00:00",
-          "values": {
-            "https://anilist.co/anime/21": [
-              1,
-              193
-            ],
-            "https://anilist.co/anime/195604": [
-              2,
-              181
-            ],
-            "https://anilist.co/anime/191656": [
-              3,
-              136
-            ],
-            "https://anilist.co/anime/195516": [
-              4,
-              131
-            ],
-            "https://anilist.co/anime/213457": [
-              5,
-              120
-            ],
-            "https://anilist.co/anime/212888": [
-              6,
-              118
-            ],
-            "https://anilist.co/anime/205896": [
-              7,
-              112
-            ],
-            "https://anilist.co/anime/189123": [
-              8,
-              112
-            ],
-            "https://anilist.co/anime/205909": [
-              9,
-              106
-            ],
-            "https://anilist.co/anime/213805": [
-              10,
-              104
-            ],
-            "https://anilist.co/anime/97940": [
-              11,
-              104
-            ],
-            "https://anilist.co/anime/186541": [
-              12,
-              96
-            ],
-            "https://anilist.co/anime/269": [
-              13,
-              95
-            ],
-            "https://anilist.co/anime/207329": [
-              14,
-              85
-            ],
-            "https://anilist.co/anime/219548": [
-              15,
-              82
-            ],
-            "https://anilist.co/anime/204011": [
-              16,
-              78
-            ]
-          }
-        },
         {
           "at": "2026-12-30T00:30:54.122729+00:00",
           "values": {
@@ -6206,18 +6273,80 @@
               56
             ]
           }
+        },
+        {
+          "at": "2026-12-30T08:01:12.395377+00:00",
+          "values": {
+            "https://anilist.co/anime/21": [
+              1,
+              123
+            ],
+            "https://anilist.co/anime/195604": [
+              2,
+              121
+            ],
+            "https://anilist.co/anime/191656": [
+              3,
+              100
+            ],
+            "https://anilist.co/anime/212888": [
+              4,
+              94
+            ],
+            "https://anilist.co/anime/186541": [
+              5,
+              82
+            ],
+            "https://anilist.co/anime/189123": [
+              6,
+              78
+            ],
+            "https://anilist.co/anime/195516": [
+              7,
+              77
+            ],
+            "https://anilist.co/anime/97940": [
+              8,
+              72
+            ],
+            "https://anilist.co/anime/213805": [
+              9,
+              70
+            ],
+            "https://anilist.co/anime/269": [
+              10,
+              66
+            ],
+            "https://anilist.co/anime/205896": [
+              11,
+              64
+            ],
+            "https://anilist.co/anime/219548": [
+              12,
+              62
+            ],
+            "https://anilist.co/anime/180136": [
+              13,
+              61
+            ],
+            "https://anilist.co/anime/207329": [
+              14,
+              59
+            ],
+            "https://anilist.co/anime/213457": [
+              15,
+              57
+            ],
+            "https://anilist.co/anime/205909": [
+              16,
+              57
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-30T01:31:01.198430+00:00",
-      "compared": 15,
-      "rising": [
-        {
-          "url": "https://anilist.co/anime/186541",
-          "gain": 4,
-          "delta": 8,
-          "rank": 2
-        }
-      ]
+      "baseline": "2026-12-30T02:31:09.687241+00:00",
+      "compared": 16,
+      "rising": []
     },
     "reddit": {
       "status": "approval_required"
@@ -6230,13 +6359,24 @@
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
-      0
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
     ],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
       "calendar": {
-        "published": 9,
+        "published": 10,
         "day_count": 7,
         "day_mean": 9.86,
         "saves": 0,
@@ -6273,12 +6413,12 @@
       },
       "amv": {
         "published": 37,
-        "day_count": 32,
-        "day_mean": 5.91,
+        "day_count": 33,
+        "day_mean": 5.82,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 32,
-        "rate": 2.12
+        "rate_count": 33,
+        "rate": 2.6
       },
       "saudi": {
         "published": 0,
@@ -6317,7 +6457,7 @@
         "rate": 0.0
       },
       "calendar_named": {
-        "published": 6,
+        "published": 7,
         "day_count": 5,
         "day_mean": 13.2,
         "saves": 0,
@@ -6356,18 +6496,18 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-30T06:31:09.248155+00:00",
+      "attempt_at": "2026-12-30T08:01:12.397100+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-30T06:31:09.248155+00:00",
+      "success_at": "2026-12-30T08:01:12.397100+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
     "calendar_preview": {
-      "for_id": "2137827087117340908",
-      "date": "29/12/2026",
-      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 17:00 · Battle Spirits [Re] Zekkai No Ku | الحلقة 12\nغدًا 02:00 · mofusand | الحلقة 53\nغدًا 05:00 · Yi Nian Yongheng 4 | الحلقة 26\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
+      "for_id": "2138183607193874902",
+      "date": "30/12/2026",
+      "draft": "من مواعيد البث بتوقيت الرياض\nاليوم 15:30 · The Detective Is Already Dead Season 2 | الحلقة 13\nغدًا 05:00 · The Guardian of Daxia | الحلقة 30\nغدًا 05:00 · Star Gate | الحلقة 1\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList"
     }
   }
 }

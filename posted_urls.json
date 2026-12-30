@@ -2291,7 +2291,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-30T01:31:00Z"
+      "updated_at": "2026-12-30T08:01:11Z"
     },
     "day_one": {
       "views": 5,
@@ -2563,7 +2563,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-30T01:31:00Z"
+      "updated_at": "2026-12-30T08:01:11Z"
     }
   },
   {
@@ -2785,7 +2785,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-30T01:31:00Z"
+      "updated_at": "2026-12-30T08:01:11Z"
     },
     "day_one": {
       "views": 2,
@@ -2860,7 +2860,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-30T01:31:00Z"
+      "updated_at": "2026-12-30T08:01:11Z"
     }
   },
   {
@@ -3171,7 +3171,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-30T01:31:00Z"
+      "updated_at": "2026-12-30T08:01:11Z"
     },
     "day_one": {
       "views": 12,
@@ -3401,6 +3401,63 @@
     "title": "2026年秋アニメで一番良かった作品は？ 3位「氷の城壁」、2位「薬屋のひとりごと」、1位は…10年ぶりの続編に「毎話目が離せなかった！」",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "8d462643cc181858"
+    "image_hash": "8d462643cc181858",
+    "type": "news"
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "30/12/2026",
+    "rows": [
+      [
+        "152677:13",
+        "The Detective Is Already Dead Season 2",
+        "اليوم  •  الحلقة 13",
+        "15:30"
+      ],
+      [
+        "214974:30",
+        "The Guardian of Daxia",
+        "غدًا  •  الحلقة 30",
+        "05:00"
+      ],
+      [
+        "168102:1",
+        "Star Gate",
+        "غدًا  •  الحلقة 1",
+        "05:00"
+      ],
+      [
+        "122510:6",
+        "Warriors Brisk in Snow",
+        "غدًا  •  الحلقة 6",
+        "05:00"
+      ],
+      [
+        "206283:3",
+        "The First Order 2",
+        "غدًا  •  الحلقة 3",
+        "06:00"
+      ]
+    ],
+    "items": [
+      "152677:13",
+      "214974:30",
+      "168102:1",
+      "122510:6",
+      "206283:3"
+    ],
+    "card_key": "96e442dadb401d8e85c7763a",
+    "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 15:30 · The Detective Is Already Dead Season 2 | الحلقة 13\nغدًا 05:00 · The Guardian of Daxia | الحلقة 30\nغدًا 05:00 · Star Gate | الحلقة 1\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-96e442dadb401d8e85c7763a",
+    "card_copy": "calendar_named",
+    "type": "news",
+    "tweet_id": "2138183607193874902",
+    "style": "studio",
+    "date": "2026-12-30",
+    "posted_at": "2026-12-30T08:01:12.389075+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
