@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:01:12Z",
+  "updated_at": "2026-12-30T08:30:53Z",
   "today_utc": "2026-12-30",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
@@ -1934,7 +1934,21 @@
         "group": "calendar",
         "posted": "2026-12-30T08:01:12.389075+00:00",
         "style": "studio",
-        "card_copy": "calendar_named"
+        "card_copy": "calendar_named",
+        "early": {
+          "age_seconds": 1780.610925,
+          "views": 0,
+          "updated_at": "2026-12-30T08:30:53Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-30T08:30:53Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -1950,13 +1964,13 @@
     "frozen": false,
     "total": {
       "published": 74,
-      "measured": 73,
+      "measured": 74,
       "views": 740,
-      "mean": 10.14,
+      "mean": 10.0,
       "best": 117,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 73,
+      "rate_count": 74,
       "rate": 1.89,
       "day_count": 64,
       "day_mean": 6.34,
@@ -1965,13 +1979,13 @@
     "groups": {
       "calendar": {
         "published": 10,
-        "measured": 9,
+        "measured": 10,
         "views": 108,
-        "mean": 12.0,
+        "mean": 10.8,
         "best": 31,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 9,
+        "rate_count": 10,
         "rate": 1.85,
         "day_count": 7,
         "day_mean": 9.86
@@ -2835,6 +2849,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2138183607193874902": {
+          "checked_at": "2026-12-30T08:30:53.475558+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2855,16 +2875,16 @@
         "saves": 5
       },
       "closed": false,
-      "as_of": "2026-12-30T08:01:12.392102+00:00",
+      "as_of": "2026-12-30T08:30:53.749853+00:00",
       "total": {
         "published": 50,
-        "measured": 49,
+        "measured": 50,
         "views": 647,
-        "mean": 13.2,
+        "mean": 12.94,
         "best": 117,
         "saves": 0,
         "reposts": 1,
-        "rate_count": 49,
+        "rate_count": 50,
         "rate": 2.16,
         "day_count": 41,
         "day_mean": 8.51
@@ -2884,7 +2904,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-30T11:01:12.392102+03:00",
+      "as_of": "2026-12-30T11:30:53.749853+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3022,8 +3042,8 @@
           "reposts": 1,
           "rate_count": 7,
           "rate": 2.9,
-          "early_count": 5,
-          "early_mean": 2.2,
+          "early_count": 6,
+          "early_mean": 1.83,
           "saves_per_100": 0.0,
           "reposts_per_100": 1.45
         },
@@ -3126,8 +3146,8 @@
           "reposts": 1,
           "rate_count": 6,
           "rate": 2.99,
-          "early_count": 5,
-          "early_mean": 2.2,
+          "early_count": 6,
+          "early_mean": 1.83,
           "saves_per_100": 0.0,
           "reposts_per_100": 1.49
         },
@@ -3401,7 +3421,7 @@
       "source": "Anime! Anime!",
       "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 61,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3409,7 +3429,7 @@
       "source": "Anime! Anime!",
       "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
       "link": "https://animeanime.jp/article/2026/12/30/106073.html",
-      "age_minutes": 291,
+      "age_minutes": 320,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3417,7 +3437,7 @@
       "source": "Anime! Anime!",
       "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
       "link": "https://animeanime.jp/article/2026/12/30/106071.html",
-      "age_minutes": 331,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3425,7 +3445,7 @@
       "source": "Anime News Network",
       "title": "Before You Go Extinct Manga Duo Launch New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "age_minutes": 421,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3433,7 +3453,7 @@
       "source": "Anime News Network",
       "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-      "age_minutes": 541,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3441,7 +3461,7 @@
       "source": "Anime News Network",
       "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
-      "age_minutes": 781,
+      "age_minutes": 810,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3449,7 +3469,7 @@
       "source": "Anime News Network",
       "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-      "age_minutes": 841,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3457,7 +3477,7 @@
       "source": "Anime News Network",
       "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "age_minutes": 961,
+      "age_minutes": 990,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3465,7 +3485,7 @@
       "source": "Anime! Anime!",
       "title": "「劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師」明日12月30日に初放送！ 珠玉の「軍師」セレクションは12月31日に一挙お届け",
       "link": "https://animeanime.jp/article/2026/12/29/106066.html",
-      "age_minutes": 1201,
+      "age_minutes": 1230,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3473,7 +3493,7 @@
       "source": "MyAnimeList",
       "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
       "link": "https://myanimelist.net/news/75108513?_location=rss",
-      "age_minutes": 1336,
+      "age_minutes": 1366,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3481,7 +3501,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番活躍したと思う女性声優は？ 早見沙織、花澤香菜、悠木碧…「あの役もこの役も同じ声優さん!?」",
       "link": "https://animeanime.jp/article/2026/12/29/106061.html",
-      "age_minutes": 1351,
+      "age_minutes": 1380,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3489,7 +3509,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きな女性キャラは？ 3位「グロウアップショウ」麻利亜、2位「コナン」毛利蘭、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/29/106060.html",
-      "age_minutes": 1366,
+      "age_minutes": 1395,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3550,6 +3570,16 @@
       "posted_at": "2026-12-30T08:01:12.389075+00:00",
       "source": "AniList",
       "image_hash": "",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-30T08:30:53Z"
+      },
       "sort_ts": "2026-12-30T08:01:12.389075+00:00"
     },
     {
@@ -5718,7 +5748,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T08:01:12.395377+00:00",
+    "as_of": "2026-12-30T08:30:53.752839+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6275,7 +6305,7 @@
           }
         },
         {
-          "at": "2026-12-30T08:01:12.395377+00:00",
+          "at": "2026-12-30T08:30:53.752839+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
