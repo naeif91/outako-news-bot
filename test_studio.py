@@ -63,6 +63,26 @@ class StudioTests(unittest.TestCase):
         self.assertEqual(c["items"], ["4", "5"])
         self.assertIsNone(st.make_card("picks", NOW, [c], {}, items))
 
+    def test_repeat_after_five_cards_uses_same_page(self):
+        pool = [media(n) for n in range(8)]
+        old = st.make_card("picks", NOW, [], {}, pool)
+        history = [old] + [dict(category="picks", items=[str(n)]) for n in range(3, 8)]
+        pool += [dict(media(8), isAdult=True), dict(media(9), averageScore=20),
+                 media(10), media(11)]
+        with patch.object(st, "fetch", return_value=pool) as fetch:
+            result = st.make_card("picks", NOW, history, {})
+            fetch.assert_called_once_with("picks", NOW)
+        self.assertEqual(result["items"], ["0", "1", "10"])
+        self.assertNotEqual(old["card_key"], result["card_key"])
+        self.assertIsNone(st.make_card("picks", NOW, history,
+                          {"extra_exclude_keywords": ["Title 10", "Title 11"]}, pool))
+
+    def test_reordered_repeat_cannot_bypass_filter(self):
+        pool = [media(n) for n in range(3)]
+        old = st.make_card("picks", NOW, [], {}, pool)
+        history = [old] + [dict(category="picks", items=[str(n)]) for n in range(3, 8)]
+        self.assertIsNone(st.make_card("picks", NOW, history, {}, pool[::-1]))
+
     def test_ranking(self):
         items = [dict(media(i), status="RELEASING", trending=90 - i) for i in range(8)]
         c = st.make_card("ranking", NOW, [], {}, items)

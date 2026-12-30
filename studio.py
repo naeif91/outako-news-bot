@@ -2,6 +2,7 @@
 
 import base64
 import hashlib
+from itertools import combinations
 import io
 import re
 from datetime import datetime, timedelta, timezone
@@ -143,6 +144,7 @@ def make_card(kind, now, history, config, records=None):
         past = [p for p in history if p.get("category") == kind]
         previous = {key for p in past[-5:] for key in p.get("items", [])}
         seen = set()
+        eligible = []
         for m, _ in pool:
             if str(m["id"]) in previous or not 1 <= (m.get("episodes") or 0) <= 14:
                 continue
@@ -151,20 +153,38 @@ def make_card(kind, now, history, config, records=None):
             if any(e["relationType"] == "PREQUEL" for e in m["relations"]["edges"]):
                 continue
             tags = [GENRES[g] for g in m["genres"] if g in GENRES]
-            if not tags or tags[0] in seen:
+            if not tags:
                 continue
-            seen.add(tags[0])
             detail = " • ".join(tags[:2])
             if m.get("duration"):
                 detail += f"  |  {m['duration']} دقيقة للحلقة"
-            rows.append((str(m["id"]), label(m), detail, str(m["episodes"])))
-            if len(rows) == 3:
-                break
+            row = (str(m["id"]), label(m), detail, str(m["episodes"]))
+            eligible.append((tags[0], row))
+            if len(rows) < 3 and tags[0] not in seen:
+                seen.add(tags[0])
+                rows.append(row)
         if len(rows) < 2:
             if records is None:
                 page = 2 + len(past) % 5
                 return make_card(kind, now, history, config, fetch(kind, now, page))
+            print("Picks unavailable: fewer than two eligible genres")
             return None
+        # After five newer cards, a previously used lineup becomes eligible
+        # again. Try the same number of titles from this page only.
+        used = {frozenset(p["items"]) for p in past if p.get("items")}
+        if frozenset(row[0] for row in rows) in used:
+            for option in combinations(eligible, len(rows)):
+                ids = frozenset(row[0] for _, row in option)
+                if len(ids) != len(rows) or ids in used:
+                    continue
+                if len({genre for genre, _ in option}) != len(rows):
+                    continue
+                rows = [row for _, row in option]
+                print("Picks: replaced repeated lineup from existing page")
+                break
+            else:
+                print("Picks unavailable: no unused lineup on this page")
+                return None
         title, sub = "ترشيحات قصيرة", "مواسم اكتمل عرضها  •  عدد الحلقات"
         caption = "عندك وقت لموسم قصير؟ اخترنا لك أعمال بأجواء مختلفة، كل موسم منها 14 حلقة أو أقل.\n"
         short = min(rows, key=lambda row: int(row[3]))
@@ -194,6 +214,7 @@ def make_card(kind, now, history, config, records=None):
         return None
     caption += "\nالمصدر AniList" if kind != "ranking" else ""
     if len(caption) > 250:
+        print(f"Card unavailable: {kind} caption exceeds 250 characters")
         return None
     return dict(
         category=kind,
