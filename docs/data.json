@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:01:01Z",
+  "updated_at": "2026-12-31T06:31:08Z",
   "today_utc": "2026-12-31",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -2997,7 +2997,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T09:01:01.862646+03:00",
+      "as_of": "2026-12-31T09:31:08.598831+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3518,7 +3518,7 @@
       "source": "Anime! Anime!",
       "title": "Mrs. GREEN APPLE、紅白で「ONE PIECE」ウタと共演！　「ライラック」「lulu.」…ミセスがアニメに求められ続ける理由",
       "link": "https://animeanime.jp/article/2026/12/31/106090.html",
-      "age_minutes": 170,
+      "age_minutes": 201,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3526,7 +3526,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番ハマったマンガは？ 3位「薬屋」、1位は…同率で2作品！夜と昼を別つ双子と“冒険の終わり”から始まる物語「余韻が残る」「夢中になった」【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/31/106092.html",
-      "age_minutes": 135,
+      "age_minutes": 166,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3534,7 +3534,7 @@
       "source": "Anime! Anime!",
       "title": "紅白歌合戦に出場してほしい歌手は？ オーイシマサヨシ、T.M.Revolution、Ave Mujica…アニメファンが夢見る大みそか【声優・アーティスト部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/31/106088.html",
-      "age_minutes": 210,
+      "age_minutes": 241,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3542,7 +3542,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 27-January 2",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "age_minutes": 480,
+      "age_minutes": 511,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3550,7 +3550,7 @@
       "source": "Anime News Network",
       "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "age_minutes": 510,
+      "age_minutes": 541,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3558,7 +3558,7 @@
       "source": "Anime! Anime!",
       "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 1245,
+      "age_minutes": 1276,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3566,7 +3566,7 @@
       "source": "Anime! Anime!",
       "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
       "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 1260,
+      "age_minutes": 1291,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3574,7 +3574,7 @@
       "source": "Anime! Anime!",
       "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 1380,
+      "age_minutes": 1411,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5848,79 +5848,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-31T06:01:01.867143+00:00",
+    "as_of": "2026-12-31T06:31:08.602235+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-30T22:30:52.603240+00:00",
-          "values": {
-            "https://anilist.co/anime/202503": [
-              1,
-              305
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              186
-            ],
-            "https://anilist.co/anime/195604": [
-              3,
-              153
-            ],
-            "https://anilist.co/anime/195516": [
-              4,
-              124
-            ],
-            "https://anilist.co/anime/189123": [
-              5,
-              121
-            ],
-            "https://anilist.co/anime/191656": [
-              6,
-              111
-            ],
-            "https://anilist.co/anime/213805": [
-              7,
-              106
-            ],
-            "https://anilist.co/anime/212888": [
-              8,
-              98
-            ],
-            "https://anilist.co/anime/97940": [
-              9,
-              95
-            ],
-            "https://anilist.co/anime/205909": [
-              10,
-              93
-            ],
-            "https://anilist.co/anime/219548": [
-              11,
-              92
-            ],
-            "https://anilist.co/anime/213457": [
-              12,
-              92
-            ],
-            "https://anilist.co/anime/205896": [
-              13,
-              90
-            ],
-            "https://anilist.co/anime/269": [
-              14,
-              85
-            ],
-            "https://anilist.co/anime/180136": [
-              15,
-              76
-            ],
-            "https://anilist.co/anime/152677": [
-              16,
-              73
-            ]
-          }
-        },
         {
           "at": "2026-12-30T23:36:57.852656+00:00",
           "values": {
@@ -6405,7 +6336,7 @@
           }
         },
         {
-          "at": "2026-12-31T06:01:01.867143+00:00",
+          "at": "2026-12-31T06:31:08.602235+00:00",
           "values": {
             "https://anilist.co/anime/202503": [
               1,
@@ -6474,7 +6405,7 @@
           }
         }
       ],
-      "baseline": "2026-12-30T23:36:57.852656+00:00",
+      "baseline": "2026-12-31T00:30:55.321032+00:00",
       "compared": 14,
       "rising": []
     },
