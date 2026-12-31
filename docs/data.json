@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-31T13:00:55Z",
+  "updated_at": "2026-12-31T13:30:52Z",
   "today_utc": "2026-12-31",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
-  "today_clips": 3,
+  "today_clips": 4,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
       "today": 1,
       "limit": 4,
       "last_post_at": "2026-12-31T08:01:05.218179+00:00",
-      "queue_count": 8
+      "queue_count": 0
     },
     "amv": {
-      "today": 3,
+      "today": 4,
       "limit": 4,
-      "last_post_at": "2026-12-31T11:01:58Z",
-      "last_title": "Classroom of the Elite",
-      "total_tracked": 79
+      "last_post_at": "2026-12-31T13:03:27Z",
+      "last_title": "Blue Lock",
+      "total_tracked": 80
     }
   },
   "campaign": {
@@ -2148,7 +2148,7 @@
         },
         "metrics": {
           "views": 0,
-          "updated_at": "2026-12-31T07:30:51Z",
+          "updated_at": "2026-12-31T13:30:52Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -2213,6 +2213,25 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2138622058657357985": {
+        "group": "amv",
+        "posted": "2026-12-31T13:03:27+00:00",
+        "caption_style": "anime_en_credit_v4",
+        "early": {
+          "age_seconds": 1645.0,
+          "views": 1,
+          "updated_at": "2026-12-31T13:30:52Z"
+        },
+        "metrics": {
+          "views": 1,
+          "updated_at": "2026-12-31T13:30:52Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -2227,14 +2246,14 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 82,
-      "measured": 82,
-      "views": 870,
-      "mean": 10.61,
+      "published": 83,
+      "measured": 83,
+      "views": 871,
+      "mean": 10.49,
       "best": 144,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 82,
+      "rate_count": 83,
       "rate": 1.72,
       "day_count": 75,
       "day_mean": 6.36,
@@ -2294,15 +2313,15 @@
         "day_mean": 6.21
       },
       "amv": {
-        "published": 43,
-        "measured": 43,
-        "views": 365,
-        "mean": 8.49,
+        "published": 44,
+        "measured": 44,
+        "views": 366,
+        "mean": 8.32,
         "best": 123,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 43,
-        "rate": 2.74,
+        "rate_count": 44,
+        "rate": 2.73,
         "day_count": 39,
         "day_mean": 5.87
       }
@@ -3031,7 +3050,7 @@
           "withheld_sa": null
         },
         "2138530898333016398": {
-          "checked_at": "2026-12-31T07:30:51.864223+00:00",
+          "checked_at": "2026-12-31T13:30:52.015689+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -3050,6 +3069,12 @@
         },
         "2138591487604461615": {
           "checked_at": "2026-12-31T11:30:53.399365+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
+        },
+        "2138622058657357985": {
+          "checked_at": "2026-12-31T13:30:52.015689+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -3102,7 +3127,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T16:00:55.399253+03:00",
+      "as_of": "2026-12-31T16:30:52.862540+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3184,20 +3209,21 @@
         "2138530898333016398": 50371.0,
         "2138545964939882992": 3592.218179,
         "2138561201525112862": 3631.781821,
-        "2138591487604461615": 7221.0
+        "2138591487604461615": 7221.0,
+        "2138622058657357985": 7289.0
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
-          "published": 43,
+          "published": 44,
           "day_count": 39,
           "day_mean": 5.87,
           "saves": 0,
           "reposts": 0,
           "rate_count": 39,
           "rate": 2.62,
-          "early_count": 28,
-          "early_mean": 0.5,
+          "early_count": 29,
+          "early_mean": 0.52,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -3293,15 +3319,15 @@
           "reposts_per_100": 0.0
         },
         "amv/120m_plus": {
-          "published": 15,
+          "published": 16,
           "day_count": 13,
           "day_mean": 4.46,
           "saves": 0,
           "reposts": 0,
           "rate_count": 13,
           "rate": 1.72,
-          "early_count": 10,
-          "early_mean": 0.5,
+          "early_count": 11,
+          "early_mean": 0.55,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -3441,19 +3467,19 @@
   },
   "analytics": {
     "total_quotes": 0,
-    "measured_count": 125,
-    "total_views": 1056,
+    "measured_count": 126,
+    "total_views": 1057,
     "total_likes": 15,
     "total_retweets": 2,
     "total_replies": 2,
     "total_bookmarks": 0,
     "avg_engagement_rate": 1.8,
     "news_avg_views": 9,
-    "amv_avg_views": 8,
+    "amv_avg_views": 7,
     "news_avg_eng": 1.09,
-    "amv_avg_eng": 2.57
+    "amv_avg_eng": 2.56
   },
-  "queue_count": 8,
+  "queue_count": 0,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3622,73 +3648,34 @@
       "url": "https://anilist.co/anime/186541"
     }
   ],
-  "queue_preview": [
-    {
-      "source": "Anime! Anime!",
-      "title": "L'Arc-en-Ciel、15年ぶり紅白出場！　「鋼の錬金術師」「機動戦士ガンダム00」など、アニメ主題歌でも輝いた35年をたどる",
-      "link": "https://animeanime.jp/article/2026/12/31/106105.html",
-      "age_minutes": 35,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "T.M.Revolution・西川貴教、12年ぶり紅白「HOT LIMIT」で見せつける実力　「ガンダムSEED」「るろうに剣心」などアニメ主題歌30年の功績",
-      "link": "https://animeanime.jp/article/2026/12/31/106104.html",
-      "age_minutes": 50,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "「ナガノ先生は裏切らない…」『ちいかわ』ナガノ先生が紅白に向け“描きおろしイラスト披露”！年越しそばすするセイレーンに“ヒトハとフタバ”の描かれ方にも注目集まる",
-      "link": "https://animeanime.jp/article/2026/12/31/106103.html",
-      "age_minutes": 78,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "ちいかわ紅白、映画の4曲だけじゃもったいない！　TVアニメ「ひとりごつ」「時の旅人」にトクマルシューゴが仕込んだ、懐かしいのに不穏な音の設計",
-      "link": "https://animeanime.jp/article/2026/12/31/106101.html",
-      "age_minutes": 128,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年一番ハマったマンガは？ 3位「薬屋」、1位は…同率で2作品！夜と昼を別つ双子と“冒険の終わり”から始まる物語「余韻が残る」「夢中になった」【2026年アニメ！アニメ！総選挙】",
-      "link": "https://animeanime.jp/article/2026/12/31/106092.html",
-      "age_minutes": 555,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "紅白歌合戦に出場してほしい歌手は？ オーイシマサヨシ、T.M.Revolution、Ave Mujica…アニメファンが夢見る大みそか【声優・アーティスト部門】＜26年版＞",
-      "link": "https://animeanime.jp/article/2026/12/31/106088.html",
-      "age_minutes": 630,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "North American Anime, Manga Releases, December 27-January 2",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "age_minutes": 900,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "age_minutes": 930,
-      "is_boosted": false,
-      "is_trending": false
-    }
-  ],
+  "queue_preview": [],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2138622058657357985",
+      "youtube_id": "_QQoctgDEio",
+      "title": "Blue Lock",
+      "video_title": "NO BALANCAR (Ultra Slowed) · KHAOS · vultury -  EDIT HUGO BLUE LOCK",
+      "channel": "LeK113",
+      "duration": 82.0,
+      "upload_date": "20260311",
+      "date": "2026-12-31",
+      "posted_at": "2026-12-31T13:03:27Z",
+      "caption_style": "anime_en_credit_v4",
+      "tweet": "Blue Lock\nالمونتاج من قناة: LeK113",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-31T13:30:52Z"
+      },
+      "source": "LeK113",
+      "sort_ts": "2026-12-31T13:03:27Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2138591487604461615",
@@ -3815,7 +3802,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-31T07:30:51Z"
+        "updated_at": "2026-12-31T13:30:52Z"
       },
       "source": "SenseiMarc",
       "sort_ts": "2026-12-31T07:01:13Z"
@@ -5871,32 +5858,6 @@
         "updated_at": "2026-12-30T10:41:19Z"
       },
       "sort_ts": "2026-12-23T16:00:59.021943+00:00"
-    },
-    {
-      "type": "amv",
-      "tweet_id": "2135722700798677392",
-      "youtube_id": "5QZzAUVxVSI",
-      "title": "Mixed Anime",
-      "video_title": "DJ Samir, Nulteex, John Bis.T, RXDXVIL - MONTAGEM ELDER (AMV)",
-      "channel": "RXDXVIL",
-      "duration": 101.0,
-      "upload_date": "20260522",
-      "date": "2026-12-23",
-      "posted_at": "2026-12-23T13:02:26Z",
-      "caption_style": "credit_only",
-      "tweet": "المونتاج من قناة: RXDXVIL",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T10:41:19Z"
-      },
-      "source": "RXDXVIL",
-      "sort_ts": "2026-12-23T13:02:26Z"
     }
   ],
   "config": {
@@ -5935,7 +5896,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-31T13:00:55.402292+00:00",
+    "as_of": "2026-12-31T13:30:52.866859+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6492,7 +6453,7 @@
           }
         },
         {
-          "at": "2026-12-31T13:00:55.402292+00:00",
+          "at": "2026-12-31T13:30:52.866859+00:00",
           "values": {
             "https://anilist.co/anime/202503": [
               1,
@@ -6561,32 +6522,38 @@
           }
         }
       ],
-      "baseline": "2026-12-31T06:31:08.602235+00:00",
-      "compared": 14,
+      "baseline": "2026-12-31T07:30:58.324276+00:00",
+      "compared": 16,
       "rising": [
         {
+          "url": "https://anilist.co/anime/219548",
+          "gain": 7,
+          "delta": 10,
+          "rank": 9
+        },
+        {
           "url": "https://anilist.co/anime/189123",
-          "gain": 8,
-          "delta": 18,
+          "gain": 6,
+          "delta": 17,
           "rank": 7
         },
         {
+          "url": "https://anilist.co/anime/207329",
+          "gain": 4,
+          "delta": 5,
+          "rank": 10
+        },
+        {
           "url": "https://anilist.co/anime/195516",
-          "gain": 7,
-          "delta": 18,
+          "gain": 3,
+          "delta": 10,
           "rank": 4
         },
         {
-          "url": "https://anilist.co/anime/195604",
-          "gain": 1,
-          "delta": 6,
-          "rank": 3
-        },
-        {
-          "url": "https://anilist.co/anime/212888",
-          "gain": 1,
-          "delta": 4,
-          "rank": 5
+          "url": "https://anilist.co/anime/213457",
+          "gain": 2,
+          "delta": 1,
+          "rank": 13
         }
       ]
     },
@@ -6600,16 +6567,7 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
+    "shortlist_preview_indexes": [],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
@@ -6650,7 +6608,7 @@
         "rate": 2.54
       },
       "amv": {
-        "published": 43,
+        "published": 44,
         "day_count": 39,
         "day_mean": 5.87,
         "saves": 0,
