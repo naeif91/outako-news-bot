@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:01:02Z",
+  "updated_at": "2026-12-31T03:30:52Z",
   "today_utc": "2026-12-31",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -2997,7 +2997,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T06:01:02.744463+03:00",
+      "as_of": "2026-12-31T06:30:52.920869+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3516,9 +3516,17 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "Mrs. GREEN APPLE、紅白で「ONE PIECE」ウタと共演！　「ライラック」「lulu.」…ミセスがアニメに求められ続ける理由",
+      "link": "https://animeanime.jp/article/2026/12/31/106090.html",
+      "age_minutes": 20,
+      "is_boosted": false,
+      "is_trending": true
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "紅白歌合戦に出場してほしい歌手は？ オーイシマサヨシ、T.M.Revolution、Ave Mujica…アニメファンが夢見る大みそか【声優・アーティスト部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/31/106088.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3526,7 +3534,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 27-January 2",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "age_minutes": 300,
+      "age_minutes": 330,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3534,7 +3542,7 @@
       "source": "Anime News Network",
       "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "age_minutes": 330,
+      "age_minutes": 360,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3542,7 +3550,7 @@
       "source": "Anime! Anime!",
       "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 1065,
+      "age_minutes": 1095,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3550,7 +3558,7 @@
       "source": "Anime! Anime!",
       "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
       "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 1080,
+      "age_minutes": 1110,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3558,15 +3566,7 @@
       "source": "Anime! Anime!",
       "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 1200,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
-      "link": "https://animeanime.jp/article/2026/12/30/106073.html",
-      "age_minutes": 1430,
+      "age_minutes": 1230,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5840,7 +5840,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-31T03:01:02.748045+00:00",
+    "as_of": "2026-12-31T03:30:52.924624+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6397,7 +6397,7 @@
           }
         },
         {
-          "at": "2026-12-31T03:01:02.748045+00:00",
+          "at": "2026-12-31T03:30:52.924624+00:00",
           "values": {
             "https://anilist.co/anime/202503": [
               1,
@@ -6613,11 +6613,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-31T02:01:03.353050+00:00",
+      "attempt_at": "2026-12-31T03:30:52.926425+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-31T02:01:03.353050+00:00",
+      "success_at": "2026-12-31T03:30:52.926425+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
