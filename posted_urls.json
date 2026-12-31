@@ -3258,7 +3258,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T10:01:06Z"
+      "updated_at": "2026-12-31T16:30:49Z"
     },
     "day_one": {
       "views": 1,
@@ -3334,7 +3334,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T10:01:06Z"
+      "updated_at": "2026-12-31T16:30:49Z"
     }
   },
   {
@@ -3412,7 +3412,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T10:01:06Z"
+      "updated_at": "2026-12-31T16:30:49Z"
     },
     "day_one": {
       "views": 3,
@@ -3668,5 +3668,47 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-31T16:01:01Z"
     }
+  },
+  {
+    "category": "picks",
+    "title": "ترشيحات قصيرة",
+    "subtitle": "مواسم اكتمل عرضها  •  عدد الحلقات",
+    "stamp": "31/12/2026",
+    "rows": [
+      [
+        "21459",
+        "My Hero Academia",
+        "أكشن • مغامرة  |  24 دقيقة للحلقة",
+        "13"
+      ],
+      [
+        "101759",
+        "The Promised Neverland",
+        "دراما • فانتازيا  |  23 دقيقة للحلقة",
+        "12"
+      ],
+      [
+        "14813",
+        "My Teen Romantic Comedy SNAFU",
+        "كوميديا • دراما  |  24 دقيقة للحلقة",
+        "13"
+      ]
+    ],
+    "items": [
+      "21459",
+      "101759",
+      "14813"
+    ],
+    "card_key": "ee8abd008d3845313c008214",
+    "tweet": "كم تحتاج عشان تخلّص موسم؟ 🍿\nThe Promised Neverland — 4:36\nMy Hero Academia — 5:12\nMy Teen Romantic Comedy SNAFU — 5:12\nالمدة التقريبية بالساعات والدقائق حسب AniList",
+    "url": "https://anilist.co/search/anime#outako-ee8abd008d3845313c008214",
+    "card_copy": "picks_time",
+    "type": "news",
+    "tweet_id": "2138674251167314228",
+    "style": "studio",
+    "date": "2026-12-31",
+    "posted_at": "2026-12-31T16:30:51.018675+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
