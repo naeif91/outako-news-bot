@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:01:02Z",
+  "updated_at": "2026-12-31T21:30:49Z",
   "today_utc": "2026-12-31",
   "today_tweets": 3,
   "max_tweets_per_day": 4,
@@ -3148,7 +3148,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-01T00:01:02.878089+03:00",
+      "as_of": "2027-01-01T00:30:49.925771+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -5909,7 +5909,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-31T21:01:02.882074+00:00",
+    "as_of": "2026-12-31T21:30:49.931084+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6466,7 +6466,7 @@
           }
         },
         {
-          "at": "2026-12-31T21:01:02.882074+00:00",
+          "at": "2026-12-31T21:30:49.931084+00:00",
           "values": {
             "https://anilist.co/anime/213497": [
               1,
@@ -6535,20 +6535,32 @@
           }
         }
       ],
-      "baseline": "2026-12-31T14:31:08.240852+00:00",
-      "compared": 14,
+      "baseline": "2026-12-31T15:31:09.456552+00:00",
+      "compared": 13,
       "rising": [
         {
-          "url": "https://anilist.co/anime/205896",
-          "gain": 3,
-          "delta": 11,
-          "rank": 12
+          "url": "https://anilist.co/anime/195516",
+          "gain": 4,
+          "delta": 10,
+          "rank": 8
         },
         {
-          "url": "https://anilist.co/anime/213805",
-          "gain": 1,
+          "url": "https://anilist.co/anime/189123",
+          "gain": 4,
           "delta": 10,
-          "rank": 13
+          "rank": 9
+        },
+        {
+          "url": "https://anilist.co/anime/195448",
+          "gain": 2,
+          "delta": 38,
+          "rank": 2
+        },
+        {
+          "url": "https://anilist.co/anime/219548",
+          "gain": 2,
+          "delta": 9,
+          "rank": 14
         }
       ]
     },
