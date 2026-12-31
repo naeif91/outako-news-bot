@@ -1783,5 +1783,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-31T06:01:01Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2138530898333016398",
+    "youtube_id": "Dmcy8ySvJ0M",
+    "title": "DanDaDan",
+    "video_title": "Ramirez - Chain Swangin (DanDaDan AMV)",
+    "channel": "SenseiMarc",
+    "duration": 136.0,
+    "upload_date": "20261226",
+    "date": "2026-12-31",
+    "posted_at": "2026-12-31T07:01:13Z",
+    "caption_style": "anime_en_credit_v4",
+    "tweet": "Dandadan\nالمونتاج من قناة: SenseiMarc"
   }
 ]
