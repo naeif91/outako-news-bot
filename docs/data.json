@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:00:59Z",
+  "updated_at": "2026-12-31T05:30:54Z",
   "today_utc": "2026-12-31",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -659,7 +659,7 @@
         "card_copy": "calendar_named",
         "metrics": {
           "views": 24,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -683,7 +683,7 @@
         "style": "clean_breaking",
         "metrics": {
           "views": 14,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -756,7 +756,7 @@
         "card_copy": "picks_time",
         "metrics": {
           "views": 13,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -904,7 +904,7 @@
         },
         "metrics": {
           "views": 12,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1021,7 +1021,7 @@
         },
         "metrics": {
           "views": 6,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1286,7 +1286,7 @@
         },
         "metrics": {
           "views": 29,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1522,7 +1522,7 @@
         },
         "metrics": {
           "views": 11,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -1581,7 +1581,7 @@
         },
         "metrics": {
           "views": 5,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -2070,7 +2070,7 @@
         },
         "metrics": {
           "views": 0,
-          "updated_at": "2026-12-30T23:01:00Z",
+          "updated_at": "2026-12-31T05:30:53Z",
           "likes": 0,
           "retweets": 0,
           "quotes": 0,
@@ -2638,7 +2638,7 @@
           "withheld_sa": null
         },
         "2136016742899970161": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2650,7 +2650,7 @@
           "withheld_sa": null
         },
         "2136031909943607400": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2662,7 +2662,7 @@
           "withheld_sa": null
         },
         "2136130058154598572": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2698,7 +2698,7 @@
           "withheld_sa": null
         },
         "2136394259876192449": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2716,7 +2716,7 @@
           "withheld_sa": null
         },
         "2136492413908889994": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2776,7 +2776,7 @@
           "withheld_sa": null
         },
         "2137088872014393502": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2824,13 +2824,13 @@
           "withheld_sa": null
         },
         "2137451223129198597": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
         },
         "2137466308283314483": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2938,7 +2938,7 @@
           "withheld_sa": null
         },
         "2138304361272885297": {
-          "checked_at": "2026-12-30T23:01:00.250632+00:00",
+          "checked_at": "2026-12-31T05:30:53.779957+00:00",
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
@@ -2997,7 +2997,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T08:00:59.437724+03:00",
+      "as_of": "2026-12-31T08:30:54.067310+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3518,7 +3518,7 @@
       "source": "Anime! Anime!",
       "title": "Mrs. GREEN APPLE、紅白で「ONE PIECE」ウタと共演！　「ライラック」「lulu.」…ミセスがアニメに求められ続ける理由",
       "link": "https://animeanime.jp/article/2026/12/31/106090.html",
-      "age_minutes": 110,
+      "age_minutes": 140,
       "is_boosted": false,
       "is_trending": true
     },
@@ -3526,7 +3526,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番ハマったマンガは？ 3位「薬屋」、1位は…同率で2作品！夜と昼を別つ双子と“冒険の終わり”から始まる物語「余韻が残る」「夢中になった」【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/31/106092.html",
-      "age_minutes": 75,
+      "age_minutes": 105,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3534,7 +3534,7 @@
       "source": "Anime! Anime!",
       "title": "紅白歌合戦に出場してほしい歌手は？ オーイシマサヨシ、T.M.Revolution、Ave Mujica…アニメファンが夢見る大みそか【声優・アーティスト部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/31/106088.html",
-      "age_minutes": 150,
+      "age_minutes": 180,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3542,7 +3542,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 27-January 2",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "age_minutes": 420,
+      "age_minutes": 450,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3550,7 +3550,7 @@
       "source": "Anime News Network",
       "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "age_minutes": 450,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3558,7 +3558,7 @@
       "source": "Anime! Anime!",
       "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 1185,
+      "age_minutes": 1215,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3566,7 +3566,7 @@
       "source": "Anime! Anime!",
       "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
       "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 1200,
+      "age_minutes": 1230,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3574,7 +3574,7 @@
       "source": "Anime! Anime!",
       "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 1320,
+      "age_minutes": 1350,
       "is_boosted": false,
       "is_trending": false
     }
@@ -3668,7 +3668,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "sort_ts": "2026-12-30T16:01:02.438106+00:00"
     },
@@ -4305,7 +4305,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "sort_ts": "2026-12-28T08:30:55.032897+00:00"
     },
@@ -4331,7 +4331,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 9.09,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "day_one": {
         "views": 11,
@@ -4627,7 +4627,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "day_one": {
         "views": 23,
@@ -5025,7 +5025,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "sort_ts": "2026-12-25T16:01:00.511616+00:00"
     },
@@ -5103,7 +5103,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "day_one": {
         "views": 9,
@@ -5347,7 +5347,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "sort_ts": "2026-12-24T16:01:08.161158+00:00"
     },
@@ -5398,7 +5398,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "day_one": {
         "views": 5,
@@ -5501,7 +5501,7 @@
         "bookmarks": 0,
         "quotes": 0,
         "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T23:01:00Z"
+        "updated_at": "2026-12-31T05:30:53Z"
       },
       "sort_ts": "2026-12-24T08:30:51.724380+00:00"
     },
@@ -5848,7 +5848,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-31T05:00:59.440554+00:00",
+    "as_of": "2026-12-31T05:30:54.071926+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6405,7 +6405,7 @@
           }
         },
         {
-          "at": "2026-12-31T05:00:59.440554+00:00",
+          "at": "2026-12-31T05:30:54.071926+00:00",
           "values": {
             "https://anilist.co/anime/202503": [
               1,
@@ -6474,9 +6474,16 @@
           }
         }
       ],
-      "baseline": "2026-12-30T22:30:52.603240+00:00",
+      "baseline": "2026-12-30T23:36:57.852656+00:00",
       "compared": 14,
-      "rising": []
+      "rising": [
+        {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 5,
+          "delta": 1,
+          "rank": 5
+        }
+      ]
     },
     "reddit": {
       "status": "approval_required"
