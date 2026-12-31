@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-31T07:01:00Z",
+  "updated_at": "2026-12-31T07:30:58Z",
   "today_utc": "2026-12-31",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
-  "today_clips": 0,
+  "today_clips": 1,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-30T16:01:02.438106+00:00",
-      "queue_count": 7
+      "queue_count": 1
     },
     "amv": {
-      "today": 0,
+      "today": 1,
       "limit": 4,
-      "last_post_at": "2026-12-30T17:01:42Z",
-      "last_title": "Jujutsu Kaisen",
-      "total_tracked": 76
+      "last_post_at": "2026-12-31T07:01:13Z",
+      "last_title": "DanDaDan",
+      "total_tracked": 77
     }
   },
   "campaign": {
@@ -2096,6 +2096,25 @@
           "bookmarks": 0,
           "replies": 0
         }
+      },
+      "2138530898333016398": {
+        "group": "amv",
+        "posted": "2026-12-31T07:01:13+00:00",
+        "caption_style": "anime_en_credit_v4",
+        "early": {
+          "age_seconds": 1778.0,
+          "views": 0,
+          "updated_at": "2026-12-31T07:30:51Z"
+        },
+        "metrics": {
+          "views": 0,
+          "updated_at": "2026-12-31T07:30:51Z",
+          "likes": 0,
+          "retweets": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "replies": 0
+        }
       }
     },
     "start": "2026-12-21T00:00:00+03:00",
@@ -2110,14 +2129,14 @@
     "baseline_followers": 0,
     "frozen": false,
     "total": {
-      "published": 78,
-      "measured": 78,
+      "published": 79,
+      "measured": 79,
       "views": 849,
-      "mean": 10.88,
+      "mean": 10.75,
       "best": 138,
       "saves": 0,
       "reposts": 1,
-      "rate_count": 78,
+      "rate_count": 79,
       "rate": 1.77,
       "day_count": 71,
       "day_mean": 5.92,
@@ -2177,14 +2196,14 @@
         "day_mean": 6.21
       },
       "amv": {
-        "published": 40,
-        "measured": 40,
+        "published": 41,
+        "measured": 41,
         "views": 354,
-        "mean": 8.85,
+        "mean": 8.63,
         "best": 120,
         "saves": 0,
         "reposts": 0,
-        "rate_count": 40,
+        "rate_count": 41,
         "rate": 2.82,
         "day_count": 36,
         "day_mean": 5.47
@@ -2948,6 +2967,12 @@
           "lookup": "returned",
           "possibly_sensitive": false,
           "withheld_sa": null
+        },
+        "2138530898333016398": {
+          "checked_at": "2026-12-31T07:30:51.864223+00:00",
+          "lookup": "returned",
+          "possibly_sensitive": false,
+          "withheld_sa": null
         }
       },
       "account": {
@@ -2997,7 +3022,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T10:01:00.717618+03:00",
+      "as_of": "2026-12-31T10:30:58.321317+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3075,20 +3100,21 @@
         "2138199024406585425": 3674.610925,
         "2138229157678960938": 7185.0,
         "2138304361272885297": 17930.438106,
-        "2138319627188842950": 3639.561894
+        "2138319627188842950": 3639.561894,
+        "2138530898333016398": 50371.0
       },
       "net_followers_day": 0,
       "groups": {
         "amv": {
-          "published": 40,
+          "published": 41,
           "day_count": 36,
           "day_mean": 5.47,
           "saves": 0,
           "reposts": 0,
           "rate_count": 36,
           "rate": 2.54,
-          "early_count": 25,
-          "early_mean": 0.52,
+          "early_count": 26,
+          "early_mean": 0.5,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -3184,15 +3210,15 @@
           "reposts_per_100": 0.0
         },
         "amv/120m_plus": {
-          "published": 13,
+          "published": 14,
           "day_count": 12,
           "day_mean": 4.17,
           "saves": 0,
           "reposts": 0,
           "rate_count": 12,
           "rate": 2.0,
-          "early_count": 8,
-          "early_mean": 0.62,
+          "early_count": 9,
+          "early_mean": 0.56,
           "saves_per_100": 0.0,
           "reposts_per_100": 0.0
         },
@@ -3344,7 +3370,7 @@
     "news_avg_eng": 1.11,
     "amv_avg_eng": 2.63
   },
-  "queue_count": 7,
+  "queue_count": 1,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3518,60 +3544,38 @@
       "source": "Anime! Anime!",
       "title": "Mrs. GREEN APPLE、紅白で「ONE PIECE」ウタと共演！　「ライラック」「lulu.」…ミセスがアニメに求められ続ける理由",
       "link": "https://animeanime.jp/article/2026/12/31/106090.html",
-      "age_minutes": 230,
+      "age_minutes": 260,
       "is_boosted": false,
       "is_trending": true
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年一番ハマったマンガは？ 3位「薬屋」、1位は…同率で2作品！夜と昼を別つ双子と“冒険の終わり”から始まる物語「余韻が残る」「夢中になった」【2026年アニメ！アニメ！総選挙】",
-      "link": "https://animeanime.jp/article/2026/12/31/106092.html",
-      "age_minutes": 195,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "紅白歌合戦に出場してほしい歌手は？ オーイシマサヨシ、T.M.Revolution、Ave Mujica…アニメファンが夢見る大みそか【声優・アーティスト部門】＜26年版＞",
-      "link": "https://animeanime.jp/article/2026/12/31/106088.html",
-      "age_minutes": 270,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "North American Anime, Manga Releases, December 27-January 2",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "age_minutes": 540,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "age_minutes": 570,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
-      "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 1305,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
-      "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 1320,
-      "is_boosted": false,
-      "is_trending": false
     }
   ],
   "recent_posts": [
+    {
+      "type": "amv",
+      "tweet_id": "2138530898333016398",
+      "youtube_id": "Dmcy8ySvJ0M",
+      "title": "DanDaDan",
+      "video_title": "Ramirez - Chain Swangin (DanDaDan AMV)",
+      "channel": "SenseiMarc",
+      "duration": 136.0,
+      "upload_date": "20261226",
+      "date": "2026-12-31",
+      "posted_at": "2026-12-31T07:01:13Z",
+      "caption_style": "anime_en_credit_v4",
+      "tweet": "Dandadan\nالمونتاج من قناة: SenseiMarc",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "engagement_rate": 0.0,
+        "updated_at": "2026-12-31T07:30:51Z"
+      },
+      "source": "SenseiMarc",
+      "sort_ts": "2026-12-31T07:01:13Z"
+    },
     {
       "type": "amv",
       "tweet_id": "2138319627188842950",
@@ -5767,41 +5771,6 @@
         "updated_at": "2026-12-30T04:30:56Z"
       },
       "sort_ts": "2026-12-23T09:01:00.399459+00:00"
-    },
-    {
-      "type": "news",
-      "tweet_id": "2135644464953847899",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
-      "date": "2026-12-23",
-      "posted_at": "2026-12-23T07:51:33Z",
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'",
-      "source": "Anime News Network",
-      "style": "viral_hook",
-      "experiment": "viewer-context-v3",
-      "has_trailer_reply": false,
-      "tweet": "استمرار أنمي المغامرات The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life مع آرك THUG Arc الجديد، مع الكشف عن ملصق تشويقي رسمي.",
-      "image_hash": "6d6d6f5f7ff3dbfb",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-30T04:30:56Z"
-      },
-      "day_one": {
-        "views": 2,
-        "likes": 0,
-        "retweets": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "quotes": 0,
-        "engagement_rate": 0.0,
-        "updated_at": "2026-12-24T09:31:03Z"
-      },
-      "sort_ts": "2026-12-23T07:51:33Z"
     }
   ],
   "config": {
@@ -5840,7 +5809,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-31T07:01:00.721457+00:00",
+    "as_of": "2026-12-31T07:30:58.324276+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6397,7 +6366,7 @@
           }
         },
         {
-          "at": "2026-12-31T07:01:00.721457+00:00",
+          "at": "2026-12-31T07:30:58.324276+00:00",
           "values": {
             "https://anilist.co/anime/202503": [
               1,
@@ -6466,8 +6435,8 @@
           }
         }
       ],
-      "baseline": "2026-12-31T00:30:55.321032+00:00",
-      "compared": 14,
+      "baseline": "2026-12-31T01:31:08.337627+00:00",
+      "compared": 16,
       "rising": []
     },
     "reddit": {
@@ -6481,13 +6450,7 @@
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
     "shortlist_preview_indexes": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
+      0
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -6529,7 +6492,7 @@
         "rate": 2.54
       },
       "amv": {
-        "published": 40,
+        "published": 41,
         "day_count": 36,
         "day_mean": 5.47,
         "saves": 0,
@@ -6613,11 +6576,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2026-12-31T06:01:01.869478+00:00",
+      "attempt_at": "2026-12-31T07:30:58.325470+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2026-12-31T06:01:01.869478+00:00",
+      "success_at": "2026-12-31T07:30:58.325470+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },

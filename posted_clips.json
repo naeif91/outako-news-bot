@@ -1796,6 +1796,16 @@
     "date": "2026-12-31",
     "posted_at": "2026-12-31T07:01:13Z",
     "caption_style": "anime_en_credit_v4",
-    "tweet": "Dandadan\nالمونتاج من قناة: SenseiMarc"
+    "tweet": "Dandadan\nالمونتاج من قناة: SenseiMarc",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-31T07:30:51Z"
+    }
   }
 ]
