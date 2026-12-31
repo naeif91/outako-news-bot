@@ -2487,7 +2487,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T08:01:03Z"
+      "updated_at": "2026-12-31T14:31:07Z"
     },
     "day_one": {
       "views": 5,
@@ -2668,14 +2668,14 @@
     "tweet": "Hotaru no Yomeiri Season 2\nالإعلان عن إنتاج الموسم الثاني لأنمي الرومانسية والتشويق عرض العرض التشويقي الأول والملصق الرسمي مع عودة طاقم العمل.",
     "image_hash": "f7f999890d069333",
     "metrics": {
-      "views": 144,
+      "views": 154,
       "likes": 2,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 1.39,
-      "updated_at": "2026-12-31T08:01:03Z"
+      "engagement_rate": 1.3,
+      "updated_at": "2026-12-31T14:31:07Z"
     },
     "day_one": {
       "views": 20,
@@ -2751,7 +2751,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T08:01:03Z"
+      "updated_at": "2026-12-31T14:31:07Z"
     }
   },
   {
@@ -2961,7 +2961,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 6.45,
-      "updated_at": "2026-12-31T08:01:03Z"
+      "updated_at": "2026-12-31T14:31:07Z"
     }
   },
   {
@@ -2986,7 +2986,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T08:01:03Z"
+      "updated_at": "2026-12-31T14:31:07Z"
     },
     "day_one": {
       "views": 12,
@@ -3048,7 +3048,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T08:01:03Z"
+      "updated_at": "2026-12-31T14:31:07Z"
     }
   },
   {
@@ -3233,7 +3233,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T08:01:03Z"
+      "updated_at": "2026-12-31T14:31:07Z"
     }
   },
   {
@@ -3616,14 +3616,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 0,
+      "views": 31,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T08:30:57Z"
+      "updated_at": "2026-12-31T14:31:07Z"
     }
   },
   {
@@ -3632,7 +3632,8 @@
     "title": "'Monogatari Series: Off & Monster Season' New Episode 'Yoimonogatari: Mayoi Snail' in Production",
     "source": "MyAnimeList",
     "tweet": "",
-    "image_hash": "009292b6b2926860"
+    "image_hash": "009292b6b2926860",
+    "type": "news"
   },
   {
     "url": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
@@ -3640,6 +3641,7 @@
     "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
     "source": "Anime News Network",
     "tweet": "",
-    "image_hash": "70726a6b1b0b1a5b"
+    "image_hash": "70726a6b1b0b1a5b",
+    "type": "news"
   }
 ]
