@@ -3614,6 +3614,16 @@
     "date": "2026-12-31",
     "posted_at": "2026-12-31T08:01:05.218179+00:00",
     "source": "AniList",
-    "image_hash": ""
+    "image_hash": "",
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "engagement_rate": 0.0,
+      "updated_at": "2026-12-31T08:30:57Z"
+    }
   }
 ]
