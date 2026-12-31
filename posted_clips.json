@@ -1726,14 +1726,14 @@
     "caption_style": "anime_en_credit_v4",
     "tweet": "Solo Leveling\nالمونتاج من قناة: UrbanOtaku",
     "metrics": {
-      "views": 22,
+      "views": 19,
       "likes": 1,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 4.55,
-      "updated_at": "2026-12-31T11:01:04Z"
+      "engagement_rate": 5.26,
+      "updated_at": "2026-12-31T04:30:56Z"
     }
   },
   {
@@ -1831,5 +1831,19 @@
       "engagement_rate": 0.0,
       "updated_at": "2026-12-31T09:30:53Z"
     }
+  },
+  {
+    "type": "amv",
+    "tweet_id": "2138591487604461615",
+    "youtube_id": "48zJ66YgaQ0",
+    "title": "Classroom of the Elite",
+    "video_title": "Ayanokoji Kiyotaka 🗿「DRACULA」4K Edit",
+    "channel": "OrewaChan",
+    "duration": 66.0,
+    "upload_date": "20260606",
+    "date": "2026-12-31",
+    "posted_at": "2026-12-31T11:01:58Z",
+    "caption_style": "credit_only",
+    "tweet": "المونتاج من قناة: OrewaChan"
   }
 ]
