@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:31:01Z",
+  "updated_at": "2026-12-31T13:00:55Z",
   "today_utc": "2026-12-31",
   "today_tweets": 1,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 1,
       "limit": 4,
       "last_post_at": "2026-12-31T08:01:05.218179+00:00",
-      "queue_count": 0
+      "queue_count": 8
     },
     "amv": {
       "today": 3,
@@ -3102,7 +3102,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T15:31:01.945128+03:00",
+      "as_of": "2026-12-31T16:00:55.399253+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3453,7 +3453,7 @@
     "news_avg_eng": 1.09,
     "amv_avg_eng": 2.57
   },
-  "queue_count": 0,
+  "queue_count": 8,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3466,7 +3466,7 @@
       "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "score": 71,
       "popularity": 11131,
-      "trending": 118,
+      "trending": 143,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
       "url": "https://anilist.co/anime/202503"
@@ -3476,7 +3476,7 @@
       "romaji": "ONE PIECE",
       "score": 86,
       "popularity": 781727,
-      "trending": 109,
+      "trending": 140,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
@@ -3486,37 +3486,47 @@
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 126623,
-      "trending": 83,
+      "trending": 100,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
     },
     {
-      "title": "Black Clover",
-      "romaji": "Black Clover",
-      "score": 79,
-      "popularity": 618235,
-      "trending": 72,
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "score": 84,
+      "popularity": 130572,
+      "trending": 85,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-      "url": "https://anilist.co/anime/97940"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
     },
     {
       "title": "Overgeared",
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 101052,
-      "trending": 70,
+      "trending": 82,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
+    },
+    {
+      "title": "Black Clover",
+      "romaji": "Black Clover",
+      "score": 79,
+      "popularity": 618235,
+      "trending": 78,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+      "url": "https://anilist.co/anime/97940"
     },
     {
       "title": "Blue Box Season 2",
       "romaji": "Ao no Hako Season 2",
       "score": 83,
       "popularity": 61217,
-      "trending": 67,
+      "trending": 73,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "url": "https://anilist.co/anime/189123"
@@ -3526,103 +3536,158 @@
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 79,
       "popularity": 71826,
-      "trending": 64,
+      "trending": 67,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
-    },
-    {
-      "title": "Bleach",
-      "romaji": "BLEACH",
-      "score": 79,
-      "popularity": 547811,
-      "trending": 64,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-      "url": "https://anilist.co/anime/269"
-    },
-    {
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-      "score": 69,
-      "popularity": 39824,
-      "trending": 62,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://anilist.co/anime/186541"
-    },
-    {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 84,
-      "popularity": 130572,
-      "trending": 60,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
-    },
-    {
-      "title": "The Ramparts of Ice Season 2",
-      "romaji": "Koori no Jouheki 2nd Season",
-      "score": 86,
-      "popularity": 51703,
-      "trending": 56,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
-      "url": "https://anilist.co/anime/213805"
-    },
-    {
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "score": 66,
-      "popularity": 34575,
-      "trending": 53,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-      "url": "https://anilist.co/anime/205896"
-    },
-    {
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "score": 69,
-      "popularity": 85867,
-      "trending": 50,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://anilist.co/anime/180136"
-    },
-    {
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-      "score": 74,
-      "popularity": 68630,
-      "trending": 40,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-      "url": "https://anilist.co/anime/207329"
     },
     {
       "title": "Spirit Circle",
       "romaji": "Spirit Circle",
       "score": 76,
       "popularity": 13203,
-      "trending": 38,
+      "trending": 60,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
       "url": "https://anilist.co/anime/219548"
     },
     {
-      "title": "Nia Liston: The Merciless Maiden",
-      "romaji": "Kyouran Reijou Nia Liston",
-      "score": 73,
-      "popularity": 40011,
-      "trending": 37,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
-      "url": "https://anilist.co/anime/206949"
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "score": 74,
+      "popularity": 68630,
+      "trending": 60,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+      "url": "https://anilist.co/anime/207329"
+    },
+    {
+      "title": "The Ramparts of Ice Season 2",
+      "romaji": "Koori no Jouheki 2nd Season",
+      "score": 86,
+      "popularity": 51703,
+      "trending": 59,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
+      "url": "https://anilist.co/anime/213805"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 69,
+      "popularity": 85867,
+      "trending": 58,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
+    },
+    {
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 69043,
+      "trending": 54,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
+    },
+    {
+      "title": "Bleach",
+      "romaji": "BLEACH",
+      "score": 79,
+      "popularity": 547811,
+      "trending": 54,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
+      "url": "https://anilist.co/anime/269"
+    },
+    {
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "score": 66,
+      "popularity": 34575,
+      "trending": 52,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+      "url": "https://anilist.co/anime/205896"
+    },
+    {
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+      "score": 69,
+      "popularity": 39824,
+      "trending": 52,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://anilist.co/anime/186541"
     }
   ],
-  "queue_preview": [],
+  "queue_preview": [
+    {
+      "source": "Anime! Anime!",
+      "title": "L'Arc-en-Ciel、15年ぶり紅白出場！　「鋼の錬金術師」「機動戦士ガンダム00」など、アニメ主題歌でも輝いた35年をたどる",
+      "link": "https://animeanime.jp/article/2026/12/31/106105.html",
+      "age_minutes": 35,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "T.M.Revolution・西川貴教、12年ぶり紅白「HOT LIMIT」で見せつける実力　「ガンダムSEED」「るろうに剣心」などアニメ主題歌30年の功績",
+      "link": "https://animeanime.jp/article/2026/12/31/106104.html",
+      "age_minutes": 50,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "「ナガノ先生は裏切らない…」『ちいかわ』ナガノ先生が紅白に向け“描きおろしイラスト披露”！年越しそばすするセイレーンに“ヒトハとフタバ”の描かれ方にも注目集まる",
+      "link": "https://animeanime.jp/article/2026/12/31/106103.html",
+      "age_minutes": 78,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "ちいかわ紅白、映画の4曲だけじゃもったいない！　TVアニメ「ひとりごつ」「時の旅人」にトクマルシューゴが仕込んだ、懐かしいのに不穏な音の設計",
+      "link": "https://animeanime.jp/article/2026/12/31/106101.html",
+      "age_minutes": 128,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "2026年一番ハマったマンガは？ 3位「薬屋」、1位は…同率で2作品！夜と昼を別つ双子と“冒険の終わり”から始まる物語「余韻が残る」「夢中になった」【2026年アニメ！アニメ！総選挙】",
+      "link": "https://animeanime.jp/article/2026/12/31/106092.html",
+      "age_minutes": 555,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
+      "title": "紅白歌合戦に出場してほしい歌手は？ オーイシマサヨシ、T.M.Revolution、Ave Mujica…アニメファンが夢見る大みそか【声優・アーティスト部門】＜26年版＞",
+      "link": "https://animeanime.jp/article/2026/12/31/106088.html",
+      "age_minutes": 630,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "North American Anime, Manga Releases, December 27-January 2",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
+      "age_minutes": 900,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
+      "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
+      "age_minutes": 930,
+      "is_boosted": false,
+      "is_trending": false
+    }
+  ],
   "recent_posts": [
     {
       "type": "amv",
@@ -5870,7 +5935,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-31T12:31:01.949947+00:00",
+    "as_of": "2026-12-31T13:00:55.402292+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6425,16 +6490,103 @@
               37
             ]
           }
+        },
+        {
+          "at": "2026-12-31T13:00:55.402292+00:00",
+          "values": {
+            "https://anilist.co/anime/202503": [
+              1,
+              143
+            ],
+            "https://anilist.co/anime/21": [
+              2,
+              140
+            ],
+            "https://anilist.co/anime/195604": [
+              3,
+              100
+            ],
+            "https://anilist.co/anime/195516": [
+              4,
+              85
+            ],
+            "https://anilist.co/anime/212888": [
+              5,
+              82
+            ],
+            "https://anilist.co/anime/97940": [
+              6,
+              78
+            ],
+            "https://anilist.co/anime/189123": [
+              7,
+              73
+            ],
+            "https://anilist.co/anime/191656": [
+              8,
+              67
+            ],
+            "https://anilist.co/anime/219548": [
+              9,
+              60
+            ],
+            "https://anilist.co/anime/207329": [
+              10,
+              60
+            ],
+            "https://anilist.co/anime/213805": [
+              11,
+              59
+            ],
+            "https://anilist.co/anime/180136": [
+              12,
+              58
+            ],
+            "https://anilist.co/anime/213457": [
+              13,
+              54
+            ],
+            "https://anilist.co/anime/269": [
+              14,
+              54
+            ],
+            "https://anilist.co/anime/205896": [
+              15,
+              52
+            ],
+            "https://anilist.co/anime/186541": [
+              16,
+              52
+            ]
+          }
         }
       ],
       "baseline": "2026-12-31T06:31:08.602235+00:00",
-      "compared": 13,
+      "compared": 14,
       "rising": [
         {
           "url": "https://anilist.co/anime/189123",
-          "gain": 9,
-          "delta": 12,
-          "rank": 6
+          "gain": 8,
+          "delta": 18,
+          "rank": 7
+        },
+        {
+          "url": "https://anilist.co/anime/195516",
+          "gain": 7,
+          "delta": 18,
+          "rank": 4
+        },
+        {
+          "url": "https://anilist.co/anime/195604",
+          "gain": 1,
+          "delta": 6,
+          "rank": 3
+        },
+        {
+          "url": "https://anilist.co/anime/212888",
+          "gain": 1,
+          "delta": 4,
+          "rank": 5
         }
       ]
     },
@@ -6448,7 +6600,16 @@
     },
     "strict_duplicate_indexes": [],
     "duplicate_preview_indexes": [],
-    "shortlist_preview_indexes": [],
+    "shortlist_preview_indexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
     "rss_topics": {},
     "picks_trial": false,
     "windows": {
