@@ -2556,14 +2556,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T09:30:53Z"
+      "updated_at": "2026-12-31T15:31:07Z"
     }
   },
   {
@@ -2785,7 +2785,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T09:30:53Z"
+      "updated_at": "2026-12-31T15:31:07Z"
     },
     "day_one": {
       "views": 2,
@@ -2860,7 +2860,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T09:30:53Z"
+      "updated_at": "2026-12-31T15:31:07Z"
     }
   },
   {
@@ -3171,7 +3171,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T09:30:53Z"
+      "updated_at": "2026-12-31T15:31:07Z"
     },
     "day_one": {
       "views": 12,
@@ -3490,14 +3490,14 @@
     "source": "AniList",
     "image_hash": "",
     "metrics": {
-      "views": 25,
+      "views": 58,
       "likes": 0,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T09:30:53Z"
+      "updated_at": "2026-12-31T15:31:07Z"
     }
   },
   {
@@ -3643,5 +3643,20 @@
     "tweet": "",
     "image_hash": "70726a6b1b0b1a5b",
     "type": "news"
+  },
+  {
+    "type": "news",
+    "tweet_id": "2138659229183684682",
+    "url": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
+    "date": "2026-12-31",
+    "posted_at": "2026-12-31T15:31:09Z",
+    "title": "'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027",
+    "source": "Anime News Network",
+    "style": "viral_hook",
+    "news_prompt": "title_v6",
+    "experiment": "viewer-context-v3",
+    "has_trailer_reply": false,
+    "tweet": "Jack-of-All-Trades, Party of None Season 2\nالكشف عن موعد عرض الموسم الثاني في يوليو 2027 مع ملصق تشويقي جديد وعودة طاقم العمل من استوديو animation studio42.",
+    "image_hash": "627830b4c4c4f4cd"
   }
 ]
