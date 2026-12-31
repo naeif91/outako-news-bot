@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30T23:36:57Z",
-  "today_utc": "2026-12-30",
-  "today_tweets": 2,
+  "updated_at": "2026-12-31T00:01:06Z",
+  "today_utc": "2026-12-31",
+  "today_tweets": 0,
   "max_tweets_per_day": 4,
-  "today_clips": 4,
+  "today_clips": 0,
   "max_clips_per_day": 4,
   "bots": {
     "news": {
-      "today": 2,
+      "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-30T16:01:02.438106+00:00",
       "queue_count": 8
     },
     "amv": {
-      "today": 4,
+      "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-30T17:01:42Z",
       "last_title": "Jujutsu Kaisen",
@@ -3045,7 +3045,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2026-12-31T02:36:57.847608+03:00",
+      "as_of": "2026-12-31T03:01:06.173996+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3566,7 +3566,7 @@
       "source": "Anime News Network",
       "title": "North American Anime, Manga Releases, December 27-January 2",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "age_minutes": 96,
+      "age_minutes": 121,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3574,7 +3574,7 @@
       "source": "Anime News Network",
       "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
       "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "age_minutes": 126,
+      "age_minutes": 151,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3582,7 +3582,7 @@
       "source": "Anime! Anime!",
       "title": "2026年、一番推せた“キャラクター・IPもの”は？ 3位「ハローキティ」「パペットスンスン」、2位「シナモロール」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/30/106082.html",
-      "age_minutes": 861,
+      "age_minutes": 886,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3590,7 +3590,7 @@
       "source": "Anime! Anime!",
       "title": "藤子・F・不二雄が書き残した「出入口チョーク」が「大みそかだよ！ドラえもん」で初アニメ化！ のび太が描いた扉の先はジャイアンの部屋!?",
       "link": "https://animeanime.jp/article/2026/12/30/106081.html",
-      "age_minutes": 876,
+      "age_minutes": 901,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3598,7 +3598,7 @@
       "source": "Anime! Anime!",
       "title": "「紅白歌合戦」に出場してほしいキャラクターは？「多聞くん」F/ACE、「うたプリ」ST☆RISH、「超かぐや姫！」月見ヤチヨ… 大みそかに夢のステージを！【キャラクター部門】＜26年版＞",
       "link": "https://animeanime.jp/article/2026/12/30/106078.html",
-      "age_minutes": 996,
+      "age_minutes": 1021,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3606,7 +3606,7 @@
       "source": "Anime! Anime!",
       "title": "胸熱！Best of アニメ主題歌 2026～アニメ！アニメ！編集部メンバーが選ぶ魂の一押しソング",
       "link": "https://animeanime.jp/article/2026/12/30/106073.html",
-      "age_minutes": 1226,
+      "age_minutes": 1251,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3614,7 +3614,7 @@
       "source": "Anime! Anime!",
       "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
       "link": "https://animeanime.jp/article/2026/12/30/106071.html",
-      "age_minutes": 1266,
+      "age_minutes": 1291,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3622,7 +3622,7 @@
       "source": "Anime News Network",
       "title": "Before You Go Extinct Manga Duo Launch New Manga",
       "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
-      "age_minutes": 1356,
+      "age_minutes": 1381,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5896,7 +5896,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2026-12-30T23:36:57.852656+00:00",
+    "as_of": "2026-12-31T00:01:06.178298+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6451,40 +6451,103 @@
               74
             ]
           }
+        },
+        {
+          "at": "2026-12-31T00:01:06.178298+00:00",
+          "values": {
+            "https://anilist.co/anime/202503": [
+              1,
+              318
+            ],
+            "https://anilist.co/anime/195604": [
+              2,
+              159
+            ],
+            "https://anilist.co/anime/21": [
+              3,
+              152
+            ],
+            "https://anilist.co/anime/195516": [
+              4,
+              126
+            ],
+            "https://anilist.co/anime/213805": [
+              5,
+              118
+            ],
+            "https://anilist.co/anime/191656": [
+              6,
+              116
+            ],
+            "https://anilist.co/anime/213457": [
+              7,
+              114
+            ],
+            "https://anilist.co/anime/189123": [
+              8,
+              108
+            ],
+            "https://anilist.co/anime/180136": [
+              9,
+              94
+            ],
+            "https://anilist.co/anime/97940": [
+              10,
+              94
+            ],
+            "https://anilist.co/anime/205896": [
+              11,
+              93
+            ],
+            "https://anilist.co/anime/205909": [
+              12,
+              90
+            ],
+            "https://anilist.co/anime/212888": [
+              13,
+              87
+            ],
+            "https://anilist.co/anime/219548": [
+              14,
+              84
+            ],
+            "https://anilist.co/anime/152677": [
+              15,
+              78
+            ],
+            "https://anilist.co/anime/269": [
+              16,
+              74
+            ]
+          }
         }
       ],
-      "baseline": "2026-12-30T17:30:58.190865+00:00",
+      "baseline": "2026-12-30T18:31:00.902357+00:00",
       "compared": 14,
       "rising": [
         {
-          "url": "https://anilist.co/anime/213457",
-          "gain": 8,
-          "delta": 41,
-          "rank": 7
-        },
-        {
           "url": "https://anilist.co/anime/213805",
-          "gain": 7,
-          "delta": 33,
+          "gain": 8,
+          "delta": 32,
           "rank": 5
         },
         {
-          "url": "https://anilist.co/anime/205909",
-          "gain": 4,
-          "delta": 26,
-          "rank": 12
+          "url": "https://anilist.co/anime/180136",
+          "gain": 7,
+          "delta": 14,
+          "rank": 9
         },
         {
           "url": "https://anilist.co/anime/195516",
-          "gain": 3,
-          "delta": 23,
+          "gain": 5,
+          "delta": 30,
           "rank": 4
         },
         {
-          "url": "https://anilist.co/anime/189123",
+          "url": "https://anilist.co/anime/195604",
           "gain": 1,
-          "delta": 6,
-          "rank": 8
+          "delta": 1,
+          "rank": 2
         }
       ]
     },
