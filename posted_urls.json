@@ -2487,7 +2487,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T01:31:08Z"
+      "updated_at": "2026-12-31T08:01:03Z"
     },
     "day_one": {
       "views": 5,
@@ -2668,14 +2668,14 @@
     "tweet": "Hotaru no Yomeiri Season 2\nالإعلان عن إنتاج الموسم الثاني لأنمي الرومانسية والتشويق عرض العرض التشويقي الأول والملصق الرسمي مع عودة طاقم العمل.",
     "image_hash": "f7f999890d069333",
     "metrics": {
-      "views": 138,
+      "views": 144,
       "likes": 2,
       "retweets": 0,
       "replies": 0,
       "bookmarks": 0,
       "quotes": 0,
-      "engagement_rate": 1.45,
-      "updated_at": "2026-12-31T01:31:08Z"
+      "engagement_rate": 1.39,
+      "updated_at": "2026-12-31T08:01:03Z"
     },
     "day_one": {
       "views": 20,
@@ -2751,7 +2751,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T01:31:08Z"
+      "updated_at": "2026-12-31T08:01:03Z"
     }
   },
   {
@@ -2961,7 +2961,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 6.45,
-      "updated_at": "2026-12-31T01:31:08Z"
+      "updated_at": "2026-12-31T08:01:03Z"
     }
   },
   {
@@ -2986,7 +2986,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T01:31:08Z"
+      "updated_at": "2026-12-31T08:01:03Z"
     },
     "day_one": {
       "views": 12,
@@ -3048,7 +3048,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T01:31:08Z"
+      "updated_at": "2026-12-31T08:01:03Z"
     }
   },
   {
@@ -3233,7 +3233,7 @@
       "bookmarks": 0,
       "quotes": 0,
       "engagement_rate": 0.0,
-      "updated_at": "2026-12-31T01:31:08Z"
+      "updated_at": "2026-12-31T08:01:03Z"
     }
   },
   {
@@ -3571,6 +3571,49 @@
     "title": "Mrs. GREEN APPLE、紅白で「ONE PIECE」ウタと共演！　「ライラック」「lulu.」…ミセスがアニメに求められ続ける理由",
     "source": "Anime! Anime!",
     "tweet": "",
-    "image_hash": "b7cd69296d345373"
+    "image_hash": "b7cd69296d345373",
+    "type": "news"
+  },
+  {
+    "category": "calendar",
+    "title": "مواعيد الحلقات",
+    "subtitle": "بتوقيت الرياض  •  خلال ٢٤ ساعة",
+    "stamp": "31/12/2026",
+    "rows": [
+      [
+        "217624:14",
+        "PetitCure: Precure Fairies Season 4",
+        "اليوم  •  الحلقة 14",
+        "12:30"
+      ],
+      [
+        "213497:1",
+        "The Fledgling Demon Lord's Starter Shop",
+        "اليوم  •  الحلقة 1",
+        "17:30"
+      ],
+      [
+        "202846:4",
+        "RAKSHASA STREET 5",
+        "غدًا  •  الحلقة 4",
+        "06:00"
+      ]
+    ],
+    "items": [
+      "217624:14",
+      "213497:1",
+      "202846:4"
+    ],
+    "card_key": "7dfec37383a3d66ad95821ce",
+    "tweet": "من مواعيد البث بتوقيت الرياض\nاليوم 12:30 · PetitCure: Precure Fairies Season 4 | الحلقة 14\nاليوم 17:30 · The Fledgling Demon Lord's Starter Shop | الحلقة 1\nقد يختلف موعد الترجمة وتوفّر الحلقة حسب المنصة.\nالمصدر AniList",
+    "url": "https://anilist.co/search/anime#outako-7dfec37383a3d66ad95821ce",
+    "card_copy": "calendar_named",
+    "type": "news",
+    "tweet_id": "2138545964939882992",
+    "style": "studio",
+    "date": "2026-12-31",
+    "posted_at": "2026-12-31T08:01:05.218179+00:00",
+    "source": "AniList",
+    "image_hash": ""
   }
 ]
