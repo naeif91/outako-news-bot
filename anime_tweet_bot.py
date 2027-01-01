@@ -846,6 +846,17 @@ def refresh_metrics_batch(
     Missing attempts are not measurements and must never advance metrics.updated_at.
     """
     now = datetime.now(timezone.utc)
+    # One shared cooldown for the batch, including newly arrived Windows clips.
+    # Allow the first run of a new Riyadh day to obtain the shared owner token.
+    if audit is not None and audit.get("metrics_402_at"):
+        try:
+            failed = datetime.fromisoformat(audit["metrics_402_at"])
+            if (timedelta(0) <= now - failed < timedelta(hours=2)
+                    and now.astimezone(RIYADH_TZ).date() == failed.astimezone(RIYADH_TZ).date()):
+                print("X metrics paused after HTTP 402. Keeping previous readings.")
+                return False, access_token
+        except (TypeError, ValueError):
+            audit.pop("metrics_402_at", None)
     cutoff_age = now - timedelta(days=7)
     stale_cutoff = now - timedelta(hours=6)
 
@@ -914,13 +925,18 @@ def refresh_metrics_batch(
             timeout=25,
         )
         if not resp.ok:
-            print(f"X metrics batch returned HTTP {resp.status_code}: {resp.text[:200]}")
+            if resp.status_code == 402 and audit is not None:
+                audit["metrics_402_at"] = now.isoformat()
+            print(f"X metrics batch returned HTTP {resp.status_code}. Keeping previous readings.")
             return False, access_token
 
         payload = resp.json()
         data_map = {str(t["id"]): t for t in (payload.get("data") or []) if t.get("id")}
         if audit is not None:
             try:
+                if any(tid in requested and (post.get("public_metrics") or {}).get("impression_count") is not None
+                       for tid, post in data_map.items()):
+                    audit.pop("metrics_402_at", None)
                 visibility.observe_posts(audit, requested, data_map, payload.get("errors"), now)
             except (TypeError, ValueError, AttributeError):
                 print("Post visibility indicators unavailable.")
