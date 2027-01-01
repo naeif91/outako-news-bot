@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:00:57Z",
+  "updated_at": "2027-01-01T02:31:07Z",
   "today_utc": "2027-01-01",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -3148,7 +3148,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-01T05:00:57.244277+03:00",
+      "as_of": "2027-01-01T05:31:07.162480+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3687,9 +3687,17 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "初詣に一緒に行きたい男性キャラは？ 3位「呪術廻戦」五条悟、2位「ワンピース」ルフィ、1位はお賽銭すら出し渋りそうな… ＜27年版＞",
+      "link": "https://animeanime.jp/article/2027/01/01/106116.html",
+      "age_minutes": 1,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "冬アニメ「風を継ぐもの」立川迅助（CV.佐久間大介）＆沖田総司（CV.梶裕貴）の御朱印帳＆台紙！新選組の聖地でオリジナル授与品を頒布☆【1月1日より】",
       "link": "https://animeanime.jp/article/2027/01/01/106114.html",
-      "age_minutes": 0,
+      "age_minutes": 31,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3697,7 +3705,7 @@
       "source": "Anime! Anime!",
       "title": "元旦から明るく「あたしンちNEXT」で楽しもう！ 新エピソードが無料配信【ABEMA】",
       "link": "https://animeanime.jp/article/2027/01/01/106111.html",
-      "age_minutes": 120,
+      "age_minutes": 151,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3705,7 +3713,7 @@
       "source": "Anime! Anime!",
       "title": "MISIA、紅組トリは「名探偵コナン」主題歌！　ガンダムファンを泣かせた「オルフェンズの涙」も…アニメ主題歌でたどる圧倒的な“物語を歌う力”の軌跡",
       "link": "https://animeanime.jp/article/2026/12/31/106108.html",
-      "age_minutes": 700,
+      "age_minutes": 731,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3713,7 +3721,7 @@
       "source": "Anime! Anime!",
       "title": "稲葉浩志、紅白ソロ初出場で「タッチ」！　「地獄先生ぬ～べ～」から「名探偵コナン」まで、ロックの頂点・B'zがアニメ主題歌に刻んだ伝説",
       "link": "https://animeanime.jp/article/2026/12/31/106107.html",
-      "age_minutes": 740,
+      "age_minutes": 771,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3721,7 +3729,7 @@
       "source": "Anime! Anime!",
       "title": "King Gnu、紅白で初めてアニメ主題歌を歌う！　「呪術廻戦」OP「AIZO」で4年ぶり出場　「名探偵コナン」「攻殻機動隊」も彩ったロックの力を振り返る",
       "link": "https://animeanime.jp/article/2026/12/31/106106.html",
-      "age_minutes": 775,
+      "age_minutes": 806,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3729,7 +3737,7 @@
       "source": "Anime! Anime!",
       "title": "L'Arc-en-Ciel、15年ぶり紅白出場！　「鋼の錬金術師」「機動戦士ガンダム00」など、アニメ主題歌でも輝いた35年をたどる",
       "link": "https://animeanime.jp/article/2026/12/31/106105.html",
-      "age_minutes": 815,
+      "age_minutes": 846,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3737,7 +3745,7 @@
       "source": "Anime! Anime!",
       "title": "T.M.Revolution・西川貴教、12年ぶり紅白「HOT LIMIT」で見せつける実力　「ガンダムSEED」「るろうに剣心」などアニメ主題歌30年の功績",
       "link": "https://animeanime.jp/article/2026/12/31/106104.html",
-      "age_minutes": 830,
+      "age_minutes": 861,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3745,7 +3753,7 @@
       "source": "Anime! Anime!",
       "title": "「ナガノ先生は裏切らない…」『ちいかわ』ナガノ先生が紅白に向け“描きおろしイラスト披露”！年越しそばすするセイレーンに“ヒトハとフタバ”の描かれ方にも注目集まる",
       "link": "https://animeanime.jp/article/2026/12/31/106103.html",
-      "age_minutes": 858,
+      "age_minutes": 888,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3753,7 +3761,7 @@
       "source": "Anime! Anime!",
       "title": "ちいかわ紅白、映画の4曲だけじゃもったいない！　TVアニメ「ひとりごつ」「時の旅人」にトクマルシューゴが仕込んだ、懐かしいのに不穏な音の設計",
       "link": "https://animeanime.jp/article/2026/12/31/106101.html",
-      "age_minutes": 908,
+      "age_minutes": 938,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3761,15 +3769,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番ハマったマンガは？ 3位「薬屋」、1位は…同率で2作品！夜と昼を別つ双子と“冒険の終わり”から始まる物語「余韻が残る」「夢中になった」【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/31/106092.html",
-      "age_minutes": 1335,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime! Anime!",
-      "title": "紅白歌合戦に出場してほしい歌手は？ オーイシマサヨシ、T.M.Revolution、Ave Mujica…アニメファンが夢見る大みそか【声優・アーティスト部門】＜26年版＞",
-      "link": "https://animeanime.jp/article/2026/12/31/106088.html",
-      "age_minutes": 1410,
+      "age_minutes": 1366,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5998,79 +5998,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2027-01-01T02:00:57.249835+00:00",
+    "as_of": "2027-01-01T02:31:07.166126+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2026-12-31T18:30:48.989347+00:00",
-          "values": {
-            "https://anilist.co/anime/213497": [
-              1,
-              296
-            ],
-            "https://anilist.co/anime/221861": [
-              2,
-              214
-            ],
-            "https://anilist.co/anime/195448": [
-              3,
-              210
-            ],
-            "https://anilist.co/anime/21": [
-              4,
-              183
-            ],
-            "https://anilist.co/anime/202503": [
-              5,
-              138
-            ],
-            "https://anilist.co/anime/195604": [
-              6,
-              126
-            ],
-            "https://anilist.co/anime/97940": [
-              7,
-              102
-            ],
-            "https://anilist.co/anime/195516": [
-              8,
-              88
-            ],
-            "https://anilist.co/anime/212888": [
-              9,
-              86
-            ],
-            "https://anilist.co/anime/191656": [
-              10,
-              83
-            ],
-            "https://anilist.co/anime/189123": [
-              11,
-              75
-            ],
-            "https://anilist.co/anime/213805": [
-              12,
-              70
-            ],
-            "https://anilist.co/anime/207329": [
-              13,
-              66
-            ],
-            "https://anilist.co/anime/269": [
-              14,
-              66
-            ],
-            "https://anilist.co/anime/219548": [
-              15,
-              64
-            ],
-            "https://anilist.co/anime/205896": [
-              16,
-              64
-            ]
-          }
-        },
         {
           "at": "2026-12-31T19:30:51.365594+00:00",
           "values": {
@@ -6555,7 +6486,7 @@
           }
         },
         {
-          "at": "2027-01-01T02:00:57.249835+00:00",
+          "at": "2027-01-01T02:31:07.166126+00:00",
           "values": {
             "https://anilist.co/anime/213497": [
               1,
