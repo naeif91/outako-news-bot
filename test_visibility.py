@@ -31,6 +31,41 @@ class VisibilityTests(unittest.TestCase):
         self.assertIsNone(visibility.indicators({}, "protected")["withheld_sa"])
         self.assertIsNone(visibility.indicators({"protected": "false"}, "protected")["protected"])
 
+    def test_credit_pause_preserves_metrics_and_recovers(self):
+        now = datetime(2027, 1, 1, 9, tzinfo=timezone.utc)
+        old = dict(views=13, updated_at=(now - timedelta(hours=7)).isoformat())
+        items = [dict(tweet_id="1", date="2027-01-01", metrics=old.copy())]
+        audit = {}
+        with patch.object(bot, "datetime", wraps=datetime) as clock, patch.object(bot.requests, "get") as get:
+            clock.now.return_value = now
+            get.return_value.ok = False
+            get.return_value.status_code = 402
+            self.assertEqual(bot.refresh_metrics_batch(items, [], "mock", audit=audit), (False, "mock"))
+            audit = json.loads(json.dumps(audit))
+            self.assertEqual(audit, {"metrics_402_at": now.isoformat()})
+            clock.now.return_value = now + timedelta(minutes=119)
+            bot.refresh_metrics_batch(items, [], "mock", audit=audit)
+            get.assert_called_once()
+            self.assertEqual(items[0]["metrics"], old)
+            clock.now.return_value = now + timedelta(hours=2)
+            get.return_value.ok = True
+            get.return_value.json.return_value = {"data": [
+                {"id": "1", "public_metrics": {"impression_count": 18}}]}
+            self.assertTrue(bot.refresh_metrics_batch(items, [], "mock", audit=audit)[0])
+            self.assertEqual(get.call_count, 2)
+            self.assertNotIn("metrics_402_at", audit)
+            self.assertEqual(items[0]["metrics"]["views"], 18)
+
+    def test_pause_does_not_block_new_riyadh_day(self):
+        now = datetime(2026, 12, 31, 21, 1, tzinfo=timezone.utc)
+        audit = {"metrics_402_at": (now - timedelta(minutes=30)).isoformat()}
+        with patch.object(bot, "datetime", wraps=datetime) as clock, patch.object(bot.requests, "get") as get:
+            clock.now.return_value = now
+            get.return_value.ok = False
+            get.return_value.status_code = 402
+            bot.refresh_metrics_batch([dict(tweet_id="1", date="2026-12-31")], [], "mock", audit=audit)
+            get.assert_called_once()
+
     def test_batch(self):
         now = datetime.now(timezone.utc)
         items = [dict(tweet_id=str(i), date=now.date().isoformat(), posted_at=now.isoformat())
