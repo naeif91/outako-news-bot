@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:00:55Z",
+  "updated_at": "2027-01-01T03:30:47Z",
   "today_utc": "2027-01-01",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-31T16:30:51.018675+00:00",
-      "queue_count": 12
+      "queue_count": 13
     },
     "amv": {
       "today": 0,
@@ -3148,7 +3148,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-01T06:00:55.420439+03:00",
+      "as_of": "2027-01-01T06:30:47.945307+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3515,7 +3515,7 @@
     "news_avg_eng": 0.96,
     "amv_avg_eng": 2.75
   },
-  "queue_count": 12,
+  "queue_count": 13,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3687,9 +3687,17 @@
   "queue_preview": [
     {
       "source": "Anime! Anime!",
+      "title": "2026年バズったアニメ名言は？「呪術廻戦」“人の心とかないんか？”、「超巡」“私の声最強だから”など、思わずまねしたくなるセリフが続々！【2026年アニメ！アニメ！総選挙】",
+      "link": "https://animeanime.jp/article/2027/01/01/106118.html",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime! Anime!",
       "title": "オイィィィ！ アニメオタクが三次元アイドルにハマりすぎて滅!? 「Yes! 東京」から沼落ち不可避？ ようこそ“EBiDAN沼”へ",
       "link": "https://animeanime.jp/article/2027/01/01/106117.html",
-      "age_minutes": 0,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3697,7 +3705,7 @@
       "source": "Anime! Anime!",
       "title": "初詣に一緒に行きたい男性キャラは？ 3位「呪術廻戦」五条悟、2位「ワンピース」ルフィ、1位はお賽銭すら出し渋りそうな… ＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/01/106116.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3705,7 +3713,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「風を継ぐもの」立川迅助（CV.佐久間大介）＆沖田総司（CV.梶裕貴）の御朱印帳＆台紙！新選組の聖地でオリジナル授与品を頒布☆【1月1日より】",
       "link": "https://animeanime.jp/article/2027/01/01/106114.html",
-      "age_minutes": 60,
+      "age_minutes": 90,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3713,7 +3721,7 @@
       "source": "Anime! Anime!",
       "title": "元旦から明るく「あたしンちNEXT」で楽しもう！ 新エピソードが無料配信【ABEMA】",
       "link": "https://animeanime.jp/article/2027/01/01/106111.html",
-      "age_minutes": 180,
+      "age_minutes": 210,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3721,7 +3729,7 @@
       "source": "Anime! Anime!",
       "title": "MISIA、紅組トリは「名探偵コナン」主題歌！　ガンダムファンを泣かせた「オルフェンズの涙」も…アニメ主題歌でたどる圧倒的な“物語を歌う力”の軌跡",
       "link": "https://animeanime.jp/article/2026/12/31/106108.html",
-      "age_minutes": 760,
+      "age_minutes": 790,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3729,7 +3737,7 @@
       "source": "Anime! Anime!",
       "title": "稲葉浩志、紅白ソロ初出場で「タッチ」！　「地獄先生ぬ～べ～」から「名探偵コナン」まで、ロックの頂点・B'zがアニメ主題歌に刻んだ伝説",
       "link": "https://animeanime.jp/article/2026/12/31/106107.html",
-      "age_minutes": 800,
+      "age_minutes": 830,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3737,7 +3745,7 @@
       "source": "Anime! Anime!",
       "title": "King Gnu、紅白で初めてアニメ主題歌を歌う！　「呪術廻戦」OP「AIZO」で4年ぶり出場　「名探偵コナン」「攻殻機動隊」も彩ったロックの力を振り返る",
       "link": "https://animeanime.jp/article/2026/12/31/106106.html",
-      "age_minutes": 835,
+      "age_minutes": 865,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3745,7 +3753,7 @@
       "source": "Anime! Anime!",
       "title": "L'Arc-en-Ciel、15年ぶり紅白出場！　「鋼の錬金術師」「機動戦士ガンダム00」など、アニメ主題歌でも輝いた35年をたどる",
       "link": "https://animeanime.jp/article/2026/12/31/106105.html",
-      "age_minutes": 875,
+      "age_minutes": 905,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3753,7 +3761,7 @@
       "source": "Anime! Anime!",
       "title": "T.M.Revolution・西川貴教、12年ぶり紅白「HOT LIMIT」で見せつける実力　「ガンダムSEED」「るろうに剣心」などアニメ主題歌30年の功績",
       "link": "https://animeanime.jp/article/2026/12/31/106104.html",
-      "age_minutes": 890,
+      "age_minutes": 920,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3761,7 +3769,7 @@
       "source": "Anime! Anime!",
       "title": "「ナガノ先生は裏切らない…」『ちいかわ』ナガノ先生が紅白に向け“描きおろしイラスト披露”！年越しそばすするセイレーンに“ヒトハとフタバ”の描かれ方にも注目集まる",
       "link": "https://animeanime.jp/article/2026/12/31/106103.html",
-      "age_minutes": 918,
+      "age_minutes": 948,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3769,7 +3777,7 @@
       "source": "Anime! Anime!",
       "title": "ちいかわ紅白、映画の4曲だけじゃもったいない！　TVアニメ「ひとりごつ」「時の旅人」にトクマルシューゴが仕込んだ、懐かしいのに不穏な音の設計",
       "link": "https://animeanime.jp/article/2026/12/31/106101.html",
-      "age_minutes": 968,
+      "age_minutes": 998,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3777,7 +3785,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番ハマったマンガは？ 3位「薬屋」、1位は…同率で2作品！夜と昼を別つ双子と“冒険の終わり”から始まる物語「余韻が残る」「夢中になった」【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2026/12/31/106092.html",
-      "age_minutes": 1395,
+      "age_minutes": 1425,
       "is_boosted": false,
       "is_trending": false
     }
@@ -6006,7 +6014,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2027-01-01T03:00:55.428617+00:00",
+    "as_of": "2027-01-01T03:30:47.950050+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6563,7 +6571,7 @@
           }
         },
         {
-          "at": "2027-01-01T03:00:55.428617+00:00",
+          "at": "2027-01-01T03:30:47.950050+00:00",
           "values": {
             "https://anilist.co/anime/213497": [
               1,
@@ -6671,7 +6679,8 @@
       8,
       9,
       10,
-      11
+      11,
+      12
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -6797,11 +6806,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2027-01-01T02:00:57.252253+00:00",
+      "attempt_at": "2027-01-01T03:30:47.952222+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2027-01-01T02:00:57.252253+00:00",
+      "success_at": "2027-01-01T03:30:47.952222+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
