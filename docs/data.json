@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:30:46Z",
+  "updated_at": "2027-01-02T04:00:54Z",
   "today_utc": "2027-01-02",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -3107,7 +3107,7 @@
         "protected": false,
         "withheld_sa": null
       },
-      "metrics_402_at": "2027-01-02T01:30:50.405816+00:00"
+      "metrics_402_at": "2027-01-02T04:00:54.753037+00:00"
     },
     "week": {
       "start": "2026-12-24T00:00:00+03:00",
@@ -3150,7 +3150,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-02T06:30:46.159053+03:00",
+      "as_of": "2027-01-02T07:00:54.980958+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3526,81 +3526,51 @@
   ],
   "trending_anime": [
     {
-      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-      "romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
-      "score": 0,
-      "popularity": 6497,
-      "trending": 165,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg",
-      "url": "https://anilist.co/anime/207782"
-    },
-    {
       "title": "ONE PIECE",
       "romaji": "ONE PIECE",
       "score": 86,
       "popularity": 781916,
-      "trending": 149,
+      "trending": 144,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
       "url": "https://anilist.co/anime/21"
     },
     {
-      "title": "The Fledgling Demon Lord's Starter Shop",
-      "romaji": "Sudachi no Maoujou",
-      "score": 70,
-      "popularity": 9778,
-      "trending": 128,
+      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+      "score": 0,
+      "popularity": 6497,
+      "trending": 137,
       "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
-      "url": "https://anilist.co/anime/213497"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg",
+      "url": "https://anilist.co/anime/207782"
     },
     {
       "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
       "romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
       "score": 0,
       "popularity": 5609,
-      "trending": 123,
+      "trending": 113,
       "status": "RELEASING",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg",
       "url": "https://anilist.co/anime/174427"
     },
     {
-      "title": "The Apothecary Diaries Season 3",
-      "romaji": "Kusuriya no Hitorigoto 3rd Season",
-      "score": 84,
-      "popularity": 130895,
-      "trending": 104,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://anilist.co/anime/195516"
-    },
-    {
-      "title": "Fool Night",
-      "romaji": "Fool Night",
-      "score": 82,
-      "popularity": 69518,
-      "trending": 92,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-      "url": "https://anilist.co/anime/213457"
-    },
-    {
-      "title": "Firefly Wedding",
-      "romaji": "Hotaru no Yomeiri",
-      "score": 77,
-      "popularity": 76162,
-      "trending": 92,
-      "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
-      "url": "https://anilist.co/anime/205909"
+      "title": "The Fledgling Demon Lord's Starter Shop",
+      "romaji": "Sudachi no Maoujou",
+      "score": 70,
+      "popularity": 9778,
+      "trending": 111,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
+      "url": "https://anilist.co/anime/213497"
     },
     {
       "title": "Black Clover Season 2",
       "romaji": "Black Clover 2nd Season",
       "score": 88,
       "popularity": 126947,
-      "trending": 91,
+      "trending": 100,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "url": "https://anilist.co/anime/195604"
@@ -3610,7 +3580,7 @@
       "romaji": "Tempal: Item no Chikara",
       "score": 80,
       "popularity": 101496,
-      "trending": 88,
+      "trending": 94,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "url": "https://anilist.co/anime/212888"
@@ -3620,70 +3590,100 @@
       "romaji": "Black Clover",
       "score": 79,
       "popularity": 618481,
-      "trending": 88,
+      "trending": 93,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
       "url": "https://anilist.co/anime/97940"
     },
     {
-      "title": "Spirit Circle",
-      "romaji": "Spirit Circle",
-      "score": 76,
-      "popularity": 13778,
-      "trending": 82,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
-      "url": "https://anilist.co/anime/219548"
+      "title": "The Apothecary Diaries Season 3",
+      "romaji": "Kusuriya no Hitorigoto 3rd Season",
+      "score": 84,
+      "popularity": 130895,
+      "trending": 89,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
+      "url": "https://anilist.co/anime/195516"
+    },
+    {
+      "title": "Fool Night",
+      "romaji": "Fool Night",
+      "score": 82,
+      "popularity": 69518,
+      "trending": 88,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://anilist.co/anime/213457"
     },
     {
       "title": "Bleach",
       "romaji": "BLEACH",
       "score": 79,
       "popularity": 548018,
-      "trending": 80,
+      "trending": 86,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
       "url": "https://anilist.co/anime/269"
-    },
-    {
-      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
-      "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-      "score": 71,
-      "popularity": 13931,
-      "trending": 78,
-      "status": "RELEASING",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
-      "url": "https://anilist.co/anime/202503"
     },
     {
       "title": "Even the Student Council Has Its Holes!",
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "score": 79,
       "popularity": 72167,
-      "trending": 73,
+      "trending": 82,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "url": "https://anilist.co/anime/191656"
     },
     {
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-      "score": 69,
-      "popularity": 40047,
-      "trending": 72,
+      "title": "Firefly Wedding",
+      "romaji": "Hotaru no Yomeiri",
+      "score": 77,
+      "popularity": 76162,
+      "trending": 81,
       "status": "FINISHED",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://anilist.co/anime/186541"
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
+      "url": "https://anilist.co/anime/205909"
+    },
+    {
+      "title": "Spirit Circle",
+      "romaji": "Spirit Circle",
+      "score": 76,
+      "popularity": 13778,
+      "trending": 77,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
+      "url": "https://anilist.co/anime/219548"
     },
     {
       "title": "The Ramparts of Ice Season 2",
       "romaji": "Koori no Jouheki 2nd Season",
       "score": 86,
       "popularity": 51994,
-      "trending": 70,
+      "trending": 73,
       "status": "FINISHED",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "url": "https://anilist.co/anime/213805"
+    },
+    {
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "score": 71,
+      "popularity": 13931,
+      "trending": 69,
+      "status": "RELEASING",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
+      "url": "https://anilist.co/anime/202503"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "score": 69,
+      "popularity": 86019,
+      "trending": 68,
+      "status": "FINISHED",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "url": "https://anilist.co/anime/180136"
     }
   ],
   "queue_preview": [
@@ -3691,7 +3691,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなOPは？ 3位「きにして」ゆう。「綺麗。」、2位「まほいくrestart」茅原実里「No tears here」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2027/01/02/106137.html",
-      "age_minutes": 0,
+      "age_minutes": 30,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3699,7 +3699,7 @@
       "source": "Anime! Anime!",
       "title": "足が速いキャラといえば？人類最速は「ブルーロック」千切豹馬!? ハリネズミ、超生物、ロボットがトップ3を独占！＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106136.html",
-      "age_minutes": 15,
+      "age_minutes": 45,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3707,7 +3707,7 @@
       "source": "Anime! Anime!",
       "title": "初詣に一緒に行きたい女性キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」毛利蘭、1位は学業成就の強い味方!?＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106135.html",
-      "age_minutes": 30,
+      "age_minutes": 60,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3715,7 +3715,7 @@
       "source": "MyAnimeList",
       "title": "Winter 2027 Simulcast List",
       "link": "https://myanimelist.net/news/75123022?_location=rss",
-      "age_minutes": 199,
+      "age_minutes": 229,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3723,7 +3723,7 @@
       "source": "MyAnimeList",
       "title": "Q1 2027 Anime & Manga Licenses",
       "link": "https://myanimelist.net/news/75123018?_location=rss",
-      "age_minutes": 201,
+      "age_minutes": 231,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3731,7 +3731,7 @@
       "source": "Anime News Network",
       "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
-      "age_minutes": 840,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3739,7 +3739,7 @@
       "source": "Anime News Network",
       "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
-      "age_minutes": 911,
+      "age_minutes": 941,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3747,7 +3747,7 @@
       "source": "Anime News Network",
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
-      "age_minutes": 941,
+      "age_minutes": 972,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3755,7 +3755,7 @@
       "source": "Anime! Anime!",
       "title": "引き締まっているのに柔らかそうなボディ、そして値段もド迫力！「グレンラガン」美少女スナイパー・ヨーコが約12万でスタチュー化",
       "link": "https://animeanime.jp/article/2027/01/01/106130.html",
-      "age_minutes": 990,
+      "age_minutes": 1020,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3763,7 +3763,7 @@
       "source": "Anime! Anime!",
       "title": "「無職転生III」第2クール、 27年7月放送決定！龍神オルステッドが描かれた迫力のティザービジュアル公開",
       "link": "https://animeanime.jp/article/2027/01/01/106129.html",
-      "age_minutes": 1050,
+      "age_minutes": 1080,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3771,7 +3771,7 @@
       "source": "Anime News Network",
       "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
-      "age_minutes": 1200,
+      "age_minutes": 1230,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3779,7 +3779,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「ゾン俺」なぜかゾンビに襲われない雄介は…？ゾンビパニックアクション開幕！第1話先行カット",
       "link": "https://animeanime.jp/article/2027/01/01/106123.html",
-      "age_minutes": 1215,
+      "age_minutes": 1245,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3787,7 +3787,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「おデブ悪女」溺愛や執着…愛されすぎちゃう♡おデブ悪女の転生ファンタジー、開幕♪ 第1話先行カット",
       "link": "https://animeanime.jp/article/2027/01/01/106122.html",
-      "age_minutes": 1230,
+      "age_minutes": 1260,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3795,7 +3795,7 @@
       "source": "MyAnimeList",
       "title": "Voice Actress Maki Kawase Announces Marriage",
       "link": "https://myanimelist.net/news/75119938?_location=rss",
-      "age_minutes": 1363,
+      "age_minutes": 1393,
       "is_boosted": false,
       "is_trending": false
     }
@@ -6024,7 +6024,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2027-01-02T03:30:46.161942+00:00",
+    "as_of": "2027-01-02T04:00:54.985140+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6510,11 +6510,87 @@
               70
             ]
           }
+        },
+        {
+          "at": "2027-01-02T04:00:54.985140+00:00",
+          "values": {
+            "https://anilist.co/anime/21": [
+              1,
+              144
+            ],
+            "https://anilist.co/anime/207782": [
+              2,
+              137
+            ],
+            "https://anilist.co/anime/174427": [
+              3,
+              113
+            ],
+            "https://anilist.co/anime/213497": [
+              4,
+              111
+            ],
+            "https://anilist.co/anime/195604": [
+              5,
+              100
+            ],
+            "https://anilist.co/anime/212888": [
+              6,
+              94
+            ],
+            "https://anilist.co/anime/97940": [
+              7,
+              93
+            ],
+            "https://anilist.co/anime/195516": [
+              8,
+              89
+            ],
+            "https://anilist.co/anime/213457": [
+              9,
+              88
+            ],
+            "https://anilist.co/anime/269": [
+              10,
+              86
+            ],
+            "https://anilist.co/anime/191656": [
+              11,
+              82
+            ],
+            "https://anilist.co/anime/205909": [
+              12,
+              81
+            ],
+            "https://anilist.co/anime/219548": [
+              13,
+              77
+            ],
+            "https://anilist.co/anime/213805": [
+              14,
+              73
+            ],
+            "https://anilist.co/anime/202503": [
+              15,
+              69
+            ],
+            "https://anilist.co/anime/180136": [
+              16,
+              68
+            ]
+          }
         }
       ],
-      "baseline": "2027-01-01T21:00:56.572751+00:00",
+      "baseline": "2027-01-01T22:53:18.604691+00:00",
       "compared": 14,
-      "rising": []
+      "rising": [
+        {
+          "url": "https://anilist.co/anime/97940",
+          "gain": 5,
+          "delta": 2,
+          "rank": 7
+        }
+      ]
     },
     "reddit": {
       "status": "approval_required"
@@ -6666,11 +6742,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2027-01-02T02:30:51.498287+00:00",
+      "attempt_at": "2027-01-02T04:00:54.987198+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2027-01-02T02:30:51.498287+00:00",
+      "success_at": "2027-01-02T04:00:54.987198+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
