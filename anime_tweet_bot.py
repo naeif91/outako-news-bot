@@ -1197,6 +1197,33 @@ def export_portal_data(
     )
 
 
+def billing_pause(audit, now):
+    """A fresh 402 blocks expensive preparation, never the daily audience read."""
+    for field in ("metrics_402_at", "publish_402_at"):
+        try:
+            age = now - datetime.fromisoformat(audit[field])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if timedelta(0) <= age < timedelta(hours=2):
+            return True
+    return False
+
+
+def publish_once(image, mime, text, token, audit):
+    """Return None only for a confirmed billing rejection. Never retry a write."""
+    try:
+        media = upload_media_v2(image, mime, token)
+        tid = post_tweet_v2(text, media, token)
+    except requests.HTTPError as exc:
+        if exc.response is None or exc.response.status_code != 402:
+            raise
+        audit["publish_402_at"] = datetime.now(timezone.utc).isoformat()
+        print("::warning::X rejected publication (HTTP 402). No post recorded.")
+        return None
+    audit.pop("publish_402_at", None)
+    return tid
+
+
 def upload_media_v2(image_bytes: bytes, mime_type: str, access_token: str) -> str:
     ext = "png" if mime_type == "image/png" else "jpg"
     headers = {"Authorization": f"Bearer {access_token}"}
@@ -1208,6 +1235,8 @@ def upload_media_v2(image_bytes: bytes, mime_type: str, access_token: str) -> st
         data={"media_category": "tweet_image"},
         timeout=30,
     )
+    if direct_resp.status_code == 402:
+        direct_resp.raise_for_status()
     if direct_resp.ok:
         payload = direct_resp.json()
         media_id = payload.get("data", {}).get("id") or payload.get("media_id_string")
@@ -1419,6 +1448,12 @@ def main() -> int:
 
     if not args.dry_run:
         now = datetime.now(timezone.utc)
+        audit = campaign_state["visibility"]
+        if billing_pause(audit, now):
+            print("::warning::Publication paused after X HTTP 402. Keeping previous readings.")
+            export_portal_data(history, clips, config, trending_anime, candidates, today_utc,
+                               campaign_state, refresh_sa=True)
+            return 0
         kind, allow_news = studio.slot(now, history, int(config["max_tweets_per_day"]))
         if in_quiet or in_cooldown or clip_gap(clips, config, now):
             print("Quiet period or publication gap. Analytics refreshed.")
@@ -1449,8 +1484,11 @@ def main() -> int:
             if card:
                 # No second posting attempt after any write to X.
                 token = shared_access_token or refresh_x_oauth2_tokens()
-                media = upload_media_v2(image, "image/jpeg", token)
-                tid = post_tweet_v2(card["tweet"], media, token)
+                tid = publish_once(image, "image/jpeg", card["tweet"], token, audit)
+                if tid is None:
+                    export_portal_data(history, clips, config, trending_anime, candidates,
+                                       today_utc, campaign_state, refresh_sa=True)
+                    return 0
                 published = datetime.now(timezone.utc)
                 history.append({**card, "type":"news", "tweet_id":tid, "style":"studio",
                                 "date":published.date().isoformat(), "posted_at":published.isoformat(),
@@ -1579,8 +1617,11 @@ def main() -> int:
         return 0
 
     access_token = shared_access_token or refresh_x_oauth2_tokens()
-    media_id = upload_media_v2(image_bytes, mime_type, access_token)
-    tweet_id = post_tweet_v2(tweet_text, media_id, access_token)
+    tweet_id = publish_once(image_bytes, mime_type, tweet_text, access_token, audit)
+    if tweet_id is None:
+        export_portal_data(history, clips, config, trending_anime, candidates, today_utc,
+                           campaign_state, refresh_sa=True)
+        return 0
     print(f"\nPublished successfully! Tweet ID: {tweet_id}")
 
     reply_mode = str(config.get("trailer_reply_mode", "priority_only"))
