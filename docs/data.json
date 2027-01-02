@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:01:05Z",
+  "updated_at": "2027-01-02T12:30:48Z",
   "today_utc": "2027-01-02",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -3150,7 +3150,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-02T15:01:05.129936+03:00",
+      "as_of": "2027-01-02T15:30:48.013030+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3688,10 +3688,18 @@
   ],
   "queue_preview": [
     {
+      "source": "Anime News Network",
+      "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
       "source": "MyAnimeList",
       "title": "Voice Actress Aimi Tanaka Announces Marriage",
       "link": "https://myanimelist.net/news/75124416?_location=rss",
-      "age_minutes": 251,
+      "age_minutes": 281,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3699,7 +3707,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなOPは？ 3位「きにして」ゆう。「綺麗。」、2位「まほいくrestart」茅原実里「No tears here」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2027/01/02/106137.html",
-      "age_minutes": 511,
+      "age_minutes": 540,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3707,7 +3715,7 @@
       "source": "Anime! Anime!",
       "title": "足が速いキャラといえば？人類最速は「ブルーロック」千切豹馬!? ハリネズミ、超生物、ロボットがトップ3を独占！＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106136.html",
-      "age_minutes": 526,
+      "age_minutes": 555,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3715,7 +3723,7 @@
       "source": "Anime! Anime!",
       "title": "初詣に一緒に行きたい女性キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」毛利蘭、1位は学業成就の強い味方!?＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106135.html",
-      "age_minutes": 541,
+      "age_minutes": 570,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3723,7 +3731,7 @@
       "source": "MyAnimeList",
       "title": "Winter 2027 Simulcast List",
       "link": "https://myanimelist.net/news/75123022?_location=rss",
-      "age_minutes": 709,
+      "age_minutes": 739,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3731,7 +3739,7 @@
       "source": "MyAnimeList",
       "title": "Q1 2027 Anime & Manga Licenses",
       "link": "https://myanimelist.net/news/75123018?_location=rss",
-      "age_minutes": 711,
+      "age_minutes": 741,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3739,15 +3747,7 @@
       "source": "Anime News Network",
       "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
-      "age_minutes": 1351,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
-      "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
-      "age_minutes": 1421,
+      "age_minutes": 1380,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5976,7 +5976,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2027-01-02T12:01:05.133373+00:00",
+    "as_of": "2027-01-02T12:30:48.018163+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6533,7 +6533,7 @@
           }
         },
         {
-          "at": "2027-01-02T12:01:05.133373+00:00",
+          "at": "2027-01-02T12:30:48.018163+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
