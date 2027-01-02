@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:00:55Z",
+  "updated_at": "2027-01-02T11:30:49Z",
   "today_utc": "2027-01-02",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -3150,7 +3150,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-02T14:00:55.755588+03:00",
+      "as_of": "2027-01-02T14:30:49.415586+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3691,7 +3691,7 @@
       "source": "MyAnimeList",
       "title": "Voice Actress Aimi Tanaka Announces Marriage",
       "link": "https://myanimelist.net/news/75124416?_location=rss",
-      "age_minutes": 191,
+      "age_minutes": 221,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3699,7 +3699,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなOPは？ 3位「きにして」ゆう。「綺麗。」、2位「まほいくrestart」茅原実里「No tears here」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2027/01/02/106137.html",
-      "age_minutes": 450,
+      "age_minutes": 480,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3707,7 +3707,7 @@
       "source": "Anime! Anime!",
       "title": "足が速いキャラといえば？人類最速は「ブルーロック」千切豹馬!? ハリネズミ、超生物、ロボットがトップ3を独占！＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106136.html",
-      "age_minutes": 465,
+      "age_minutes": 495,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3715,7 +3715,7 @@
       "source": "Anime! Anime!",
       "title": "初詣に一緒に行きたい女性キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」毛利蘭、1位は学業成就の強い味方!?＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106135.html",
-      "age_minutes": 480,
+      "age_minutes": 510,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3723,7 +3723,7 @@
       "source": "MyAnimeList",
       "title": "Winter 2027 Simulcast List",
       "link": "https://myanimelist.net/news/75123022?_location=rss",
-      "age_minutes": 649,
+      "age_minutes": 679,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3731,7 +3731,7 @@
       "source": "MyAnimeList",
       "title": "Q1 2027 Anime & Manga Licenses",
       "link": "https://myanimelist.net/news/75123018?_location=rss",
-      "age_minutes": 651,
+      "age_minutes": 681,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3739,7 +3739,7 @@
       "source": "Anime News Network",
       "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
-      "age_minutes": 1290,
+      "age_minutes": 1320,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3747,7 +3747,7 @@
       "source": "Anime News Network",
       "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
-      "age_minutes": 1361,
+      "age_minutes": 1391,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3755,7 +3755,7 @@
       "source": "Anime News Network",
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
-      "age_minutes": 1392,
+      "age_minutes": 1421,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5984,79 +5984,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2027-01-02T11:00:55.760586+00:00",
+    "as_of": "2027-01-02T11:30:49.420733+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2027-01-02T03:30:46.161942+00:00",
-          "values": {
-            "https://anilist.co/anime/207782": [
-              1,
-              165
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              149
-            ],
-            "https://anilist.co/anime/213497": [
-              3,
-              128
-            ],
-            "https://anilist.co/anime/174427": [
-              4,
-              123
-            ],
-            "https://anilist.co/anime/195516": [
-              5,
-              104
-            ],
-            "https://anilist.co/anime/213457": [
-              6,
-              92
-            ],
-            "https://anilist.co/anime/205909": [
-              7,
-              92
-            ],
-            "https://anilist.co/anime/195604": [
-              8,
-              91
-            ],
-            "https://anilist.co/anime/212888": [
-              9,
-              88
-            ],
-            "https://anilist.co/anime/97940": [
-              10,
-              88
-            ],
-            "https://anilist.co/anime/219548": [
-              11,
-              82
-            ],
-            "https://anilist.co/anime/269": [
-              12,
-              80
-            ],
-            "https://anilist.co/anime/202503": [
-              13,
-              78
-            ],
-            "https://anilist.co/anime/191656": [
-              14,
-              73
-            ],
-            "https://anilist.co/anime/186541": [
-              15,
-              72
-            ],
-            "https://anilist.co/anime/213805": [
-              16,
-              70
-            ]
-          }
-        },
         {
           "at": "2027-01-02T04:30:50.098636+00:00",
           "values": {
@@ -6541,7 +6472,7 @@
           }
         },
         {
-          "at": "2027-01-02T11:00:55.760586+00:00",
+          "at": "2027-01-02T11:30:49.420733+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
