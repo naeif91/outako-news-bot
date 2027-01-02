@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:00:57Z",
+  "updated_at": "2027-01-02T01:30:50Z",
   "today_utc": "2027-01-02",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -3107,7 +3107,7 @@
         "protected": false,
         "withheld_sa": null
       },
-      "metrics_402_at": "2027-01-01T23:00:58.625328+00:00"
+      "metrics_402_at": "2027-01-02T01:30:50.405816+00:00"
     },
     "week": {
       "start": "2026-12-24T00:00:00+03:00",
@@ -3150,7 +3150,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-02T04:00:57.889681+03:00",
+      "as_of": "2027-01-02T04:30:50.661636+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3691,7 +3691,7 @@
       "source": "MyAnimeList",
       "title": "Winter 2027 Simulcast List",
       "link": "https://myanimelist.net/news/75123022?_location=rss",
-      "age_minutes": 49,
+      "age_minutes": 79,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3699,7 +3699,7 @@
       "source": "MyAnimeList",
       "title": "Q1 2027 Anime & Manga Licenses",
       "link": "https://myanimelist.net/news/75123018?_location=rss",
-      "age_minutes": 51,
+      "age_minutes": 81,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3707,7 +3707,7 @@
       "source": "Anime News Network",
       "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
       "link": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
-      "age_minutes": 690,
+      "age_minutes": 720,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3715,7 +3715,7 @@
       "source": "Anime News Network",
       "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
-      "age_minutes": 761,
+      "age_minutes": 791,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3723,7 +3723,7 @@
       "source": "Anime News Network",
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
-      "age_minutes": 792,
+      "age_minutes": 821,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3731,7 +3731,7 @@
       "source": "Anime! Anime!",
       "title": "引き締まっているのに柔らかそうなボディ、そして値段もド迫力！「グレンラガン」美少女スナイパー・ヨーコが約12万でスタチュー化",
       "link": "https://animeanime.jp/article/2027/01/01/106130.html",
-      "age_minutes": 840,
+      "age_minutes": 870,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3739,7 +3739,7 @@
       "source": "Anime! Anime!",
       "title": "「無職転生III」第2クール、 27年7月放送決定！龍神オルステッドが描かれた迫力のティザービジュアル公開",
       "link": "https://animeanime.jp/article/2027/01/01/106129.html",
-      "age_minutes": 900,
+      "age_minutes": 930,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3747,7 +3747,7 @@
       "source": "Anime News Network",
       "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
       "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
-      "age_minutes": 1050,
+      "age_minutes": 1080,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3755,7 +3755,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「ゾン俺」なぜかゾンビに襲われない雄介は…？ゾンビパニックアクション開幕！第1話先行カット",
       "link": "https://animeanime.jp/article/2027/01/01/106123.html",
-      "age_minutes": 1065,
+      "age_minutes": 1095,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3763,7 +3763,7 @@
       "source": "Anime! Anime!",
       "title": "冬アニメ「おデブ悪女」溺愛や執着…愛されすぎちゃう♡おデブ悪女の転生ファンタジー、開幕♪ 第1話先行カット",
       "link": "https://animeanime.jp/article/2027/01/01/106122.html",
-      "age_minutes": 1080,
+      "age_minutes": 1110,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3771,7 +3771,7 @@
       "source": "MyAnimeList",
       "title": "Voice Actress Maki Kawase Announces Marriage",
       "link": "https://myanimelist.net/news/75119938?_location=rss",
-      "age_minutes": 1213,
+      "age_minutes": 1243,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3779,7 +3779,7 @@
       "source": "MyAnimeList",
       "title": "Voice Actor Junya Enoki Announces Marriage",
       "link": "https://myanimelist.net/news/75119815?_location=rss",
-      "age_minutes": 1293,
+      "age_minutes": 1323,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3787,7 +3787,7 @@
       "source": "Anime! Anime!",
       "title": "2026年バズったアニメ名言は？「呪術廻戦」“人の心とかないんか？”、「超巡」“私の声最強だから”など、思わずまねしたくなるセリフが続々！【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2027/01/01/106118.html",
-      "age_minutes": 1305,
+      "age_minutes": 1335,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3795,7 +3795,7 @@
       "source": "Anime News Network",
       "title": "LONA Original Anime's 1st 4 Minutes Streamed",
       "link": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
-      "age_minutes": 1319,
+      "age_minutes": 1349,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3803,7 +3803,7 @@
       "source": "Anime! Anime!",
       "title": "オイィィィ！ アニメオタクが三次元アイドルにハマりすぎて滅!? 「Yes! 東京」から沼落ち不可避？ ようこそ“EBiDAN沼”へ",
       "link": "https://animeanime.jp/article/2027/01/01/106117.html",
-      "age_minutes": 1320,
+      "age_minutes": 1350,
       "is_boosted": false,
       "is_trending": false
     }
@@ -6032,79 +6032,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2027-01-02T01:00:57.892848+00:00",
+    "as_of": "2027-01-02T01:30:50.665974+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2027-01-01T17:21:57.314140+00:00",
-          "values": {
-            "https://anilist.co/anime/207782": [
-              1,
-              293
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              192
-            ],
-            "https://anilist.co/anime/213497": [
-              3,
-              189
-            ],
-            "https://anilist.co/anime/195604": [
-              4,
-              137
-            ],
-            "https://anilist.co/anime/202503": [
-              5,
-              136
-            ],
-            "https://anilist.co/anime/203275": [
-              6,
-              120
-            ],
-            "https://anilist.co/anime/195516": [
-              7,
-              107
-            ],
-            "https://anilist.co/anime/97940": [
-              8,
-              101
-            ],
-            "https://anilist.co/anime/212888": [
-              9,
-              94
-            ],
-            "https://anilist.co/anime/189123": [
-              10,
-              93
-            ],
-            "https://anilist.co/anime/191656": [
-              11,
-              92
-            ],
-            "https://anilist.co/anime/205909": [
-              12,
-              90
-            ],
-            "https://anilist.co/anime/269": [
-              13,
-              90
-            ],
-            "https://anilist.co/anime/213805": [
-              14,
-              89
-            ],
-            "https://anilist.co/anime/195448": [
-              15,
-              88
-            ],
-            "https://anilist.co/anime/219548": [
-              16,
-              87
-            ]
-          }
-        },
         {
           "at": "2027-01-01T19:00:54.825565+00:00",
           "values": {
@@ -6451,7 +6382,7 @@
           }
         },
         {
-          "at": "2027-01-02T01:00:57.892848+00:00",
+          "at": "2027-01-02T01:30:50.665974+00:00",
           "values": {
             "https://anilist.co/anime/207782": [
               1,
