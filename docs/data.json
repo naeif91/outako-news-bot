@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:00:53Z",
+  "updated_at": "2027-01-02T13:30:50Z",
   "today_utc": "2027-01-02",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-31T16:30:51.018675+00:00",
-      "queue_count": 8
+      "queue_count": 7
     },
     "amv": {
       "today": 0,
@@ -3107,7 +3107,7 @@
         "protected": false,
         "withheld_sa": null
       },
-      "metrics_402_at": "2027-01-02T11:00:55.569852+00:00"
+      "metrics_402_at": "2027-01-02T13:30:50.375611+00:00"
     },
     "week": {
       "start": "2026-12-24T00:00:00+03:00",
@@ -3150,7 +3150,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-02T16:00:53.260099+03:00",
+      "as_of": "2027-01-02T16:30:50.544787+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3517,7 +3517,7 @@
     "news_avg_eng": 0.96,
     "amv_avg_eng": 2.75
   },
-  "queue_count": 8,
+  "queue_count": 7,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3690,8 +3690,8 @@
     {
       "source": "Anime News Network",
       "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
-      "link": "https://www.animenewsnetwork.com/news/2027-01-01/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
-      "age_minutes": 45,
+      "link": "https://www.animenewsnetwork.com/news/2027-01-02/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+      "age_minutes": 75,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3699,7 +3699,7 @@
       "source": "MyAnimeList",
       "title": "Voice Actress Aimi Tanaka Announces Marriage",
       "link": "https://myanimelist.net/news/75124416?_location=rss",
-      "age_minutes": 311,
+      "age_minutes": 341,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3707,7 +3707,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなOPは？ 3位「きにして」ゆう。「綺麗。」、2位「まほいくrestart」茅原実里「No tears here」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2027/01/02/106137.html",
-      "age_minutes": 570,
+      "age_minutes": 600,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3715,7 +3715,7 @@
       "source": "Anime! Anime!",
       "title": "足が速いキャラといえば？人類最速は「ブルーロック」千切豹馬!? ハリネズミ、超生物、ロボットがトップ3を独占！＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106136.html",
-      "age_minutes": 585,
+      "age_minutes": 615,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3723,7 +3723,7 @@
       "source": "Anime! Anime!",
       "title": "初詣に一緒に行きたい女性キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」毛利蘭、1位は学業成就の強い味方!?＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106135.html",
-      "age_minutes": 600,
+      "age_minutes": 630,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3731,7 +3731,7 @@
       "source": "MyAnimeList",
       "title": "Winter 2027 Simulcast List",
       "link": "https://myanimelist.net/news/75123022?_location=rss",
-      "age_minutes": 769,
+      "age_minutes": 799,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3739,15 +3739,7 @@
       "source": "MyAnimeList",
       "title": "Q1 2027 Anime & Manga Licenses",
       "link": "https://myanimelist.net/news/75123018?_location=rss",
-      "age_minutes": 771,
-      "is_boosted": false,
-      "is_trending": false
-    },
-    {
-      "source": "Anime News Network",
-      "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
-      "link": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
-      "age_minutes": 1410,
+      "age_minutes": 801,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5976,79 +5968,10 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2027-01-02T13:00:53.264103+00:00",
+    "as_of": "2027-01-02T13:30:50.550127+00:00",
     "radar": {
       "status": "ready",
       "samples": [
-        {
-          "at": "2027-01-02T05:30:47.792636+00:00",
-          "values": {
-            "https://anilist.co/anime/207782": [
-              1,
-              148
-            ],
-            "https://anilist.co/anime/21": [
-              2,
-              142
-            ],
-            "https://anilist.co/anime/174427": [
-              3,
-              109
-            ],
-            "https://anilist.co/anime/213497": [
-              4,
-              104
-            ],
-            "https://anilist.co/anime/195604": [
-              5,
-              101
-            ],
-            "https://anilist.co/anime/97940": [
-              6,
-              93
-            ],
-            "https://anilist.co/anime/195516": [
-              7,
-              91
-            ],
-            "https://anilist.co/anime/212888": [
-              8,
-              89
-            ],
-            "https://anilist.co/anime/202503": [
-              9,
-              79
-            ],
-            "https://anilist.co/anime/219548": [
-              10,
-              78
-            ],
-            "https://anilist.co/anime/191656": [
-              11,
-              77
-            ],
-            "https://anilist.co/anime/213457": [
-              12,
-              73
-            ],
-            "https://anilist.co/anime/180136": [
-              13,
-              71
-            ],
-            "https://anilist.co/anime/213805": [
-              14,
-              64
-            ],
-            "https://anilist.co/anime/205909": [
-              15,
-              64
-            ],
-            "https://anilist.co/anime/189123": [
-              16,
-              63
-            ]
-          }
-        },
         {
           "at": "2027-01-02T06:31:09.435537+00:00",
           "values": {
@@ -6533,7 +6456,7 @@
           }
         },
         {
-          "at": "2027-01-02T13:00:53.264103+00:00",
+          "at": "2027-01-02T13:30:50.550127+00:00",
           "values": {
             "https://anilist.co/anime/174427": [
               1,
@@ -6602,20 +6525,26 @@
           }
         }
       ],
-      "baseline": "2027-01-02T06:31:09.435537+00:00",
+      "baseline": "2027-01-02T07:30:47.650356+00:00",
       "compared": 13,
       "rising": [
         {
-          "url": "https://anilist.co/anime/174427",
-          "gain": 2,
-          "delta": 7,
-          "rank": 1
+          "url": "https://anilist.co/anime/195516",
+          "gain": 6,
+          "delta": 15,
+          "rank": 8
         },
         {
           "url": "https://anilist.co/anime/97940",
           "gain": 2,
-          "delta": 2,
+          "delta": 14,
           "rank": 4
+        },
+        {
+          "url": "https://anilist.co/anime/180136",
+          "gain": 2,
+          "delta": 4,
+          "rank": 11
         }
       ]
     },
@@ -6636,8 +6565,7 @@
       3,
       4,
       5,
-      6,
-      7
+      6
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -6763,11 +6691,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2027-01-02T12:01:05.135108+00:00",
+      "attempt_at": "2027-01-02T13:30:50.552543+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2027-01-02T12:01:05.135108+00:00",
+      "success_at": "2027-01-02T13:30:50.552543+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
