@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:00:55Z",
+  "updated_at": "2027-01-02T14:30:52Z",
   "today_utc": "2027-01-02",
   "today_tweets": 0,
   "max_tweets_per_day": 4,
@@ -10,7 +10,7 @@
       "today": 0,
       "limit": 4,
       "last_post_at": "2026-12-31T16:30:51.018675+00:00",
-      "queue_count": 7
+      "queue_count": 8
     },
     "amv": {
       "today": 0,
@@ -3150,7 +3150,7 @@
       "net_followers": 1
     },
     "v6": {
-      "as_of": "2027-01-02T17:00:55.770557+03:00",
+      "as_of": "2027-01-02T17:30:52.510255+03:00",
       "gap_seconds": {
         "2134914507583467924": 1768.0,
         "2134929606721393069": 3600.251733,
@@ -3517,7 +3517,7 @@
     "news_avg_eng": 0.96,
     "amv_avg_eng": 2.75
   },
-  "queue_count": 7,
+  "queue_count": 8,
   "sources": [
     "Comic Natalie",
     "Anime! Anime!",
@@ -3689,9 +3689,17 @@
   "queue_preview": [
     {
       "source": "Anime News Network",
+      "title": "Questry Acquires Anime Production Company Genco",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-02/questry-acquires-anime-production-company-genco/.245368",
+      "age_minutes": 15,
+      "is_boosted": false,
+      "is_trending": false
+    },
+    {
+      "source": "Anime News Network",
       "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
       "link": "https://www.animenewsnetwork.com/news/2027-01-02/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
-      "age_minutes": 105,
+      "age_minutes": 135,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3699,7 +3707,7 @@
       "source": "MyAnimeList",
       "title": "Voice Actress Aimi Tanaka Announces Marriage",
       "link": "https://myanimelist.net/news/75124416?_location=rss",
-      "age_minutes": 371,
+      "age_minutes": 401,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3707,7 +3715,7 @@
       "source": "Anime! Anime!",
       "title": "2026年一番好きなOPは？ 3位「きにして」ゆう。「綺麗。」、2位「まほいくrestart」茅原実里「No tears here」、1位は…【2026年アニメ！アニメ！総選挙】",
       "link": "https://animeanime.jp/article/2027/01/02/106137.html",
-      "age_minutes": 630,
+      "age_minutes": 660,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3715,7 +3723,7 @@
       "source": "Anime! Anime!",
       "title": "足が速いキャラといえば？人類最速は「ブルーロック」千切豹馬!? ハリネズミ、超生物、ロボットがトップ3を独占！＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106136.html",
-      "age_minutes": 645,
+      "age_minutes": 675,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3723,7 +3731,7 @@
       "source": "Anime! Anime!",
       "title": "初詣に一緒に行きたい女性キャラは？ 3位「NARUTO」日向ヒナタ、2位「名探偵コナン」毛利蘭、1位は学業成就の強い味方!?＜27年版＞",
       "link": "https://animeanime.jp/article/2027/01/02/106135.html",
-      "age_minutes": 660,
+      "age_minutes": 690,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3731,7 +3739,7 @@
       "source": "MyAnimeList",
       "title": "Winter 2027 Simulcast List",
       "link": "https://myanimelist.net/news/75123022?_location=rss",
-      "age_minutes": 829,
+      "age_minutes": 859,
       "is_boosted": false,
       "is_trending": false
     },
@@ -3739,7 +3747,7 @@
       "source": "MyAnimeList",
       "title": "Q1 2027 Anime & Manga Licenses",
       "link": "https://myanimelist.net/news/75123018?_location=rss",
-      "age_minutes": 831,
+      "age_minutes": 861,
       "is_boosted": false,
       "is_trending": false
     }
@@ -5968,7 +5976,7 @@
     ]
   },
   "editorial_v5": {
-    "as_of": "2027-01-02T14:00:55.773726+00:00",
+    "as_of": "2027-01-02T14:30:52.513750+00:00",
     "radar": {
       "status": "ready",
       "samples": [
@@ -6525,7 +6533,7 @@
           }
         },
         {
-          "at": "2027-01-02T14:00:55.773726+00:00",
+          "at": "2027-01-02T14:30:52.513750+00:00",
           "values": {
             "https://anilist.co/anime/21": [
               1,
@@ -6646,7 +6654,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ],
     "rss_topics": {},
     "picks_trial": false,
@@ -6772,11 +6781,11 @@
     "google_sa": {
       "source": "Google Trends",
       "geo": "SA",
-      "attempt_at": "2027-01-02T13:30:50.552543+00:00",
+      "attempt_at": "2027-01-02T14:30:52.515490+00:00",
       "queries": 10,
       "matches": {},
       "status": "ok",
-      "success_at": "2027-01-02T13:30:50.552543+00:00",
+      "success_at": "2027-01-02T14:30:52.515490+00:00",
       "preview_indexes": [],
       "seen_24h": {}
     },
